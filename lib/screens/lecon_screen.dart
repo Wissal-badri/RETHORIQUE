@@ -206,10 +206,10 @@ class LeconScreen extends StatelessWidget {
       decoration: BoxDecoration(
         color: AppColors.card,
         borderRadius: BorderRadius.circular(10),
-        border: Border.all(color: AppColors.gold.withOpacity(0.5), width: 1.2),
+        border: Border.all(color: AppColors.gold.withValues(alpha: 0.5), width: 1.2),
         boxShadow: [
           BoxShadow(
-            color: AppColors.gold.withOpacity(0.04),
+            color: AppColors.gold.withValues(alpha: 0.04),
             blurRadius: 6,
             offset: const Offset(0, 2),
           ),
@@ -265,7 +265,7 @@ class LeconScreen extends StatelessWidget {
           headingRowColor: WidgetStateProperty.all(AppColors.card),
           dataRowColor: WidgetStateProperty.resolveWith((states) {
             return states.contains(WidgetState.hovered)
-                ? AppColors.card.withOpacity(0.5)
+                ? AppColors.card.withValues(alpha: 0.5)
                 : Colors.white;
           }),
           headingTextStyle: TextStyle(

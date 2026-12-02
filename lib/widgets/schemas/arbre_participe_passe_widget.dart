@@ -30,7 +30,7 @@ class _ArbreParticipePasseWidgetState extends State<ArbreParticipePasseWidget> {
         border: Border.all(color: AppColors.gold, width: 1.2),
         boxShadow: [
           BoxShadow(
-            color: AppColors.gold.withOpacity(0.08),
+            color: AppColors.gold.withValues(alpha: 0.08),
             blurRadius: 8,
             offset: const Offset(0, 3),
           ),

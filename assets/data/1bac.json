@@ -1808,6 +1808,215 @@
           ]
         }
       ]
+    },
+    {
+      "id": "1bac-planete-des-singes",
+      "categorie": "lecture",
+      "titre": "Le roman de science-fiction : La Planète des singes (Pierre Boulle)",
+      "niveau": "1ère Bac",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Publié en 1963, *La Planète des singes* de **Pierre Boulle** est un **roman de science-fiction philosophique et satirique**. En imaginant un monde où les singes dominent des humains redevenus sauvages, l'auteur renverse notre rapport à l'intelligence, à la science et à la dignité humaine."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Composante",
+            "Manifestation dans le roman",
+            "Portée littéraire & critique"
+          ],
+          "lignes": [
+            [
+              "Le récit enchâssé (récit dans le récit)",
+              "Jinn et Phyllis, en croisière spatiale, repêchent une bouteille contenant le manuscrit d'Ulysse Mérou.",
+              "Renforce le mystère et prépare la chute ironique finale (Jinn et Phyllis sont eux-mêmes des chimpanzés)."
+            ],
+            [
+              "L'hypothèse scientifique & le voyage spatial",
+              "En 2500, le journaliste Ulysse Mérou, le professeur Antelle et Arthur Levain voyagent vers Bételgeuse (planète Soror).",
+              "Ancrage dans la relativité du temps (paradoxe d'Einstein) et anticipation scientifique."
+            ],
+            [
+              "L'inversion des rôles",
+              "Sur Soror, les singes (gorilles chasseurs, orangs-outans conservateurs, chimpanzés savants) capturent et expérimentent sur les hommes nus et muets.",
+              "Satire mordante de l'orgueil humain, du racisme, du conformisme académique et de la cruauté scientifique."
+            ],
+            [
+              "Personnages clés",
+              "Ulysse Mérou (le narrateur), Nova (femme humaine sauvage), Zira et Cornélius (chimpanzés savants alliés), Zaïus (orang-outan dogmatique).",
+              "Opposition entre l'ouverture d'esprit scientifique (Zira/Cornélius) et le dogmatisme (Zaïus)."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Distinction des genres de l'imaginaire :**\n• **Science-fiction :** univers futuriste ou extraterrestre fondé sur une hypothèse scientifique plausible (voyage spatial, évolution biologique).\n• **Fantastique :** irruption d'un phénomène inexplicable dans un cadre réaliste quotidien, créant le doute.\n• **Merveilleux :** univers magique accepté d'emblée sans surprise (contes de fées)."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1bac-ex-singes-1",
+          "titre": "QCM : L'univers de La Planète des singes",
+          "consigne": "Choisissez la réponse exacte sur l'œuvre de Pierre Boulle.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Comment s'appelle le journaliste français qui raconte son aventure sur la planète Soror ?",
+              "options": [
+                "Ulysse Mérou",
+                "Arthur Levain",
+                "Le professeur Antelle",
+                "Cornélius"
+              ],
+              "reponse": "Ulysse Mérou",
+              "explication": "Ulysse Mérou est le narrateur principal du manuscrit retrouvé dans l'espace."
+            },
+            {
+              "enonce": "Comment Jinn et Phyllis découvrent-ils le récit d'Ulysse Mérou au début du roman ?",
+              "options": [
+                "Dans une bouteille flottant dans l'espace interstellaire",
+                "Dans une bibliothèque de Paris",
+                "Sur une cassette radio captée depuis la Lune",
+                "Dans un coffre enfoui sous l'océan"
+              ],
+              "reponse": "Dans une bouteille flottant dans l'espace interstellaire",
+              "explication": "Pierre Boulle utilise le procédé classique du manuscrit trouvé (récit enchâssé)."
+            },
+            {
+              "enonce": "Quelle espèce de singes incarne les savants curieux et ouverts d'esprit (comme Zira et Cornélius) ?",
+              "options": [
+                "Les chimpanzés",
+                "Les gorilles",
+                "Les orangs-outans",
+                "Les babouins"
+              ],
+              "reponse": "Les chimpanzés",
+              "explication": "Dans la hiérarchie simiesque, les chimpanzés sont les chercheurs, les gorilles les chasseurs/dirigeants, et les orangs-outans les gardiens conservateurs du savoir officiel."
+            },
+            {
+              "enonce": "Que révèle la chute finale lorsque Ulysse Mérou revient sur Terre à l'aéroport d'Orly ?",
+              "options": [
+                "La Terre est elle aussi désormais dominée par les singes",
+                "Les humains ont colonisé toute la galaxie",
+                "Tout n'était qu'un cauchemar d'Ulysse",
+                "La planète Terre a explosé"
+              ],
+              "reponse": "La Terre est elle aussi désormais dominée par les singes",
+              "explication": "À cause de la dilatation du temps, des siècles se sont écoulés et les singes ont pris le pouvoir sur Terre."
+            },
+            {
+              "enonce": "Quel est le procédé principal utilisé par Pierre Boulle pour critiquer la société humaine ?",
+              "options": [
+                "L'inversion des rôles entre hommes et singes",
+                "La poésie lyrique en alexandrins",
+                "L'autobiographie d'enfance",
+                "La tragédie en cinq actes"
+              ],
+              "reponse": "L'inversion des rôles entre hommes et singes",
+              "explication": "En plaçant l'homme dans la cage de l'animal de laboratoire, Boulle tend un miroir ironique à l'humanité."
+            },
+            {
+              "enonce": "Quelle surprise finale concerne Jinn et Phyllis, les deux lecteurs du manuscrit ?",
+              "options": [
+                "Ils sont eux-mêmes des chimpanzés et refusent de croire qu'un humain ait pu écrire ce récit",
+                "Ils sont les descendants directs d'Ulysse Mérou",
+                "Ils décident de repartir sauver Nova",
+                "Ils détruisent le vaisseau spatial"
+              ],
+              "reponse": "Ils sont eux-mêmes des chimpanzés et refusent de croire qu'un humain ait pu écrire ce récit",
+              "explication": "Ce retournement ironique clôt le récit-cadre en confirmant la satire du préjugé."
+            }
+          ]
+        },
+        {
+          "id": "1bac-ex-singes-2",
+          "titre": "Vrai ou Faux : Science-fiction et satire chez Pierre Boulle",
+          "consigne": "Indiquez si chaque proposition est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Le roman de science-fiction s'appuie sur des hypothèses scientifiques ou technologiques pour imaginer un autre monde ou un futur possible.",
+              "reponse": true,
+              "explication": "Vrai. Contrairement au merveilleux magique, la science-fiction s'ancre dans une vraisemblance scientifique."
+            },
+            {
+              "enonce": "Sur la planète Soror, les humains parlent couramment plusieurs langues et dirigent les universités.",
+              "reponse": false,
+              "explication": "Faux. Les humains de Soror sont revenus à l'état sauvage, muets et chassés par les singes."
+            },
+            {
+              "enonce": "Zaïus, l'orang-outan, accepte immédiatement et avec enthousiasme la preuve de l'intelligence d'Ulysse.",
+              "reponse": false,
+              "explication": "Faux. Zaïus incarne le savant dogmatique et conservateur qui refuse tout ce qui contredit les livres officiels."
+            },
+            {
+              "enonce": "La structure du roman repose sur un récit enchâssé : le récit-cadre de Jinn et Phyllis entoure le récit d'Ulysse Mérou.",
+              "reponse": true,
+              "explication": "Vrai. Le manuscrit trouvé dans l'espace constitue le récit enchâssé."
+            },
+            {
+              "enonce": "Les registres ironique et satirique dominent le roman pour dénoncer l'orgueil et le conformisme humain.",
+              "reponse": true,
+              "explication": "Vrai. L'inversion homme/singe crée une ironie constante sur nos propres comportements."
+            }
+          ]
+        },
+        {
+          "id": "1bac-ex-singes-3",
+          "titre": "Texte à trous : Repères sur La Planète des singes",
+          "consigne": "Complétez chaque phrase avec le mot ou nom propre approprié.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Le nom donné par les astronautes à la planète des singes située près de Bételgeuse est [Soror].",
+              "reponse": "Soror",
+              "acceptees": [
+                "Soror",
+                "soror"
+              ],
+              "explication": "Soror signifie « sœur » en latin, car la planète ressemble beaucoup à la Terre."
+            },
+            {
+              "enonce": "La jeune femme humaine rencontrée par Ulysse sur la planète s'appelle [Nova].",
+              "reponse": "Nova",
+              "acceptees": [
+                "Nova",
+                "nova"
+              ],
+              "explication": "Ulysse la baptise Nova."
+            },
+            {
+              "enonce": "La chercheuse chimpanzé qui comprend l'intelligence d'Ulysse et l'aide à s'enfuir s'appelle [Zira].",
+              "reponse": "Zira",
+              "acceptees": [
+                "Zira",
+                "zira"
+              ],
+              "explication": "Zira, fiancée de Cornélius, devient la principale alliée d'Ulysse."
+            },
+            {
+              "enonce": "Le procédé narratif qui consiste à insérer un récit à l'intérieur d'un autre récit s'appelle le récit [enchâssé].",
+              "reponse": "enchâssé",
+              "acceptees": [
+                "enchâssé",
+                "enchasse"
+              ],
+              "explication": "Le récit enchâssé est encadré par le récit-cadre de Jinn et Phyllis."
+            },
+            {
+              "enonce": "L'auteur français de « La Planète des singes » est Pierre [Boulle].",
+              "reponse": "Boulle",
+              "acceptees": [
+                "Boulle",
+                "boulle"
+              ],
+              "explication": "Pierre Boulle (1912-1994), également auteur du Pont de la rivière Kwaï."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

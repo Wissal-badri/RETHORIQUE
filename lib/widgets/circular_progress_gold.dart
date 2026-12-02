@@ -30,7 +30,7 @@ class CircularProgressGold extends StatelessWidget {
             value: 1.0,
             strokeWidth: strokeWidth,
             valueColor: AlwaysStoppedAnimation<Color>(
-              AppColors.border.withOpacity(0.5),
+              AppColors.border.withValues(alpha: 0.5),
             ),
           ),
           // Cercle doré de progression

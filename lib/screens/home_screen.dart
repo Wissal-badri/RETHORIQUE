@@ -306,7 +306,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
               border: Border.all(color: AppColors.border, width: 1.2),
               boxShadow: [
                 BoxShadow(
-                  color: AppColors.gold.withOpacity(0.06),
+                  color: AppColors.gold.withValues(alpha: 0.06),
                   blurRadius: 10,
                   offset: const Offset(0, 4),
                 ),
@@ -339,7 +339,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                             : 'Bientôt disponible',
                         style: TextStyle(
                           fontSize: 13,
-                          color: estDisponible ? AppColors.gold : AppColors.ink.withOpacity(0.6),
+                          color: estDisponible ? AppColors.gold : AppColors.ink.withValues(alpha: 0.6),
                           fontWeight: FontWeight.w600,
                         ),
                       ),
@@ -350,7 +350,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
                           fontSize: 12,
-                          color: AppColors.ink.withOpacity(0.75),
+                          color: AppColors.ink.withValues(alpha: 0.75),
                           height: 1.3,
                         ),
                       ),

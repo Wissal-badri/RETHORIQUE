@@ -103,7 +103,7 @@ class _NiveauScreenState extends State<NiveauScreen> {
                     hintStyle: TextStyle(
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 14,
-                      color: AppColors.ink.withOpacity(0.5),
+                      color: AppColors.ink.withValues(alpha: 0.5),
                     ),
                     prefixIcon: const Icon(Icons.search, color: AppColors.gold, size: 22),
                     suffixIcon: _searchQuery.isNotEmpty
@@ -178,7 +178,7 @@ class _NiveauScreenState extends State<NiveauScreen> {
                           fontFamily: AppTheme.fontTinos,
                           fontSize: 16,
                           fontStyle: FontStyle.italic,
-                          color: AppColors.ink.withOpacity(0.6),
+                          color: AppColors.ink.withValues(alpha: 0.6),
                         ),
                       ),
                     ),
@@ -228,7 +228,7 @@ class _NiveauScreenState extends State<NiveauScreen> {
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(10),
               border: Border.all(
-                color: isCompleted ? AppColors.success.withOpacity(0.6) : AppColors.border,
+                color: isCompleted ? AppColors.success.withValues(alpha: 0.6) : AppColors.border,
                 width: isCompleted ? 1.4 : 1.0,
               ),
             ),
@@ -241,7 +241,7 @@ class _NiveauScreenState extends State<NiveauScreen> {
                     height: 44,
                     decoration: BoxDecoration(
                       shape: BoxShape.circle,
-                      color: AppColors.success.withOpacity(0.15),
+                      color: AppColors.success.withValues(alpha: 0.15),
                       border: Border.all(color: AppColors.success, width: 1.5),
                     ),
                     child: const Icon(
@@ -303,7 +303,7 @@ class _NiveauScreenState extends State<NiveauScreen> {
                             Container(
                               padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                               decoration: BoxDecoration(
-                                color: AppColors.warning.withOpacity(0.15),
+                                color: AppColors.warning.withValues(alpha: 0.15),
                                 borderRadius: BorderRadius.circular(4),
                                 border: Border.all(color: AppColors.warning, width: 0.8),
                               ),
@@ -334,7 +334,7 @@ class _NiveauScreenState extends State<NiveauScreen> {
                         '${lecon.exercices.length} exercices d’application',
                         style: TextStyle(
                           fontSize: 12,
-                          color: AppColors.ink.withOpacity(0.6),
+                          color: AppColors.ink.withValues(alpha: 0.6),
                         ),
                       ),
                     ],

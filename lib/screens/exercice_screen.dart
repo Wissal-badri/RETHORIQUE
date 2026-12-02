@@ -189,7 +189,7 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                         borderRadius: BorderRadius.circular(4),
                         child: LinearProgressIndicator(
                           value: _totalQuestions > 0 ? _answeredCount / _totalQuestions : 0.0,
-                          backgroundColor: AppColors.border.withOpacity(0.4),
+                          backgroundColor: AppColors.border.withValues(alpha: 0.4),
                           valueColor: const AlwaysStoppedAnimation<Color>(AppColors.gold),
                           minHeight: 6,
                         ),
@@ -289,7 +289,7 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
         ),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.03),
+            color: Colors.black.withValues(alpha: 0.03),
             blurRadius: 4,
             offset: const Offset(0, 2),
           ),
@@ -473,10 +473,10 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
         hintStyle: TextStyle(
           fontFamily: AppTheme.fontTinos,
           fontSize: 14,
-          color: AppColors.ink.withOpacity(0.4),
+          color: AppColors.ink.withValues(alpha: 0.4),
         ),
         filled: true,
-        fillColor: AppColors.card.withOpacity(0.5),
+        fillColor: AppColors.card.withValues(alpha: 0.5),
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(8),
           borderSide: const BorderSide(color: AppColors.border),
@@ -527,7 +527,7 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
               Expanded(
                 flex: 5,
                 child: DropdownButtonFormField<String>(
-                  value: selectedRight,
+                  initialValue: selectedRight,
                   hint: const Text('Choisir...', style: TextStyle(fontSize: 12)),
                   isExpanded: true,
                   decoration: InputDecoration(

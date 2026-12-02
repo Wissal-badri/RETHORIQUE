@@ -97,7 +97,7 @@ class SchemaFonctionsWidget extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
       decoration: BoxDecoration(
-        color: couleur.withOpacity(0.08),
+        color: couleur.withValues(alpha: 0.08),
         borderRadius: BorderRadius.circular(8),
         border: Border.all(color: couleur, width: 1.2),
       ),
@@ -131,7 +131,7 @@ class SchemaFonctionsWidget extends StatelessWidget {
             question,
             style: TextStyle(
               fontSize: 9,
-              color: AppColors.ink.withOpacity(0.7),
+              color: AppColors.ink.withValues(alpha: 0.7),
             ),
           ),
         ],

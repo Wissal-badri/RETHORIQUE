@@ -113,7 +113,7 @@ class _CartesFiguresStyleWidgetState extends State<CartesFiguresStyleWidget> {
                       ),
                       boxShadow: [
                         BoxShadow(
-                          color: AppColors.gold.withOpacity(0.08),
+                          color: AppColors.gold.withValues(alpha: 0.08),
                           blurRadius: 4,
                           offset: const Offset(1, 2),
                         ),

@@ -82,7 +82,7 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
                 border: Border.all(color: _scoreColor, width: 2.0),
                 boxShadow: [
                   BoxShadow(
-                    color: _scoreColor.withOpacity(0.12),
+                    color: _scoreColor.withValues(alpha: 0.12),
                     blurRadius: 10,
                     offset: const Offset(0, 4),
                   ),
@@ -109,7 +109,7 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 22,
                       fontWeight: FontWeight.bold,
-                      color: _scoreColor.withOpacity(0.85),
+                      color: _scoreColor.withValues(alpha: 0.85),
                     ),
                   ),
                   const SizedBox(height: 10),
@@ -297,7 +297,7 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
         color: Colors.white,
         borderRadius: BorderRadius.circular(10),
         border: Border.all(
-          color: correct ? AppColors.success.withOpacity(0.5) : AppColors.error.withOpacity(0.5),
+          color: correct ? AppColors.success.withValues(alpha: 0.5) : AppColors.error.withValues(alpha: 0.5),
           width: 1.3,
         ),
       ),

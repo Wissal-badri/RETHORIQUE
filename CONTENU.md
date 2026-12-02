@@ -7,9 +7,11 @@ Ce document explique à l'enseignant (**M. BADRI Chakib**) comment enrichir, mod
 ## 1. Organisation des fichiers de données
 
 Tous les fichiers de données se trouvent dans le dossier `assets/data/` :
-- `3ac.json` : programme du collège (1AC, 2AC, 3AC et révisions de brevet).
-- `1bac.json` : programme de langue et méthodes pour la 1ère Année du Baccalauréat.
-- `tronc_commun.json` : niveau Tronc Commun (prêt à recevoir vos cours).
+- `1ac.json` : 1ère Année Collège (le conte, le récit court, le portrait, outils de langue).
+- `2ac.json` : 2ème Année Collège (les médias / le journal scolaire, le texte théâtral, grammaire & orthographe).
+- `3ac.json` : 3ème Année Collège (correspondance, nouvelle, subordonnées et révisions de l'examen régional).
+- `tronc_commun.json` : Tronc Commun Lycée (typologie textuelle, nouvelle réaliste, nouvelle fantastique, comédie classique, poésie, méthodologie).
+- `1bac.json` : 1ère Année Baccalauréat (les 4 œuvres au programme — *La Boîte à merveilles*, *La Planète des singes*, *Le Dernier Jour d'un condamné*, *Antigone* — figures de style, registres, énonciation et méthodologie de l'examen régional).
 
 ---
 
@@ -74,7 +76,13 @@ Chaque leçon dans le tableau `"lecons"` se compose de :
 - `"conj"` : Conjugaison
 - `"orth"` : Orthographe
 - `"voc"` : Vocabulaire
-- `"style"` : Style et sens
+- `"style"` : Style & Figures
+- `"lecture"` : Lecture & Analyse
+- `"recit"` : Récit & Conte
+- `"media"` : Médias & Presse
+- `"theatre"` : Le Théâtre
+- `"poesie"` : Poésie
+- `"methode"` : Méthodologie
 
 ### Types de blocs de contenu :
 1. **`paragraphe`** : texte courant explicatif.

@@ -15,7 +15,7 @@ class FriseTempsWidget extends StatelessWidget {
         border: Border.all(color: AppColors.gold, width: 1.2),
         boxShadow: [
           BoxShadow(
-            color: AppColors.gold.withOpacity(0.08),
+            color: AppColors.gold.withValues(alpha: 0.08),
             blurRadius: 8,
             offset: const Offset(0, 3),
           ),
@@ -84,7 +84,7 @@ class FriseTempsWidget extends StatelessWidget {
             style: TextStyle(
               fontSize: 9,
               fontWeight: FontWeight.bold,
-              color: isCurrent ? AppColors.gold : AppColors.ink.withOpacity(0.6),
+              color: isCurrent ? AppColors.gold : AppColors.ink.withValues(alpha: 0.6),
               letterSpacing: 0.5,
             ),
           ),

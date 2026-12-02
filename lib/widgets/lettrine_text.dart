@@ -43,7 +43,7 @@ class LettrineText extends StatelessWidget {
             border: Border.all(color: AppColors.gold, width: 1.5),
             boxShadow: [
               BoxShadow(
-                color: AppColors.gold.withOpacity(0.15),
+                color: AppColors.gold.withValues(alpha: 0.15),
                 blurRadius: 6,
                 offset: const Offset(2, 2),
               ),

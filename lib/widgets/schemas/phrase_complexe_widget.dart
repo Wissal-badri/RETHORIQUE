@@ -120,7 +120,7 @@ class PhraseComplexeWidget extends StatelessWidget {
           Text(
             titre,
             textAlign: TextAlign.center,
-            style: TextStyle(fontSize: 10, fontWeight: FontWeight.bold, color: couleurTexte.withOpacity(0.9)),
+            style: TextStyle(fontSize: 10, fontWeight: FontWeight.bold, color: couleurTexte.withValues(alpha: 0.9)),
           ),
           const SizedBox(height: 6),
           Text(
@@ -137,7 +137,7 @@ class PhraseComplexeWidget extends StatelessWidget {
           Text(
             sousTitre,
             textAlign: TextAlign.center,
-            style: TextStyle(fontSize: 10, color: couleurTexte.withOpacity(0.75)),
+            style: TextStyle(fontSize: 10, color: couleurTexte.withValues(alpha: 0.75)),
           ),
         ],
       ),
