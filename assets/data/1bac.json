@@ -12,41 +12,91 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Au programme de 1ère Bac (*La Boîte à Merveilles*, *Antigone*, *Le Dernier Jour d'un Condamné*), les figures de style jouent un rôle capital dans l'interprétation des textes."
+          "texte": "Maîtriser les **figures de style** est une compétence incontournable pour réussir l'épreuve de français de l'**Examen Régional de 1ère Année Bac**. Dans les questions d'étude de texte (notées sur 10 points), l'une des questions les plus fréquentes consiste à identifier une figure de style dans un extrait de *La Boîte à merveilles*, d'*Antigone* ou du *Dernier Jour d'un condamné*, puis à en expliquer l'**effet de sens**. Il ne suffit donc jamais de coller une étiquette : il faut comprendre comment le procédé stylistique traduit une émotion, un conflit ou une vision du monde."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les figures d'analogie : créer des images expressives"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les **figures d'analogie** rapprochent deux réalités différentes (le **comparé** et le **comparant**) grâce à un point commun afin de rendre une idée abstraite plus concrète ou plus poétique. La **comparaison** utilise toujours un outil de comparaison explicite (*comme, tel, semblable à, pareil à, ressembler à*), tandis que la **métaphore** établit une assimilation directe, sans outil comparatif. Lorsque l'on prête des sentiments, des actions ou des traits humains à un objet, un animal ou une notion abstraite, on parle de **personnification**. Enfin, l'**allégorie** représente concrètement une idée abstraite (la Mort, la Justice, la Liberté) sous une forme vivante ou symbolique, souvent signalée par une majuscule."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Analyses tirées des œuvres au programme :**\n• *« Ma solitude venait de loin, d'une nuit de terreur... »* (*La Boîte à merveilles*) → **Personnification** : la solitude est présentée comme un être vivant qui surgit du passé, ce qui matérialise l'angoisse du jeune Sidi Mohammed.\n• *« La guillotine, cette veuve hideuse »* (*Le Dernier Jour d'un condamné*) → **Métaphore** : l'échafaud est assimilé sans outil comparatif à une femme sinistre, soulignant son caractère macabre et cruel.\n• *« La tragédie, c'est un ressort qui se déroule tout seul »* (*Antigone*) → **Métaphore** : le destin tragique est comparé à un mécanisme implacable impossible à arrêter."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les figures d'opposition : souligner les tensions et les contrastes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans la tragédie d'*Antigone* comme dans le réquisitoire de Victor Hugo, l'écriture repose sur des affrontements permanents. L'**antithèse** oppose deux termes ou deux idées contraires dans une même phrase ou un même paragraphe pour mettre en relief un conflit moral ou physique. L'**oxymore** va plus loin en réunissant côte à côte, dans un même groupe grammatical, deux mots de sens strictement contradictoire (ex. : *une obscure clarté*, *un silence assourdissant*). Le **chiasme** croise les termes selon une symétrie inversée **A-B / B-A**, créant un effet de miroir ou d'enfermement. Enfin, l'**antiphrase** consiste à dire exactement le contraire de ce que l'on pense pour produire de l'**ironie**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Amplification, atténuation, répétition et substitution"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour renforcer l'émotion ou la force argumentative, les écrivains recourent aux **figures d'amplification** : l'**hyperbole** exagère volontairement une réalité, l'**accumulation** empile des termes de même nature pour créer un effet d'abondance ou d'étouffement, et la **gradation** ordonne les termes selon une intensité croissante ou décroissante. À l'inverse, les **figures d'atténuation** adoucissent le propos : l'**euphémisme** masque une réalité brutale ou taboue (dire *« il nous a quittés »* pour *« il est mort »*), tandis que la **litote** dit moins pour suggérer beaucoup plus (dire *« il n'est pas mécontent »* pour *« il est ravi »*)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les **figures d'insistance** comme l'**anaphore** (répétition d'un même mot ou groupe de mots en début de phrase ou de proposition) donnent au texte un souffle oratoire et obsessionnel, très présent chez Hugo et Anouilh. Enfin, les **figures de substitution** remplacent un terme par un autre : la **périphrase** désigne une réalité par une expression descriptive (*« l'astre du jour »* pour le soleil), la **métonymie** remplace un mot par un autre lié logiquement (le contenant pour le contenu : *« boire un verre »*), et la **synecdoque** désigne le tout par la partie (*« apercevoir une voile »* pour un bateau)."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Catégorie",
-            "Figures clés",
-            "Effet recherché"
+            "Famille",
+            "Figures essentielles",
+            "Effet de sens à l'examen"
           ],
           "lignes": [
             [
+              "Analogie",
+              "Comparaison, métaphore, personnification, allégorie",
+              "Rendre une idée concrète, poétiser ou dramatiser le réel"
+            ],
+            [
               "Opposition",
               "Antithèse, oxymore, chiasme, antiphrase",
-              "Créer un contraste saisissant ou une tension dramatique"
+              "Mettre en relief un contraste, un dilemme ou une ironie"
             ],
             [
               "Amplification",
               "Hyperbole, gradation, accumulation",
-              "Donner de l'intensité, susciter l'émotion"
+              "Intensifier la souffrance, la peur ou l'indignation"
             ],
             [
               "Atténuation",
-              "Litote, euphémisme",
-              "Pudeur, suggestion, bienséance tragique"
+              "Euphémisme, litote",
+              "Adoucir une vérité pénible ou renforcer par pudeur"
             ],
             [
-              "Analogie",
-              "Comparaison, métaphore, personnification, allégorie",
-              "Imager la pensée, donner vie aux abstractions"
+              "Insistance",
+              "Anaphore, répétition, parallélisme",
+              "Marteler une obsession, donner un rythme oratoire"
+            ],
+            [
+              "Substitution",
+              "Périphrase, métonymie, synecdoque",
+              "Éviter la répétition, suggérer un trait caractéristique"
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "*« Une obscure clarté »* (oxymore)\n*« Antigone est petite, maigre, noiraude... Ismène est rose et dorée »* (antithèse)\n*« Je meurs de solitude »* (hyperbole dans l'angoisse du condamné)"
+          "texte": "**Méthode de réponse complète à l'Examen Régional :**\n*Extrait :* « Antigone est petite, maigre, noiraude... Ismène est rose et dorée comme un fruit. » (*Antigone*)\n1. **Nommer la figure :** On relève une **antithèse** (opposition entre les deux sœurs) doublée d'une **comparaison** (*« comme un fruit »*).\n2. **Expliquer l'effet :** L'antithèse met en valeur la différence physique et morale qui sépare l'héroïne tragique, sombre et intransigeante, de sa sœur lumineuse et attachée aux plaisirs de la vie."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges classiques de l'Examen Régional :**\n• Ne confondez jamais **antithèse** (deux mots contraires séparés dans la phrase : *« Les riches dorment, les pauvres veillent »*) et **oxymore** (deux mots contraires accolés dans le même syntagme : *« un soleil noir »*).\n• Ne confondez pas **euphémisme** (adoucir une réalité dure : *« le dernier voyage »*) et **litote** (dire moins pour faire entendre plus, souvent avec une négation : *« ce n'est pas laid »*).\n• N'oubliez jamais l'**effet de sens** si la question demande *« Quelle figure est employée et quel est son effet ? »* : le nom seul ne vaut que la moitié des points."
+        },
+        {
+          "type": "retenir",
+          "texte": "**Check-list le jour de l'examen :**\n1. Repérez d'abord s'il y a un outil de comparaison (*comme, tel*) → **comparaison** ; sans outil → **métaphore**.\n2. Vérifiez s'il y a un contraste (**antithèse / oxymore**), une exagération (**hyperbole**) ou une répétition en début de phrase (**anaphore**).\n3. Formulez toujours votre réponse en deux temps : **Identification précise + Effet produit dans le contexte du texte**."
         },
         {
           "type": "schema",
@@ -207,41 +257,91 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "L'**énonciation** est l'acte de production d'un énoncé par un locuteur dans une situation donnée (qui parle ? à qui ? où ? quand ?). La **modalisation** regroupe tous les indices par lesquels le locuteur manifeste son jugement, sa certitude ou son doute face à son propre propos."
+          "texte": "Savoir analyser l'**énonciation** et la **modalisation** permet de décoder la position exacte d'un locuteur face à ce qu'il raconte ou défend. En 1ère Année Bac, ces notions sont omniprésentes : dans *La Boîte à merveilles*, le récit repose sur une double énonciation (le narrateur adulte et l'enfant de six ans) ; dans *Le Dernier Jour d'un condamné*, la modalisation trahit l'angoisse et la révolte du prisonnier ; dans *Antigone*, les échanges dialogués opposent deux visions irréconciliables du devoir."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. La situation d'énonciation et les indices de présence (déictiques)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'**énonciation** désigne l'acte concret par lequel un **énonciateur** (celui qui parle ou écrit) produit un **énoncé** destiné à un **destinataire** (celui qui écoute ou lit), en un **lieu** et à un **moment** précis. On distingue deux grands types d'énoncés : l'**énoncé ancré dans la situation d'énonciation** (discours direct, lettre, monologue intérieur, dialogue théâtral) et l'**énoncé coupé de la situation d'énonciation** (récit historique ou romanesque à la 3e personne, au passé simple)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans un énoncé ancré, le locuteur laisse des traces directes appelées **déictiques** (ou embrayeurs) : les pronoms de 1ère et 2ème personnes (*je, nous, tu, vous*), les déterminants possessifs correspondants (*mon, ton, notre*), les indicateurs spatio-temporels liés au moment de parole (*ici, maintenant, aujourd'hui, hier, demain*) et les temps du discours (présent d'énonciation, passé composé, futur simple). À l'inverse, un texte objectif efface ces marques et recourt à la 3e personne ou à des tournures impersonnelles (*il est établi que*, *on constate*)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. La modalisation : exprimer la subjectivité et le jugement"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **modalisation** regroupe l'ensemble des procédés linguistiques par lesquels l'énonciateur manifeste sa **subjectivité**, son degré d'adhésion (certitude, doute, probabilité) ou son jugement (approbation, indignation, obligation) vis-à-vis de son propre énoncé. Un journaliste qui écrit *« Le décret aurait été signé »* emploie le conditionnel pour prendre ses distances avec une information non confirmée ; un narrateur qui écrit *« Quelle absurde cruauté ! »* exprime son indignation à travers une phrase exclamative et un lexique péjoratif."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Modalité",
-            "Procédés",
-            "Exemples"
+            "Nuance modale",
+            "Outils linguistiques",
+            "Exemples types"
           ],
           "lignes": [
             [
-              "Certitude",
-              "Adverbes affirmatifs, indicatif futur/présent",
-              "*Assurément*, *sans doute aucun*, *il viendra*"
+              "Certitude / Vérité",
+              "Adverbes affirmatifs, verbes de certitude, indicatif",
+              "*Assurément, sans conteste, il est évident que*"
             ],
             [
               "Doute / Hypothèse",
-              "Conditionnel, adverbes de doute, verbes d'opinion",
-              "*Peut-être*, *il semblerait*, *je doute que*"
+              "Conditionnel, subjonctif, adverbes de doute, verbes d'opinion",
+              "*Peut-être, il se pourrait, je crois, semblerait*"
             ],
             [
-              "Jugement affectif / évaluatif",
-              "Vocabulaire mélioratif ou péjoratif, interjections",
-              "*Un spectacle affreux*, *une réussite sublime*"
+              "Jugement mélioratif",
+              "Adjectifs et noms valorisants, suffixes positifs",
+              "*Admirable, noble, sublime, une prouesse*"
+            ],
+            [
+              "Jugement péjoratif",
+              "Adjectifs et noms dévalorisants, suffixes péjoratifs",
+              "*Hideux, médiocre, sinistre, une mascarade*"
             ],
             [
               "Obligation / Nécessité",
-              "Verbes falloir, devoir, impératif",
-              "*Il faut agir*, *nous devons résister*"
+              "Verbes modaux (*devoir, falloir*), impératif, infinitif",
+              "*Il faut agir, nous devons résister, obéis !*"
+            ],
+            [
+              "Émotion / Affectivité",
+              "Interjections, phrases exclamatives et interrogatives",
+              "*Hélas ! Quelle horreur ! Pourquoi mourir ?*"
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "3. L'implicite, la polyphonie et la double énonciation"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans les textes littéraires, le sens ne se limite pas à ce qui est dit explicitement. L'**implicite** regroupe le **présupposé** (information inscrite dans la phrase même : *« Il a cessé de mentir »* présuppose qu'il mentait avant) et le **sous-entendu** (déduit du contexte). Au théâtre, dans *Antigone*, la **double énonciation** est essentielle : chaque réplique s'adresse à la fois à un personnage sur scène et au public dans la salle, créant parfois une **ironie tragique** lorsque le spectateur en sait plus que les personnages. Dans *La Boîte à merveilles*, la double instance narrative superpose la naïveté du petit Sidi Mohammed et le regard lucide, parfois tendrement ironique, de l'adulte qui se souvient."
+        },
+        {
           "type": "exemple",
-          "texte": "*« Il est probable que cette sentence soit injuste. »* → Modalisateur de doute/probabilité (*probable*).\n*« Créon doit comprendre son erreur ! »* → Modalisateur d'obligation et d'indignation."
+          "texte": "**Analyse de la modalisation dans *Le Dernier Jour d'un condamné* :**\n*« Hélas ! Pourquoi faut-il que la société tue un homme qui peut encore se repentir ? Il semblerait que nos juges aient le cœur de pierre. »*\n• **Interjection + interrogation rhétorique** (*« Hélas ! Pourquoi... ? »*) : déploration et indignation.\n• **Verbe d'obligation** (*« faut-il »*) + **subjonctif** : remise en question morale de la peine de mort.\n• **Verbe modal au conditionnel** (*« Il semblerait »*) : prise de distance ironique qui accuse indirectement l'insensibilité des juges."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Analyse de la subjectivité dans *Antigone* :**\n*« Vous me dégoûtez tous avec votre bonheur ! Avec votre vie qu'il faut aimer coûte que coûte. »*\n• **Pronoms déictiques** (*« Vous »*, *« me »*, *« votre »*) : affrontement direct entre Antigone et le monde adulte incarné par Créon.\n• **Verbe affectif péjoratif** (*« dégoûtez »*) + **phrase exclamative** : rejet viscéral du compromis.\n• **Modalisation d'obligation critiquée** (*« qu'il faut aimer »*) : Antigone cite avec mépris la règle sociale imposée par Créon."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges classiques de l'Examen Régional :**\n• Ne confondez pas **énoncé objectif** (neutre, sans jugement personnel) et **énoncé subjectif** (modalisé). Un texte à la 3e personne peut malgré tout être très subjectif s'il contient des adjectifs évaluatifs (*« ce tyran cruel »*).\n• Ne réduisez pas la modalisation aux seuls adverbes (*peut-être, certainement*) : pensez toujours aux **temps/modes** (conditionnel, subjonctif), au **vocabulaire mélioratif/péjoratif**, à la **ponctuation expressive** (!, ?, ...) et aux **guillemets de distance**."
+        },
+        {
+          "type": "retenir",
+          "texte": "**Check-list le jour de l'examen :**\n1. Pour étudier l'**énonciation**, répondez à : *Qui parle ? À qui ? Où ? Quand ?* et relevez les déictiques (*je, tu, ici, maintenant*).\n2. Pour repérer la **modalisation**, cherchez quatre familles d'indices : le **lexique évaluatif** (mélioratif/péjoratif), les **modes verbaux** (conditionnel, subjonctif, impératif), les **adverbes/verbes d'opinion** et la **ponctuation expressive**.\n3. Dans votre production écrite, utilisez des modalisateurs mesurés (*certes, il convient de, il paraît indéniable que*) pour nuancer et renforcer votre argumentation."
         }
       ],
       "exercices": [
@@ -399,46 +499,95 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Le **registre** (ou tonalité) d'un texte est l'effet émotionnel qu'il cherche à provoquer chez le lecteur : terreur et pitié (tragique), rire ou sourire (comique, ironique), compassion et larmes (pathétique), exaltation des sentiments (lyrique), indignation et révolte (polémique)."
+          "texte": "Le **registre littéraire** (également appelé **tonalité**) désigne l'effet émotionnel, intellectuel ou esthétique qu'un texte cherche à provoquer chez son lecteur ou son spectateur. Contrairement au **genre littéraire** (roman, théâtre, poésie), qui obéit à des règles de forme, le registre traverse tous les genres : un roman peut être tragique, une pièce de théâtre peut mêler comique et pathétique. À l'Examen Régional de 1ère Bac, identifier la tonalité dominante d'un passage et la justifier par des procédés précis est une question quasi systématique."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les registres de l'émotion intense : tragique, pathétique et lyrique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **registre tragique** suscite la **terreur** et la **pitié** face à un héros écrasé par une **fatalité** (le destin, les dieux, la raison d'État, la mort inéluctable) contre laquelle il lutte avec grandeur tout en sachant sa défaite certaine. C'est le registre central d'*Antigone* et de nombreux chapitres du *Dernier Jour d'un condamné*. Le **registre pathétique** (du grec *pathos*, « souffrance ») cherche à émouvoir aux larmes et à éveiller la **compassion** devant une douleur physique ou morale insupportable, comme la visite de la petite Marie qui ne reconnaît plus son père condamné à mort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **registre lyrique** exprime avec sensibilité et musicalité les **états d'âme personnels** du locuteur : nostalgie, amour, solitude, mélancolie ou émerveillement devant la nature. Il se reconnaît à l'emploi de la première personne (*je*), au champ lexical des sentiments, aux exclamations et au rythme harmonieux des phrases. On le retrouve dans les passages nostalgiques de *La Boîte à merveilles* où Sidi Mohammed évoque ses rêveries et le monde enchanté de sa boîte."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les registres de la critique et du rire : comique, ironique, satirique et polémique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **registre comique** vise à faire rire ou sourire grâce à différents ressorts (comique de mots, de gestes, de situation ou de caractère), comme dans les scènes des gardes d'*Antigone* ou certaines querelles de voisines à Dar Chouafa. Le **registre ironique** repose sur un **décalage** entre ce qui est dit et ce qui est réellement pensé (antiphrase, exagération feinte) ; il exige la complicité intellectuelle du lecteur pour percevoir le second degré."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **registre satirique** utilise le ridicule et la caricature pour dénoncer les défauts des hommes ou les travers d'une société (ex. : la critique du dogmatisme scientifique dans *La Planète des singes* ou l'hypocrisie sociale chez Hugo). Enfin, le **registre polémique** (du grec *polemos*, « guerre ») attaque frontalement et vigoureusement une thèse adverse ou une injustice au moyen d'un lexique violent, de questions rhétoriques et d'apostrophes directes, afin de provoquer l'indignation et l'engagement du lecteur."
         },
         {
           "type": "tableau",
           "entetes": [
             "Registre",
-            "Procédés dominants",
-            "Émotion suscitée"
+            "Indices textuels clés",
+            "Œuvres du programme"
           ],
           "lignes": [
             [
               "Tragique",
-              "Champs de la fatalité, de la mort, phrases exclamatives",
-              "Angoisse, terreur et pitié (*Antigone*)"
+              "Champ de la fatalité, de la mort, dilemme, niveau soutenu, exclamations",
+              "*Antigone* (destin d'Œdipe), *Le Dernier Jour* (compte à rebours)"
             ],
             [
               "Pathétique",
-              "Souffrance physique/morale, champ des larmes, hyperboles",
-              "Compassion, attendrissement (*Le Dernier Jour*)"
-            ],
-            [
-              "Ironique",
-              "Antiphrase, décalage, exagération souriante",
-              "Prise de recul critique, amusement"
-            ],
-            [
-              "Polémique",
-              "Lexique violent, questions rhétoriques, apostrophes",
-              "Révolte, engagement du lecteur"
+              "Champ de la souffrance et des larmes, hyperboles, phrases brisées",
+              "*Le Dernier Jour* (visite de Marie), *La Boîte à merveilles* (ruine du père)"
             ],
             [
               "Lyrique",
-              "Première personne « je », champ des émotions intimes",
-              "Partage poétique de l'intériorité"
+              "Pronom « je », lexique affectif, nostalgie, métaphores poétiques",
+              "*La Boîte à merveilles* (rêveries de l'enfant), souvenirs de liberté chez Hugo"
+            ],
+            [
+              "Polémique",
+              "Lexique accusateur, antithèses, apostrophes, questions rhétoriques",
+              "*Le Dernier Jour* (réquisitoire contre la peine de mort et les juges)"
+            ],
+            [
+              "Ironique / Satirique",
+              "Antiphrases, caricature, inversion des valeurs, fausse naïveté",
+              "*La Planète des singes* (inversion homme/singe), *Antigone* (les gardes)"
+            ],
+            [
+              "Épique / Dramatique",
+              "Hyperboles héroïques, suspense, coups de théâtre, rythme rapide",
+              "Scène du ferrage des forçats chez Hugo, confrontation Antigone/Créon"
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "3. La combinaison des registres dans un même extrait"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un texte littéraire riche se limite rarement à une seule tonalité. Victor Hugo combine constamment le **pathétique** (pour faire pleurer sur le sort du prisonnier et de sa fille) et le **polémique** (pour révolter le lecteur contre une justice inhumaine). De même, dans *Antigone*, Jean Anouilh mêle le **tragique** de la mort annoncée au **comique** trivial des gardes qui parlent de leurs primes et jouent aux cartes : ce contraste rend l'isolement moral d'Antigone encore plus saisissant."
+        },
+        {
           "type": "exemple",
-          "texte": "*« Échafaud ! mot hideux, infâme ! Pourquoi faut-il que la société tue ? »* → Registre pathétique et polémique.\n*« Créon, tu es le roi, tu as tout pouvoir, mais tu ne peux m'empêcher de mourir. »* → Registre tragique."
+          "texte": "**Extrait 1 — Pathétique et Polémique (*Le Dernier Jour d'un condamné*) :**\n*« Elle m'a appelé Monsieur !... Oh ! ma petite Marie, tu ne reconnais plus ton père ! Et ces juges qui rentrent tranquillement dîner après avoir signé ma mort ! »*\n• **Pathétique :** exclamations déchirantes, douleur paternelle face à l'enfant innocente.\n• **Polémique :** antithèse indignée entre le calme bourgeois des juges (*« tranquillement dîner »*) et la brutalité de leur verdict."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Extrait 2 — Tragique (*Antigone*) :**\n*« Moi, je ne veux pas comprendre. C'est bon pour vous. Moi je suis là pour autre chose que pour comprendre. Je suis là pour vous dire non et pour mourir. »*\n• **Tragique :** acceptation lucide de la mort inéluctable (*« pour mourir »*), opposition irréconciliable (*« Moi » / « vous »*), refus de tout compromis face au destin."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges classiques de l'Examen Régional :**\n• Ne confondez pas **genre** (roman autobiographique, tragédie, roman à thèse) et **registre/tonalité** (lyrique, tragique, pathétique, polémique).\n• Distinguez bien **tragique** et **pathétique** : le pathétique insiste sur la *souffrance* et les *larmes* pour susciter la pitié, tandis que le tragique insiste sur l'*impuissance face au destin* et le *caractère inévitable de la mort*."
+        },
+        {
+          "type": "retenir",
+          "texte": "**Check-list le jour de l'examen :**\n1. Demandez-vous quelle **émotion** le texte provoque : peur du destin (**tragique**), pitié (**pathétique**), partage intime (**lyrique**), colère contre une injustice (**polémique**), sourire moqueur (**ironique/satirique**).\n2. Justifiez toujours votre réponse par **deux indices précis** relevés dans le texte (champ lexical, ponctuation, figures de style).\n3. N'hésitez pas à mentionner une **double tonalité** lorsqu'un texte associe clairement deux effets complémentaires."
         }
       ],
       "exercices": [
@@ -595,41 +744,96 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Convaincre et persuader sont au cœur des textes argumentatifs (*Le Dernier Jour d'un Condamné* de Victor Hugo, plaidoyer contre la peine de mort). Pour structurer un raisonnement, on s'appuie sur une **thèse**, des **arguments** et des **exemples**, reliés par des **connecteurs logiques** rigoureux."
+          "texte": "L'**argumentation** est au cœur du programme de 1ère Année Bac, aussi bien en étude de texte (*Le Dernier Jour d'un condamné*, le face-à-face entre Antigone et Créon, la satire de *La Planète des singes*) qu'en **production écrite** (10 points sur 20 à l'Examen Régional). Argumenter consiste à défendre une opinion personnelle (**la thèse**) de manière structurée et cohérente afin d'obtenir l'adhésion du lecteur, en articulant des **arguments** solides, des **exemples** concrets et des **connecteurs logiques** rigoureux."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Convaincre, persuader et délibérer : les stratégies argumentatives"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "On distingue trois grandes démarches dans un texte argumentatif. **Convaincre** consiste à s'adresser à la **raison** et à l'esprit critique du destinataire à l'aide de preuves rationnelles, de faits vérifiables et de raisonnements logiques. **Persuader** consiste à toucher la **sensibilité**, les émotions et l'imagination du lecteur (pitié, peur, indignation) en recourant aux figures de style et aux registres pathétique ou polémique. **Délibérer** consiste à peser le pour et le contre avant de prendre une décision, comme lors d'un dilemme intérieur."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une argumentation efficace combine presque toujours les deux leviers : dans *Le Dernier Jour d'un condamné*, Victor Hugo **convainc** en montrant que la peine de mort n'empêche pas le crime et risque l'erreur judiciaire irréversible, tout en **persuadant** grâce au récit bouleversant de l'agonie psychologique d'un père privé de sa fille Marie."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Thèse, arguments, exemples et types de raisonnements"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tout paragraphe argumentatif repose sur un enchaînement clair : une **idée directrice** (l'argument) qui justifie la **thèse**, suivie d'une explication et d'un **exemple précis** (tiré de la réalité, de l'histoire ou des œuvres au programme) qui concrétise et prouve l'argument. Pour bâtir un raisonnement solide, on peut utiliser le **raisonnement déductif** (partir d'une règle générale pour aboutir à un cas particulier, comme le **syllogisme**), le **raisonnement inductif** (partir d'exemples concrets pour dégager une loi générale), la **concession** (*« Certes..., mais... »* : reconnaître une part de vérité à l'adversaire pour mieux le réfuter) ou le **raisonnement par l'absurde** (montrer que la thèse adverse mène à une conséquence absurde)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Maîtriser les connecteurs logiques pour structurer sa pensée"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les **connecteurs logiques** (conjonctions de coordination, conjonctions de subordination, adverbes et locutions) sont les articulations indispensables du discours. Ils indiquent au lecteur le lien exact qui unit deux idées : ajout, cause, conséquence, opposition, concession ou conclusion. À l'Examen Régional, une copie riche en connecteurs variés et employés à bon escient est immédiatement valorisée par le correcteur pour sa cohérence et sa fluidité."
         },
         {
           "type": "tableau",
           "entetes": [
             "Relation logique",
-            "Conjonctions / Adverbes",
-            "Rôle dans le raisonnement"
+            "Connecteurs à maîtriser",
+            "Fonction dans le devoir"
           ],
           "lignes": [
             [
-              "Addition / Gradation",
-              "De plus, en outre, d'abord, ensuite, enfin",
-              "Accumuler les arguments en ordre d'importance"
+              "Classement / Ordre",
+              "D'abord, en premier lieu, ensuite, enfin",
+              "Hiérarchiser les arguments du plus simple au plus fort"
+            ],
+            [
+              "Addition",
+              "De plus, en outre, par ailleurs, également",
+              "Ajouter un argument complémentaire de même orientation"
             ],
             [
               "Cause",
-              "Car, parce que, en effet, étant donné que",
-              "Donner la justification rationnelle de la thèse"
+              "Car, parce que, puisque, en effet, étant donné que",
+              "Justifier une affirmation par sa raison profonde"
             ],
             [
               "Conséquence",
-              "Donc, ainsi, par conséquent, c'est pourquoi",
-              "Tirer la conclusion logique irréfutable"
+              "Donc, ainsi, par conséquent, c'est pourquoi, dès lors",
+              "Tirer le résultat logique d'un raisonnement"
             ],
             [
-              "Opposition / Concession",
-              "Mais, cependant, pourtant, néanmoins, bien que",
-              "Nuancer ou réfuter la thèse adverse"
+              "Opposition",
+              "Mais, cependant, en revanche, tandis que, au contraire",
+              "Introduire une objection ou opposer deux thèses"
+            ],
+            [
+              "Concession",
+              "Certes... mais, bien que (+ subj.), malgré, néanmoins, pourtant",
+              "Nuancer son propos avant de réfuter la thèse adverse"
+            ],
+            [
+              "Illustration / Bilan",
+              "Par exemple, notamment, en somme, en définitive",
+              "Introduire un exemple précis ou clore une partie"
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "*« La peine de mort est irréversible ; or, la justice humaine est faillible ; par conséquent, l'échafaud doit être aboli. »* → Syllogisme argumentatif parfait."
+          "texte": "**Exemple de raisonnement par syllogisme (déductif) :**\n*« Toute justice humaine est faillible (**majeure**) ; **or**, la peine de mort est une sanction absolument irréversible (**mineure**) ; **par conséquent**, maintenir l'échafaud expose la société à exécuter des innocents sans retour possible (**conclusion**). »*\nRemarquez le rôle décisif de **or** (qui introduit une nouvelle donnée essentielle) et de **par conséquent** (qui scelle la déduction)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Exemple de paragraphe concessif pour la production écrite :**\n*« **Certes**, certains affirment que la sévérité absolue des parents garantit la réussite scolaire des enfants. **En effet**, un cadre strict peut éviter la dispersion. **Cependant**, une autorité excessive finit souvent par briser le dialogue familial et engendrer la révolte, **comme le montre** le conflit irréconciliable entre Antigone et Créon. **Dès lors**, une éducation fondée sur l'écoute et la responsabilité paraît bien plus efficace. »*"
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges classiques de l'Examen Régional :**\n• Ne confondez jamais **en effet** (qui introduit une **cause / explication**) avec **par conséquent** (qui introduit une **conséquence**).\n• N'utilisez pas **malgré que** (faute de grammaire) : écrivez **malgré + nom** (*malgré sa peur*) ou **bien que + subjonctif** (*bien qu'il ait peur*).\n• Ne confondez pas un **exemple** avec un **argument** : un exemple illustre un argument, mais ne le remplace jamais."
+        },
+        {
+          "type": "retenir",
+          "texte": "**Check-list le jour de l'examen :**\n1. Identifiez toujours la **thèse défendue** et la **thèse réfutée** dans un texte argumentatif.\n2. Retenez le duo gagnant : **Convaincre** (raison, logique) + **Persuader** (émotions, exemples frappants).\n3. Dans chaque paragraphe de votre production écrite, appliquez la formule **Connecteur + Argument + Explication + Exemple concret**."
         }
       ],
       "exercices": [
@@ -787,41 +991,91 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Dans le roman ou le récit (*La Boîte à Merveilles*, *Le Dernier Jour d'un Condamné*), le système des temps du passé organise la narration entre arrière-plan et premier plan."
+          "texte": "Dans un récit littéraire — qu'il s'agisse d'un roman autobiographique comme *La Boîte à merveilles*, d'un journal carcéral comme *Le Dernier Jour d'un condamné* ou d'un roman de science-fiction comme *La Planète des singes* — les **temps verbaux** ne servent pas seulement à situer les faits dans le passé ou le présent. Ils organisent la perspective du récit en distinguant l'**arrière-plan descriptif** du **premier plan narratif**, et créent des effets de rythme, de suspense ou de nostalgie très souvent interrogés à l'Examen Régional."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Le couple fondamental du récit au passé : imparfait et passé simple"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le récit traditionnel au passé repose sur l'alternance entre l'**imparfait** et le **passé simple**. L'**imparfait** est le temps de l'**arrière-plan** : il présente une action non délimitée dans le temps (aspect sécant), en train de se dérouler. Il sert à brosser les **descriptions** (lieux, portraits, atmosphères), à évoquer une **habitude** ou une répétition dans le passé (*« Chaque vendredi, mon père m'emmenait... »*), ou à exprimer une action durable en cours lorsqu'un événement soudain survient."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **passé simple** est au contraire le temps du **premier plan** : exclusivement réservé à l'écrit soutenu et littéraire, il exprime une action **ponctuelle, achevée et délimitée** (aspect global). Il fait avancer l'intrigue en marquant la **succession chronologique** des événements (*« Il entra, ouvrit la boîte et sourit »*) ou l'irruption d'un fait **soudain** qui coupe une action à l'imparfait."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les temps de l'antériorité et de la postériorité dans le passé"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour indiquer qu'un événement s'est produit **avant** un autre événement déjà situé au passé, le narrateur utilise le **plus-que-parfait** (auxiliaire à l'imparfait + participe passé) pour une antériorité par rapport à l'imparfait ou au passé simple, ou le **passé antérieur** (auxiliaire au passé simple + participe passé) dans une subordonnée de temps introduite par *dès que, aussitôt que, quand* (*« Dès qu'il eut prononcé ces mots, la salle se tut »*). Pour exprimer un **futur dans le passé** (notamment au discours indirect), on emploie le **conditionnel présent** (*« Il promit qu'il reviendrait »*)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les valeurs du présent dans le récit"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Même au cœur d'un récit au passé, le **présent de l'indicatif** joue des rôles essentiels qu'il faut savoir nommer avec précision :\n• Le **présent d'énonciation** correspond au moment exact où le narrateur parle ou écrit (ex. : le narrateur adulte de *La Boîte à merveilles* qui commente aujourd'hui son enfance, ou le condamné qui note ses pensées à l'instant même).\n• Le **présent de narration** (ou historique) surgit brusquement dans un récit au passé pour rendre une scène plus **vivante, soudaine et dramatique**, comme si elle se déroulait sous les yeux du lecteur.\n• Le **présent de vérité générale** énonce une loi morale, un proverbe ou une réalité intemporelle (*« La justice humaine est faillible »*)."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Temps",
-            "Valeur narrative",
-            "Exemple"
+            "Temps verbal",
+            "Valeurs principales",
+            "Exemple dans le récit"
           ],
           "lignes": [
             [
-              "Passé simple",
-              "Action de premier plan, ponctuelle, délimitée, succession",
-              "*Il ouvrit la boîte et contempla ses trésors.*"
+              "Imparfait",
+              "Description, arrière-plan, habitude, action en cours",
+              "*La ruelle dormait sous le soleil de Fès.*"
             ],
             [
-              "Imparfait",
-              "Arrière-plan, description, habitude, action sécante",
-              "*La chambre sentait la lavande ; ma mère cousait.*"
+              "Passé simple",
+              "Premier plan, action brève/soudaine, succession d'actions",
+              "*Soudain, un cri déchira le silence.*"
             ],
             [
               "Plus-que-parfait",
-              "Antériorité par rapport au récit passé",
-              "*Il se souvint du serment qu'il avait prêté.*"
+              "Antériorité par rapport à un fait passé (retour en arrière)",
+              "*Il se rappela la promesse qu'il avait faite.*"
             ],
             [
               "Présent de narration",
-              "Rend l'action vivante, soudaine et actuelle aux yeux du lecteur",
-              "*Tout à coup la porte s'ouvre : le bourreau paraît.*"
+              "Actualise une action passée pour créer vivacité et suspense",
+              "*Tout à coup, la porte s'ouvre : le bourreau entre.*"
+            ],
+            [
+              "Présent d'énonciation",
+              "Moment où le narrateur écrit ou commente son récit",
+              "*Aujourd'hui encore, je me souviens de ma solitude.*"
+            ],
+            [
+              "Présent de vérité générale",
+              "Maxime, réflexion philosophique valable en tout temps",
+              "*La liberté ne s'achète pas par la lâcheté.*"
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "*« La nuit tombait (imparfait, description) quand soudain un cri retentit (passé simple, action soudaine). »*"
+          "texte": "**Analyse d'un enchaînement temporel (*La Boîte à merveilles*) :**\n*« Le soir tombait (**imparfait descriptif**). Les femmes bavardaient sur la terrasse (**imparfait d'action en cours**) quand soudain Zineb disparut (**passé simple : événement soudain de premier plan**). Rahma, qui l'avait pourtant tenue par la main (**plus-que-parfait : antériorité**), poussa un hurlement (**passé simple : action suivante**). »*"
+        },
+        {
+          "type": "exemple",
+          "texte": "**Analyse du présent dans *Le Dernier Jour d'un condamné* :**\n*« Voilà cinq semaines que j'habite avec cette pensée (**présent d'énonciation** : angoisse vécue au moment même de l'écriture)... Un homme condamné à mort n'a plus d'avenir (**présent de vérité générale**). »*\nDans ce journal intime, le **passé composé** remplace souvent le passé simple pour les souvenirs récents (le procès, le ferrage des forçats), car le texte est ancré dans la situation d'énonciation."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges classiques de l'Examen Régional :**\n• Ne répondez pas simplement *« c'est du présent »* ou *« c'est de l'imparfait »* lorsque la question porte sur la **valeur du temps** : précisez toujours la nuance exacte (*imparfait descriptif*, *imparfait d'habitude*, *présent de narration*, *présent de vérité générale*).\n• Ne confondez pas le **passé composé** (qui ancre le fait dans le présent du locuteur, typique du journal intime ou du discours) et le **passé simple** (qui coupe l'action du présent, typique du récit littéraire classique)."
+        },
+        {
+          "type": "retenir",
+          "texte": "**Check-list le jour de l'examen :**\n1. **Imparfait** = décor, portrait, habitude, durée (arrière-plan) ; **Passé simple** = événement soudain, action achevée qui fait avancer l'histoire (premier plan).\n2. **Plus-que-parfait** = ce qui s'est passé *avant* un autre moment du passé.\n3. Devant un verbe au **présent**, demandez-vous s'il correspond au moment où le narrateur parle (**énonciation**), à une scène passée rendue vivante (**narration**) ou à une règle universelle (**vérité générale**)."
         },
         {
           "type": "schema",
@@ -983,41 +1237,95 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Publiée en 1954, *La Boîte à merveilles* d'Ahmed Sefrioui est considérée comme le premier roman marocain d'expression française. C'est un **roman autobiographique** où le narrateur adulte se remémore son enfance à Fès à travers le regard du petit Sidi Mohammed, âgé de six ans."
+          "texte": "Publiée en **1954**, *La Boîte à merveilles* d'**Ahmed Sefrioui** (1915-2004) marque l'acte de naissance de la littérature marocaine d'expression française. Ce **roman autobiographique** en douze chapitres plonge le lecteur dans la médina traditionnelle de **Fès** durant les années 1920, à travers les souvenirs du jeune **Sidi Mohammed**, âgé de six ans. Œuvre poétique, ethnographique et profondément humaine, elle constitue l'un des trois piliers du programme officiel de 1ère Année Bac."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Le pacte autobiographique et la double instance narrative"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans une autobiographie pure, auteur, narrateur et personnage principal sont strictement identiques. *La Boîte à merveilles* est qualifiée de **roman autobiographique** : bien qu'inspirée de l'enfance réelle d'Ahmed Sefrioui à Fès, l'œuvre comporte une part de transposition romanesque (le personnage se nomme Sidi Mohammed, non Ahmed). Toute la richesse du récit repose sur une **double énonciation** : le **narrateur adulte** (qui écrit au présent d'énonciation avec lucidité, nostalgie et parfois une douce ironie) fait revivre le **narrateur enfant** (qui découvre le monde avec naïveté, peur et émerveillement)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les lieux emblématiques et la peinture de la société fassie"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le roman offre une véritable fresque ethnographique de la médina de Fès. Le cœur du récit est **Dar Chouafa** (la maison de la voyante), maison collective où cohabitent plusieurs familles : au rez-de-chaussée, la voyante **Tante Kanza** (la Chouafa) qui organise des séances de musique gnaoua ; au premier étage, **Driss El Aouad** (fabricant de charrues), sa femme **Rahma** et leur fille **Zineb** ; au deuxième étage, Sidi Mohammed et ses parents, **Maâlem Abdeslam** et **Lalla Zoubida**, qui partagent le palier avec **Fatma Bziouya**."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Autour de cette maison gravitent des lieux contrastés vécus par l'enfant : le **Msid** (école coranique) où le **fqih** fait régner la terreur avec sa baguette de cognassier ; le **bain maure** (hammam), perçu par le garçon comme un véritable enfer étouffant et bruyant ; les **souks** et la **Kissaria**, lieux de couleurs et de commerce ; et les **sanctuaires** (Sidi Ali Boughaleb, Sidi El Arafi), refuges des femmes face au malheur et à la superstition."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les grands thèmes et le schéma narratif de l'œuvre"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le thème le plus lancinant du roman est la **solitude** : dès le premier chapitre, l'enfant se sent différent de ses camarades et incompris des adultes. Pour échapper à la réalité grise et aux disputes de voisinage, il se réfugie dans sa **boîte à merveilles**, simple boîte en fer-blanc remplie d'objets sans valeur marchande (boutons de porcelaine, clous à tête dorée, perles, cabochons de verre) que son imagination transforme en amis fidèles et en trésors féeriques."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Sur le plan narratif, la vie quotidienne rythmée par les saisons et la fête de l'**Achoura** (chapitres 1 à 8) bascule soudain au **chapitre 9** (élément perturbateur majeur) : **Maâlem Abdeslam**, père tisserand honnête et respecté, perd tout son capital dans les souks aux enchères. Pour rembourser ses dettes et préserver sa dignité, il vend les bracelets de sa femme et part travailler un mois comme moissonneur aux environs de Fès. Son absence plonge la famille dans l'angoisse et la pauvreté, avant que son **retour au chapitre 12** ne ramène la joie et permette à Sidi Mohammed, toujours fidèle à son monde intérieur, de rouvrir sa boîte."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Élément d'analyse",
-            "Caractéristiques dans l'œuvre",
-            "Portée littéraire"
+            "Personnage",
+            "Rôle et statut",
+            "Traits marquants"
           ],
           "lignes": [
             [
-              "Le pacte autobiographique",
-              "Double énonciation : le « je » narrateur adulte (qui se souvient) et le « je » narrateur enfant (qui vit l'action).",
-              "Tension entre lucidité nostalgique et naïveté enfantine."
+              "Sidi Mohammed",
+              "Narrateur et protagoniste (6 ans)",
+              "Solitaire, rêveur, sensible, attaché à sa boîte magique"
             ],
             [
-              "La boîte à merveilles",
-              "Boîte en fer-blanc contenant des objets hétéroclites (boutons de verre, clous dorés, perles, épingles...).",
-              "Refuge contre la solitude et talisman magique stimulant l'imagination."
+              "Maâlem Abdeslam",
+              "Le père, maître tisserand",
+              "Digne, silencieux, travailleur, pilier moral de la famille"
             ],
             [
-              "Le cadre spatial",
-              "Dar Chouafa à Fès (la maison de la voyante), le Msid (école coranique), le bain maure, les souks.",
-              "Peinture ethnographique vibrante des traditions fassies."
+              "Lalla Zoubida",
+              "La mère du narrateur",
+              "Bavarde, superstitieuse, fière de ses origines chérifiennes, aimante"
             ],
             [
-              "Personnages clés",
-              "Maâlem Abdeslam (le père tisserand intègre), Lalla Zoubida (la mère bavarde), Lalla Aïcha (l'amie dévouée).",
-              "Solidarité familiale face à la faillite et à l'adversité."
+              "Lalla Aïcha",
+              "Ancienne voisine et amie intime",
+              "Dévouée et courageuse ; trahie par le remariage de son mari Moulay Larbi"
+            ],
+            [
+              "Rahma et Zineb",
+              "Voisines du premier étage",
+              "Querelle puis solidarité avec Lalla Zoubida ; disparition puis retrouvailles de Zineb"
+            ],
+            [
+              "Le Fqih",
+              "Maître de l'école coranique",
+              "Sévère et redouté au quotidien, mais adouci lors des préparatifs d'Achoura"
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Extrait emblématique du chapitre 1 :**\n« Le soir, quand tous dorment, les riches dans leurs chaudes couvertures, les pauvres sur les nattes des mosquées, moi je ne dors pas. Je songe à ma solitude et j'en sens tout le poids... Ma boîte à merveilles me sauvait de la réalité. »"
+          "texte": "**Extrait clé 1 — La solitude et la boîte (Chapitre 1) :**\n*« Le soir, quand tous dorment, les riches dans leurs chaudes couvertures, les pauvres sur les nattes des mosquées, moi je ne dors pas. Je songe à ma solitude et j'en sens tout le poids... Ma boîte à merveilles me sauvait de la réalité. »*\n**Analyse :** L'antithèse (*riches / pauvres*) souligne le sentiment d'exclusion universelle de l'enfant ; la métaphore de la boîte qui *« sauve »* montre la fonction salvatrice de l'imagination."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Extrait clé 2 — La crise familiale et la dignité paternelle (Chapitre 9) :**\nLorsque Maâlem Abdeslam annonce qu'il a perdu son capital au souk des haïks, il refuse de mendier ou de s'endetter honteusement : il choisit le travail pénible des champs. Cet épisode révèle les valeurs centrales du roman : l'**honneur**, la **solidarité féminine** (Lalla Zoubida et Lalla Aïcha se soutiennent mutuellement dans l'épreuve) et la **résilience**."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges classiques de l'Examen Régional :**\n• Ne confondez pas **Sidi Mohammed** (le personnage) et **Ahmed Sefrioui** (l'auteur) : dans la fiche de lecture, précisez toujours qu'il s'agit d'un **roman autobiographique** (et non d'une autobiographie stricte).\n• Ne confondez pas **Lalla Zoubida** (la mère, habitant Dar Chouafa) et **Lalla Aïcha** (son amie intime qui habite à Zankat Hajjama et dont le mari Moulay Larbi épouse la fille du coiffeur Abderrahmane).\n• Situez bien l'épisode dans l'œuvre : les préparatifs d'Achoura précèdent la faillite du père (chapitre 9)."
+        },
+        {
+          "type": "retenir",
+          "texte": "**Check-list le jour de l'examen :**\n1. **Fiche d'identité :** Ahmed Sefrioui, 1954, roman autobiographique, 12 chapitres, Fès.\n2. **Thèmes récurrents pour la production écrite :** la solitude, l'imagination enfantine, la superstition (voyants, marabouts), la solidarité de voisinage, le rôle du père, la polygamie (Moulay Larbi), l'éducation traditionnelle (le Msid).\n3. **Structure :** Vie quotidienne et Achoura (ch. 1-8) → Ruine et départ du père (ch. 9-11) → Retour du père et réouverture de la boîte (ch. 12)."
         }
       ],
       "exercices": [
@@ -1193,41 +1501,81 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Publié en 1829, *Le Dernier Jour d'un condamné* de Victor Hugo est un **roman à thèse** engagé contre la peine de mort. Hugo donne la parole à un condamné anonyme qui consigne dans un journal intime ses angoisses, ses souvenirs et ses terreurs durant les dernières semaines de sa vie avant l'échafaud."
+          "texte": "Publié anonymement en **1829** (puis réédité en 1832 avec une célèbre préface signée), *Le Dernier Jour d'un condamné* de **Victor Hugo** (1802-1885) est l'un des plus puissants **romans à thèse** de la littérature française. À travers le journal intime d'un homme qui attend son exécution capitale, Hugo mène un combat humaniste et politique acharné pour l'**abolition définitive de la peine de mort**. Composé de 49 courts chapitres, le récit plonge le lecteur au cœur d'une agonie psychologique insoutenable."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Un roman à thèse fondé sur l'anonymat et le journal intime"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un **roman à thèse** est une œuvre de fiction conçue pour démontrer et défendre une conviction philosophique, morale ou politique. Pour rendre son plaidoyer universel, Victor Hugo fait un choix génial : le **condamné est totalement anonyme**. On ne connaît ni son nom, ni son âge exact, ni la nature précise de son crime (on devine seulement un *« crime de sang »* et qu'il est jeune, instruit et père d'une petite fille). Ainsi, le lecteur ne peut pas se réfugier derrière la gravité du crime pour approuver l'exécution : c'est un **être humain universel** que la société s'apprête à tuer légalement."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La forme du **journal intime** et du **monologue intérieur** à la première personne (*je*) renforce l'identification. Le condamné écrit pour deux raisons : d'abord pour *« moins souffrir »* en fixant ses pensées obsessionnelles, ensuite pour laisser un témoignage poignant aux juges et aux législateurs afin que *« sa main ne tremble plus quand il s'agira de signer une condamnation à mort »*."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. L'itinéraire carcéral : une descente inexorable vers la mort"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le roman suit un compte à rebours implacable de cinq semaines qui se resserre jusqu'aux dernières minutes, matérialisé par quatre lieux successifs de plus en plus oppressants :\n• **Bicêtre (chapitres 1 à 21) :** Le cachot sombre où le condamné attend le rejet de son pourvoi en cassation. Il y assiste avec horreur au **ferrage des forçats** partant pour le bagne de Toulon et y découvre les inscriptions gravées par d'anciens condamnés sur les murs.\n• **La Conciergerie (chapitres 22 à 47) :** Le jour même de l'exécution, le prisonnier y est transféré. Il y rencontre un autre condamné (le **friauche** qui lui vole sa redingote), reçoit la visite mécanique et froide du prêtre, puis vit la scène la plus déchirante du livre : la visite de sa fille **Marie** (3 ans), qui ne le reconnaît plus et lui annonce que son papa est mort.\n• **L'Hôtel de Ville (chapitres 48-49) :** Lieu de la macabre **toilette du condamné** (on lui coupe les cheveux au niveau de la nuque et on lui lie les mains derrière le dos) alors qu'il guette désespérément une grâce royale qui ne vient pas.\n• **La place de Grève :** Place parisienne où se dresse la **guillotine**, entourée d'une foule avide de sang."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les arguments abolitionnistes de Victor Hugo"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au-delà de l'émotion pathétique, Victor Hugo déploie une véritable **argumentation rationnelle et morale** contre l'échafaud : la peine de mort est une **torture morale** prolongée bien plus cruelle que la mort elle-même ; elle est **irréversible**, rendant toute erreur judiciaire irréparable ; elle est **inefficace**, car le spectacle public de la guillotine ne dissuade pas les criminels mais rend la foule barbare et sanguinaire ; enfin, elle frappe injustement des **innocents** (la mère, la femme et surtout la petite Marie, condamnée à grandir orpheline et déshonorée)."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Caractéristique",
-            "Procédé littéraire",
-            "Visée politique et morale"
+            "Lieu / Étape",
+            "Épisodes marquants",
+            "Dimension symbolique"
           ],
           "lignes": [
             [
-              "L'anonymat du condamné",
-              "On ne connaît ni son nom, ni son crime exact, ni son passé détaillé.",
-              "Universaliser le combat : c'est l'homme universel qu'on assassine légalement."
+              "Bicêtre",
+              "Verdict, ferrage des forçats, chanson d'argot, rejet du pourvoi",
+              "Déshumanisation et attente angoissante"
             ],
             [
-              "Le journal intime / monologue intérieur",
-              "Narration à la première personne retraçant l'agonie psychologique heure par heure.",
-              "Plonger le lecteur dans l'intimité de la souffrance pour susciter l'empathie."
+              "La Conciergerie",
+              "Rencontre du friauche, visite de Marie, indifférence du prêtre",
+              "Rupture totale avec les siens et solitude absolue"
             ],
             [
-              "Les étapes carcérales",
-              "Bicêtre (le cachot, le ferrage des forçats) → La Conciergerie (le voyage macabre) → L'Hôtel de Ville (la toilette du condamné) → La place de Grève (la guillotine).",
-              "Dénonciation de la machine judiciaire froide et barbare."
+              "L'Hôtel de Ville",
+              "La toilette du condamné, supplication d'une grâce",
+              "Réduction du prisonnier à l'état d'objet livré au bourreau"
             ],
             [
-              "Les registres dominants",
-              "Le registre **tragique** (fatalité de la mort), le **pathétique** (la petite Marie qui ne reconnaît pas son père) et le **polémique** (réquisitoire contre la justice des hommes).",
-              "Mobiliser l'opinion publique pour abolir l'échafaud."
+              "Place de Grève",
+              "Foule hurlante, « QUATRE HEURES » (chute finale)",
+              "Barbarie collective et triomphe froid de la guillotine"
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Incipit célèbre du roman :**\n« Condamné à mort ! Voilà cinq semaines que j'habite avec cette pensée, toujours seul avec elle, toujours glacé de sa présence, toujours courbé sous son poids ! »"
+          "texte": "**Extrait clé 1 — L'obsession de la mort (Chapitre 1) :**\n*« Condamné à mort ! Voilà cinq semaines que j'habite avec cette pensée, toujours seul avec elle, toujours glacé de sa présence, toujours courbé sous son poids ! »*\n**Analyse :** L'anaphore de *« toujours »* et la personnification de la pensée (*« j'habite avec cette pensée »*) traduisent l'enfermement mental qui commence bien avant l'exécution physique."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Extrait clé 2 — La scène pathétique de Marie (Chapitre 43) :**\nLorsque la petite Marie entre dans la cellule et appelle son père *« Monsieur »* en affirmant que son papa est mort, le condamné perd sa dernière raison de vivre. Hugo démontre par le **pathétique** que la peine capitale ne punit pas seulement un coupable : elle détruit une famille innocente."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges classiques de l'Examen Régional :**\n• Ne dites jamais que le condamné est **innocent** : on ignore son crime exact, et Hugo laisse entendre qu'il a versé le sang. La force de la thèse hugolienne est justement de condamner la peine de mort **quel que soit le crime**.\n• Ne confondez pas **Bicêtre** (prison d'attente où il passe 5 semaines) et **la Conciergerie** (prison du dernier jour, près du Palais de Justice).\n• Rappelez-vous que le roman s'achève brutalement sur les mots **« QUATRE HEURES »**, sans décrire la chute du couperet : ce silence final est encore plus tragique."
+        },
+        {
+          "type": "retenir",
+          "texte": "**Check-list le jour de l'examen :**\n1. **Fiche d'identité :** Victor Hugo, 1829, roman à thèse (courant romantique et humaniste), 49 chapitres.\n2. **Procédés majeurs :** anonymat universel, monologue intérieur, registres **tragique**, **pathétique** et **polémique**.\n3. **Thèmes pour la production écrite :** la peine de mort, la justice et l'erreur judiciaire, le rôle de la prison (punir ou réinsérer ?), la violence des foules, la dignité humaine."
         }
       ],
       "exercices": [
@@ -1403,46 +1751,95 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Créée en 1944 dans un Paris occupé par les troupes nazies, *Antigone* de Jean Anouilh reprend le **mythe antique grec de Sophocle** en le modernisant. C'est l'affrontement tragique entre deux conceptions du monde : la pureté intransigeante de la jeunesse (**Antigone**) face au pragmatisme froid de la raison d'État (**Créon**)."
+          "texte": "Écrite en 1942 et représentée pour la première fois en **février 1944** dans un Paris occupé par l'armée allemande, *Antigone* de **Jean Anouilh** (1910-1987) réinvente le célèbre mythe antique de **Sophocle** (Ve siècle av. J.-C.). Cette **tragédie moderne** en un seul acte, sans entracte ni découpage classique en scènes, met en scène l'affrontement implacable entre **Antigone**, jeune fille éprise d'absolu qui veut enterrer son frère Polynice, et son oncle le roi **Créon**, défenseur pragmatique de l'ordre politique."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. La modernisation du mythe antique et les anachronismes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tout en respectant la trame mythologique des Labdacides (après la mort d'Œdipe, ses deux fils **Étéocle** et **Polynice** se sont entretués pour le trône de Thèbes ; Créon accorde des funérailles nationales à Étéocle et interdit, sous peine de mort, d'enterrer le corps de Polynice), Jean Anouilh modernise profondément la tragédie. Les personnages portent des vêtements contemporains, boivent du café au lait, jouent aux cartes, roulent en voitures de sport ; les **gardes** sentent l'ail et la bière et s'expriment dans un registre familier. Ces **anachronismes volontaires** rapprochent le mythe antique du public moderne et soulignent que le conflit entre la conscience individuelle et la raison d'État est éternel."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Le Prologue, le Chœur et la mécanique de la fatalité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La pièce s'ouvre sur le **Prologue**, personnage neutre qui brise l'illusion théâtrale : il présente tour à tour tous les acteurs assis sur scène en train de tricoter ou de bavarder, révèle leur caractère et annonce d'emblée qui va mourir (**Antigone**, **Hémon**, **Eurydice**). Dans la tragédie, il n'y a donc aucun faux suspense : le destin est scellé dès la première minute."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au cœur de la pièce, juste avant l'affrontement décisif entre Antigone et Créon, le **Chœur** intervient pour opposer le **drame** (où l'on se débat dans l'espoir d'un secours providentiel) à la **tragédie** : celle-ci est *« propre, reposante, sûre »*, tel un ressort bandé qui se déroule tout seul dès qu'on lui donne un léger coup de pouce. Chacun y joue son rôle jusqu'au bout : Antigone est née pour dire **non** et mourir ; Créon est condamné à faire son **métier de roi**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Le face-à-face central : Antigone face à Créon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La scène centrale entre l'oncle et la nièce constitue le sommet philosophique de la pièce. **Créon** n'est pas un tyran sanguinaire : il aime sa nièce et tente sincèrement de la sauver en étouffant l'affaire. Il lui révèle même un secret cynique : les deux frères étaient tous deux des voyous indignes, et leurs cadavres étaient si mutilés qu'il a pris au hasard le moins abîmé pour les funérailles nationales. Pour Créon, gouverner est un *« sale boulot »* nécessaire pour maintenir la paix de Thèbes, et il faut savoir dire **oui** aux compromis de la vie."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un instant ébranlée par cette révélation, Antigone manque de céder, jusqu'au moment où Créon prononce le mot de **« bonheur »**. Ce mot déclenche la révolte absolue d'Antigone : elle refuse le *« petit bonheur »* médiocre, les concessions de la vieillesse et la résignation des adultes. Elle ne meurt plus seulement pour Polynice, mais **pour elle-même**, pour préserver la pureté intacte de son idéal. Condamnée à être **emmurée vivante**, elle se pend dans son tombeau, entraînant le suicide d'**Hémon** (son fiancé, fils de Créon) puis celui d'**Eurydice** (la femme de Créon), laissant le roi seul avec son petit page face à son devoir."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Élément tragique",
-            "Rôle dans Antigone d'Anouilh",
-            "Modernisation du mythe"
+            "Personnage",
+            "Position dans le conflit",
+            "Valeurs incarnées"
           ],
           "lignes": [
             [
-              "Le Prologue",
-              "Personnage extérieur qui présente tous les acteurs, leur caractère et annonce d'emblée leur mort prochaine.",
-              "Rompt l'illusion théâtrale : les comédiens jouent aux cartes ou tricotent avant de jouer."
+              "Antigone",
+              "Héroïne tragique, nièce de Créon",
+              "Révolte, pureté, absolu, refus du compromis et du « petit bonheur »"
             ],
             [
-              "Le conflit tragique",
-              "Antigone veut enterrer dignement son frère Polynice malgré l'édit royal de Créon.",
-              "Refus des compromis, du bonheur médiocre et de la vieillesse conformiste."
+              "Créon",
+              "Roi de Thèbes, oncle d'Antigone",
+              "Raison d'État, pragmatisme, ordre politique, résignation adulte"
             ],
             [
-              "Créon (le roi de Thèbes)",
-              "L'oncle d'Antigone, souverain dévoué au maintien de l'ordre politique.",
-              "Conçoit le pouvoir comme un « sale boulot » nécessaire ; propose de cacher l'affaire pour la sauver."
+              "Ismène",
+              "Sœur aînée d'Antigone",
+              "Prudence, conformisme, attachement à la vie et à la beauté"
             ],
             [
-              "La fatalité moderne",
-              "L'engrenage est enclenché dès le départ : rien ne peut empêcher la mort d'Antigone, d'Hémon et d'Eurydice.",
-              "Le chœur explique que dans la tragédie, « tout est dit, c'est propre, cela roule tout seul »."
+              "Hémon",
+              "Fils de Créon, fiancé d'Antigone",
+              "Amour fidèle, désillusion face au père, sacrifice tragique"
             ],
             [
-              "Anachronismes voulus",
-              "Costumes modernes, cartes à jouer, café au lait, gardes qui sentent l'ail et la bière.",
-              "Rapproche le mythe de la réalité contemporaine de la Seconde Guerre mondiale."
+              "La Nourrice",
+              "Vieille servante (« Nounou »)",
+              "Tendresse maternelle, monde protecteur de l'enfance"
+            ],
+            [
+              "Les Gardes (Jonas)",
+              "Auxiliaires indifférents de l'ordre",
+              "Obéissance aveugle, banalité, intérêt personnel et vulgarité"
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Extrait célèbre sur la nature de la tragédie :**\n*Le Chœur :* « C'est propre, la tragédie. C'est reposant, c'est sûr... Dans le drame, on se débat parce qu'on espère en sortir. Dans la tragédie, on sait qu'on est pris, qu'on ne peut plus rien faire, et on crie ! Pas pour se plaindre, pour dire tout ce qu'on avait à dire. »"
+          "texte": "**Extrait clé 1 — Le refus du « petit bonheur » :**\n*Antigone :* « Quel sera-t-il, mon bonheur ? Quelle femme heureuse deviendra-t-elle, la petite Antigone ? Quelles pauvretés faudra-t-il qu'elle fasse elle aussi, jour par jour, pour arracher avec ses dents son petit lambeau de bonheur ? »\n**Analyse :** La série de questions rhétoriques et la métaphore animale (*« arracher avec ses dents »*) montrent qu'Antigone associe la vie adulte à une dégradation morale insupportable."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Extrait clé 2 — La solitude finale de Créon :**\n*Créon (au petit page) :* « Alors, voilà. S'il y a conseil, petit, nous allons y aller. »\n**Analyse :** Même après avoir perdu sa nièce, son fils et sa femme, Créon reste prisonnier de sa fonction politique. La fin de la pièce confirme que le roi est lui aussi une victime de la fatalité tragique, tandis que les gardes reprennent indifféremment leur partie de cartes."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges classiques de l'Examen Régional :**\n• Ne présentez jamais **Créon** comme un monstre cruel qui veut tuer Antigone : chez Anouilh, il a des arguments solides et fait tout pour la sauver jusqu'à ce qu'elle l'oblige à appliquer la loi.\n• Ne dites pas qu'Antigone agit uniquement par piété religieuse (c'est vrai chez Sophocle, mais chez Anouilh elle finit par reconnaître que le rite religieux est absurde et meurt surtout par **refus des compromis adultes**).\n• N'oubliez pas que les **niveaux de langue** varient selon les personnages : soutenu dans les moments tragiques, courant ou familier chez les gardes et la Nourrice."
+        },
+        {
+          "type": "retenir",
+          "texte": "**Check-list le jour de l'examen :**\n1. **Fiche d'identité :** Jean Anouilh, représentée en 1944 (sous l'Occupation), tragédie moderne en un acte, inspirée de Sophocle.\n2. **Spécificités dramaturgiques :** absence d'actes/scènes, rôle du **Prologue** et du **Chœur**, **anachronismes**, mélange des registres (tragique, pathétique, comique).\n3. **Thèmes pour la production écrite :** le conflit de générations, la révolte de la jeunesse, le devoir face à la loi, la conception du bonheur, la liberté individuelle contre l'ordre social."
         }
       ],
       "exercices": [
@@ -1616,36 +2013,81 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "À l'**Examen Régional de 1ère Année Bac**, l'épreuve de production écrite compte pour **10 points sur 20** (la moitié de la note !). Le sujet invite toujours à débattre d'un thème de société lié aux œuvres du programme (la solitude, l'éducation, les conflits familiaux, la justice, la liberté, la superstition, la générosité...)."
+          "texte": "À l'**Examen Régional de 1ère Année Bac**, l'épreuve de **production écrite** représente **10 points sur 20**, soit exactement la moitié de votre note finale de français. Le sujet propose presque toujours un **texte argumentatif** portant sur un thème de société en lien direct avec les œuvres au programme (la solitude, l'éducation des enfants, le conflit de générations, la superstition, la peine de mort, la solidarité, le bonheur, l'influence des réseaux sociaux ou de la science). Réussir cette épreuve repose sur deux piliers : une **méthode rigoureuse** et une **langue claire et correcte**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Analyser le sujet et choisir le bon plan"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Avant de rédiger une seule ligne, consacrez **10 minutes au brouillon** pour lire attentivement la consigne, repérer les **mots-clés** et identifier la **tâche demandée**. Une mauvaise lecture du sujet entraîne le **hors-sujet**, l'erreur la plus sévèrement sanctionnée. Selon la formulation de la question, vous choisirez l'un des trois grands plans classiques de l'examen régional : le **plan dialectique** (le plus fréquent lorsque le sujet oppose deux opinions ou demande *« Partagez-vous ce point de vue ? »*), le **plan thématique** (lorsque le sujet invite à développer plusieurs aspects d'une idée consensuelle), ou le **plan analytique** (face à un phénomène ou problème social à expliquer et résoudre)."
         },
         {
           "type": "tableau",
           "entetes": [
             "Type de plan",
-            "Quand l'utiliser ?",
-            "Structure des parties"
+            "Indices dans la consigne",
+            "Architecture des parties"
           ],
           "lignes": [
             [
               "Plan dialectique (Thèse / Antithèse / Synthèse)",
-              "Quand le sujet invite à la controverse : « Partagez-vous ce point de vue ? », « Doit-on affirmer que... ? »",
-              "1. Partie I : Arguments en faveur de la thèse.\n2. Partie II : Arguments de la thèse opposée (objections).\n3. Synthèse / Dépassement : Point de vue nuancé personnel."
+              "« Certains pensent que..., d'autres estiment que... », « Partagez-vous cet avis ? », « Peut-on affirmer que... ? »",
+              "Partie I : Arguments pour la thèse.\nPartie II : Limites et arguments opposés.\nSynthèse : Position personnelle nuancée."
             ],
             [
               "Plan thématique (Explicatif)",
-              "Quand le sujet demande d'illustrer ou d'approfondir une opinion consensuelle : « Montrez que la solidarité est indispensable... »",
-              "Développement en 2 ou 3 aspects complémentaires (social, individuel, culturel) enrichis d'exemples."
+              "« Montrez que... », « Quels sont les bienfaits de... ? », « En quoi X est-il essentiel ? »",
+              "2 ou 3 axes complémentaires (ex. : plan individuel, familial, social) illustrés d'exemples."
             ],
             [
               "Plan analytique (Causes / Conséquences / Solutions)",
-              "Face à un problème ou fléau social (la drogue, le décrochage scolaire, la pollution).",
-              "1. Les manifestations et causes du phénomène.\n2. Les conséquences néfastes.\n3. Les solutions concrètes envisageables."
+              "Face à un fléau ou problème (violence, décrochage, superstition, isolement)",
+              "Partie I : Causes du phénomène.\nPartie II : Conséquences.\nPartie III : Solutions concrètes."
+            ],
+            [
+              "Plan simple (Thèse unique)",
+              "« Rédigez un texte argumentatif dans lequel vous défendez votre point de vue » (sujet ouvert)",
+              "2 ou 3 arguments classés par ordre d'importance croissante en faveur d'une thèse claire."
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "2. Rédiger une introduction et une conclusion irréprochables"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'**introduction** (environ 5 à 7 lignes) donne la première impression au correcteur. Elle suit toujours **trois étapes obligatoires** en un seul bloc (sans saut de ligne interne) : **1) Amener le sujet** par une phrase générale ou un constat actuel (accroche) ; **2) Poser la problématique** en reformulant le débat sous forme d'une ou deux questions précises ; **3) Annoncer le plan** sobrement sans lourdeur (*« Pour répondre à cette question, nous examinerons d'abord..., avant d'analyser... »*)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **conclusion** (environ 4 à 6 lignes) clôt votre réflexion en **trois mouvements** : **1) Un connecteur de clôture** (*En somme, en définitive, pour conclure*) ; **2) Un bilan synthétique** qui répond nettement à la problématique avec votre position personnelle (sans jamais introduire de nouvel argument) ; **3) Une ouverture** qui élargit la réflexion vers une question voisine ou une perspective d'avenir."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Construire le développement et respecter le barème officiel"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque grande partie du développement doit comporter **2 ou 3 paragraphes distincts**, séparés visuellement par un retour à la ligne et un **alinéa** (retrait de 2 carreaux). Un bon paragraphe suit toujours la structure **C-A-E-E** : un **Connecteur logique**, un **Argument clair**, une **Explication** brève et un **Exemple précis** (tiré de l'actualité, de l'expérience quotidienne ou, encore mieux, d'une œuvre au programme : *La Boîte à merveilles*, *Antigone* ou *Le Dernier Jour d'un condamné*). Entre la thèse et l'antithèse, insérez une **phrase de transition** (*« Toutefois, cette vision présente des limites indéniables... »*)."
+        },
+        {
           "type": "exemple",
-          "texte": "**Barème officiel de notation à l'examen régional (10 points) :**\n• **Respect de la consigne et organisation (4 points) :** Respect du sujet, présence des trois parties (intro, dév, conclusion), alinéas, connecteurs logiques.\n• **Correction de la langue (6 points) :** Vocabulaire précis, syntaxe correcte, orthographe, conjugaison et ponctuation."
+          "texte": "**Modèle d'introduction (Plan dialectique sur l'autorité parentale) :**\n*« De nos jours, la question de l'éducation des enfants suscite de nombreux débats au sein des familles. Si certains parents estiment qu'une autorité stricte est indispensable pour garantir la réussite et la discipline, d'autres défendent au contraire une éducation fondée sur le dialogue et la liberté. Dès lors, faut-il privilégier la sévérité ou la compréhension pour bien éduquer un jeune ? Pour y répondre, nous examinerons d'abord les arguments en faveur de la fermeté, avant de montrer les avantages d'une approche plus souple et équilibrée. »*"
+        },
+        {
+          "type": "exemple",
+          "texte": "**Barème officiel de l'Examen Régional (10 points) :**\n• **Critères d'évaluation du discours (5 points) :** Conformité à la consigne (pas de hors-sujet), cohérence de l'argumentation (pertinence des arguments et exemples), structure du texte (introduction, développement, conclusion, alinéas, connecteurs).\n• **Critères d'évaluation de la langue (5 points) :** Vocabulaire précis et varié, syntaxe correcte (phrases bien construites), orthographe d'usage et grammaticale, conjugaison et ponctuation."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges classiques de l'Examen Régional :**\n• Évitez absolument les **introductions « passe-partout » apprises par cœur** (*« Depuis la nuit des temps, l'homme... »*) : les correcteurs les repèrent immédiatement et les pénalisent.\n• N'écrivez pas un seul bloc compact sans paragraphes ni alinéas : une mise en page aérée facilite la lecture et valorise votre structure.\n• Gardez toujours **10 minutes à la fin** pour relire votre copie en vérifiant uniquement les accords (sujet-verbe, nom-adjectif), les homophones (*a/à, et/est, ces/ses, ce/se*) et la ponctuation."
+        },
+        {
+          "type": "retenir",
+          "texte": "**Check-list le jour de l'examen :**\n1. **10 min au brouillon :** analyser la consigne, choisir le plan, lister 2 à 3 arguments + exemples par partie.\n2. **Structure visible :** Introduction (3 étapes) + saut de ligne + Développement (alinéas, connecteurs, transitions) + saut de ligne + Conclusion (bilan + ouverture).\n3. **Style :** privilégiez des phrases claires, correctes et bien ponctuées plutôt que des phrases trop longues remplies de fautes."
         }
       ],
       "exercices": [
@@ -1818,41 +2260,95 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Publié en 1963, *La Planète des singes* de **Pierre Boulle** est un **roman de science-fiction philosophique et satirique**. En imaginant un monde où les singes dominent des humains redevenus sauvages, l'auteur renverse notre rapport à l'intelligence, à la science et à la dignité humaine."
+          "texte": "Publié en **1963**, *La Planète des singes* de **Pierre Boulle** (1912-1994) est un chef-d'œuvre du **roman de science-fiction philosophique et satirique**. En projetant trois voyageurs terrestres sur une planète lointaine où des singes civilisés règnent sur des humains redevenus sauvages et muets, l'auteur construit un véritable apologue moderne. Derrière l'aventure spatiale haletante se cache une critique mordante de l'orgueil humain, du racisme, du dogmatisme scientifique et des dérives de la civilisation."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. La structure en récit enchâssé et la vraisemblance scientifique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le roman repose sur une construction ingénieuse en **récit enchâssé** (un récit dans le récit). Dans le **récit-cadre**, deux touristes de l'espace, **Jinn** et **Phyllis**, repêchent une bouteille flottant dans le vide interstellaire et y découvrent un manuscrit écrit en français. Ce manuscrit constitue le **récit enchâssé**, rédigé à la première personne par le journaliste **Ulysse Mérou**, qui raconte son expédition lancée en l'an **2500** vers l'étoile **Bételgeuse** en compagnie du riche savant **professeur Antelle** et du physicien **Arthur Levain**."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Conformément aux codes de la **science-fiction**, le voyage s'appuie sur une hypothèse scientifique réelle : la **relativité du temps d'Einstein**. En voyageant à une vitesse proche de celle de la lumière, les astronautes ne vieillissent que de deux ans alors que plusieurs siècles s'écoulent sur Terre. Ils atterrissent sur une planète qu'ils baptisent **Soror** (« sœur » en latin, tant elle ressemble à la Terre), où l'aventure bascule dans l'horreur lorsque des chasseurs apparaissent... et se révèlent être des gorilles armés de fusils."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. L'inversion des rôles et la hiérarchie de la société simiesque"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le ressort satirique majeur du roman est l'**inversion totale des rôles** entre l'homme et l'animal. Sur Soror, les humains (comme la jeune **Nova**, qu'Ulysse rencontre et protège) vivent nus dans la jungle, privés de langage et chassés comme du gibier, puis enfermés dans des cages de laboratoire pour subir des expériences chirurgicales. À l'inverse, la société des singes reproduit trait pour trait les travers de la société humaine, divisée en trois castes rigides : les **gorilles** (autorités, policiers, chasseurs, administrateurs), les **orangs-outans** (gardiens conservateurs du savoir officiel, pompeux et dogmatiques, incarnés par **Zaïus**) et les **chimpanzés** (chercheurs curieux, intellectuels ouverts d'esprit, incarnés par **Zira** et son fiancé **Cornélius**)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. La portée philosophique et la double chute ironique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Grâce à son intelligence et à l'aide courageuse de Zira et Cornélius, Ulysse parvient à prouver au congrès scientifique qu'il sait parler et penser. Les fouilles archéologiques menées par Cornélius révèlent alors un secret vertigineux : autrefois, les humains avaient bâti une grande civilisation sur Soror avant de sombrer dans la paresse intellectuelle et l'imitation passive, laissant les singes prendre leur place. Menacé de mort par les autorités conservatrices qui craignent cette vérité, Ulysse s'enfuit vers la Terre avec Nova et leur fils Sirius."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le roman s'achève sur une **double chute ironique** magistrale. D'abord, à son atterrissage à l'aéroport d'Orly, Ulysse découvre avec effroi que **la Terre est elle aussi désormais dominée par les singes** (700 ans se sont écoulés en son absence). Ensuite, de retour dans le récit-cadre, **Jinn et Phyllis** referment le manuscrit en riant, jugeant l'histoire d'un humain doué de raison totalement absurde... car le lecteur découvre à la toute dernière phrase qu'ils sont **eux-mêmes des chimpanzés** !"
         },
         {
           "type": "tableau",
           "entetes": [
-            "Composante",
-            "Manifestation dans le roman",
-            "Portée littéraire & critique"
+            "Personnage / Caste",
+            "Rôle dans l'intrigue",
+            "Signification satirique"
           ],
           "lignes": [
             [
-              "Le récit enchâssé (récit dans le récit)",
-              "Jinn et Phyllis, en croisière spatiale, repêchent une bouteille contenant le manuscrit d'Ulysse Mérou.",
-              "Renforce le mystère et prépare la chute ironique finale (Jinn et Phyllis sont eux-mêmes des chimpanzés)."
+              "Ulysse Mérou",
+              "Journaliste français, narrateur du manuscrit",
+              "Observateur lucide contraint de prouver son humanité"
             ],
             [
-              "L'hypothèse scientifique & le voyage spatial",
-              "En 2500, le journaliste Ulysse Mérou, le professeur Antelle et Arthur Levain voyagent vers Bételgeuse (planète Soror).",
-              "Ancrage dans la relativité du temps (paradoxe d'Einstein) et anticipation scientifique."
+              "Professeur Antelle",
+              "Savant misanthrope, chef de l'expédition",
+              "Finit par régresser à l'état animal : fragilité de la raison"
             ],
             [
-              "L'inversion des rôles",
-              "Sur Soror, les singes (gorilles chasseurs, orangs-outans conservateurs, chimpanzés savants) capturent et expérimentent sur les hommes nus et muets.",
-              "Satire mordante de l'orgueil humain, du racisme, du conformisme académique et de la cruauté scientifique."
+              "Nova",
+              "Femme humaine sauvage de Soror",
+              "Beauté instinctive, privée de langage et de culture"
             ],
             [
-              "Personnages clés",
-              "Ulysse Mérou (le narrateur), Nova (femme humaine sauvage), Zira et Cornélius (chimpanzés savants alliés), Zaïus (orang-outan dogmatique).",
-              "Opposition entre l'ouverture d'esprit scientifique (Zira/Cornélius) et le dogmatisme (Zaïus)."
+              "Zira et Cornélius",
+              "Chimpanzés chercheurs, alliés d'Ulysse",
+              "Esprit scientifique véritable, curiosité et courage moral"
+            ],
+            [
+              "Zaïus",
+              "Orang-outan, chef des savants officiels",
+              "Caricature du dogmatisme, du conformisme et du refus de la vérité"
+            ],
+            [
+              "Jinn et Phyllis",
+              "Couple de touristes spatiaux (récit-cadre)",
+              "Incarnent le préjugé universel dans la chute finale"
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Distinction des genres de l'imaginaire :**\n• **Science-fiction :** univers futuriste ou extraterrestre fondé sur une hypothèse scientifique plausible (voyage spatial, évolution biologique).\n• **Fantastique :** irruption d'un phénomène inexplicable dans un cadre réaliste quotidien, créant le doute.\n• **Merveilleux :** univers magique accepté d'emblée sans surprise (contes de fées)."
+          "texte": "**Distinction essentielle des genres de l'imaginaire :**\n• **La science-fiction** (*La Planète des singes*) : univers futuriste ou extraterrestre fondé sur une **hypothèse scientifique plausible** (voyage spatial, relativité, évolution).\n• **Le fantastique** : irruption d'un phénomène surnaturel inexplicable dans un cadre réaliste quotidien, créant l'**hésitation** et l'angoisse.\n• **Le merveilleux** : univers magique (fées, génies, animaux parlants) accepté d'emblée sans aucune surprise ni explication scientifique."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Exemple d'ironie satirique dans le roman :**\nLorsque Ulysse est enfermé en cage et observé par les singes savants qui notent ses réflexes comme ceux d'un rat de laboratoire, Pierre Boulle oblige le lecteur à se voir dans un **miroir inversé**. La cruauté des expériences pratiquées sur les humains de Soror dénonce directement la manière dont les hommes traitent les animaux — et parfois leurs propres semblables jugés « inférieurs »."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges classiques à éviter :**\n• Ne confondez pas le roman de **Pierre Boulle (1963)** avec les adaptations cinématographiques américaines : dans le roman, Ulysse atterrit sur une autre planète (**Soror**, près de Bételgeuse), puis revient sur Terre à la fin (à Orly), alors que dans le film de 1968 il découvre la Statue de la Liberté sur place.\n• Ne confondez pas **récit-cadre** (Jinn et Phyllis dans l'espace) et **récit enchâssé** (le manuscrit d'Ulysse Mérou)."
+        },
+        {
+          "type": "retenir",
+          "texte": "**Check-list de révision :**\n1. **Fiche d'identité :** Pierre Boulle, 1963, roman de science-fiction satirique et philosophique.\n2. **Procédés clés :** récit enchâssé (manuscrit trouvé), inversion homme/singe, double chute ironique.\n3. **Thèmes majeurs :** la fragilité de la civilisation, l'orgueil humain, la différence entre véritable science (Zira/Cornélius) et dogmatisme (Zaïus), le racisme et les préjugés."
         }
       ],
       "exercices": [

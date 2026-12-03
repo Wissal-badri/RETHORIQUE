@@ -13,6 +13,12 @@ abstract class BlocContenu {
         return BlocTableau.fromJson(json);
       case 'schema':
         return BlocSchema.fromJson(json);
+      case 'sous_titre':
+        return BlocSousTitre.fromJson(json);
+      case 'retenir':
+        return BlocRetenir.fromJson(json);
+      case 'piege':
+        return BlocPiege.fromJson(json);
       case 'paragraphe':
       default:
         return BlocParagraphe.fromJson(json);
@@ -88,6 +94,45 @@ class BlocSchema extends BlocContenu {
 
   @override
   Map<String, dynamic> toJson() => {'type': type, 'id': id};
+}
+
+class BlocSousTitre extends BlocContenu {
+  final String texte;
+
+  BlocSousTitre({required this.texte}) : super(type: 'sous_titre');
+
+  factory BlocSousTitre.fromJson(Map<String, dynamic> json) {
+    return BlocSousTitre(texte: json['texte'] as String? ?? '');
+  }
+
+  @override
+  Map<String, dynamic> toJson() => {'type': type, 'texte': texte};
+}
+
+class BlocRetenir extends BlocContenu {
+  final String texte;
+
+  BlocRetenir({required this.texte}) : super(type: 'retenir');
+
+  factory BlocRetenir.fromJson(Map<String, dynamic> json) {
+    return BlocRetenir(texte: json['texte'] as String? ?? '');
+  }
+
+  @override
+  Map<String, dynamic> toJson() => {'type': type, 'texte': texte};
+}
+
+class BlocPiege extends BlocContenu {
+  final String texte;
+
+  BlocPiege({required this.texte}) : super(type: 'piege');
+
+  factory BlocPiege.fromJson(Map<String, dynamic> json) {
+    return BlocPiege(texte: json['texte'] as String? ?? '');
+  }
+
+  @override
+  Map<String, dynamic> toJson() => {'type': type, 'texte': texte};
 }
 
 class Lecon {

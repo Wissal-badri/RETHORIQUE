@@ -79,16 +79,22 @@ class _RoueCirconstanciellesWidgetState extends State<RoueCirconstanciellesWidge
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: const [
-              Icon(Icons.pie_chart_outline, color: AppColors.gold, size: 20),
+              Padding(
+                padding: EdgeInsets.only(top: 2),
+                child: Icon(Icons.pie_chart_outline, color: AppColors.gold, size: 20),
+              ),
               SizedBox(width: 8),
-              Text(
-                'Roue des Subordonnées Circonstancielles',
-                style: TextStyle(
-                  fontFamily: AppTheme.fontTinos,
-                  fontWeight: FontWeight.bold,
-                  fontSize: 16,
-                  color: AppColors.navy,
+              Expanded(
+                child: Text(
+                  'Roue des Subordonnées Circonstancielles',
+                  style: TextStyle(
+                    fontFamily: AppTheme.fontTinos,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 16,
+                    color: AppColors.navy,
+                  ),
                 ),
               ),
             ],
@@ -169,9 +175,19 @@ class _RoueCirconstanciellesWidgetState extends State<RoueCirconstanciellesWidge
                     borderRadius: BorderRadius.circular(6),
                     border: Border.all(color: AppColors.border),
                   ),
-                  child: Text(
-                    '*Exemple* : ${active['exemple']}',
-                    style: const TextStyle(fontSize: 12, fontStyle: FontStyle.italic, color: AppColors.ink),
+                  child: Text.rich(
+                    TextSpan(
+                      children: [
+                        const TextSpan(
+                          text: 'Exemple : ',
+                          style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: AppColors.navy),
+                        ),
+                        TextSpan(
+                          text: '${active['exemple']}',
+                          style: const TextStyle(fontSize: 12, fontStyle: FontStyle.italic, color: AppColors.ink),
+                        ),
+                      ],
+                    ),
                   ),
                 ),
               ],

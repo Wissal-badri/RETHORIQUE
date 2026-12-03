@@ -68,16 +68,22 @@ class _CartesFiguresStyleWidgetState extends State<CartesFiguresStyleWidget> {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: const [
-              Icon(Icons.flip_to_front_outlined, color: AppColors.gold, size: 20),
+              Padding(
+                padding: EdgeInsets.only(top: 2),
+                child: Icon(Icons.flip_to_front_outlined, color: AppColors.gold, size: 20),
+              ),
               SizedBox(width: 8),
-              Text(
-                'Cartes des Figures de Style (Touche pour retourner)',
-                style: TextStyle(
-                  fontFamily: AppTheme.fontTinos,
-                  fontWeight: FontWeight.bold,
-                  fontSize: 15,
-                  color: AppColors.navy,
+              Expanded(
+                child: Text(
+                  'Cartes des Figures de Style (Touche pour retourner)',
+                  style: TextStyle(
+                    fontFamily: AppTheme.fontTinos,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 15,
+                    color: AppColors.navy,
+                  ),
                 ),
               ),
             ],

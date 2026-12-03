@@ -40,28 +40,34 @@ class _ArbreParticipePasseWidgetState extends State<ArbreParticipePasseWidget> {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Row(
-                children: const [
-                  Icon(Icons.account_tree_outlined, color: AppColors.gold, size: 20),
-                  SizedBox(width: 8),
-                  Text(
-                    'Arbre de décision : Accord du Participe Passé',
-                    style: TextStyle(
-                      fontFamily: AppTheme.fontTinos,
-                      fontWeight: FontWeight.bold,
-                      fontSize: 15,
-                      color: AppColors.navy,
-                    ),
+              const Padding(
+                padding: EdgeInsets.only(top: 2),
+                child: Icon(Icons.account_tree_outlined, color: AppColors.gold, size: 20),
+              ),
+              const SizedBox(width: 8),
+              const Expanded(
+                child: Text(
+                  'Arbre de décision : Accord du Participe Passé',
+                  style: TextStyle(
+                    fontFamily: AppTheme.fontTinos,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 15,
+                    color: AppColors.navy,
                   ),
-                ],
+                ),
               ),
               if (_choixAuxiliaire != null)
                 TextButton.icon(
                   onPressed: _reset,
-                  icon: const Icon(Icons.refresh, size: 16, color: AppColors.gold),
-                  label: const Text('Recommencer', style: TextStyle(color: AppColors.gold, fontSize: 13)),
+                  style: TextButton.styleFrom(
+                    padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                    minimumSize: Size.zero,
+                    tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                  ),
+                  icon: const Icon(Icons.refresh, size: 15, color: AppColors.gold),
+                  label: const Text('Reset', style: TextStyle(color: AppColors.gold, fontSize: 12)),
                 ),
             ],
           ),

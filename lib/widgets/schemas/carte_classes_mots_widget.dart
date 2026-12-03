@@ -18,16 +18,22 @@ class CarteClassesMotsWidget extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: const [
-              Icon(Icons.category_outlined, color: AppColors.gold, size: 20),
+              Padding(
+                padding: EdgeInsets.only(top: 2),
+                child: Icon(Icons.category_outlined, color: AppColors.gold, size: 20),
+              ),
               SizedBox(width: 8),
-              Text(
-                'Les 10 Classes Grammaticales',
-                style: TextStyle(
-                  fontFamily: AppTheme.fontTinos,
-                  fontWeight: FontWeight.bold,
-                  fontSize: 16,
-                  color: AppColors.navy,
+              Expanded(
+                child: Text(
+                  'Les 10 Classes Grammaticales',
+                  style: TextStyle(
+                    fontFamily: AppTheme.fontTinos,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 16,
+                    color: AppColors.navy,
+                  ),
                 ),
               ),
             ],

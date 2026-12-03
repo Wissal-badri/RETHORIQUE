@@ -7,6 +7,7 @@ import '../theme/app_theme.dart';
 import '../widgets/circular_progress_gold.dart';
 import '../widgets/ornament_divider.dart';
 import 'a_propos_screen.dart';
+import 'guide_screen.dart';
 import 'niveau_screen.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -74,6 +75,16 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
       appBar: AppBar(
         title: const Text('Rhétorique'),
         actions: [
+          IconButton(
+            icon: const Icon(Icons.auto_stories_outlined, color: AppColors.goldLight),
+            tooltip: 'Guide d’utilisation',
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const GuideScreen()),
+              );
+            },
+          ),
           IconButton(
             icon: const Icon(Icons.info_outline, color: AppColors.goldLight),
             tooltip: 'À propos',
@@ -157,6 +168,73 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                     ),
                     const OrnamentDivider(symbol: '❦', width: 220),
                     const SizedBox(height: 8),
+
+                    // Carte d'accès au Guide du Lecteur (style livre)
+                    Container(
+                      margin: const EdgeInsets.only(bottom: 18),
+                      child: Material(
+                        color: AppColors.navy,
+                        borderRadius: BorderRadius.circular(14),
+                        child: InkWell(
+                          borderRadius: BorderRadius.circular(14),
+                          onTap: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(builder: (_) => const GuideScreen()),
+                            );
+                          },
+                          child: Container(
+                            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+                            decoration: BoxDecoration(
+                              borderRadius: BorderRadius.circular(14),
+                              border: Border.all(color: AppColors.gold, width: 1.2),
+                            ),
+                            child: Row(
+                              children: [
+                                Container(
+                                  width: 42,
+                                  height: 42,
+                                  decoration: BoxDecoration(
+                                    color: AppColors.gold.withValues(alpha: 0.18),
+                                    borderRadius: BorderRadius.circular(10),
+                                    border: Border.all(color: AppColors.goldLight.withValues(alpha: 0.7)),
+                                  ),
+                                  child: const Icon(Icons.auto_stories_outlined, color: AppColors.goldLight, size: 22),
+                                ),
+                                const SizedBox(width: 14),
+                                Expanded(
+                                  child: Column(
+                                    crossAxisAlignment: CrossAxisAlignment.start,
+                                    children: [
+                                      const Text(
+                                        'Guide d’utilisation',
+                                        style: TextStyle(
+                                          fontFamily: AppTheme.fontTinos,
+                                          fontSize: 16,
+                                          fontWeight: FontWeight.bold,
+                                          color: Colors.white,
+                                        ),
+                                      ),
+                                      const SizedBox(height: 2),
+                                      Text(
+                                        'Feuilletez le livret interactif pour bien démarrer',
+                                        style: TextStyle(
+                                          fontFamily: AppTheme.fontTinos,
+                                          fontSize: 12.5,
+                                          fontStyle: FontStyle.italic,
+                                          color: Colors.white.withValues(alpha: 0.8),
+                                        ),
+                                      ),
+                                    ],
+                                  ),
+                                ),
+                                const Icon(Icons.chevron_right_rounded, color: AppColors.goldLight, size: 24),
+                              ],
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
 
                     const Text(
                       'CHOISISSEZ VOTRE NIVEAU D’ÉTUDE',

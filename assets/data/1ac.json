@@ -12,46 +12,82 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Le **schéma narratif** est la structure universelle qui permet de construire et d’analyser le déroulement chronologique et logique d’un récit (conte, nouvelle, fable)."
+          "texte": "Le **schéma narratif** est la charpente logique et chronologique qui organise la majorité des récits (contes merveilleux, fables, nouvelles, romans d'aventure). Il montre comment une histoire passe d'un **état d'équilibre initial** à une **situation de déséquilibre** marquée par des épreuves, avant de retrouver un **nouvel équilibre** durable. Maîtriser cette structure permet à la fois de mieux analyser un texte en compréhension et de bâtir des récits cohérents en production écrite."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les cinq étapes fondamentales du récit"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un récit complet se découpe traditionnellement en **cinq étapes ordonnées**. Chacune remplit une fonction précise dans la progression de l'intrigue et s'accompagne d'indices temporels et verbaux reconnaissables."
         },
         {
           "type": "tableau",
           "entetes": [
             "Étape du récit",
-            "Définition & Rôle",
-            "Indices / Connecteurs"
+            "Rôle dans l'histoire",
+            "Indices & Temps"
           ],
           "lignes": [
             [
               "1. Situation initiale (SI)",
-              "Présentation du cadre (qui, où, quand) dans un état d'équilibre ou de calme.",
-              "Il était une fois, un jour, jadis, verbes à l'imparfait"
+              "Présente les personnages, le lieu, l'époque et un état de calme ou d'équilibre stable.",
+              "Il était une fois, jadis, autrefois • Imparfait"
             ],
             [
               "2. Élément modificateur (EM)",
-              "Événement soudain qui vient rompre le calme initial et déclencher l'action.",
-              "Soudain, tout à coup, un beau matin, verbes au passé simple"
+              "Événement soudain et imprévu qui rompt l'équilibre initial et déclenche l'aventure.",
+              "Un jour, soudain, tout à coup, brusquement • Passé simple"
             ],
             [
               "3. Péripéties (actions)",
-              "Ensemble des actions, épreuves, aventures vécues par le héros pour résoudre le problème.",
-              "D'abord, ensuite, alors, après cela, verbes d'action au passé simple"
+              "Succession d'actions, d'obstacles, de voyages et d'épreuves vécus par le héros.",
+              "D'abord, ensuite, puis, alors, pendant ce temps • Passé simple"
             ],
             [
               "4. Élément de résolution (ER)",
-              "L'action ou l'événement final qui met un terme aux difficultés ou au danger.",
-              "Enfin, grâce à, finalement, le triomphe"
+              "Action décisive ou événement ultime qui résout le problème principal et met fin au danger.",
+              "Enfin, finalement, grâce à, à cet instant • Passé simple"
             ],
             [
               "5. Situation finale (SF)",
-              "Retour à un nouvel état d'équilibre stable (heureux ou malheureux).",
-              "Depuis ce jour, désormais, ils vécurent heureux"
+              "Installation d'un nouvel état d'équilibre durable, heureux ou parfois malheureux.",
+              "Depuis ce jour, désormais, à partir de là • Imparfait ou passé simple"
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "2. Comment l'intrigue progresse-t-elle ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans la **situation initiale**, rien ne menace encore le héros : le récit répond aux questions *Qui ? Où ? Quand ? Comment vit-il ?*. L'**élément modificateur** (aussi appelé *élément perturbateur*) joue le rôle de déclencheur : sans lui, il n'y aurait pas d'histoire à raconter. Les **péripéties** forment ensuite la partie la plus longue du texte ; elles créent le suspense en multipliant les tentatives, les rencontres et les dangers. Enfin, l'**élément de résolution** (ou *dénouement*) apporte la solution définitive qui conduit à la **situation finale**."
+        },
+        {
           "type": "exemple",
-          "texte": "**Exemple dans un conte classique :**\n• *Situation initiale :* Cendrillon vit soumise et silencieuse auprès de sa marâtre.\n• *Élément perturbateur :* Une invitation royale au grand bal du prince arrive au manoir.\n• *Péripéties :* La marraine fée transforme la citrouille, Cendrillon danse avec le prince, elle fuit à minuit et perd sa pantoufle de vair.\n• *Résolution :* Le prince fait essayer la pantoufle de verre à toutes les jeunes filles du royaume.\n• *Situation finale :* Cendrillon épouse le prince et quitte à jamais sa misérable condition."
+          "texte": "**Analyse complète d'un conte classique : *Cendrillon***\n• **Situation initiale :** Cendrillon vit soumise et silencieuse dans la maison de sa cruelle marâtre et de ses deux demi-sœurs.\n• **Élément modificateur :** Un messager royal apporte soudain une invitation au grand bal donné par le prince.\n• **Péripéties :** La marraine fée transforme une citrouille en carrosse ; Cendrillon se rend au bal, danse avec le prince, s'enfuit aux douze coups de minuit et perd sa pantoufle de vair.\n• **Élément de résolution :** Le prince fait essayer la pantoufle à toutes les jeunes filles du royaume et reconnaît enfin Cendrillon.\n• **Situation finale :** Cendrillon épouse le prince, quitte à jamais sa vie de misère et vit heureuse au palais."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Repérer les indices chronologiques et verbaux"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour identifier rapidement les étapes lors d'un contrôle, observez deux repères fiables : le **changement de temps verbal** et les **connecteurs temporels**. Le passage de l'*imparfait* (qui installe le décor) au *passé simple* (qui lance l'action) marque presque toujours la frontière entre la situation initiale et l'élément modificateur. De même, les expressions de clôture (*depuis ce temps-là, désormais, jusqu'à la fin de leurs jours*) signalent l'entrée dans la situation finale."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Repérage dans un extrait narratif :**\n*« Autrefois, un vieux pêcheur habitait une modeste cabane près de la mer. Chaque matin, il réparait ses filets en chantant. »* → **Situation initiale** (imparfait d'habitude et de description).\n*« Un matin d'automne, une tempête effroyable éclata soudain et brisa sa barque sur les rochers. »* → **Élément modificateur** (connecteur *Un matin / soudain* + passé simple)."
+        },
+        {
+          "type": "piege",
+          "texte": "**Deux erreurs fréquentes à éviter :**\n1. **Confondre l'élément de résolution et la situation finale :** la résolution est l'*action ponctuelle* qui règle le problème (*le chevalier terrasse le dragon*), tandis que la situation finale est l'*état durable* qui suit (*le royaume retrouve la paix pour toujours*).\n2. **Croire que la situation finale est toujours heureuse :** dans certaines fables (comme *Le Corbeau et le Renard*) ou certains récits tragiques, le nouvel équilibre est défavorable au héros."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Le schéma narratif comporte **5 étapes** : Situation initiale → Élément modificateur → Péripéties → Élément de résolution → Situation finale.\n• La **SI** est à l'imparfait (calme, décor, présentation) ; l'**EM** et les **péripéties** utilisent surtout le passé simple (rupture et actions).\n• L'**ER** met fin au conflit par une action décisive ; la **SF** installe un nouvel équilibre durable.\n• Ce schéma s'applique à tous les récits : contes, fables, nouvelles et romans."
         }
       ],
       "exercices": [
@@ -226,40 +262,85 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Faire le **portrait** d'un personnage consiste à décrire son apparence et sa personnalité. On distingue le portrait physique, le portrait moral et les aspects vestimentaires."
+          "texte": "Faire le **portrait** d'un personnage consiste à le peindre avec des mots afin que le lecteur puisse imaginer son apparence extérieure et comprendre sa personnalité intérieure. Très présent dans les contes et les romans étudiés en 1ère AC, le portrait ne sert pas seulement à décorer le récit : il renseigne sur le rôle du personnage (héros courageux, allié bienveillant ou adversaire redoutable) et suscite chez le lecteur de la sympathie, de l'admiration ou de la crainte."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les grandes composantes du portrait"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un portrait complet combine généralement plusieurs dimensions complémentaires : l'aspect corporel (**portrait physique**), la manière de s'habiller (**portrait vestimentaire**), le caractère (**portrait moral**) ainsi que les attitudes et gestes qui trahissent la personnalité."
         },
         {
           "type": "tableau",
           "entetes": [
             "Composante",
-            "Éléments décrits",
-            "Vocabulaire & Moyens grammaticaux"
+            "Éléments observés",
+            "Exemples de vocabulaire"
           ],
           "lignes": [
             [
               "Portrait physique",
-              "Silhouette, taille, visage, yeux, teint, voix, démarche",
-              "Adjectifs qualificatifs (élancé, vermeil, voûté), comparaisons"
+              "Silhouette, taille, visage, teint, yeux, nez, bouche, cheveux, voix",
+              "Élancé, robuste, voûté, teint vermeil, regard perçant, cheveux bouclés"
+            ],
+            [
+              "Portrait vestimentaire",
+              "Vêtements, tissus, couleurs, chaussures, bijoux, accessoires",
+              "Manteau de velours, tunique brodée, haillons déchirés, bottes usées"
             ],
             [
               "Portrait moral",
-              "Caractère, qualités, défauts, humeur, tempérament",
-              "Généreux, avare, bienveillant, sournois, colérique"
+              "Qualités, défauts, caractère, intelligence, sentiments, humeur",
+              "Généreux, loyal, courageux, avare, sournois, orgueilleux, colérique"
             ],
             [
-              "Tenue vestimentaire",
-              "Vêtements, accessoires, allure générale",
-              "Habits de velours, haillons déchirés, élégance, négligence"
+              "Allure et gestes",
+              "Démarche, posture, expressions du visage, façon de parler",
+              "Démarche assurée, pas hésitant, sourire radieux, rictus moqueur"
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "2. Organiser le portrait dans un ordre précis"
+        },
+        {
           "type": "paragraphe",
-          "texte": "**La visée du portrait :**\n• **Portrait mélioratif (valorisant) :** met en valeur les qualités du personnage par un lexique élogieux.\n• **Portrait péjoratif (dévalorisant) :** insiste sur les défauts, la laideur ou le ridicule par un lexique dépréciatif."
+          "texte": "Un bon portrait ne juxtapose jamais les détails au hasard : il guide le regard du lecteur selon un **ordre spatial** logique. On procède le plus souvent **du général au particulier** (d'abord la silhouette générale et l'âge, puis les traits précis du visage) ou **de la tête aux pieds** (cheveux, front, yeux, bouche, tenue vestimentaire). Dans un récit au passé, le portrait se rédige principalement à l'**imparfait de description**, avec des verbes d'état (*être, sembler, paraître*) et des verbes de perception (*avoir, porter, offrir*)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Portrait valorisant (mélioratif) et portrait dévalorisant (péjoratif)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le narrateur choisit son vocabulaire selon l'impression qu'il souhaite produire :\n• Le **portrait mélioratif (ou valorisant)** met en lumière la beauté, la noblesse et les qualités morales du personnage grâce à un lexique élogieux et des comparaisons flatteuses.\n• Le **portrait péjoratif (ou dévalorisant)** accentue au contraire la laideur, la méchanceté ou le ridicule grâce à des termes dépréciatifs ; lorsqu'il exagère volontairement les défauts pour faire rire ou effrayer, on parle de **caricature**."
         },
         {
           "type": "exemple",
-          "texte": "*« Ses yeux étincelants respiraient la bonté et l'intelligence »* ➔ Portrait mélioratif (physique et moral).\n*« Son regard fuyant et son rictus narquois inspiraient la méfiance »* ➔ Portrait péjoratif."
+          "texte": "**Exemple 1 — Portrait mélioratif (valorisant) :**\n*« La jeune princesse était d'une taille fine et élancée. Sous sa chevelure noire comme l'ébène brillaient deux yeux doux qui respiraient la bonté et l'intelligence. Vêtue d'une robe de soie argentée, elle accueillait chacun avec une générosité admirable. »*\n→ **Analyse :** Ordre du général au particulier, physique (*taille fine, yeux doux*) + vestimentaire (*robe de soie*) + moral (*bonté, générosité*), lexique entièrement mélioratif."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Exemple 2 — Portrait péjoratif (dévalorisant) :**\n*« L'ogre avançait d'une démarche lourde et menaçante. Son visage grimaçant s'ornait d'un nez crochu comme un bec de corbeau et d'yeux fuyants injectés de colère. Drapé dans une cape crasseuse, il cachait une âme cruelle et sournoise. »*\n→ **Analyse :** Adjectifs péjoratifs (*lourde, grimaçant, crochu, crasseuse, cruelle*) et comparaison animale (*comme un bec de corbeau*) qui inspirent la répulsion."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Les outils grammaticaux indispensables"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour éviter les répétitions de *« il avait... il était... »*, variez les **expansions du nom** : **adjectifs qualificatifs** épithètes ou attributs (*un regard lumineux*), **compléments du nom** (*une barbe de neige, un manteau en laine*), **propositions relatives** (*un sourire qui rassurait les enfants*) et **comparaisons** (*fort comme un chêne*)."
+        },
+        {
+          "type": "piege",
+          "texte": "**Attention aux confusions fréquentes :**\n• Ne confondez pas **portrait physique** (ce qui se voit de l'extérieur : taille, yeux, rides) et **portrait moral** (ce qui relève du caractère : patience, ruse, courage).\n• Pensez toujours à **accorder les adjectifs qualificatifs** en genre et en nombre avec le nom qu'ils décrivent (*des yeux verts étincelants*, *une voix douce et chaleureuse*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Un portrait associe trois volets : **physique** (corps, visage), **vestimentaire** (habits) et **moral** (caractère, qualités, défauts).\n• Il suit un **ordre spatial** clair (du général au particulier ou de haut en bas) et emploie surtout l'**imparfait**.\n• Selon le lexique choisi, le portrait est **valorisant (mélioratif)** ou **dévalorisant (péjoratif)**.\n• Les outils clés sont les **adjectifs qualificatifs**, les **compléments du nom**, les **relatives** et les **comparaisons**."
         }
       ],
       "exercices": [
@@ -437,31 +518,82 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Dans un récit au passé, l'**imparfait** et le **passé simple** se partagent des rôles précis et complémentaires pour donner vie à la narration."
+          "texte": "Dans un récit rédigé au passé (conte, nouvelle, roman), deux temps de l'indicatif forment un duo inséparable : l'**imparfait** et le **passé simple**. Loin d'être interchangeables, ils se partagent des rôles narratifs très précis : l'imparfait peint l'**arrière-plan** (le décor, les portraits, les habitudes), tandis que le passé simple anime le **premier plan** (les événements soudains et les actions qui font avancer l'histoire)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les valeurs de l'imparfait et du passé simple"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour choisir le bon temps, demandez-vous si l'action **installe un cadre durable** ou si elle **fait progresser l'intrigue**. Le tableau ci-dessous résume leurs cinq valeurs essentielles au programme de 1ère AC."
         },
         {
           "type": "tableau",
           "entetes": [
             "Temps verbal",
-            "Rôle narratif majeur",
-            "Exemples de valeurs"
+            "Valeur narrative",
+            "Indices fréquents"
           ],
           "lignes": [
             [
-              "Imparfait de l'indicatif",
-              "Arrière-plan du récit (décor, état, durée non précisée)",
-              "• Description du paysage ou du personnage\n• Action habituelle / répétée\n• Action en cours d'accomplissement"
+              "Imparfait descriptif",
+              "Décrit un décor, un paysage, la météo ou le portrait d'un personnage (arrière-plan).",
+              "Verbes d'état, adjectifs, calme initial"
             ],
             [
-              "Passé simple de l'indicatif",
-              "Premier plan du récit (dynamique des événements)",
-              "• Action ponctuelle et soudaine\n• Succession d'actions achevées et limitées dans le temps"
+              "Imparfait d'habitude",
+              "Exprime une action qui se répétait régulièrement dans le passé (imparfait itératif).",
+              "Chaque matin, tous les jours, souvent, toujours"
+            ],
+            [
+              "Imparfait de durée",
+              "Présente une action en cours d'accomplissement, sans début ni fin précis.",
+              "Pendant que, tandis que, lentement"
+            ],
+            [
+              "Passé simple ponctuel",
+              "Exprime une action brève, soudaine et achevée qui coupe souvent une description.",
+              "Soudain, tout à coup, brusquement, un jour"
+            ],
+            [
+              "Passé simple de succession",
+              "Enchaîne plusieurs actions rapides et limitées dans le temps (premier plan).",
+              "D'abord, puis, ensuite, aussitôt, enfin"
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "2. L'articulation entre arrière-plan et premier plan"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Imaginez une scène de film : l'**imparfait** filme le décor immobile, la lumière et les gestes habituels des personnages. Tout à coup, le **passé simple** déclenche l'événement inattendu qui brise le calme et lance la suite d'actions. Cette alternance donne du relief et du rythme au récit."
+        },
+        {
           "type": "exemple",
-          "texte": "*« La pluie tombait (imparfait : arrière-plan) à verse quand la porte claqua (passé simple : action soudaine). Aussitôt, Paul saisit (passé simple) son manteau et s'élança (passé simple : succession rapide) dans la nuit. »*"
+          "texte": "**Analyse d'un extrait combinant les deux temps :**\n*« Le ciel **était** (imparfait : description) couvert de nuages sombres et la pluie **tombait** (imparfait : action en cours) sur les toits du village. Chaque soir, le bûcheron **fermait** (imparfait : habitude) solidement ses volets. Tout à coup, quelqu'un **frappa** (passé simple : action soudaine) trois coups à la porte. L'homme **posa** (passé simple) sa lanterne, **se leva** (passé simple) et **ouvrit** (passé simple : succession d'actions). »*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Formation et terminaisons à connaître"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'**imparfait** est le temps le plus régulier du français : pour **tous les verbes sans exception**, on ajoute les terminaisons **-ais, -ais, -ait, -ions, -iez, -aient** au radical de la 1re personne du pluriel au présent (*nous finissons → je finissais ; nous faisons → il faisait*). Seul le verbe *être* possède un radical propre (*j'étais*).\n\nLe **passé simple** varie selon les groupes :\n• **1er groupe (-er) et aller :** *-ai, -as, -a, -âmes, -âtes, -èrent* (*il marcha, ils chantèrent*).\n• **2e groupe (-ir) :** *-is, -is, -it, -îmes, -îtes, -irent* (*il surgit, ils finirent*).\n• **3e groupe :** trois séries possibles en **-i** (*il prit, ils virent*), en **-u** (*il fut, il eut, il voulut, ils coururent*) ou en **-in** pour *venir/tenir* (*il vint, ils tinrent*)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Application sur les trois groupes :**\n• *1er groupe :* Les voyageurs **marchaient** (imparfait) depuis l'aube quand ils **trouvèrent** (passé simple) une source claire.\n• *2e groupe :* La nuit **noircissait** (imparfait) la forêt lorsqu'un loup **surgit** (passé simple) du buisson.\n• *3e groupe :* Le prince **savait** (imparfait) le danger, mais il **prit** (passé simple) son épée et **vint** (passé simple) défendre le village."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges classiques en conjugaison :**\n• Ne confondez pas *je marchai* (passé simple, sans *-s*) et *je marchais* (imparfait, avec *-s*).\n• À la 3e personne du singulier du passé simple, les verbes du 1er groupe ne prennent **jamais de -t** (*il chanta, il sauta*), contrairement aux 2e et 3e groupes (*il finit, il voulut, il vint*).\n• Attention à l'accent grave sur **-èrent** (*ils trouvèrent*, jamais *-érent*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Imparfait** = arrière-plan : description, portrait, décor, habitude (*chaque matin*) et action en cours.\n• **Passé simple** = premier plan : action soudaine (*soudain, tout à coup*) et succession d'actions achevées.\n• Terminaisons de l'imparfait : **-ais, -ais, -ait, -ions, -iez, -aient** (100 % régulières).\n• Terminaisons clés du passé simple à la 3e personne : **-a / -èrent** (1er groupe), **-it / -irent** (2e groupe), **-it/-ut/-int** (3e groupe)."
         }
       ],
       "exercices": [
@@ -631,47 +763,87 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Le **schéma actanciel** (élaboré par A.J. Greimas) permet de comprendre les forces, motivations et interactions entre les personnages d'un récit."
+          "texte": "Élaboré par le sémioticien Algirdas Julien Greimas, le **schéma actanciel** (ou *actantiel*) est un outil d'analyse qui met en évidence les **forces en présence** dans un récit. Plutôt que d'étudier chaque personnage isolément, il classe tous les éléments qui agissent dans l'histoire — personnages, objets magiques, animaux ou même sentiments — selon **six rôles précis** appelés *actants*."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les six rôles actanciels"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans presque tout conte ou récit d'aventure, l'intrigue repose sur une **quête** menée par un héros. Autour de cette quête s'organisent les six fonctions fondamentales présentées ci-dessous."
         },
         {
           "type": "tableau",
           "entetes": [
             "Rôle actanciel",
-            "Définition",
-            "Exemple type"
+            "Fonction dans la quête",
+            "Exemples dans les contes"
           ],
           "lignes": [
             [
               "Sujet (Héros)",
-              "Le personnage qui mène la quête ou poursuit un but",
-              "Le chevalier ou la princesse"
+              "Le personnage principal qui mène la quête et accomplit les épreuves.",
+              "Le jeune chevalier, Cendrillon, Aladin"
             ],
             [
               "Objet (Quête)",
-              "Ce que le sujet cherche à obtenir ou délivrer",
-              "Le remède magique, la paix du royaume"
+              "Ce que le sujet cherche à obtenir, délivrer ou accomplir.",
+              "Un remède magique, la liberté, l'amour, la paix du royaume"
             ],
             [
               "Destinateur",
-              "Celui qui donne la mission ou pousse le héros à agir",
-              "Le roi, le sage, le devoir moral"
+              "Ce ou celui qui confie la mission ou pousse le héros à agir au départ.",
+              "Le roi, un vieux sage, la pauvreté, le sens du devoir"
             ],
             [
               "Destinataire",
-              "Celui qui profitera du succès de la quête",
-              "Le peuple, le héros lui-même"
+              "Celui qui profite du succès et recueille le bénéfice de la quête.",
+              "Le peuple entier, la famille du héros, le héros lui-même"
             ],
             [
-              "Adjuvant",
-              "Les personnes ou objets qui aident le héros",
-              "L'épée enchantée, le cheval ailé, le compagnon fidèle"
+              "Adjuvant (Allié)",
+              "Personnage, animal, objet magique ou qualité qui aide le héros.",
+              "La marraine fée, l'épée enchantée, le courage, un guide fidèle"
             ],
             [
-              "Opposant",
-              "Ceux qui créent des obstacles pour faire échouer le héros",
-              "Le dragon féroce, le sorcier machiavélique"
+              "Opposant (Ennemi)",
+              "Force hostile qui dresse des obstacles pour faire échouer le sujet.",
+              "Le dragon, la sorcière jalouse, la tempête, la peur"
             ]
           ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les trois axes qui relient les actants"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les six rôles ne sont pas indépendants : ils fonctionnent par paires le long de **trois axes dynamiques** :\n• **L'axe du désir (Sujet → Objet) :** relie le héros au but qu'il poursuit ; c'est le fil conducteur de toute l'histoire.\n• **L'axe de la communication (Destinateur → Objet → Destinataire) :** montre qui déclenche la mission au début et qui bénéficie de sa réussite à la fin.\n• **L'axe du pouvoir (Adjuvants ↔ Opposants) :** oppose les forces qui aident le sujet à celles qui le combattent, créant ainsi le conflit et le suspense."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Exemple 1 — Schéma actanciel d'un conte de chevalerie :**\nUn roi demande à un jeune chevalier de rapporter l'eau de jouvence pour guérir le royaume frappé par la sécheresse. Une fée lui offre un cheval ailé, mais un dragon garde la source.\n• **Sujet :** Le jeune chevalier.\n• **Objet :** L'eau de jouvence (et la guérison du royaume).\n• **Destinateur :** Le roi (et la détresse du pays).\n• **Destinataire :** Le peuple et le roi.\n• **Adjuvants :** La fée, le cheval ailé, la bravoure du chevalier.\n• **Opposants :** Le dragon féroce et les dangers du voyage."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Des fonctions souples et parfois cumulées"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un **actant** n'est pas forcément une personne humaine : une maladie, un orage ou la jalousie peuvent être des *opposants*, tandis qu'une lampe magique ou la ruse peuvent servir d'*adjuvants*. De plus, un même personnage peut occuper **deux rôles à la fois** : par exemple, le héros est souvent à la fois le **sujet** (celui qui agit) et le **destinataire** (celui qui profite de la victoire). Enfin, certains personnages changent de camp au cours du récit, passant d'opposant à adjuvant."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Exemple 2 — Analyse d'*Aladin et la lampe merveilleuse* :**\n• **Sujet :** Aladin.\n• **Objet :** Sortir de la pauvreté et épouser la princesse Badroulboudour.\n• **Destinateur :** Le désir d'une vie meilleure et l'amour de la princesse.\n• **Destinataire :** Aladin, sa mère et la princesse.\n• **Adjuvants :** La lampe merveilleuse, l'anneau magique et les génies.\n• **Opposant :** Le magicien africain qui tente de récupérer la lampe par ruse."
+        },
+        {
+          "type": "piege",
+          "texte": "**Deux pièges classiques à éviter :**\n1. **Confondre Destinateur et Destinataire :** le *destinateur* est au **début** (il donne l'ordre ou la motivation), le *destinataire* est à la **fin** (il reçoit le bénéfice de la réussite).\n2. **Croire que l'Objet est toujours un bien matériel :** l'objet d'une quête peut être abstrait (la justice, la vérité, la liberté, la survie, l'amour)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Le schéma actanciel regroupe **6 rôles** : Sujet, Objet, Destinateur, Destinataire, Adjuvant et Opposant.\n• Ils s'articulent sur **3 axes** : désir (Sujet/Objet), communication (Destinateur/Destinataire) et pouvoir (Adjuvant/Opposant).\n• Un actant peut être un personnage, un animal, un objet magique ou une force abstraite.\n• Un même personnage peut cumuler plusieurs rôles (ex. Sujet = Destinataire)."
         }
       ],
       "exercices": [
@@ -843,7 +1015,15 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Le début d'un conte merveilleux plonge immédiatement le lecteur dans un monde imaginaire. Il commence par une **formule d'ouverture** stéréotypée et installe la **situation initiale** dans un état d'équilibre et de calme."
+          "texte": "Le début d'un **conte merveilleux** (aussi appelé *incipit*) joue un rôle décisif : dès les premières lignes, il détache le lecteur de la réalité quotidienne pour le plonger dans un univers imaginaire où tout devient possible. Pour réussir l'ouverture d'un conte, l'auteur associe une **formule d'introduction** traditionnelle, un cadre spatio-temporel indéterminé et une **situation initiale** paisible rédigée à l'imparfait."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les éléments incontournables du début d'un conte"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Contrairement au roman réaliste ou à l'article de journal, le conte ne donne ni date historique exacte ni adresse précise. Il installe volontairement le flou dans le temps et l'espace afin que l'histoire paraisse universelle et intemporelle."
         },
         {
           "type": "tableau",
@@ -854,30 +1034,63 @@
           ],
           "lignes": [
             [
-              "Formule d'introduction",
-              "Signale l'entrée dans l'univers imaginaire hors du temps réel.",
-              "« Il était une fois... », « En des temps très anciens... », « Jadis... »"
+              "Formule d'ouverture",
+              "Annonce rituellement l'entrée dans le monde merveilleux de la fiction.",
+              "Il était une fois... • Jadis... • Il y a bien longtemps..."
+            ],
+            [
+              "Cadre temporel flou",
+              "Situe l'histoire hors du temps réel, dans un passé lointain.",
+              "En des temps très anciens • Au temps où les animaux parlaient"
+            ],
+            [
+              "Lieu imaginaire",
+              "Crée une atmosphère de mystère et d'aventure.",
+              "Dans un royaume lointain • À l'orée d'une forêt immense"
             ],
             [
               "Présentation du héros",
-              "Nom, statut social, qualité morale ou particularité physique.",
-              "Un vieux bûcheron pauvre mais honnête ; une jeune princesse d'une beauté sans pareille."
+              "Indique son nom, sa famille, son statut social et ses qualités.",
+              "Un pauvre bûcheron honnête • Une jeune princesse douce et sage"
             ],
             [
-              "Le cadre spatio-temporel",
-              "Espace imprécis et lointain propice au mystère.",
-              "Au cœur d'une forêt impénétrable ; dans un royaume lointain par-delà les mers."
-            ],
-            [
-              "Temps verbal dominant",
-              "L'imparfait de l'indicatif (description et durée continue).",
-              "Un roi régnait avec sagesse, le peuple vivait en paix."
+              "Rupture (vers l'EM)",
+              "Brise le calme initial et lance la première péripétie.",
+              "Un jour... • Soudain... • Tout à coup... (+ passé simple)"
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "2. Construire une situation initiale riche et équilibrée"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une situation initiale bien rédigée répond clairement à quatre questions : **Qui ?** (le héros et son entourage), **Où ?** (le décor : château, village isolé, chaumière), **Quand ?** (un passé indéterminé) et **Comment vivait-il ?** (un état d'équilibre stable : bonheur paisible ou pauvreté acceptée). Le temps verbal dominant est l'**imparfait de l'indicatif**, idéal pour brosser le portrait des personnages et décrire leurs habitudes quotidiennes."
+        },
+        {
           "type": "exemple",
-          "texte": "**Exemple d'ouverture classique :**\n« *Il était une fois* un roi et une reine qui *étaient* si tristes de ne point avoir d'enfants qu'ils ne pouvaient se consoler. Ils *voyaient* défiler les années dans la paix de leur grand château... »"
+          "texte": "**Exemple 1 — Ouverture classique commentée :**\n*« **Il était une fois** (formule d'ouverture) un roi et une reine qui **vivaient** (imparfait) dans un vaste palais **au cœur d'un royaume lointain** (lieu imprécis). Ils **étaient** justes et généreux, mais ils **regrettaient** chaque jour de ne point avoir d'enfant. Le peuple **les aimait** profondément et la paix **régnait** sur toutes leurs terres. »*\n→ **Analyse :** Tous les ingrédients sont réunis : formule rituelle, personnages royaux, décor intemporel, état d'équilibre (malgré un manque initial) et emploi constant de l'imparfait."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Enchaîner avec l'élément perturbateur"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La situation initiale ne doit pas s'éterniser : dès que le décor et les personnages sont posés, un **événement imprévu** vient bouleverser l'équilibre. Ce tournant est introduit par un **indicateur temporel de rupture** (*Un beau matin, Un soir d'hiver, Soudain, Tout à coup*) et marqué par l'apparition du **passé simple**."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Exemple 2 — Modèle pour la production écrite (SI + EM) :**\n*« Jadis, à la lisière d'une forêt mystérieuse, vivait un jeune berger nommé Youssef. Modeste mais courageux, il gardait chaque matin le troupeau de son village en jouant de la flûte. »* → **Situation initiale (imparfait).**\n*« **Un soir d'orage**, un oiseau aux plumes d'or **s'abattit soudain** devant sa cabane et lui **confia** une étrange clé d'argent. »* → **Élément modificateur (connecteur + passé simple).**"
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes en rédaction de début de conte :**\n• Écrire une date historique ou un détail trop moderne (*« Le 12 mars 2024, le prince prit son téléphone »*) casse aussitôt l'univers du conte traditionnel.\n• Commencer directement par un combat ou une fuite sans avoir pris le temps de présenter le héros dans son état de calme initial.\n• Garder l'imparfait pour l'élément perturbateur au lieu de passer au **passé simple**."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Un début de conte commence par une **formule d'ouverture** (*Il était une fois, Jadis, Autrefois*).\n• Il situe l'histoire dans un **temps indéterminé** et un **lieu imaginaire** (forêt, château, royaume lointain).\n• La **situation initiale** présente le héros et son mode de vie équilibré à l'**imparfait**.\n• L'**élément modificateur** brise ce calme à l'aide d'un connecteur (*un jour, soudain*) et du **passé simple**."
         }
       ],
       "exercices": [
@@ -1050,41 +1263,82 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Insérer un dialogue dans un récit rend l'histoire plus **vivante, animée et réaliste**. Le dialogue obéit à des **règles strictes de ponctuation** et utilise une variété de **verbes introducteurs** (verbes de parole)."
+          "texte": "Dans un récit, le **dialogue** consiste à rapporter directement les paroles échangées par les personnages. Bien intégré dans la narration, il rend la scène plus **vivante, expressive et réaliste**, brise la monotonie du texte et révèle le caractère ainsi que les émotions des interlocuteurs. Pour rester clair et lisible, le dialogue obéit à des règles strictes de **ponctuation**, de **mise en page** et de choix des **verbes de parole**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. La ponctuation et la mise en page du dialogue"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En français, chaque signe typographique du dialogue a une fonction précise. Le respect de ces conventions permet au lecteur de savoir immédiatement quand le dialogue commence, qui parle et quand la narration reprend."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Signe de ponctuation",
+            "Signe / Convention",
             "Rôle dans le dialogue",
-            "Exemple d'emploi"
+            "Exemple"
           ],
           "lignes": [
             [
-              "Les deux-points ( : )",
-              "Annoncent que quelqu'un va prendre la parole.",
-              "Le loup s'approcha et dit :"
+              "Deux-points ( : )",
+              "Annoncent la prise de parole juste après le verbe introducteur.",
+              "Le roi s'avança et déclara :"
             ],
             [
-              "Les guillemets (« ... »)",
-              "Ouvrent et ferment l'ensemble de la conversation.",
-              "« Où vas-tu ainsi ? »"
+              "Guillemets (« ... »)",
+              "Ouvrent le début du dialogue et le referment à la toute fin.",
+              "« Où caches-tu la clé ? »"
             ],
             [
-              "Le tiret cadratin ( — )",
-              "Marque le changement d'interlocuteur à chaque réplique.",
-              "— Je vais voir ma grand-mère."
+              "Tiret ( — )",
+              "Placé en début de ligne, il signale le changement d'interlocuteur.",
+              "— Je ne dirai rien, répondit-il."
             ],
             [
-              "Verbes introducteurs",
-              "Précisent le ton, le sentiment ou l'intention de celui qui parle.",
-              "*Murmurer, crier, supplier, s'exclamer, rétorquer, bégayer.*"
+              "Retour à la ligne",
+              "Obligatoire à chaque nouvelle réplique pour aérer la conversation.",
+              "Chaque personnage a sa propre ligne."
+            ],
+            [
+              "Signes expressifs ( ? ! ... )",
+              "Traduisent l'intonation : question, colère, surprise, hésitation.",
+              "« Mais... qui êtes-vous ?! »"
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "2. Varier les verbes de parole (verbes introducteurs)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Répéter sans cesse le verbe *dire* rend un dialogue pauvre et monotone. Les **verbes de parole** précisent l'intention, le volume de la voix et le sentiment du personnage :\n• **Pour interroger :** *demander, questionner, s'enquérir, interroger.*\n• **Pour répondre :** *répondre, répliquer, rétorquer, avouer, assurer.*\n• **Pour parler fort (colère, peur, joie) :** *crier, hurler, s'exclamer, tempêter, gronder.*\n• **Pour parler doucement (secret, peur, tristesse) :** *chuchoter, murmurer, soupirer, bégayer.*\n• **Pour ordonner ou prier :** *ordonner, exiger, conseiller, supplier, implorer.*"
+        },
+        {
           "type": "exemple",
-          "texte": "**Exemple bien ponctué :**\nLe prince s'agenouilla devant la fée et demanda :\n« — Pourrez-vous m'aider à vaincre le géant ?\n— Prends cette épée magique, répondit-elle d'une voix douce, elle tranchera l'acier comme du beurre. »"
+          "texte": "**Enrichir un dialogue grâce aux verbes de parole :**\n*Version pauvre :* « Où vas-tu ? dit le garde. — Je cherche le roi, dit l'enfant. — Recule ! dit le garde. »\n*Version enrichie :*\nLe garde barra la route et **interrogea** sévèrement :\n« Où vas-tu ainsi à la tombée de la nuit ?\n— Je cherche le roi pour le prévenir d'un danger, **expliqua** l'enfant d'une voix essoufflée.\n— Recule immédiatement ! **hurla** le soldat en levant sa lance. »"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. La proposition incise et l'inversion du sujet"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le verbe de parole peut être placé **avant** la réplique (*Il demanda : « ... »*), **au milieu** ou **à la fin** de la réplique. Lorsqu'il est inséré au milieu ou à la fin des paroles, il forme une **proposition incise**, séparée par une virgule (ou suivant un `?` / `!`). Dans toute proposition incise, **l'inversion du sujet est obligatoire** : le sujet se place après le verbe (*répondit-elle*, *murmura le sage*)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Analyse d'un dialogue avec propositions incises :**\nLe prince s'agenouilla devant la fée et **demanda** :\n« Pourrez-vous m'aider à vaincre le géant ?\n— Prends cette épée magique, **répondit-elle** d'une voix douce, elle tranchera l'acier comme du beurre.\n— Comment pourrai-je vous remercier ? **s'exclama-t-il** avec gratitude. »\n→ **Remarque :** Observez les guillemets uniques qui encadrent tout l'échange, les tirets à chaque changement de locuteur et les sujets inversés (*répondit-elle*, *s'exclama-t-il*)."
+        },
+        {
+          "type": "piege",
+          "texte": "**Trois erreurs fréquentes à éviter :**\n1. **Oublier l'inversion dans l'incise :** on n'écrit jamais *« Viens vite ! » il cria*, mais *« Viens vite ! » **cria-t-il***.\n2. **Oublier le trait d'union et le « -t- » euphonique :** lorsque le verbe se termine par une voyelle devant *il/elle/on*, on ajoute **-t-** (*demanda-t-il*, *murmura-t-elle*).\n3. **Fermer et rouvrir les guillemets à chaque réplique :** un seul couple de guillemets suffit pour tout le dialogue, avec un tiret à chaque changement de personnage."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Ponctuation du dialogue : **deux-points (`:`)** pour annoncer, **guillemets (`« ... »`)** pour encadrer tout le dialogue, **retour à la ligne + tiret (`—`)** à chaque changement d'interlocuteur.\n• Variez les **verbes de parole** (*chuchoter, hurler, supplier, rétorquer...*) pour préciser le ton et l'émotion.\n• Dans une **proposition incise** (au milieu ou à la fin d'une réplique), **le sujet est toujours inversé** (*dit le roi*, *répondit-elle*)."
         }
       ],
       "exercices": [
@@ -1259,41 +1513,77 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Pour enrichir un groupe nominal et préciser la description d'un être, d'un lieu ou d'un objet, on utilise des **expansions du nom**. Elles complètent le nom noyau."
+          "texte": "Un groupe nominal minimal se compose simplement d'un déterminant et d'un **nom noyau** (*un palais*, *une épée*). Pour préciser la description d'un personnage, d'un lieu ou d'un objet, la langue française permet d'ajouter au nom noyau des **expansions du nom**. Facultatives sur le plan grammatical, elles sont indispensables en rédaction pour rendre un texte riche, imagé et expressif."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les principales natures d'expansions du nom"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "On distingue trois grandes catégories d'expansions du nom : l'**adjectif qualificatif** (épithète liée ou détachée/apposée), le **complément du nom** et la **proposition subordonnée relative**. Toutes dépendent directement du nom noyau qu'elles enrichissent."
         },
         {
           "type": "tableau",
           "entetes": [
             "Nature de l'expansion",
-            "Construction & Règle",
+            "Comment la reconnaître ?",
             "Exemple illustré"
           ],
           "lignes": [
             [
-              "L'adjectif qualificatif épithète",
-              "Placé directement avant ou après le nom sans virgule ni verbe.",
-              "Un *immense* palais *somptueux*."
+              "Adjectif épithète liée",
+              "Placé directement avant ou après le nom, sans virgule ni verbe d'état.",
+              "Un **immense** palais **somptueux**."
             ],
             [
-              "Le complément du nom (CDN)",
-              "Relié au nom par une préposition (de, à, en, sans, pour, en fer...).",
-              "Une baguette *en bois d'ébène* ; le château *du roi*."
+              "Adjectif apposé (détaché)",
+              "Séparé du nom qu'il qualifie par une virgule.",
+              "**Épuisé**, le voyageur s'assit."
             ],
             [
-              "La proposition subordonnée relative",
-              "Introduite par un pronom relatif (qui, que, où, dont) et contenant un verbe conjugué.",
-              "L'arbre *qui portait des fruits d'or*."
+              "Complément du nom (CDN)",
+              "Relié au nom noyau par une préposition (*de, à, en, sans, pour...*).",
+              "Une armure **en acier** ; la couronne **du roi**."
             ],
             [
-              "L'adjectif apposé (en apostrophe)",
-              "Séparé du nom par une virgule.",
-              "*Épuisé*, le héros s'endormit."
+              "Proposition relative",
+              "Introduite par un pronom relatif (*qui, que, où, dont*) + verbe conjugué.",
+              "L'arbre **qui portait des fruits d'or**."
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "2. L'adjectif épithète et le complément du nom"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'**adjectif qualificatif épithète** s'accorde toujours en **genre** (masculin/féminin) et en **nombre** (singulier/pluriel) avec le nom noyau (*des robes vertes*, *un ciel sombre et orageux*).\n\nLe **complément du nom (CDN)** apporte une précision de matière (*une maison en bois*), d'appartenance (*le château du roi*), de contenu (*un panier de pommes*) ou d'usage (*une boîte à merveilles*). Il est presque toujours introduit par une **préposition** (*de, d', du, des, à, au, en, sans, pour, avec*)."
+        },
+        {
           "type": "exemple",
-          "texte": "**Exemple d'enrichissement progressif du nom :**\n• *Nom seul :* Une épée.\n• *+ Adjectif épithète :* Une épée **étincelante**.\n• *+ Complément du nom :* Une épée étincelante **en argent massif**.\n• *+ Proposition relative :* Une épée étincelante en argent massif **qui fendait la pierre**."
+          "texte": "**Enrichissement progressif d'un nom noyau :**\n• *Nom minimal :* Une **épée**.\n• *+ Adjectif épithète :* Une épée **étincelante**.\n• *+ Complément du nom :* Une épée étincelante **en argent massif**.\n• *+ Proposition relative :* Une épée étincelante en argent massif **qui fendait la pierre**.\n→ Toutes ces expansions complètent le même nom noyau (*épée*) et peuvent être supprimées sans rendre la phrase incorrecte."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. La proposition subordonnée relative"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **proposition subordonnée relative** se reconnaît à deux indices sûrs : elle commence par un **pronom relatif** (*qui, que, qu', où, dont*) et contient un **verbe conjugué**. Le nom noyau qu'elle complète s'appelle son **antécédent**. Chaque pronom relatif a sa fonction propre dans la relative : *qui* est sujet (*la fleur **qui** s'épanouit*), *que* est COD (*le conte **que** je lis*), *où* indique le lieu ou le temps (*la forêt **où** vit le loup*), et *dont* remplace un complément introduit par *de*."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Repérage dans une description de conte :**\n*« Au sommet d'une colline **escarpée** (épithète liée) se dressait une tour **de pierre grise** (CDN) **qui dominait toute la vallée** (proposition relative, antécédent : *tour*). **Silencieux** (adjectif apposé), le prince observa la fenêtre **où brillait une faible lueur** (proposition relative, antécédent : *fenêtre*). »*"
+        },
+        {
+          "type": "piege",
+          "texte": "**Ne confondez pas épithète et attribut du sujet !**\n• Dans *« Un palais **immense** se dresse »*, *immense* est **épithète** (expansion du nom : on peut le supprimer).\n• Dans *« Ce palais est **immense** »*, *immense* est **attribut du sujet** car il est séparé du nom par le verbe d'état *être* (ou *sembler, devenir, paraître*) : ce n'est **pas** une expansion du nom et on ne peut pas le supprimer."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Les **expansions du nom** enrichissent le **nom noyau** et sont grammaticalement **supprimables**.\n• Les 3 expansions principales : **adjectif épithète** (s'accorde avec le nom), **complément du nom** (introduit par une préposition : *de, à, en...*) et **proposition subordonnée relative** (pronom relatif + verbe conjugué).\n• Attention : l'adjectif séparé du nom par un verbe d'état (*être, sembler, devenir*) est **attribut du sujet**, et non épithète."
         }
       ],
       "exercices": [
@@ -1466,46 +1756,77 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Toute phrase en français appartient obligatoirement à **un des quatre types fondamentaux** et peut combiner **plusieurs formes** (affirmative/négative, active/passive, neutre/emphatique)."
+          "texte": "Pour exprimer avec justesse une information, une question, un ordre ou une émotion, toute phrase française appartient obligatoirement à **un seul des quatre types de phrases**. À ce type fondamental s'ajoutent une ou plusieurs **formes de phrases** (affirmative ou négative, neutre ou emphatique, active ou passive). Bien distinguer le *type* et la *forme* est une compétence essentielle de grammaire en 1ère AC."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les quatre types obligatoires de phrases"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **type** d'une phrase dépend de l'intention de celui qui parle (informer, interroger, s'exclamer ou ordonner) et se repère notamment grâce à la ponctuation finale et à la construction du verbe."
         },
         {
           "type": "tableau",
           "entetes": [
             "Type de phrase",
-            "Ponctuation finale",
-            "Intention du locuteur",
+            "Intention & Ponctuation",
             "Exemple"
           ],
           "lignes": [
             [
-              "Déclarative",
-              "Point simple ( . )",
-              "Transmet une information, raconte un fait.",
-              "Le loup vit dans la forêt."
+              "Déclaratif",
+              "Donne une information ou raconte un fait. Point simple ( . ).",
+              "Le loup vit au fond de la forêt."
             ],
             [
-              "Interrogative",
-              "Point d'interrogation ( ? )",
-              "Pose une question pour obtenir une information.",
-              "Où est caché le trésor ?"
+              "Interrogatif",
+              "Pose une question pour obtenir une réponse. Point d'interrogation ( ? ).",
+              "Où est caché le trésor du roi ?"
             ],
             [
-              "Exclamative",
-              "Point d'exclamation ( ! )",
-              "Exprime une vive émotion (joie, peur, surprise).",
+              "Exclamatif",
+              "Exprime une vive émotion (joie, peur, surprise). Point d'exclamation ( ! ).",
               "Quelle magnifique aventure !"
             ],
             [
-              "Injonctive (impérative)",
-              "Point d'exclamation ou point",
-              "Donne un ordre, un conseil ou une interdiction.",
-              "Écoutez attentivement ce récit."
+              "Injonctif (impératif)",
+              "Donne un ordre, un conseil ou une interdiction. Point ( . ) ou ( ! ).",
+              "Écoutez attentivement ce récit !"
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "2. La forme affirmative et la forme négative"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque phrase est soit à la **forme affirmative**, soit à la **forme négative**. À l'écrit, la négation se construit presque toujours avec **deux éléments** qui encadrent le verbe conjugué : *ne... pas, ne... plus, ne... jamais, ne... rien, ne... personne, ne... guère*. Pour nier correctement une phrase affirmative, il faut choisir le couple négatif qui correspond exactement au sens :\n• *toujours / parfois* → **ne... jamais**\n• *encore* → **ne... plus**\n• *quelqu'un / tout le monde* → **ne... personne** (ou **Personne ne...**)\n• *quelque chose / tout* → **ne... rien** (ou **Rien ne...**)"
+        },
+        {
           "type": "exemple",
-          "texte": "**Combinaison type et forme :**\n« N'entrez pas dans ce château sombre ! »\n• **Type :** Injonctif / impératif (donne un ordre/interdiction).\n• **Forme :** Négative (présence de *ne... pas*)."
+          "texte": "**Transformations précises à la forme négative :**\n• *« Il fait **encore** froid dans la caverne. »* → *« Il **ne** fait **plus** froid dans la caverne. »*\n• *« Le chevalier a vu **quelqu'un** près du pont. »* → *« Le chevalier **n'**a vu **personne** près du pont. »*\n• *« Ce héros fuit **toujours** le danger. »* → *« Ce héros **ne** fuit **jamais** le danger. »*\n• *« Tout le monde parle. »* → *« **Personne ne** parle. »*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. La forme emphatique et la combinaison type + forme"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **forme emphatique** (par opposition à la *forme neutre*) sert à **mettre en relief** un élément précis de la phrase pour insister dessus. On utilise principalement les présentatifs **c'est... qui** (pour mettre en valeur le sujet) ou **c'est... que** (pour mettre en valeur un complément), ou encore la reprise par un pronom (*Ce dragon, il terrifie le village*).\n\nN'oubliez jamais qu'une phrase combine **un seul type** avec **plusieurs formes** possibles."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Analyse complète combinant type et formes :**\n• *« Ne t'éloigne jamais du sentier ! »* → **Type :** injonctif (impératif) + **Forme :** négative (*ne... jamais*).\n• *« C'est ce chevalier qui a vaincu le dragon. »* → **Type :** déclaratif + **Formes :** affirmative et emphatique (*c'est... qui*).\n• *« N'as-tu pas entendu ce bruit étrange ? »* → **Type :** interrogatif + **Forme :** négative.\n• *« Comme cette princesse est généreuse ! »* → **Type :** exclamatif + **Forme :** affirmative."
+        },
+        {
+          "type": "piege",
+          "texte": "**Trois confusions classiques à éviter en contrôle :**\n1. **Ne dites jamais « type négatif » :** *négative*, *affirmative* et *emphatique* sont des **formes**, jamais des types !\n2. **Ne confondez pas exclamatif et injonctif :** *« Sortez vite ! »* finit par un `!`, mais son verbe est à l'impératif et donne un ordre : son type est donc **injonctif**.\n3. **N'oubliez jamais le « ne / n' »** de la négation à l'écrit, même si on ne l'entend pas toujours à l'oral (*Il n'a rien vu*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **4 types obligatoires** (un seul par phrase) : **déclaratif** (`.`), **interrogatif** (`?`), **exclamatif** (`!`), **injonctif/impératif** (ordre, conseil, défense).\n• **Formes combinables** : **affirmative / négative**, **neutre / emphatique** (*c'est... qui / que*), **active / passive**.\n• Retenez les couples de négation : *encore → ne... plus*, *toujours → ne... jamais*, *quelqu'un → ne... personne*, *quelque chose → ne... rien*."
         }
       ],
       "exercices": [
@@ -1680,52 +2001,87 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Dans la phrase, le verbe s'accompagne de compléments essentiels (**COD, COI**) qui ne peuvent être ni déplacés ni supprimés sans altérer le sens, et de compléments circonstanciels (**temps, lieu, manière**) qui peuvent être déplacés ou supprimés."
+          "texte": "Autour du verbe, la phrase rassemble deux grandes familles de compléments aux comportements opposés : les **compléments d'objet (COD, COI, COS)**, qui sont **essentiels** au sens du verbe et ne peuvent ni être supprimés ni déplacés librement, et les **compléments circonstanciels (CC)**, qui précisent les circonstances de l'action (lieu, temps, manière, cause, moyen) et sont **déplaçables et supprimables**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Tableau comparatif des compléments du verbe et de phrase"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour identifier sans erreur la fonction d'un complément, partez toujours du **verbe conjugué**, posez la question appropriée et vérifiez s'il y a une préposition."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Fonction grammaticale",
-            "Question de repérage",
-            "Lien avec le verbe",
-            "Exemple illustré"
+            "Fonction",
+            "Question & Construction",
+            "Exemple"
           ],
           "lignes": [
             [
-              "COD (Complément d'Objet Direct)",
-              "Verbe + Qui ? / Quoi ?",
-              "Direct (sans préposition).",
-              "Le chasseur aperçoit *le cerf blanc*."
+              "COD (Objet Direct)",
+              "Verbe + Qui ? / Quoi ? • Sans préposition (essentiel).",
+              "Ali lit **un conte captivant**."
             ],
             [
-              "COI (Complément d'Objet Indirect)",
-              "Verbe + À qui ? / À quoi ? / De qui ? / De quoi ?",
-              "Indirect (relié par préposition : à, de).",
-              "Le prince parle *à la fée*."
+              "COI (Objet Indirect)",
+              "Verbe + À qui/quoi ? De qui/quoi ? • Avec préposition (essentiel).",
+              "L'enfant téléphone **à sa grand-mère**."
+            ],
+            [
+              "COS (Objet Second)",
+              "Second complément d'objet d'un verbe ayant déjà un COD.",
+              "Il offre un livre **à son frère**."
             ],
             [
               "CC de Lieu",
-              "Verbe + Où ?",
-              "Déplaçable et supprimable.",
-              "*Dans la forêt*, le silence régnait."
+              "Où ? D'où ? Par où ? • Déplaçable et supprimable.",
+              "**Dans la forêt**, le silence régnait."
             ],
             [
               "CC de Temps",
-              "Verbe + Quand ?",
-              "Déplaçable et supprimable.",
-              "Ils partirent *à l'aube*."
+              "Quand ? Pendant combien de temps ? • Mobile et facultatif.",
+              "**Pendant trois jours**, l'orage fit rage."
             ],
             [
               "CC de Manière",
-              "Verbe + Comment ?",
-              "Déplaçable et supprimable.",
-              "Le chevalier combattit *avec bravoure*."
+              "Comment ? De quelle façon ? • Mobile et facultatif.",
+              "Les cavaliers avancent **silencieusement**."
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "2. Verbes transitifs, intransitifs et pronoms compléments"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un verbe qui se construit avec un COD est appelé **verbe transitif direct** (*lire un livre, apercevoir un cerf*). Un verbe qui se construit avec un COI est **transitif indirect** (*parler à quelqu'un, songer à son avenir*). Les verbes qui n'admettent aucun complément d'objet (*dormir, tomber, naître, marcher*) sont des **verbes intransitifs**.\n\nAttention : un COD ou un COI n'est pas toujours un groupe nominal placé après le verbe ! Il peut être un **pronom personnel** placé *devant* le verbe : *le, la, les, l'* remplacent un COD (*Il **le** regarde*), tandis que *lui, leur, y, en* remplacent souvent un COI (*Il **lui** parle*)."
+        },
+        {
           "type": "exemple",
-          "texte": "**Test de la suppression :**\n« Tous les matins (CC temps), le fermier nourrit ses volailles (COD) avec soin (CC manière). »\n→ Si l'on supprime les CC : « Le fermier nourrit ses volailles » (la phrase reste parfaitement correcte).\n→ On ne peut pas supprimer le COD : *« Le fermier nourrit »* laisse la phrase incomplète."
+          "texte": "**Test de la suppression et du déplacement :**\n*« **Tous les matins** (CC temps), le fermier nourrit **ses volailles** (COD) **avec soin** (CC manière). »*\n• **Suppression des CC :** *« Le fermier nourrit ses volailles. »* → La phrase reste parfaitement correcte et complète.\n• **Déplacement des CC :** *« Le fermier nourrit ses volailles avec soin, tous les matins. »* → Le sens reste intact.\n• **Suppression du COD :** *« Le fermier nourrit. »* → Phrase incomplète : le COD est bien essentiel."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Distinguer le COI du complément circonstanciel"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Comme le COI et de nombreux CC commencent tous deux par une préposition (*à, de, dans, avec*), les élèves les confondent parfois. Utilisez alors le **double test** : essayez de **supprimer** ou de **déplacer** le groupe en tête de phrase, et vérifiez la question exacte. Si le groupe répond à *à quoi ? / de qui ?* et colle au verbe, c'est un **COI**. S'il indique le lieu (*où ?*), le temps (*quand ?*) ou la manière (*comment ?*), c'est un **CC**."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Comparer des phrases proches pour éviter l'erreur :**\n• *« Il songe **à son avenir**. »* → Il songe *à quoi ?* On ne peut pas dire *« À son avenir, il songe »* normalement : c'est un **COI**.\n• *« Il marche **à l'aube** dans la plaine. »* → *Quand ?* On peut dire *« À l'aube, il marche dans la plaine »* : c'est un **CC de temps**.\n• *« Sarah écrit **une lettre** (COD) **à sa mère** (COS / COI). »* → Le verbe *écrire* possède deux compléments d'objet."
+        },
+        {
+          "type": "piege",
+          "texte": "**Attention à deux pièges classiques :**\n1. **Le pronom placé avant le verbe :** dans *« Le chevalier **la** protège »*, *la* est bien un **COD** (protège qui ? → la).\n2. **La préposition « à » ne signifie pas toujours lieu :** *« Il parle à son ami »* = **COI** (*à qui ?*), mais *« Il habite à Fès »* = **CC de lieu** (*où ?*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **COD** (verbe + *qui/quoi ?*, sans préposition) et **COI** (verbe + *à qui/quoi, de qui/quoi ?*, avec préposition) sont des **compléments essentiels** (non supprimables, non déplaçables).\n• Quand un verbe a déjà un COD, le second objet indirect s'appelle **COS** (*offrir un cadeau **à sa mère***).\n• Les **compléments circonstanciels** (lieu *où ?*, temps *quand ?*, manière *comment ?*) sont **déplaçables et supprimables**.\n• Un pronom personnel (*le, la, les, lui, leur*) peut occuper la fonction de COD ou de COI."
         }
       ],
       "exercices": [
@@ -1899,52 +2255,82 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Les **homophones** sont des mots qui se prononcent de la même façon mais qui ont une orthographe et une nature grammaticale différentes. Pour ne plus les confondre, on applique des **astuces de substitution**."
+          "texte": "Les **homophones grammaticaux** sont des mots qui se prononcent exactement de la même manière à l'oral, mais dont l'orthographe et la classe grammaticale diffèrent complètement. Les cinq paires **a/à, et/est, son/sont, on/ont, ou/où** reviennent dans presque toutes les phrases du français : maîtriser leurs **tests de substitution** permet d'éliminer immédiatement la majorité des fautes d'orthographe en dictée et en rédaction."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les cinq paires fondamentales et leurs astuces"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ne choisissez jamais l'orthographe d'un homophone « au hasard » ou « à l'oreille ». Remplacez mentalement le mot dans la phrase par un mot-test : si la phrase garde un sens correct, vous avez la certitude absolue de la bonne graphie."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Paire d'homophones",
+            "Paire",
             "Nature grammaticale",
-            "Astuce de substitution infaillible",
-            "Exemples d'application"
+            "Astuce de substitution"
           ],
           "lignes": [
             [
               "a / à",
-              "a = verbe avoir (présent)\nà = préposition invariable",
-              "Remplacer par « avait » : si c'est possible → a (sans accent). Sinon → à.",
-              "Il *a* un livre (il *avait* un livre) // Il va *à* l'école (*avait* impossible)."
+              "**a** = verbe avoir (présent)\n**à** = préposition invariable",
+              "Remplacer par **avait** → **a** (sans accent). Sinon → **à**."
             ],
             [
               "et / est",
-              "est = verbe être (présent)\net = conjonction de coordination",
-              "Remplacer par « était » : si c'est possible → est. Si on peut dire « et puis » → et.",
-              "Le ciel *est* bleu (le ciel *était* bleu) // Le loup *et* l'agneau."
+              "**est** = verbe être (présent)\n**et** = conjonction de coordination",
+              "Remplacer par **était** → **est**. Remplacer par **et puis** → **et**."
             ],
             [
               "son / sont",
-              "sont = verbe être (ils sont)\nson = déterminant possessif",
-              "Remplacer par « étaient » : si possible → sont. Remplacer par « mon » → son.",
-              "Ils *sont* partis (ils *étaient* partis) // Il prend *son* sac (mon sac)."
+              "**sont** = verbe être (ils sont)\n**son** = déterminant possessif",
+              "Remplacer par **étaient** → **sont**. Remplacer par **mon/ton** → **son**."
             ],
             [
               "on / ont",
-              "ont = verbe avoir (ils ont)\non = pronom personnel sujet",
-              "Remplacer par « avaient » : si possible → ont. Remplacer par « il » → on.",
-              "Ils *ont* faim (ils *avaient* faim) // *On* chante (il chante)."
+              "**ont** = verbe avoir (ils ont)\n**on** = pronom personnel sujet",
+              "Remplacer par **avaient** → **ont**. Remplacer par **il/elle** → **on**."
             ],
             [
               "ou / où",
-              "où = lieu ou temps (pronom/adverbe)\nou = choix (conjonction)",
-              "Remplacer par « ou bien » : si possible → ou (sans accent). Sinon → où.",
-              "Thé *ou* café (*ou bien* café) // La maison *où* je suis né."
+              "**ou** = conjonction (choix)\n**où** = pronom/adverbe (lieu ou temps)",
+              "Remplacer par **ou bien** → **ou** (sans accent). Sinon → **où**."
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "2. Le réflexe de l'imparfait pour les verbes (a, est, sont, ont)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quatre des cinq paires opposent un **verbe conjugué au présent** (*a, est, sont, ont*) à un mot qui n'est pas un verbe. Le test le plus rapide consiste donc à passer la phrase à l'**imparfait** :\n• *a* devient **avait** (*Le chasseur **a** préparé son arc → **avait** préparé*).\n• *est* devient **était** (*Le conte **est** captivant → **était** captivant*).\n• *sont* devient **étaient** (*Les élèves **sont** réunis → **étaient** réunis*).\n• *ont* devient **avaient** (*Ils **ont** faim → **avaient** faim*).\nSi l'imparfait est impossible, ce n'est pas le verbe !"
+        },
+        {
           "type": "exemple",
-          "texte": "**Phrase mnémotechnique :**\n« **On** (*il*) m'a dit qu'ils **ont** (*avaient*) voyagé **à** Marrakech **et** (*et puis*) qu'ils **sont** (*étaient*) arrivés **où** (*lieu*) ils voulaient. »"
+          "texte": "**Application guidée pas à pas :**\n• *« Le voyageur **a** (*avait*) perdu sa boussole **à** (*avait* impossible) cause du brouillard. »*\n• *« Ali **et** (*et puis*) **son** (*mon*) ami **sont** (*étaient*) prêts **à** partir. »*\n• *« **On** (*Il*) frappe à la porte ; les enfants **ont** (*avaient*) peur d'ouvrir. »*\n• *« Tu prends le train **ou** (*ou bien*) l'autocar pour aller dans la ville **où** (*lieu*) il habite ? »*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Comprendre le rôle des mots non verbaux (à, et, son, on, ou, où)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chacun des autres mots possède un repère grammatical simple :\n• **à** (avec accent grave) est une préposition qui introduit souvent un lieu, une heure ou un COI (*à Fès, à midi, parler à sa mère*).\n• **et** relie deux mots ou deux propositions de même nature (*le loup et l'agneau*).\n• **son** précède un nom masculin singulier (ou féminin commençant par une voyelle : *son épée*) et indique la possession.\n• **on** est toujours **sujet d'un verbe** conjugué à la 3e personne du singulier (*on chante, on écoute*).\n• **ou** exprime une alternative (*thé ou café*), tandis que **où** désigne un **lieu** (*la clairière où dansaient les fées*) ou un **moment** (*le jour où il arriva*)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Texte mnémotechnique annoté :**\n*« **On** (= il) m'**a** (= avait) raconté que les voyageurs **ont** (= avaient) marché jusqu'**à** (= préposition) Marrakech **et** (= et puis) qu'ils **sont** (= étaient) entrés dans le jardin **où** (= lieu) le poète **est** (= était) assis avec **son** (= mon) luth. »*"
+        },
+        {
+          "type": "piege",
+          "texte": "**Deux pièges subtils à surveiller :**\n1. **« Où » n'indique pas seulement le lieu :** il désigne aussi le **temps** ! On écrit bien un accent grave dans *« l'année **où** je suis né »* ou *« le moment **où** il entra »* (on ne peut pas dire *ou bien*).\n2. **« On » vs « on n' » :** devant un verbe commençant par une voyelle dans une phrase **négative**, n'oubliez pas le *n'* que la liaison cache à l'oral (*« On **n'**a pas peur »* ≠ *« On a peur »*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Verbes au présent** → test de l'imparfait : **a** (*avait*), **est** (*était*), **sont** (*étaient*), **ont** (*avaient*).\n• **Mots non verbaux** → tests directs : **et** (*et puis*), **son** (*mon/ton*), **on** (*il/elle*), **ou** (*ou bien*).\n• **à** (préposition) et **où** (lieu ou temps) prennent toujours un **accent grave**.\n• Relisez systématiquement vos dictées et rédactions en vérifiant ces 5 paires une par une."
         }
       ],
       "exercices": [

@@ -56,8 +56,10 @@ class LeconScreen extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             // Badge catégorie et niveau
-            Row(
-              mainAxisAlignment: MainAxisAlignment.center,
+            Wrap(
+              alignment: WrapAlignment.center,
+              spacing: 8,
+              runSpacing: 6,
               children: [
                 Container(
                   padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
@@ -75,7 +77,6 @@ class LeconScreen extends StatelessWidget {
                     ),
                   ),
                 ),
-                const SizedBox(width: 8),
                 Container(
                   padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
                   decoration: BoxDecoration(
@@ -137,8 +138,14 @@ class LeconScreen extends StatelessWidget {
                     ),
                   );
                 }
+              } else if (bloc is BlocSousTitre) {
+                return _buildSousTitre(bloc.texte, fontScale);
               } else if (bloc is BlocExemple) {
                 return _buildExempleCard(bloc.texte, fontScale);
+              } else if (bloc is BlocRetenir) {
+                return _buildRetenirCard(bloc.texte, fontScale);
+              } else if (bloc is BlocPiege) {
+                return _buildPiegeCard(bloc.texte, fontScale);
               } else if (bloc is BlocTableau) {
                 return _buildTableau(bloc, fontScale);
               } else if (bloc is BlocSchema) {
@@ -179,14 +186,17 @@ class LeconScreen extends StatelessWidget {
                 children: [
                   const Icon(Icons.mode_edit_outline, color: AppColors.gold, size: 20),
                   const SizedBox(width: 10),
-                  Text(
-                    'FAIRE LES EXERCICES (${lecon.exercices.length})',
-                    style: TextStyle(
-                      fontFamily: AppTheme.fontTinos,
-                      fontSize: 16 * fontScale,
-                      fontWeight: FontWeight.bold,
-                      letterSpacing: 1.0,
-                      color: Colors.white,
+                  Flexible(
+                    child: Text(
+                      'FAIRE LES EXERCICES (${lecon.exercices.length})',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        fontFamily: AppTheme.fontTinos,
+                        fontSize: 16 * fontScale,
+                        fontWeight: FontWeight.bold,
+                        letterSpacing: 1.0,
+                        color: Colors.white,
+                      ),
                     ),
                   ),
                 ],
@@ -250,58 +260,230 @@ class LeconScreen extends StatelessWidget {
     );
   }
 
+  Widget _buildSousTitre(String texte, double fontScale) {
+    return Padding(
+      padding: const EdgeInsets.only(top: 14.0, bottom: 10.0),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.center,
+        children: [
+          Container(
+            width: 4,
+            height: 20 * fontScale,
+            decoration: BoxDecoration(
+              color: AppColors.gold,
+              borderRadius: BorderRadius.circular(2),
+            ),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(
+              texte,
+              style: TextStyle(
+                fontFamily: AppTheme.fontTinos,
+                fontSize: 18 * fontScale,
+                fontWeight: FontWeight.bold,
+                color: AppColors.navy,
+                letterSpacing: 0.4,
+                height: 1.3,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildRetenirCard(String texte, double fontScale) {
+    return Container(
+      margin: const EdgeInsets.symmetric(vertical: 12.0),
+      padding: const EdgeInsets.all(16.0),
+      decoration: BoxDecoration(
+        color: AppColors.navy.withValues(alpha: 0.05),
+        borderRadius: BorderRadius.circular(10),
+        border: Border.all(color: AppColors.navy.withValues(alpha: 0.25), width: 1.2),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: const [
+              Icon(Icons.auto_awesome, size: 16, color: AppColors.navy),
+              SizedBox(width: 6),
+              Expanded(
+                child: Text(
+                  'À RETENIR — ESSENTIEL DU COURS',
+                  style: TextStyle(
+                    fontFamily: AppTheme.fontTinos,
+                    fontSize: 11,
+                    fontWeight: FontWeight.bold,
+                    letterSpacing: 1.0,
+                    color: AppColors.navy,
+                  ),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          RichTextParser.buildRichText(
+            texte,
+            baseStyle: TextStyle(
+              fontFamily: AppTheme.fontTinos,
+              fontSize: 15 * fontScale,
+              color: AppColors.ink,
+              height: 1.55,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildPiegeCard(String texte, double fontScale) {
+    return Container(
+      margin: const EdgeInsets.symmetric(vertical: 12.0),
+      padding: const EdgeInsets.all(16.0),
+      decoration: BoxDecoration(
+        color: AppColors.error.withValues(alpha: 0.05),
+        borderRadius: BorderRadius.circular(10),
+        border: Border.all(color: AppColors.error.withValues(alpha: 0.35), width: 1.2),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: const [
+              Icon(Icons.warning_amber_rounded, size: 17, color: AppColors.error),
+              SizedBox(width: 6),
+              Expanded(
+                child: Text(
+                  'PIÈGES À ÉVITER & ASTUCES',
+                  style: TextStyle(
+                    fontFamily: AppTheme.fontTinos,
+                    fontSize: 11,
+                    fontWeight: FontWeight.bold,
+                    letterSpacing: 1.0,
+                    color: AppColors.error,
+                  ),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          RichTextParser.buildRichText(
+            texte,
+            baseStyle: TextStyle(
+              fontFamily: AppTheme.fontTinos,
+              fontSize: 15 * fontScale,
+              color: AppColors.ink,
+              height: 1.55,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
   Widget _buildTableau(BlocTableau bloc, double fontScale) {
+    final int colCount = bloc.entetes.isNotEmpty
+        ? bloc.entetes.length
+        : (bloc.lignes.isNotEmpty ? bloc.lignes.first.length : 0);
+
+    if (colCount == 0) return const SizedBox.shrink();
+
+    // Poids proportionnels intelligents pour que chaque colonne respire sans jamais scroller horizontalement
+    final Map<int, TableColumnWidth> columnWidths = {};
+    if (colCount == 2) {
+      columnWidths[0] = const FlexColumnWidth(1.1);
+      columnWidths[1] = const FlexColumnWidth(1.9);
+    } else if (colCount == 3) {
+      columnWidths[0] = const FlexColumnWidth(1.05);
+      columnWidths[1] = const FlexColumnWidth(1.55);
+      columnWidths[2] = const FlexColumnWidth(1.4);
+    } else {
+      for (int i = 0; i < colCount; i++) {
+        columnWidths[i] = const FlexColumnWidth(1.0);
+      }
+    }
+
+    final double cellPaddingH = colCount >= 4 ? 7.0 : 10.0;
+    final double cellPaddingV = 10.0;
+    final double headerFontSize = (colCount >= 4 ? 12.5 : 13.5) * fontScale;
+    final double bodyFontSize = (colCount >= 4 ? 12.5 : 13.5) * fontScale;
+
     return Container(
       margin: const EdgeInsets.symmetric(vertical: 14.0),
       decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(8),
+        color: AppColors.surfaceElevated,
+        borderRadius: BorderRadius.circular(10),
         border: Border.all(color: AppColors.border, width: 1.2),
+        boxShadow: [
+          BoxShadow(
+            color: AppColors.navy.withValues(alpha: 0.04),
+            blurRadius: 8,
+            offset: const Offset(0, 2),
+          ),
+        ],
       ),
       clipBehavior: Clip.antiAlias,
-      child: SingleChildScrollView(
-        scrollDirection: Axis.horizontal,
-        child: DataTable(
-          headingRowColor: WidgetStateProperty.all(AppColors.card),
-          dataRowColor: WidgetStateProperty.resolveWith((states) {
-            return states.contains(WidgetState.hovered)
-                ? AppColors.card.withValues(alpha: 0.5)
-                : Colors.white;
-          }),
-          headingTextStyle: TextStyle(
-            fontFamily: AppTheme.fontTinos,
-            fontWeight: FontWeight.bold,
-            color: AppColors.navy,
-            fontSize: 14 * fontScale,
-          ),
-          dataTextStyle: TextStyle(
-            fontFamily: AppTheme.fontTinos,
-            color: AppColors.ink,
-            fontSize: 13.5 * fontScale,
-          ),
-          border: TableBorder.all(color: AppColors.border, width: 1),
-          columns: bloc.entetes.map((h) {
-            return DataColumn(
-              label: Text(h),
-            );
-          }).toList(),
-          rows: bloc.lignes.map((row) {
-            return DataRow(
-              cells: row.map((cell) {
-                return DataCell(
-                  RichTextParser.buildRichText(
-                    cell,
-                    baseStyle: TextStyle(
+      child: Table(
+        columnWidths: columnWidths,
+        defaultVerticalAlignment: TableCellVerticalAlignment.middle,
+        border: TableBorder(
+          horizontalInside: BorderSide(color: AppColors.border.withValues(alpha: 0.7), width: 0.9),
+          verticalInside: BorderSide(color: AppColors.border.withValues(alpha: 0.55), width: 0.8),
+        ),
+        children: [
+          if (bloc.entetes.isNotEmpty)
+            TableRow(
+              decoration: const BoxDecoration(
+                color: AppColors.navy,
+              ),
+              children: bloc.entetes.map((h) {
+                return Padding(
+                  padding: EdgeInsets.symmetric(horizontal: cellPaddingH, vertical: 11),
+                  child: Text(
+                    h,
+                    style: TextStyle(
                       fontFamily: AppTheme.fontTinos,
-                      fontSize: 13.5 * fontScale,
-                      color: AppColors.ink,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                      fontSize: headerFontSize,
+                      height: 1.3,
                     ),
                   ),
                 );
               }).toList(),
+            ),
+          ...bloc.lignes.asMap().entries.map((entry) {
+            final int rowIndex = entry.key;
+            final List<String> row = entry.value;
+            final bool isEven = rowIndex.isEven;
+
+            return TableRow(
+              decoration: BoxDecoration(
+                color: isEven ? AppColors.surfaceElevated : AppColors.card.withValues(alpha: 0.45),
+              ),
+              children: List.generate(colCount, (colIdx) {
+                final String cellText = colIdx < row.length ? row[colIdx] : '';
+                final bool isFirstCol = colIdx == 0;
+
+                return Padding(
+                  padding: EdgeInsets.symmetric(horizontal: cellPaddingH, vertical: cellPaddingV),
+                  child: RichTextParser.buildRichText(
+                    cellText,
+                    baseStyle: TextStyle(
+                      fontFamily: AppTheme.fontTinos,
+                      fontSize: bodyFontSize,
+                      fontWeight: isFirstCol ? FontWeight.bold : FontWeight.normal,
+                      color: isFirstCol ? AppColors.navy : AppColors.ink,
+                      height: 1.4,
+                    ),
+                  ),
+                );
+              }),
             );
-          }).toList(),
-        ),
+          }),
+        ],
       ),
     );
   }

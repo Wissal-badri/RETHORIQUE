@@ -18,16 +18,22 @@ class SchemaFonctionsWidget extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: const [
-              Icon(Icons.segment, color: AppColors.gold, size: 20),
+              Padding(
+                padding: EdgeInsets.only(top: 2),
+                child: Icon(Icons.segment, color: AppColors.gold, size: 20),
+              ),
               SizedBox(width: 8),
-              Text(
-                'Analyse Syntaxique des Fonctions',
-                style: TextStyle(
-                  fontFamily: AppTheme.fontTinos,
-                  fontWeight: FontWeight.bold,
-                  fontSize: 16,
-                  color: AppColors.navy,
+              Expanded(
+                child: Text(
+                  'Analyse Syntaxique des Fonctions',
+                  style: TextStyle(
+                    fontFamily: AppTheme.fontTinos,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 16,
+                    color: AppColors.navy,
+                  ),
                 ),
               ),
             ],

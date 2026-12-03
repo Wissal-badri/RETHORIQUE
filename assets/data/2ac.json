@@ -12,56 +12,96 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "La **Une** est la première page d'un journal papier. Elle joue le rôle de vitrine : elle doit attirer le lecteur, hiérarchiser l'actualité du jour et donner envie d'acheter le numéro."
+          "texte": "La **Une** désigne la toute première page d'un journal ou d'un magazine papier. Véritable vitrine de la publication, elle remplit une triple mission : **attirer le regard** du lecteur dans un kiosque, **hiérarchiser l'actualité** du jour en mettant en avant l'information majeure, et **orienter la lecture** vers les pages intérieures grâce à une mise en page structurée en colonnes."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. L'anatomie de la Une : lire une page de haut en bas"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La Une d'un journal n'est jamais disposée au hasard : chaque zone porte un nom précis hérité de la tradition typographique et correspond à un degré d'importance bien défini. L'œil du lecteur balaye naturellement la page du haut vers le bas, de l'identité du journal jusqu'aux informations secondaires."
         },
         {
           "type": "tableau",
           "entetes": [
             "Élément de la Une",
             "Emplacement",
-            "Définition & Fonction"
+            "Fonction principale"
           ],
           "lignes": [
             [
               "Le bandeau",
-              "Tout en haut de la page",
-              "Attire l'attention sur un thème particulier ou annonce un dossier spécial."
+              "Tout en haut, au-dessus du titre",
+              "Annonce un dossier spécial, un événement exceptionnel ou un supplément."
             ],
             [
               "La manchette",
               "En haut, très visible",
-              "Porte le titre ou le logo du journal, son prix, la date, le numéro et le slogan."
+              "Affiche le nom (logo) du journal, la date, le numéro, le prix et parfois le slogan."
             ],
             [
               "Les oreilles",
-              "De chaque côté de la manchette",
-              "Encadrés publicitaires ou annonces de rubriques phares."
+              "À gauche et à droite de la manchette",
+              "Petits encadrés réservés à la publicité, à la météo ou à une rubrique phare."
             ],
             [
-              "La tribune / L'article de tête",
-              "Sous la manchette",
-              "L'emplacement le plus important réservé au titre principal de l'actualité."
+              "La tribune (article de tête)",
+              "Sous la manchette, en zone haute",
+              "Place d'honneur consacrée au titre principal et à l'événement majeur du jour."
             ],
             [
-              "Le sous-tribune (le ventre)",
+              "Le ventre (sous-tribune)",
               "Au centre de la page",
-              "Articles de complément ou illustration centrale percutante."
+              "Accueille une grande photographie d'actualité et des articles de complément."
             ],
             [
-              "Le rez-de-chaussée (le pied)",
-              "En bas de page",
-              "Annonces, feuilleton, suite d'articles ou encarts divers."
+              "Le rez-de-chaussée (pied)",
+              "Tout en bas de la page",
+              "Regroupe les brèves, les annonces, un feuilleton ou des encarts divers."
             ],
             [
               "Le sommaire",
-              "En marge ou en encart",
-              "Liste des pages où retrouver chaque article ou rubrique."
+              "En marge (souvent à gauche)",
+              "Indique les rubriques et les numéros de pages pour guider le lecteur."
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "2. Les éléments qui accompagnent un article de presse"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour faciliter une lecture rapide, les articles sont disposés en **colonnes verticales** étroites et entourés d'indices visuels appelés **éléments d'habillage**. Avant même de lire le corps du texte, le lecteur découvre le **titre** (souvent complété par un *surtitre* ou un *sous-titre*), puis le **chapeau** (ou *chapô*), court paragraphe en gras qui résume l'essentiel de l'article et donne envie de poursuivre."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les illustrations sont toujours accompagnées d'une **légende**, courte phrase placée sous la photographie pour identifier les personnes, le lieu ou le crédit du photographe. À l'intérieur d'un long article, des **intertitres** aèrent le texte, tandis que l'**ours** (souvent en page intérieure) rassemble les mentions légales : directeur de publication, équipe de rédaction et imprimeur."
+        },
+        {
           "type": "exemple",
-          "texte": "**Vocabulaire professionnel de la presse :**\n• *Quotidien :* paraissant chaque jour (ex. : Le Matin).\n• *Hebdomadaire :* paraissant chaque semaine.\n• *Mensuel :* paraissant une fois par mois.\n• *Chapeau :* court texte introductif en gras sous le titre qui résume l'article."
+          "texte": "**Analyse d'une Une de journal scolaire (*L'Écho du Collège Al-Massira*) :**\n• *Bandeau :* « SPÉCIAL SEMAINE CULTURELLE : 4 PAGES DE REPORTAGES »\n• *Manchette :* **L'ÉCHO D'AL-MASSIRA** — N° 12 | Mars 2026 | Gratuit\n• *Oreille droite :* « Concours d'éloquence : inscriptions ouvertes ! »\n• *Tribune :* « Inauguration du nouveau club de théâtre au collège » (suivi d'un **chapeau** en gras de 3 lignes)\n• *Ventre :* Grande photo des élèves sur scène avec sa **légende** : *« Les collégiens de 2ème AC lors de la répétition générale. Photo : S. Bennani. »*\n• *Sommaire (colonne de gauche) :* Éditorial p. 2 — Sport p. 4 — Faits divers p. 5"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. La périodicité et les grandes familles de journaux"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "On classe aussi la presse écrite selon sa **périodicité**, c'est-à-dire le rythme régulier auquel paraît le journal, et selon son **public cible** (presse généraliste d'information, presse spécialisée en sport, sciences ou économie, et journal scolaire réalisé par les élèves)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Repères de périodicité dans la presse :**\n• *Un quotidien :* paraît tous les jours (ex. : *Le Matin*, *L'Économiste*).\n• *Un hebdomadaire :* paraît une fois par semaine (ex. : *TelQuel*, *La Vie Éco*).\n• *Un mensuel :* paraît une fois par mois, soit 12 numéros par an.\n• *Un trimestriel :* paraît tous les trois mois (fréquent pour un **journal scolaire**)."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n• Ne confondez pas la **manchette** (qui porte le nom officiel du journal) et le **bandeau** (bande étroite placée tout au-dessus pour annoncer un dossier).\n• Ne confondez pas la **tribune** (en haut, sous la manchette) avec le **rez-de-chaussée** (tout en bas de la page).\n• Ne confondez pas le **chapeau** (résumé en gras au-dessus de l'article) et la **légende** (phrase explicative sous une photo)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• La **Une** est la première page d'un journal : elle informe, hiérarchise et attire le lecteur.\n• De haut en bas : **bandeau → manchette (+ oreilles) → tribune → ventre → rez-de-chaussée**, avec le **sommaire** sur le côté.\n• Le **chapeau** résume l'article en gras ; la **légende** commente une photo ; les articles sont présentés en **colonnes**.\n• Périodicité : **quotidien** (jour), **hebdomadaire** (semaine), **mensuel** (mois)."
         }
       ],
       "exercices": [
@@ -237,52 +277,95 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Dans les titres de journaux, les journalistes privilégient la **phrase nominale** (phrase sans verbe conjugué construite autour d'un nom noyau). Elle apporte **concision, dynamisme et impact visuel immédiat**."
+          "texte": "Dans la presse écrite, les titres d'articles doivent capter l'attention d'un lecteur pressé en une fraction de seconde. C'est pourquoi les journalistes privilégient la **phrase nominale**, c'est-à-dire une phrase construite **sans verbe conjugué**, autour d'un **nom noyau**. Obtenue par **nominalisation**, elle offre concision, dynamisme et impact visuel immédiat."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Phrase verbale et phrase nominale : quelle différence ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une **phrase verbale** s'organise autour d'un ou plusieurs verbes conjugués (*« Les prix du carburant ont augmenté hier »*). À l'inverse, une **phrase nominale** ne contient aucun verbe conjugué : son noyau est un nom (ou un groupe nominal) qui concentre toute l'information essentielle (*« Hausse brutale des prix du carburant »*)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ce style économique ne se limite pas aux journaux : on le retrouve partout où l'efficacité prime, comme sur les **panneaux routiers** (*« Ralentissement travaux »*, *« Chaussée glissante »*), dans les **petites annonces** ou les **légendes** de photographies."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Comparaison entre phrase verbale et titre nominal :**\n• *Verbale :* « Les Lions de l'Atlas ont remporté une victoire historique. »\n  → *Nominale :* **« Victoire historique des Lions de l'Atlas ! »** (noyau : *Victoire*)\n• *Verbale :* « Deux trains sont entrés en collision hier matin. »\n  → *Nominale :* **« Collision de deux trains hier matin »** (noyau : *Collision*)\n• *Verbale :* « Un nouveau vaccin a été découvert par les chercheurs. »\n  → *Nominale :* **« Découverte d'un nouveau vaccin par les chercheurs »** (noyau : *Découverte*)"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les principaux procédés de nominalisation à partir d'un verbe"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **nominalisation** consiste à transformer un verbe (ou un adjectif) en un **nom d'action** ou de qualité. En français, on ajoute le plus souvent un **suffixe** au radical du verbe, mais certains noms se forment aussi par **dérivation régressive** (suppression de la terminaison verbale sans ajout de suffixe lourd)."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Procédé de nominalisation",
-            "Verbe initial",
-            "Nom d'action dérivé",
-            "Suffixes fréquents"
+            "Suffixe ou procédé",
+            "Verbes d'origine",
+            "Noms d'action dérivés"
           ],
           "lignes": [
             [
-              "Suffixe -tion / -ation",
-              "Démissionner / Augmenter",
-              "Démission / Augmentation",
-              "-tion, -ation, -ition"
+              "-tion / -ation / -ition",
+              "construire, augmenter, disparaître",
+              "construction, augmentation, disparition"
             ],
             [
-              "Suffixe -ment",
-              "Effondrer / Ralentir",
-              "Effondrement / Ralentissement",
-              "-ment"
+              "-ment",
+              "développer, déménager, ralentir",
+              "développement, déménagement, ralentissement"
             ],
             [
-              "Suffixe -age",
-              "Atterrir / Nettoyer",
-              "Atterrissage / Nettoyage",
-              "-age"
+              "-age",
+              "atterrir, nettoyer, sauver",
+              "atterrissage, nettoyage, sauvetage"
             ],
             [
-              "Nominalisation sans suffixe (racine)",
-              "Arrêter / Refuser",
-              "Arrêt / Refus",
-              "Dérivation régressive / radical"
+              "-ure",
+              "fermer, ouvrir, blesser",
+              "fermeture, ouverture, blessure"
             ],
             [
-              "Phrase verbale vs Phrase nominale",
-              "« Les prix du carburant ont augmenté hier »",
-              "« Augmentation spectaculaire des prix du carburant »",
-              "Suppression du verbe conjugué au profit du nom d'action."
+              "-ée / -te",
+              "arriver, découvrir, vendre",
+              "arrivée, découverte, vente"
+            ],
+            [
+              "Sans suffixe (radical)",
+              "arrêter, visiter, refuser, partir",
+              "arrêt, visite, refus, départ"
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "3. Réussir la transformation en titre journalistique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour nominaliser une phrase verbale sans perdre d'information, il faut procéder en trois étapes simples : **1)** repérer le verbe principal et trouver son nom d'action exact ; **2)** transformer le sujet (ou le COD) en **complément du nom** introduit par *de, du, des* ; **3)** conserver les compléments de lieu ou de temps essentiels et, si besoin, ajouter un adjectif expressif (*spectaculaire, historique, soudain*)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "On peut également nominaliser à partir d'un **adjectif qualificatif** en utilisant des suffixes comme *-té* (*rapide → rapidité*, *clair → clarté*), *-eur* (*lourd → lourdeur*), *-ance/-ence* (*prudent → prudence*) ou *-isme* (*héroïque → héroïsme*)."
+        },
+        {
           "type": "exemple",
-          "texte": "**Transformation courante :**\n• *Phrase verbale :* « Le président a été réélu pour un second mandat. »\n• *Titre journalistique nominalisé :* « Réélection triomphale du président pour un second mandat. »"
+          "texte": "**Atelier de transformation étape par étape :**\n• *Phrase de départ :* « Le président a été réélu pour un second mandat. »\n• *Étape 1 (verbe → nom) :* réélire → **Réélection**\n• *Étape 2 (sujet → complément du nom) :* du président\n• *Étape 3 (titre final percutant) :* **« Réélection triomphale du président pour un second mandat »**\n\n• *Autre exemple :* « La bibliothèque municipale fermera lundi prochain. »\n  → **« Fermeture de la bibliothèque municipale lundi prochain »**"
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges classiques de la nominalisation :**\n• Ne fabriquez pas un nom au hasard : *fermer* donne **fermeture** (et non *fermement* ou *fermage*), *développer* donne **développement** (et non *développation*), *partir* donne **départ**.\n• Attention à ne pas confondre une **phrase nominale** avec une phrase contenant un verbe conjugué (*« Les joueurs fêtent leur succès »* est verbale) ou un simple infinitif (*« Découvrir un vaccin »*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Une **phrase nominale** ne comporte aucun verbe conjugué : elle s'organise autour d'un **nom noyau**.\n• Elle est privilégiée dans les **titres de presse** pour sa brièveté, son dynamisme et sa force d'impact.\n• La **nominalisation** utilise surtout les suffixes **-tion/-ation/-ition**, **-ment**, **-age**, **-ure** ou la dérivation sans suffixe (*arrêt, visite, refus*).\n• En nominalisant, le sujet ou le COD devient généralement un **complément du nom** (*de, du, des*)."
         }
       ],
       "exercices": [
@@ -454,41 +537,81 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "L'**éditorial** (ou *l'édito*) est un article d'opinion rédigé par le rédacteur en chef ou un éditorialiste renommé. Contrairement à une simple dépêche factuelle, l'éditorial **prend position, analyse, juge et engage la responsabilité morale et politique du journal**."
+          "texte": "L'**éditorial** (souvent abrégé en *édito*) est un article d'opinion rédigé par le **rédacteur en chef** ou un **éditorialiste** reconnu. Placé en bonne position — à la Une, en page 2 ou en page 3 —, il reflète la ligne directrice du journal. Contrairement à une dépêche neutre ou à un fait divers, l'éditorial **commente l'actualité, assume un point de vue subjectif et cherche à convaincre** le lecteur."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Un texte engagé, signé et soumis à la déontologie"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'éditorial est avant tout un **texte argumentatif**. Son auteur ne se contente pas d'informer : il analyse la portée sociale, culturelle ou citoyenne d'un événement et défend clairement une **thèse** (une opinion personnelle ou collective). Parce qu'il engage la responsabilité morale et intellectuelle de toute l'équipe, l'éditorial est toujours **signé** du nom de l'éditorialiste ou de la rédaction."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Même s'il est subjectif, l'éditorialiste doit respecter la **déontologie journalistique** : vérifier ses faits, respecter la dignité des personnes, éviter l'insulte et argumenter avec honnêteté. Dans un **journal scolaire**, l'éditorial présente les objectifs du numéro, valorise la vie du collège (clubs, projets, concours) et invite élèves et professeurs à s'impliquer."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. La structure méthodique de l'éditorial en 4 étapes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour persuader efficacement son lectorat, l'éditorial suit une progression logique rigoureuse, organisée en quatre mouvements complémentaires qui mènent du constat initial à l'appel à l'action."
         },
         {
           "type": "tableau",
           "entetes": [
             "Étape de l'éditorial",
-            "Rôle journalistique",
-            "Formules & Connecteurs"
+            "Rôle dans l'article",
+            "Formules & connecteurs utiles"
           ],
           "lignes": [
             [
-              "L'accroche (le fait d'actualité)",
-              "Partir d'un événement marquant récent.",
-              "« L'événement de cette semaine nous interpelle tous... »"
+              "1. L'accroche",
+              "Partir d'un fait d'actualité récent qui interpelle le public.",
+              "« L'événement de cette semaine nous concerne tous… »"
             ],
             [
-              "La prise de position (la thèse)",
-              "Affirmer clairement l'opinion de la rédaction.",
-              "« Nous estimons fermement que l'éducation doit être la priorité. »"
+              "2. La thèse (position)",
+              "Affirmer clairement l'opinion défendue par la rédaction.",
+              "« Nous estimons fermement que… », « Nous dénonçons… »"
             ],
             [
-              "L'argumentation",
-              "Démontrer et convaincre avec 2 ou 3 arguments solides.",
-              "« D'abord..., d'autre part..., il est inadmissible que... »"
+              "3. L'argumentation",
+              "Justifier la thèse avec 2 ou 3 arguments précis et des exemples.",
+              "« D'abord… », « En outre… », « Car… », « En effet… »"
             ],
             [
-              "La conclusion mobilisatrice",
-              "Appeler à l'action ou éveiller les consciences.",
-              "« Il est grand temps d'agir avant qu'il ne soit trop tard. »"
+              "4. La conclusion mobilisatrice",
+              "Éveiller les consciences et appeler le lecteur à agir.",
+              "« Il est grand temps d'agir… », « Ensemble, mobilisons-nous ! »"
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Dans le cadre du journal scolaire :**\nL'éditorial du journal du collège présente les ambitions de l'équipe de rédaction, les projets de l'année (concours, club environnement) et invite l'ensemble des élèves et professeurs à participer activement."
+          "texte": "**Exemple d'éditorial de journal scolaire (*La Voix du Collège*) :**\n*Titre :* **Faisons de notre collège un espace vert !**\n*Accroche :* « Depuis la rentrée, les déchets plastiques s'accumulent chaque jour dans la cour de récréation. »\n*Thèse :* « **Nous refusons** de rester indifférents face à cette situation indigne de notre établissement. »\n*Arguments :* « **D'abord**, un cadre propre favorise la concentration et le bien-être de tous. **Ensuite**, les gestes écologiques s'apprennent dès le collège grâce au tri sélectif. »\n*Conclusion :* « **Il est temps d'agir** : rejoignez dès vendredi le club environnement ! » — *Le Comité de rédaction.*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les outils linguistiques de la prise de position"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour marquer son engagement, l'éditorialiste emploie fréquemment le pronom **« nous »** (qui désigne tantôt la rédaction, tantôt la communauté des lecteurs), des **verbes d'opinion et de jugement** (*estimer, affirmer, saluer, déplorer, dénoncer*), ainsi que des **modalisateurs** (adverbes et adjectifs traduisant la certitude ou l'émotion : *vigoureusement, inadmissible, urgent, essentiel*). Les **connecteurs logiques** assurent enfin la solidité du raisonnement."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Dépêche objective vs Éditorial engagé :**\n• *Information neutre (dépêche) :* « La bibliothèque du collège a accueilli 40 nouveaux ouvrages cette semaine. »\n• *Prise de position (éditorial) :* « **Nous saluons vivement** l'arrivée de 40 nouveaux ouvrages à la bibliothèque : **enfin**, la lecture retrouve la place **essentielle** qu'elle mérite au cœur de notre collège ! »"
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n• Ne confondez pas **l'éditorial** (article d'opinion qui argumente) et le **fait divers** (récit factuel d'un incident insolite ou dramatique).\n• Ne croyez pas que le pronom **« nous »** est interdit dans un éditorial : au contraire, il renforce la solidarité entre la rédaction et les lecteurs.\n• N'écrivez pas un texte purement neutre : un éditorial sans thèse claire ni connecteurs logiques manque son objectif."
+        },
+        {
+          "type": "retenir",
+          "texte": "• L'**éditorial** est un article d'opinion signé par le **rédacteur en chef** ou un **éditorialiste**, placé au début du journal.\n• Il est **subjectif et argumentatif** : il défend une **thèse** dans le respect de la **déontologie**.\n• Plan type : **accroche → prise de position → arguments + connecteurs → appel à l'action**.\n• Indices clés : pronom **« nous »**, verbes engagés (*dénoncer, saluer, estimer*) et **modalisateurs**."
         }
       ],
       "exercices": [
@@ -661,52 +784,87 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Le **fait divers** est un article de presse relatant un événement réel, souvent insolite, accidentel ou dramatique (vol, sauvetage héroïque, accident, découverte étrange). Il répond obligatoirement à la règle journalistique anglo-saxonne des **5 W** (adaptée en français par le **QQOQCP**)."
+          "texte": "Le **fait divers** est un court article de presse qui relate un événement **réel, récent et localisé**, souvent insolite, accidentel, dramatique ou héroïque (cambriolage, incendie, sauvetage, geste d'honnêteté exceptionnel). Classé dans la rubrique *Faits divers* ou *Société*, il vise à informer avec précision tout en captivant le lecteur grâce à la règle universelle des **5 W** (ou **QQOQCP** en français)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. La règle des 5 W (QQOQCP) : ne rien oublier d'essentiel"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour rédiger un fait divers rigoureux et crédible, le journaliste applique la méthode de la **pyramide inversée** : il place les informations les plus importantes dès le début de l'article (le titre et le chapeau), puis développe les détails secondaires. La grille des **5 W** (issue du journalisme anglo-saxon) garantit l'exhaustivité du compte rendu."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Question clé (5 W)",
-            "Équivalent français (QQOQCP)",
-            "Rôle dans le fait divers",
+            "5 W / QQOQCP",
+            "Information apportée",
             "Exemple concret"
           ],
           "lignes": [
             [
-              "Who ?",
-              "Qui ?",
-              "L'identité des protagonistes ou victimes.",
+              "Who ? / Qui ?",
+              "Les acteurs, victimes, héros ou témoins.",
               "Un jeune collégien de 13 ans."
             ],
             [
-              "What ?",
-              "Quoi ?",
-              "La nature de l'événement survenu.",
-              "A sauvé un chiot tombé dans un puits désaffecté."
+              "What ? / Quoi ?",
+              "La nature exacte de l'événement survenu.",
+              "A sauvé un chiot tombé dans un puits."
             ],
             [
-              "Where ?",
-              "Où ?",
-              "Le lieu précis de l'accident.",
+              "Where ? / Où ?",
+              "Le lieu précis (ville, quartier, rue).",
               "À Fès, dans le quartier Batha."
             ],
             [
-              "When ?",
-              "Quand ?",
-              "La date et l'heure exacte.",
-              "Hier après-midi vers 16 heures."
+              "When ? / Quand ?",
+              "La date et l'heure exactes des faits.",
+              "Hier après-midi, vers 16 heures."
             ],
             [
-              "Why / How ?",
-              "Pourquoi ? / Comment ?",
-              "Les circonstances et les causes.",
-              "En fabriquant une corde avec son cartable."
+              "Why ? / Pourquoi ?",
+              "La cause, l'origine ou le motif de l'incident.",
+              "Le chiot s'était approché d'une margelle sans grille."
+            ],
+            [
+              "How ? / Comment ?",
+              "Les circonstances et les moyens utilisés.",
+              "En fabriquant une corde solide avec son cartable."
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "2. L'organisation visuelle et narrative du fait divers"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un fait divers réussi comporte généralement quatre éléments : un **titre accrocheur** (souvent nominal ou à la voix passive, précédé du nom de la ville), un **chapeau** qui résume le *Qui, Quoi, Où, Quand*, un **corps d'article** enrichi de chiffres exacts (âges, montants, horaires) et un ou plusieurs **témoignages oculaires** qui rendent la scène vivante et authentique."
+        },
+        {
           "type": "exemple",
-          "texte": "**Caractéristiques grammaticales du fait divers :**\n• Utilisation prédominante du **passé composé** pour les faits achevés récents.\n• Recours fréquent à la **voix passive** pour mettre en relief la victime ou l'objet : *« Un tableau de maître a été dérobé cette nuit par des cambrioleurs »*.\n• Précision des chiffres, dates et noms propres."
+          "texte": "**Fait divers modèle annoté :**\n**Casablanca : un chauffeur de taxi restitue un sac contenant 100 000 dirhams**\n*Hier matin vers 9 h (Quand ?)*, *dans le quartier Maârif à Casablanca (Où ?)*, *un chauffeur de petit taxi âgé de 48 ans (Qui ?)* *a retrouvé sur sa banquette arrière un sac renfermant 100 000 dirhams en espèces (Quoi ?)*. Le sac avait été oublié *à cause de la précipitation d'un touriste pressé de prendre son train (Pourquoi ?)*. *En se rendant immédiatement au commissariat central (Comment ?)*, le conducteur a permis de retrouver le propriétaire en moins de deux heures. *« Je n'ai fait que mon devoir »*, a-t-il déclaré avec modestie."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les outils grammaticaux propres au fait divers"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La langue du fait divers obéit à des choix grammaticaux bien précis :\n• Le **passé composé** est le temps dominant pour rapporter les actions achevées récentes qui ont encore un écho dans l'actualité (*« Un incendie a éclaté cette nuit »*).\n• L'**imparfait** sert à décrire le décor ou les circonstances simultanées (*« La rue était déserte »*).\n• La **voix passive** met en valeur la victime ou l'objet subissant l'action, surtout lorsque l'auteur est inconnu (*« Trois bijouteries ont été cambriolées »*).\n• Les **indicateurs spatio-temporels** et les **guillemets de citation** renforcent l'effet de vérité."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Repérage des outils de langue dans des phrases de faits divers :**\n• *Voix passive (mise en relief de l'objet) :* « Un tableau de maître **a été dérobé** cette nuit par des cambrioleurs. »\n• *Passé composé + cause :* « Le drame **s'est produit** **à cause d'une** fuite de gaz. »\n• *Témoignage oculaire :* « J'ai entendu un grand bruit vers minuit », **a confié** un voisin présent sur place."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n• Un fait divers n'est **jamais un conte imaginaire** : il rapporte des faits réels, ancrés dans un lieu et un temps vérifiables.\n• Ne confondez pas **Pourquoi ?** (la cause : *à cause d'une fuite de gaz*) et **Comment ?** (la manière : *en utilisant une échelle*).\n• N'employez pas le futur simple pour raconter des faits déjà accomplis : privilégiez le **passé composé**."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Le **fait divers** relate un événement réel, récent et frappant (accident, vol, sauvetage, geste insolite).\n• Il répond systématiquement aux **5 W / QQOQCP** : **Qui ? Quoi ? Où ? Quand ? Pourquoi ? Comment ?**\n• Outils grammaticaux clés : **passé composé**, **voix passive**, chiffres précis et **témoignages**.\n• Il figure dans la rubrique **Faits divers** (ou *Société*)."
         }
       ],
       "exercices": [
@@ -881,34 +1039,91 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "L'**interview** est un entretien entre un journaliste (interviewer) et une personnalité (interviewé) dans le but d'informer le public. Elle repose sur la maîtrise des **différents types d'interrogation** et des **formules de politesse**."
+          "texte": "L'**interview** est un entretien préparé au cours duquel un journaliste (l'**interviewer**) pose une série de questions à une personnalité ou à un témoin (l'**interviewé**) afin d'informer le public. Réussir une interview exige à la fois une méthode de communication respectueuse et une parfaite maîtrise de la **phrase interrogative** et des **niveaux de langue**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les trois étapes d'une interview réussie"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une interview professionnelle ou scolaire ne s'improvise pas : le journaliste prépare à l'avance un **questionnaire** ordonné autour de thèmes clairs. Pendant l'entretien, il adopte une attitude d'écoute attentive, respecte les **formules de politesse** et évite d'interrompre son invité. Son déroulement suit toujours trois temps : **1)** l'accueil et la présentation de l'invité ; **2)** le corps des questions progressives ; **3)** les remerciements de clôture."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lors de la **transcription écrite** dans le journal, on introduit l'entretien par un chapeau présentant l'interviewé, puis on fait alterner les questions et les réponses en plaçant le **nom** (ou les initiales en gras) de chaque interlocuteur devant ses paroles."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Interrogation totale et interrogation partielle"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Selon l'information qu'il souhaite obtenir, le journaliste alterne deux grands types d'interrogation :\n• L'**interrogation totale** porte sur l'ensemble de la phrase : elle n'admet comme réponse que **oui**, **non** (ou *si* après une question négative). Elle sert à vérifier ou confirmer un fait.\n• L'**interrogation partielle** porte sur un élément précis (une personne, un lieu, une date, une cause, une manière, une quantité). Introduite par un **mot interrogatif**, elle empêche de répondre par oui ou non et invite l'invité à développer."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Type d'interrogation",
-            "Définition & Réponse attendue",
-            "Mots interrogatifs",
-            "Exemples types"
+            "Type & mot interrogatif",
+            "Ce que l'on recherche",
+            "Exemple en interview"
           ],
           "lignes": [
             [
-              "Interrogation totale",
-              "Porte sur l'ensemble de la phrase. On ne peut répondre que par OUI ou par NON.",
-              "Est-ce que, inversion sujet-verbe, intonation montante.",
-              "« Avez-vous terminé vos recherches ? » → Oui / Non."
+              "Totale (sans mot interrogatif)",
+              "Confirmation : réponse par OUI ou NON.",
+              "« Aimez-vous la lecture des contes ? »"
             ],
             [
-              "Interrogation partielle",
-              "Porte sur un constituant précis (temps, lieu, cause, manière). Impossible de répondre par oui ou non.",
-              "Qui, que, quoi, où, quand, comment, pourquoi, combien.",
-              "« *Quand* publierez-vous votre prochain livre ? » → « En décembre »."
+              "Partielle — Qui ? / Que ?",
+              "Une personne / un objet ou une opinion.",
+              "« Qui a composé la musique ? » / « Que pensez-vous du projet ? »"
+            ],
+            [
+              "Partielle — Où ? / Quand ?",
+              "Le lieu / la date ou le moment.",
+              "« Où jouerez-vous ? » / « Quand aura lieu la première ? »"
+            ],
+            [
+              "Partielle — Comment ?",
+              "La manière ou les moyens employés.",
+              "« Comment préparez-vous vos rôles au théâtre ? »"
+            ],
+            [
+              "Partielle — Pourquoi ?",
+              "La cause, la raison ou le but.",
+              "« Pourquoi avez-vous choisi ce thème ? »"
+            ],
+            [
+              "Partielle — Combien ?",
+              "La quantité ou le nombre exact.",
+              "« Combien d'exemplaires avez-vous distribués ? »"
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Les 3 registres de formulation de la question :**\n• *Soutenu (inversion du sujet) :* « Pourriez-vous nous expliquer votre démarche ? »\n• *Courant (avec est-ce que) :* « Est-ce que vous pouvez nous expliquer votre démarche ? »\n• *Familier (intonation seule) :* « Vous pouvez nous expliquer votre démarche ? »"
+          "texte": "**Extrait d'interview commenté (journal scolaire) :**\n**Journaliste :** Bonjour Madame la professeure. *Accepteriez-vous* de répondre à nos questions sur le club théâtre ? *(Interrogation totale, registre soutenu + conditionnel de politesse)*\n**Mme Alami :** Avec grand plaisir !\n**Journaliste :** *Comment* avez-vous choisi la pièce de cette année ? *(Interrogation partielle portant sur la manière)*\n**Mme Alami :** Nous avons voté avec les élèves de 2ème AC.\n**Journaliste :** *Quand* aura lieu la représentation et *combien* d'élèves montent sur scène ? *(Interrogations partielles : temps + quantité)*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les trois registres de formulation de la question"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En français, une même question peut être formulée selon trois **registres (niveaux) de langue**. En interview formelle, on privilégie le **registre soutenu** (avec inversion du sujet et vouvoiement) ou le **registre courant** (avec *est-ce que*), et l'on évite le registre familier."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Les 3 manières de poser la même question :**\n• *Registre soutenu (inversion sujet-verbe) :* « **Pourriez-vous** nous expliquer votre démarche ? » / « **Viendrez-vous** à l'inauguration ? »\n• *Registre courant (locution est-ce que) :* « **Est-ce que** vous pouvez nous expliquer votre démarche ? »\n• *Registre familier (intonation montante seule) :* « Vous pouvez nous expliquer votre démarche ? »\n*Astuce :* À la 3e personne du singulier, si le verbe finit par une voyelle, on ajoute un **-t-** euphonique : *« Parle-t-il ? »*, *« A-t-elle fini ? »*."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges fréquents à éviter :**\n• On ne peut **jamais** répondre par *oui* ou *non* à une interrogation partielle (*« Où habitez-vous ? — Oui »* est absurde !).\n• Dans l'inversion sujet-verbe, n'oubliez jamais le **trait d'union** (*Avez-vous ?*, *Pensez-vous ?*).\n• Ne confondez pas **où** (mot interrogatif de lieu, avec accent grave) et **ou** (conjonction de choix, sans accent)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Une **interview** comporte 3 étapes : **accueil/présentation → corps des questions → remerciements**.\n• **Interrogation totale** = réponse par *oui/non* ; **interrogation partielle** = réponse précise introduite par *qui, que, où, quand, comment, pourquoi, combien*.\n• **3 registres** : soutenu (inversion du sujet), courant (*est-ce que*), familier (intonation seule).\n• En interview écrite, on indique le nom ou les initiales de chaque interlocuteur devant ses répliques."
         }
       ],
       "exercices": [
@@ -1083,51 +1298,91 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Le texte de théâtre est une œuvre littéraire conçue spécialement pour être **jouée sur scène** devant des spectateurs. Il se distingue par l'absence de narrateur extérieur et l'omniprésence du **dialogue** et des **indications scéniques**."
+          "texte": "Le **texte théâtral** (ou texte dramatique), écrit par un **dramaturge**, est une œuvre littéraire unique conçue avant tout pour être **jouée sur scène** devant des spectateurs. Contrairement au roman, il ne comporte pas de narrateur extérieur : l'histoire avance uniquement grâce aux **paroles échangées** par les personnages et aux **indications scéniques** destinées à la mise en scène."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. L'organisation d'une pièce et les métiers du théâtre"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une pièce de théâtre s'ouvre sur la **liste des personnages** (souvent accompagnée de leurs liens familiaux ou sociaux), puis se découpe en **actes** (grandes étapes de l'action) eux-mêmes divisés en **scènes**. Par convention, on change de scène **chaque fois qu'un personnage entre ou sort** du plateau. L'espace caché aux spectateurs (les coulisses) forme le **hors-scène**."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Passer du livre au spectacle mobilise toute une équipe artistique : le **metteur en scène** dirige l'ensemble de la représentation et guide le jeu des **comédiens**, tandis que le **costumier** conçoit les habits qui situent l'époque et le rang social, aidé du **décorateur** et de l'éclairagiste."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les deux composantes du texte : dialogue et didascalies"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Typographiquement, le texte de théâtre se reconnaît au premier coup d'œil. Le **nom du personnage** qui parle figure en tête de chaque prise de parole (en majuscules ou en gras). À côté des paroles prononcées apparaissent les **didascalies** : imprimées en *italique* ou placées entre parenthèses, elles indiquent le décor, l'époque, le ton de la voix, les gestes ou les déplacements. Elles **ne se lisent jamais à voix haute** sur scène : elles se jouent !"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les formes de discours et la règle de la double énonciation"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au théâtre, toute parole obéit à la règle fondamentale de la **double énonciation** : lorsqu'un comédien parle à son partenaire sur scène, il s'adresse en même temps — par-dessus la rampe — au **public** dans la salle, qui a besoin de tout comprendre. Selon la longueur de la parole et la présence ou non d'interlocuteurs, on distingue plusieurs formes de discours."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Composante théâtrale",
+            "Forme / Notion",
             "Définition précise",
-            "Effet produit"
+            "Effet dramatique"
           ],
           "lignes": [
             [
               "Didascalie",
-              "Indication scénique (en italique ou entre parenthèses) sur le ton, les gestes, le costume ou le décor.",
-              "Guide le metteur en scène et le comédien."
+              "Indication scénique (italique ou parenthèses) sur les gestes, le ton ou le décor.",
+              "Guide le metteur en scène et l'acteur."
             ],
             [
               "Réplique",
               "Paroles prononcées par un personnage en réponse à un autre.",
-              "Fait avancer le dialogue entre personnages."
+              "Fait progresser le dialogue et le conflit."
             ],
             [
               "Tirade",
-              "Longue réplique prononcée sans interruption par un personnage.",
-              "Développe une émotion vive ou une argumentation."
+              "Longue réplique prononcée sans interruption devant d'autres personnages.",
+              "Développe une argumentation ou une colère."
             ],
             [
               "Monologue",
-              "Discours d'un personnage qui parle seul sur scène.",
-              "Dévoile les pensées secrètes et dilemmes intérieurs."
+              "Long discours d'un personnage qui parle seul sur scène.",
+              "Révèle ses pensées secrètes et ses doutes."
             ],
             [
               "Aparté",
-              "Paroles dites à voix basse, que seul le public entend (souvent précédées de *À part*).",
-              "Crée un effet de connivence comique avec le public."
+              "Courte parole dite à voix basse (*À part*) que seul le public entend.",
+              "Crée une connivence comique avec la salle."
             ],
             [
               "Double énonciation",
-              "Le comédien s'adresse à la fois à son partenaire sur scène et au public dans la salle.",
-              "Règle fondamentale du théâtre."
+              "Un même propos vise à la fois l'interlocuteur sur scène et le spectateur.",
+              "Permet au public de suivre toute l'intrigue."
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Exemple avec didascalie :**\n*Sganarelle* (*en tremblant et regardant derrière lui*) : « Ciel ! N'entends-je point du bruit dans la forêt ? »\n*(en tremblant et regardant derrière lui)* est une **didascalie** de geste et d'émotion."
+          "texte": "**Extrait théâtral annoté :**\n*La scène se passe dans une forêt sombre, à la tombée de la nuit.* *(Didascalie initiale de lieu et de temps)*\n**SGANARELLE**, *en tremblant et regardant derrière lui*. — Ciel ! N'entends-je point du bruit dans la forêt ? *(Didascalie de geste et d'émotion + réplique)*\n**SCAPIN**, *à part, en souriant malicieusement*. — Voilà notre homme bien effrayé ; ma ruse fonctionne à merveille ! *(Aparté destiné uniquement au public)*"
+        },
+        {
+          "type": "exemple",
+          "texte": "**Bien distinguer tirade et monologue :**\n• Si Harpagon parle **seul sur scène** après le vol de sa cassette (*L'Avare* de Molière), c'est un **monologue** : le public accède directement à son désespoir intérieur.\n• Si un père prononce un **long discours de vingt lignes devant sa fille et son valet** pour justifier son refus, c'est une **tirade** : d'autres personnages l'écoutent sur scène."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n• Ne lisez **jamais** les didascalies à voix haute lors d'une mise en voix ou d'une représentation : elles indiquent ce que l'acteur doit *faire*, pas ce qu'il doit *dire*.\n• Ne confondez pas **monologue** (personnage *seul* en scène) et **tirade** (longue réplique *face à d'autres personnages*).\n• Ne confondez pas le **dramaturge** (qui écrit la pièce) et le **metteur en scène** (qui dirige les comédiens et le spectacle)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Une pièce est écrite par un **dramaturge**, découpée en **actes** et en **scènes** (changement à chaque entrée/sortie).\n• Les **didascalies** (en italique/parenthèses) guident le jeu et la mise en scène sans être prononcées.\n• Formes de paroles : **réplique** (échange), **tirade** (longue réplique devant autrui), **monologue** (seul en scène), **aparté** (*À part*, pour le public).\n• La **double énonciation** signifie que chaque réplique s'adresse à la fois au partenaire et aux spectateurs."
         }
       ],
       "exercices": [
@@ -1300,52 +1555,82 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Comme le récit, une pièce de théâtre obéit à une dynamique dramatique rigoureuse en plusieurs phases qui maintiennent l'attention et l'émotion du public jusqu'à la scène finale."
+          "texte": "À l'image du schéma narratif dans le récit, une pièce de théâtre suit une **structure dramatique** rigoureuse qui organise la montée de la tension puis sa résolution. De la première réplique jusqu'au tomber du rideau, cinq étapes clés — l'**exposition**, le **nœud**, les **péripéties**, le **coup de théâtre** et le **dénouement** — maintiennent en haleine la curiosité et l'émotion des spectateurs."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. La scène d'exposition : poser les bases de l'intrigue"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Située dans les toutes premières scènes de l'**Acte I**, la **scène d'exposition** joue le rôle d'introduction. Grâce à la double énonciation, les personnages livrent naturellement au public les informations indispensables : **qui** sont les protagonistes, quels liens les unissent, **où** et **quand** se déroule l'action, et quel problème menace déjà leur équilibre. Une bonne exposition doit être à la fois **claire**, **rapide** et **intéressante**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Le nœud dramatique et les péripéties : le cœur du conflit"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Très vite, les intérêts des personnages s'opposent et les obstacles s'accumulent : c'est le **nœud dramatique**. Comme des fils solidement emmêlés, la situation paraît totalement bloquée (par exemple, un père avare qui s'oppose au mariage de sa fille). Pour faire durer le suspense, l'auteur multiplie alors les **péripéties** : ruses, **fourberies** de valets, déguisements, lettres interceptées ou quiproquos qui relancent l'action d'acte en acte, parfois séparés par un **entracte** (pause permettant de changer de décor ou de costume)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Le coup de théâtre et le dénouement : la résolution finale"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque l'impasse semble insurmontable survient souvent un **coup de théâtre** : un événement soudain, imprévu et spectaculaire (une révélation de naissance, l'arrivée surprise d'un personnage) qui renverse complètement la situation. Vient enfin le **dénouement**, dans la dernière scène du dernier acte, qui « dénoue » tous les fils du conflit et fixe définitivement le sort de chaque personnage."
         },
         {
           "type": "tableau",
           "entetes": [
             "Étape dramatique",
-            "Moment dans la pièce",
-            "Rôle et fonction",
-            "Exemple type"
+            "Place dans la pièce",
+            "Rôle dans l'action"
           ],
           "lignes": [
             [
               "1. Scène d'exposition",
-              "Acte I, premières scènes",
-              "Présente les personnages, le lieu, l'époque et l'élément déclencheur du conflit.",
-              "Deux valets discutent du mariage contrarié de leurs jeunes maîtres."
+              "Acte I (début)",
+              "Présente les personnages, le lieu, le temps et les germes du conflit."
             ],
             [
               "2. Le nœud dramatique",
-              "Acte II",
-              "Le conflit éclate : les intérêts des personnages s'opposent violemment, la situation semble bloquée.",
-              "Le père refuse catégoriquement le mariage de sa fille pour des raisons d'argent."
+              "Fin Acte I / Acte II",
+              "Le conflit éclate et atteint une impasse apparemment insoluble."
             ],
             [
               "3. Les péripéties",
-              "Actes III et IV",
-              "Rebondissements, quiproquos, coups de théâtre et ruses qui retardent ou précipitent l'action.",
-              "Un faux déguisement, une lettre interceptée, un coup de bâton."
+              "Actes centraux",
+              "Rebondissements, ruses et quiproquos qui retardent ou relancent l'action."
             ],
             [
               "4. Le coup de théâtre",
-              "Avant la fin",
-              "Événement imprévu qui renverse complètement la situation.",
-              "La découverte qu'un des valets est le fils perdu d'un riche seigneur."
+              "Juste avant la fin",
+              "Événement imprévu qui bouleverse radicalement le cours de l'intrigue."
             ],
             [
               "5. Le dénouement",
-              "Dernière scène (Acte V)",
-              "Règlement final du problème : triomphe du mariage (comédie) ou mort des héros (tragédie).",
-              "Réconciliation générale et célébration des noces."
+              "Dernière scène",
+              "Résout définitivement le conflit (heureux en comédie, funeste en tragédie)."
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Règle d'or de l'exposition théâtrale :**\nL'exposition doit être **claire** (renseigner sur qui, où, quand), **rapide** (ne pas ennuyer le public) et **intéressante** (contenir dès les premiers mots les germes du conflit à venir)."
+          "texte": "**Application à une comédie classique (*Les Fourberies de Scapin* de Molière) :**\n• *Exposition :* À Naples, Octave avoue au valet Scapin qu'il s'est marié en secret pendant l'absence de son père Argante, qui rentre justement de voyage.\n• *Nœud :* Les deux pères autoritaires (Argante et Géronte) veulent briser les mariages de leurs fils.\n• *Péripéties :* Scapin multiplie les **fourberies** (faux procès, histoire de la galère turque, scène du sac et des coups de bâton) pour soutirer de l'argent aux vieillards.\n• *Coup de théâtre :* On découvre que les deux jeunes femmes épousées en secret sont en réalité les filles perdues des deux pères !\n• *Dénouement :* Réconciliation générale, pardon accordé à Scapin et fête de mariage."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Deux visages du dénouement selon le genre théâtral :**\n• *Dans la comédie :* Le dénouement est traditionnellement **heureux** (triomphe de la jeunesse, mariages, pardon, réconciliation).\n• *Dans la tragédie :* Le dénouement est **malheureux** et fatal (mort ou exil des héros, victoire du destin)."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n• Ne confondez pas la **scène d'exposition** (tout au début de la pièce) et le **dénouement** (tout à la fin).\n• Ne confondez pas une simple **péripétie** (un rebondissement parmi d'autres) et un **coup de théâtre** (un revirement brutal et totalement inattendu qui change tout).\n• L'**entracte** est une pause temporelle entre deux actes ; ce n'est pas une étape de l'intrigue."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Les 5 temps de l'action : **exposition → nœud → péripéties → coup de théâtre → dénouement**.\n• L'**exposition** informe dès l'Acte I (qui, où, quand, quel conflit) de manière claire, rapide et vivante.\n• Le **nœud** bloque la situation ; les **péripéties** (ruses, fourberies, quiproquos) entretiennent le suspense.\n• Le **dénouement** clôt l'intrigue : heureux dans la comédie, funeste dans la tragédie ; l'**entracte** sépare deux actes."
         }
       ],
       "exercices": [
@@ -1518,46 +1803,86 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "La transformation passive est un outil linguistique essentiel dans le discours journalistique et narratif. Elle permet de focaliser l'attention sur l'objet ou le patient qui subit l'action plutôt que sur son auteur."
+          "texte": "La **voix active** et la **voix passive** permettent d'exprimer exactement le même fait en changeant le point de vue. À la voix active, le sujet **fait** l'action ; à la voix passive, le sujet **subit** l'action. Très prisée dans le discours journalistique — notamment dans les faits divers —, la voix passive met immédiatement en lumière la victime ou l'objet touché par l'événement."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Condition et mécanisme de la transformation passive"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Attention : tous les verbes ne peuvent pas se mettre à la voix passive ! Seuls les **verbes transitifs directs** — ceux qui admettent un **complément d'objet direct (COD)** — acceptent cette transformation. Les verbes intransitifs (*dormir, aller, voyager, naître*) n'ont jamais de voix passive."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lors du passage de l'actif au passif, trois éléments échangent leurs rôles :\n• Le **COD** de la phrase active devient le **sujet** de la phrase passive.\n• Le **sujet** de la phrase active devient le **complément d'agent**, introduit le plus souvent par la préposition **par** (ou **de**).\n• Le verbe se conjugue obligatoirement avec l'auxiliaire **être** suivi du **participe passé**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. La règle d'or des temps et de l'accord du participe passé"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Deux règles absolues garantissent une transformation sans faute : **1)** l'auxiliaire **être** doit toujours être conjugué au **même temps** que le verbe actif de départ ; **2)** parce qu'il est employé avec l'auxiliaire *être*, le participe passé s'accorde **toujours en genre et en nombre avec le sujet passif**."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Voix active",
-            "Transformation",
-            "Voix passive",
-            "Règle d'accord"
+            "Temps du verbe",
+            "Phrase à la voix active",
+            "Phrase à la voix passive"
           ],
           "lignes": [
             [
-              "Le sujet fait l'action.",
-              "→ Le sujet actif devient complément d'agent (introduit par *par* ou *de*).",
-              "Le sujet subit l'action.",
-              "Le participe passé s'accorde TOUJOURS en genre et en nombre avec le sujet passif (auxiliaire être)."
+              "Présent",
+              "Les pompiers **éteignent** l'incendie.",
+              "L'incendie **est éteint** par les pompiers."
             ],
             [
-              "« Les élèves rédigent le journal. » (présent)",
-              "→",
-              "« Le journal **est rédigé** par les élèves. »",
-              "Accord de « rédigé » avec « le journal » (masculin singulier)."
+              "Imparfait",
+              "Les élèves **rédigeaient** le journal.",
+              "Le journal **était rédigé** par les élèves."
             ],
             [
-              "« La police a arrêté le voleur. » (passé composé)",
-              "→",
-              "« Le voleur **a été arrêté** par la police. »",
-              "L'auxiliaire 'être' prend le temps du verbe actif initial."
+              "Passé composé",
+              "Le maire **a inauguré** la bibliothèque.",
+              "La bibliothèque **a été inaugurée** par le maire."
             ],
             [
-              "« Le professeur félicitera les gagnantes. » (futur)",
-              "→",
-              "« Les gagnantes **seront félicitées** par le professeur. »",
-              "« félicitées » s'accorde au féminin pluriel."
+              "Passé simple",
+              "La police **arrêta** les voleurs.",
+              "Les voleurs **furent arrêtés** par la police."
+            ],
+            [
+              "Futur simple",
+              "Le professeur **félicitera** les gagnantes.",
+              "Les gagnantes **seront félicitées** par le professeur."
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Attention à la suppression du complément d'agent :**\nLorsque l'agent est inconnu ou peu important, on le supprime : « La vitrine a été brisée cette nuit » (plutôt que d'écrire *par des inconnus*)."
+          "texte": "**Transformation détaillée pas à pas :**\n• *Voix active :* « Les élèves ont joué les deux pièces de théâtre. »\n• *1. Repérer le COD :* « les deux pièces de théâtre » (féminin pluriel) → devient sujet.\n• *2. Identifier le temps du verbe actif :* *ont joué* = passé composé → auxiliaire *être* au passé composé = **ont été**.\n• *3. Accorder le participe passé avec le sujet passif :* **jouées** (féminin pluriel).\n• *Voix passive :* « **Les deux pièces de théâtre ont été jouées par les élèves.** »"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Cas particuliers : préposition « de » et agent sous-entendu"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "On remplace la préposition *par* par **de** lorsque le verbe exprime un sentiment, une estime ou une description d'état (*être aimé de, admiré de, respecté de, entouré de, couvert de*). De plus, le **complément d'agent peut être supprimé** lorsque l'auteur de l'action est inconnu, évident ou exprimé par le pronom indéfini *on* à la voix active."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Deux usages courants dans la presse et la littérature :**\n• *Avec la préposition « de » :* « Cette comédienne est admirée **de** tout le public. » / « Ce dramaturge est respecté **de** ses confrères. »\n• *Sans complément d'agent :* « On a brisé la vitrine cette nuit. » → **« La vitrine a été brisée cette nuit. »** (on n'ajoute pas *par on* !)"
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges classiques à déjouer :**\n• Ne prenez pas un passé composé actif avec *être* pour une voix passive ! Dans *« Les enfants **sont allés** au cinéma »*, le sujet fait l'action : c'est la **voix active**.\n• Ne changez jamais le temps du verbe : *« Le maire **a inauguré** la salle »* (passé composé) devient *« **a été inaugurée** »* et non *« est inaugurée »* (présent).\n• Pensez toujours à accorder le participe passé avec le **sujet passif** (jamais avec le complément d'agent)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Seuls les verbes **transitifs directs** (avec un COD) peuvent passer à la voix passive.\n• Schéma : **COD → sujet passif** | **sujet actif → complément d'agent** (*par* ou *de*).\n• L'auxiliaire **être** prend exactement le temps du verbe actif ; le participe passé s'accorde **toujours** avec le sujet passif.\n• Le complément d'agent est supprimé quand l'auteur est inconnu ou remplacé par *on*."
         }
       ],
       "exercices": [
@@ -1733,46 +2058,87 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Pour rapporter des paroles ou des pensées dans un journal ou un récit, on emploie le **discours direct** (paroles brutes) ou le **discours indirect** (paroles intégrées dans la phrase principale sous forme de subordonnée)."
+          "texte": "Pour rapporter les paroles ou les pensées d'une personne dans un article de journal, un fait divers ou un récit, le rédacteur dispose de deux procédés : le **discours direct**, qui cite fidèlement les paroles exactes entre guillemets, et le **discours indirect**, qui intègre ces paroles dans la phrase du narrateur sous forme de proposition subordonnée."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Reconnaître discours direct et discours indirect"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **discours direct** donne de la vivacité au texte : il conserve la ponctuation expressive (`?`, `!`), les deux-points, les guillemets (`« ... »`) ou les tirets de dialogue, ainsi que les pronoms de la 1re et de la 2e personne (*je, tu, nous, vous*). À l'inverse, le **discours indirect** supprime tous les guillemets, deux-points et points d'interrogation ou d'exclamation : la phrase s'achève toujours par un **point simple** et les paroles dépendent grammaticalement d'un **verbe introducteur** (*dire, déclarer, demander, expliquer, ordonner*)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Adapter le mot subordonnant au type de phrase"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lors du passage du discours direct au discours indirect, le choix du mot de liaison dépend directement du **type de la phrase** prononcée au départ (déclarative, interrogative totale, interrogative partielle ou impérative)."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Élément",
+            "Type de phrase",
             "Discours direct",
             "Discours indirect"
           ],
           "lignes": [
             [
-              "Ponctuation",
-              "Deux-points et guillemets (« ... »), tirets de dialogue.",
-              "Suppression des guillemets et des deux-points."
+              "Déclarative",
+              "Il dit : « Je suis prêt. »",
+              "Il dit **qu'**il est prêt. (*que / qu'*)"
             ],
             [
-              "Structure grammaticale",
-              "Propositions indépendantes juxtaposées.",
-              "Verbe introducteur + proposition subordonnée (que, si, ce que, de + inf.)."
+              "Interrogative totale",
+              "Il demande : « Avez-vous fini ? »",
+              "Il demande **si** nous avons fini. (*si*)"
             ],
             [
-              "Pronoms personnels",
-              "1re et 2e personne (je, tu, nous, vous).",
-              "Transposition à la 3e personne (il, elle, ils, elles)."
+              "Interrogative (où, quand…)",
+              "Il demande : « Où vas-tu ? »",
+              "Il demande **où** il va. (mot conservé)"
             ],
             [
-              "Phrase interrogative",
-              "« Viendras-tu ? »",
-              "Il demande *s'il viendra*."
+              "Interrogative (que / qu'est-ce que)",
+              "Il demande : « Que fais-tu ? »",
+              "Il demande **ce qu'**il fait. (*ce que*)"
             ],
             [
-              "Phrase impérative",
-              "« Écoutez ! »",
-              "Il ordonne *d'écouter* (de + infinitif)."
+              "Interrogative (qu'est-ce qui)",
+              "Il demande : « Qu'est-ce qui arrive ? »",
+              "Il demande **ce qui** arrive. (*ce qui*)"
+            ],
+            [
+              "Impérative (ordre / conseil)",
+              "Il crie : « Écoutez ! »",
+              "Il ordonne **d'**écouter. (*de + infinitif*)"
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Exemple de passage du direct à l'indirect :**\n• *Discours direct :* Le journaliste déclare : « **Je** publierai **mon** enquête demain. »\n• *Discours indirect :* Le journaliste déclare **qu'il** publiera **son** enquête le lendemain."
+          "texte": "**Quatre transformations clés commentées :**\n• *Déclarative :* Le comédien affirme : « **Je** répète **mon** texte. » → Le comédien affirme **qu'il** répète **son** texte.\n• *Question totale :* Le journaliste demande : « Le spectacle aura-t-il lieu à Rabat ? » → Le journaliste demande **si** le spectacle aura lieu à Rabat.\n• *Question sur l'objet :* Il demande : « **Qu'est-ce que** le public pense ? » → Il veut savoir **ce que** le public pense.\n• *Ordre :* Le metteur en scène ordonne : « **Commencez** la répétition ! » → Le metteur en scène ordonne **de commencer** la répétition."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Pronoms, concordance des temps et repères temporels"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au discours indirect, les **pronoms personnels** (*je → il/elle*, *nous → ils/elles*) et les **déterminants possessifs** (*mon → son*, *notre → leur*) s'adaptent à celui qui rapporte les paroles. De plus, si le verbe introducteur est au **passé** (*a déclaré, demanda, expliquait*), les temps verbaux et les indicateurs de temps se décalent automatiquement :\n• *Présent* → **Imparfait** | *Passé composé* → **Plus-que-parfait** | *Futur simple* → **Conditionnel présent**.\n• *Aujourd'hui* → **ce jour-là** | *Demain* → **le lendemain** | *Hier* → **la veille** | *Ici* → **là**."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Concordance complète avec verbe introducteur au passé :**\n• *Discours direct :* Le journaliste **a déclaré** : « **Je publierai** **mon** enquête **demain** et **je suis** confiant. »\n• *Discours indirect :* Le journaliste **a déclaré** **qu'il publierait** **son** enquête **le lendemain** et **qu'il était** confiant."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n• Au discours indirect, ne laissez **jamais** les guillemets, les deux-points ou le point d'interrogation à la fin de la phrase.\n• Ne confondez pas *que* (pour une phrase déclarative) et **si** (obligatoire pour une question fermée oui/non : on ne dit pas *« il demande que tu viens »*).\n• N'oubliez pas de choisir un verbe introducteur adapté : *déclarer/affirmer* pour une affirmation, *demander* pour une question, *ordonner/conseiller* pour un ordre."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Discours direct** = paroles exactes entre guillemets (`: « … »`) ; **discours indirect** = subordonnée intégrée terminée par un point simple.\n• Subordonnants : déclarative → **que**, question totale → **si**, *que/qu'est-ce que* → **ce que**, impérative → **de + infinitif**.\n• Les pronoms et possessifs passent généralement à la **3e personne** (*je → il*, *mon → son*).\n• Si le verbe introducteur est au passé, appliquez la **concordance des temps** (*présent → imparfait*, *futur → conditionnel*, *demain → le lendemain*)."
         }
       ],
       "exercices": [
@@ -1945,41 +2311,86 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "L'adjectif qualificatif s'accorde en **genre** (masculin/féminin) et en **nombre** (singulier/pluriel) avec le nom qu'il qualifie. Les **adjectifs de couleur** obéissent à des règles d'orthographe particulières très fréquemment évaluées."
+          "texte": "L'**adjectif qualificatif** précise les caractéristiques d'un nom et s'accorde avec lui en **genre** (masculin ou féminin) et en **nombre** (singulier ou pluriel). Cependant, les **adjectifs de couleur** obéissent à des règles d'orthographe particulières — très souvent évaluées en dictée et en contrôle — selon qu'ils sont simples, issus d'un nom ou composés de plusieurs mots."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. L'accord général et les adjectifs de couleur simples"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsqu'un adjectif qualifie un nom, il adopte son genre et son nombre (*une robe bleue*, *des rideaux verts*). S'il qualifie plusieurs noms de genres différents, le **masculin pluriel** l'emporte (*une chemise et un pantalon blancs*). Tous les **adjectifs de couleur simples** (un seul mot qui n'est pas un nom d'objet) ainsi que leurs dérivés en *-âtre* (*jaunâtre, bleuâtre, grisâtre*) s'accordent donc tout à fait normalement."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les noms employés comme couleurs et les 6 exceptions"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsqu'on utilise un **nom de fruit, de fleur, de matière ou de pierre précieuse** pour désigner une couleur (*marron, orange, cerise, chocolat, olive, turquoise, noisette, crème*), ce mot reste **strictement invariable** : il ne prend ni *-e* au féminin, ni *-s* au pluriel, car on sous-entend « de la couleur de… » (*des yeux [de la couleur du] marron*)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Toutefois, l'usage a consacré **six exceptions célèbres** : six anciens noms considérés aujourd'hui comme de véritables adjectifs qualificatifs qui **s'accordent au pluriel** : **rose, mauve, fauve, pourpre, écarlate et incarnat**."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Cas de couleur",
-            "Règle grammaticale",
-            "Exemples d'application"
+            "Catégorie de couleur",
+            "Règle d'accord",
+            "Exemples corrects"
           ],
           "lignes": [
             [
-              "Adjectif de couleur simple",
-              "S'accorde normalement en genre et en nombre.",
-              "Des robes *bleues*, des rideaux *verts*, des couvertures *noires*."
+              "Adjectif simple (1 mot)",
+              "S'accorde en genre et en nombre.",
+              "Des encres **noires**, des teintes **grises**, des rideaux **rouges**."
             ],
             [
-              "Nom employé comme adjectif de couleur",
-              "Reste invariable (sauf 6 exceptions célèbres).",
-              "Des yeux *marron*, des rubans *orange*, des jupes *cerise*."
+              "Dérivé en -âtre",
+              "S'accorde normalement.",
+              "Des feuilles **jaunâtres**, des nuages **grisâtres**."
             ],
             [
-              "Les 6 exceptions qui s'accordent",
-              "Noms devenus adjectifs qui prennent la marque du pluriel.",
-              "*Rose, pourpre, fauve, écarlate, mauve, incarnat* (ex. : des joues *roses*)."
+              "Nom employé comme couleur",
+              "Reste **invariable**.",
+              "Des chaussures **marron**, des tulipes **orange**, des robes **chocolat**."
             ],
             [
-              "Adjectif de couleur composé",
-              "Reste rigoureusement invariable.",
-              "Des chemises *bleu clair*, des yeux *vert foncé*, des étoffes *bleu-gris*."
+              "Les 6 exceptions",
+              "Prennent le **-s** du pluriel.",
+              "Des fleurs **mauves**, des joues **écarlates**, des rubans **roses**."
+            ],
+            [
+              "Couleur composée (2+ mots)",
+              "Reste **totalement invariable**.",
+              "Des vestes **bleu marine**, des maillots **jaune clair**, des yeux **bleu-vert**."
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Mémo orthographique :**\n• *Marron* et *orange* proviennent de fruits réels (la châtaigne et l'orange) : ils ne prennent jamais de « s » au pluriel !\n• Dès qu'il y a deux mots pour désigner la nuance (ex. : *vert pomme*, *gris perle*, *jaune pâle*), l'ensemble est **totalement invariable**."
+          "texte": "**Reconnaître noms invariables et exceptions variables :**\n• *Invariables (noms de fruits/matières) :* « Elle porte des chaussettes **orange** et des chaussures **marron**. » (jamais de *-s* !)\n• *Exceptions qui s'accordent :* « Des fleurs **mauves** et **roses** bordent l'allée ; ses joues étaient **écarlates** sous le coup de l'émotion. »"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les adjectifs de couleur composés : invariabilité absolue"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dès qu'une nuance est exprimée par **deux mots ou plus** — qu'il s'agisse de deux couleurs reliées par un trait d'union (*bleu-vert, gris-bleu*), d'une couleur suivie d'un adjectif de nuance (*bleu clair, vert foncé, jaune pâle*) ou d'une couleur précisée par un nom (*bleu marine, vert émeraude, gris perle*) — l'ensemble est **rigoureusement invariable** : aucun des deux mots ne prend d'accord."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Paires de comparaison pour ne plus hésiter :**\n• *1 mot simple (variable) :* Des robes **bleues** / Des boucles **vertes** / Des maillots **jaunes**.\n• *2 mots composés (invariable) :* Des robes **bleu marine** / Des boucles **vert émeraude** / Des maillots **jaune clair**."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges orthographiques classiques :**\n• N'ajoutez **jamais de -s** à *marron*, *orange* ou *chocolat* (*des yeux marrons* et *des tulipes oranges* sont des fautes très courantes).\n• Dans une couleur composée, n'accordez **ni le premier ni le second mot** : on écrit *des vestes **bleu marine*** (et jamais *bleues marine* ni *bleues marines*).\n• Mémorisez les 6 exceptions qui s'accordent grâce à une petite phrase : *« Des fleurs **roses** et **mauves**, des tissus **pourpres**, **écarlates**, **fauves** et **incarnats**. »*"
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Adjectif de couleur simple** (et dérivés en *-âtre*) → **s'accorde** en genre et en nombre (*noires, grises, jaunâtres*).\n• **Nom de fruit, fleur ou matière** (*marron, orange, cerise, chocolat*) → **invariable**.\n• **6 exceptions variables** : **rose, mauve, fauve, pourpre, écarlate, incarnat**.\n• **Adjectif de couleur composé** (2 mots : *bleu marine, jaune clair, vert émeraude, bleu-vert*) → **toujours invariable**."
         }
       ],
       "exercices": [

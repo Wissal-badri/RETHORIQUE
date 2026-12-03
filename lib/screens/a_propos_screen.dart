@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../services/storage_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/ornament_divider.dart';
+import 'guide_screen.dart';
 
 class AProposScreen extends StatelessWidget {
   const AProposScreen({super.key});
@@ -11,60 +12,165 @@ class AProposScreen extends StatelessWidget {
   void _confirmerReinitialisation(BuildContext context) {
     showDialog(
       context: context,
-      builder: (ctx) => AlertDialog(
-        backgroundColor: AppColors.background,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(12),
-          side: const BorderSide(color: AppColors.error, width: 1.5),
-        ),
-        title: Row(
-          children: const [
-            Icon(Icons.warning_amber_rounded, color: AppColors.error, size: 26),
-            SizedBox(width: 8),
-            Text(
-              'Réinitialisation',
-              style: TextStyle(
-                fontFamily: AppTheme.fontTinos,
-                fontWeight: FontWeight.bold,
-                color: AppColors.navy,
+      barrierColor: AppColors.navy.withValues(alpha: 0.55),
+      builder: (ctx) => Dialog(
+        backgroundColor: Colors.transparent,
+        insetPadding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 380),
+          child: Container(
+            decoration: BoxDecoration(
+              color: AppColors.background,
+              borderRadius: BorderRadius.circular(18),
+              border: Border.all(color: AppColors.border, width: 1.5),
+              boxShadow: [
+                BoxShadow(
+                  color: AppColors.navy.withValues(alpha: 0.25),
+                  blurRadius: 24,
+                  offset: const Offset(0, 12),
+                ),
+              ],
+            ),
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(17),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  // Bandeau supérieur bordeaux subtil
+                  Container(
+                    width: double.infinity,
+                    padding: const EdgeInsets.only(top: 22, bottom: 16, left: 20, right: 20),
+                    decoration: BoxDecoration(
+                      color: AppColors.card.withValues(alpha: 0.75),
+                      border: Border(
+                        bottom: BorderSide(color: AppColors.border.withValues(alpha: 0.8), width: 1),
+                      ),
+                    ),
+                    child: Column(
+                      children: [
+                        Container(
+                          width: 54,
+                          height: 54,
+                          decoration: BoxDecoration(
+                            color: AppColors.error.withValues(alpha: 0.10),
+                            shape: BoxShape.circle,
+                            border: Border.all(
+                              color: AppColors.error.withValues(alpha: 0.35),
+                              width: 1.4,
+                            ),
+                          ),
+                          child: const Icon(
+                            Icons.restart_alt_rounded,
+                            color: AppColors.error,
+                            size: 28,
+                          ),
+                        ),
+                        const SizedBox(height: 12),
+                        const Text(
+                          'Réinitialiser la progression ?',
+                          textAlign: TextAlign.center,
+                          style: TextStyle(
+                            fontFamily: AppTheme.fontTinos,
+                            fontSize: 20,
+                            fontWeight: FontWeight.bold,
+                            color: AppColors.navy,
+                            letterSpacing: 0.3,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+
+                  // Corps du message
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(22, 18, 22, 22),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        const Text(
+                          'Vous êtes sur le point d’effacer l’ensemble de vos scores, bilans et leçons validées. Cette action est définitive et ne pourra pas être annulée.',
+                          textAlign: TextAlign.center,
+                          style: TextStyle(
+                            fontFamily: AppTheme.fontTinos,
+                            fontSize: 15,
+                            color: AppColors.ink,
+                            height: 1.55,
+                          ),
+                        ),
+                        const SizedBox(height: 22),
+                        Row(
+                          children: [
+                            Expanded(
+                              child: OutlinedButton(
+                                onPressed: () => Navigator.pop(ctx),
+                                style: OutlinedButton.styleFrom(
+                                  foregroundColor: AppColors.navy,
+                                  side: const BorderSide(color: AppColors.border, width: 1.4),
+                                  backgroundColor: AppColors.surfaceElevated,
+                                  padding: const EdgeInsets.symmetric(vertical: 13),
+                                  shape: RoundedRectangleBorder(
+                                    borderRadius: BorderRadius.circular(10),
+                                  ),
+                                ),
+                                child: const Text(
+                                  'Annuler',
+                                  style: TextStyle(
+                                    fontFamily: AppTheme.fontTinos,
+                                    fontSize: 15,
+                                    fontWeight: FontWeight.bold,
+                                  ),
+                                ),
+                              ),
+                            ),
+                            const SizedBox(width: 12),
+                            Expanded(
+                              child: ElevatedButton(
+                                onPressed: () async {
+                                  final storage = Provider.of<StorageService>(context, listen: false);
+                                  await storage.resetAllProgress();
+                                  if (ctx.mounted) Navigator.pop(ctx);
+                                  if (context.mounted) {
+                                    ScaffoldMessenger.of(context).showSnackBar(
+                                      const SnackBar(
+                                        content: Text('Progression réinitialisée avec succès.'),
+                                        backgroundColor: AppColors.navy,
+                                      ),
+                                    );
+                                  }
+                                },
+                                style: ElevatedButton.styleFrom(
+                                  backgroundColor: AppColors.error,
+                                  foregroundColor: Colors.white,
+                                  elevation: 0,
+                                  padding: const EdgeInsets.symmetric(vertical: 13),
+                                  shape: RoundedRectangleBorder(
+                                    borderRadius: BorderRadius.circular(10),
+                                    side: BorderSide(
+                                      color: AppColors.error.withValues(alpha: 0.9),
+                                      width: 1,
+                                    ),
+                                  ),
+                                ),
+                                child: const Text(
+                                  'Réinitialiser',
+                                  style: TextStyle(
+                                    fontFamily: AppTheme.fontTinos,
+                                    fontSize: 15,
+                                    fontWeight: FontWeight.bold,
+                                  ),
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
               ),
             ),
-          ],
-        ),
-        content: const Text(
-          'Voulez-vous vraiment effacer tous vos scores et votre progression enregistrée ? Cette action est irréversible.',
-          style: TextStyle(
-            fontFamily: AppTheme.fontTinos,
-            fontSize: 15,
-            color: AppColors.ink,
           ),
         ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(ctx),
-            child: const Text('Annuler', style: TextStyle(color: AppColors.navy)),
-          ),
-          ElevatedButton(
-            onPressed: () async {
-              final storage = Provider.of<StorageService>(context, listen: false);
-              await storage.resetAllProgress();
-              if (ctx.mounted) Navigator.pop(ctx);
-              if (context.mounted) {
-                ScaffoldMessenger.of(context).showSnackBar(
-                  const SnackBar(
-                    content: Text('Progression réinitialisée avec succès.'),
-                    backgroundColor: AppColors.navy,
-                  ),
-                );
-              }
-            },
-            style: ElevatedButton.styleFrom(
-              backgroundColor: AppColors.error,
-              foregroundColor: Colors.white,
-            ),
-            child: const Text('Oui, réinitialiser'),
-          ),
-        ],
       ),
     );
   }
@@ -73,33 +179,112 @@ class AProposScreen extends StatelessWidget {
     HapticFeedback.heavyImpact();
     showDialog(
       context: context,
-      builder: (ctx) => AlertDialog(
-        backgroundColor: AppColors.background,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(12),
-          side: const BorderSide(color: AppColors.gold, width: 1.5),
-        ),
-        title: Row(
-          children: const [
-            Icon(Icons.school, color: AppColors.gold),
-            SizedBox(width: 8),
-            Text(
-              'Mode Professeur',
-              style: TextStyle(fontFamily: AppTheme.fontTinos, fontWeight: FontWeight.bold, color: AppColors.navy),
+      barrierColor: AppColors.navy.withValues(alpha: 0.55),
+      builder: (ctx) => Dialog(
+        backgroundColor: Colors.transparent,
+        insetPadding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 380),
+          child: Container(
+            decoration: BoxDecoration(
+              color: AppColors.background,
+              borderRadius: BorderRadius.circular(18),
+              border: Border.all(color: AppColors.gold, width: 1.4),
+              boxShadow: [
+                BoxShadow(
+                  color: AppColors.navy.withValues(alpha: 0.25),
+                  blurRadius: 24,
+                  offset: const Offset(0, 12),
+                ),
+              ],
             ),
-          ],
-        ),
-        content: const Text(
-          'Accès réservé à l’enseignant. Ce module sera raccordé lors de l’étape back-end (Supabase Auth & IA).',
-          style: TextStyle(fontFamily: AppTheme.fontTinos, fontSize: 14, color: AppColors.ink),
-        ),
-        actions: [
-          ElevatedButton(
-            onPressed: () => Navigator.pop(ctx),
-            style: ElevatedButton.styleFrom(backgroundColor: AppColors.navy),
-            child: const Text('Compris'),
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(17),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Container(
+                    width: double.infinity,
+                    padding: const EdgeInsets.only(top: 22, bottom: 16, left: 20, right: 20),
+                    decoration: BoxDecoration(
+                      color: AppColors.navy,
+                      border: Border(
+                        bottom: BorderSide(color: AppColors.gold.withValues(alpha: 0.7), width: 1.5),
+                      ),
+                    ),
+                    child: Column(
+                      children: [
+                        Container(
+                          width: 52,
+                          height: 52,
+                          decoration: BoxDecoration(
+                            color: AppColors.gold.withValues(alpha: 0.18),
+                            shape: BoxShape.circle,
+                            border: Border.all(color: AppColors.goldLight, width: 1.3),
+                          ),
+                          child: const Icon(Icons.school_outlined, color: AppColors.goldLight, size: 26),
+                        ),
+                        const SizedBox(height: 10),
+                        const Text(
+                          'Mode Professeur',
+                          textAlign: TextAlign.center,
+                          style: TextStyle(
+                            fontFamily: AppTheme.fontTinos,
+                            fontSize: 20,
+                            fontWeight: FontWeight.bold,
+                            color: Colors.white,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(22, 18, 22, 22),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        const Text(
+                          'Accès réservé à l’enseignant. Ce module sera raccordé lors de l’étape back-end (Supabase Auth & IA).',
+                          textAlign: TextAlign.center,
+                          style: TextStyle(
+                            fontFamily: AppTheme.fontTinos,
+                            fontSize: 15,
+                            color: AppColors.ink,
+                            height: 1.5,
+                          ),
+                        ),
+                        const SizedBox(height: 20),
+                        SizedBox(
+                          width: double.infinity,
+                          child: ElevatedButton(
+                            onPressed: () => Navigator.pop(ctx),
+                            style: ElevatedButton.styleFrom(
+                              backgroundColor: AppColors.navy,
+                              foregroundColor: Colors.white,
+                              padding: const EdgeInsets.symmetric(vertical: 13),
+                              shape: RoundedRectangleBorder(
+                                borderRadius: BorderRadius.circular(10),
+                                side: const BorderSide(color: AppColors.gold, width: 1),
+                              ),
+                            ),
+                            child: const Text(
+                              'Compris',
+                              style: TextStyle(
+                                fontFamily: AppTheme.fontTinos,
+                                fontSize: 15,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
           ),
-        ],
+        ),
       ),
     );
   }
@@ -227,6 +412,25 @@ class AProposScreen extends StatelessWidget {
             ),
 
             const SizedBox(height: 24),
+
+            // Bouton vers le Guide du Lecteur
+            ElevatedButton.icon(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (_) => const GuideScreen()),
+                );
+              },
+              icon: const Icon(Icons.auto_stories_outlined, color: AppColors.goldLight, size: 20),
+              label: const Text('Ouvrir le Guide d’utilisation'),
+              style: ElevatedButton.styleFrom(
+                backgroundColor: AppColors.navy,
+                foregroundColor: Colors.white,
+                padding: const EdgeInsets.symmetric(vertical: 14),
+              ),
+            ),
+
+            const SizedBox(height: 12),
 
             // Bouton de réinitialisation de la progression
             OutlinedButton.icon(

@@ -12,52 +12,86 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Un texte ne relève rarement d'un seul type à l'état pur, mais comporte une **dominante textuelle**. La maîtrise de la typologie permet d'identifier l'intention de l'auteur et la structure du texte."
+          "texte": "Dans la réalité littéraire comme dans la presse, un texte relève rarement d'un seul type à l'état pur : il se caractérise par une **dominante textuelle** (sa visée globale) dans laquelle s'insèrent des séquences secondaires. Maîtriser la **typologie textuelle** dès le Tronc Commun permet d'identifier avec précision l'intention de l'auteur, de repérer l'organisation interne d'un extrait et d'adapter sa propre écriture aux consignes de production écrite."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les cinq grands types de textes et leurs indices linguistiques"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque type de texte répond à une **intention de communication** spécifique (raconter, montrer, convaincre, expliquer ou faire agir) et mobilise des outils grammaticaux reconnaissables : temps verbaux, connecteurs, lexique et organisation de la phrase. Distinguer le **type de texte** (narratif, descriptif, argumentatif, explicatif, prescriptif) du **genre littéraire** (nouvelle, roman, fait divers, plaidoyer, recette) est essentiel : un même genre, comme le roman, combine plusieurs types de séquences."
         },
         {
           "type": "tableau",
           "entetes": [
             "Type de texte",
-            "Intention / Visée",
-            "Caractéristiques & Indices",
-            "Exemples de genres"
+            "Visée & Indices clés",
+            "Genres associés"
           ],
           "lignes": [
             [
-              "Narratif",
-              "Raconter une suite d'événements situés dans le temps et l'espace.",
-              "Temps du récit (passé simple, imparfait), indicateurs chronologiques, schéma narratif.",
-              "Roman, nouvelle, conte, fait divers."
+              "**Narratif**",
+              "Raconter une suite d'actions situées dans le temps. Temps du récit (passé simple, imparfait), indicateurs chronologiques (*soudain, puis, le lendemain*), schéma narratif.",
+              "Roman, nouvelle, conte, autobiographie, fait divers."
             ],
             [
-              "Descriptif",
-              "Donner à voir un personnage, un objet ou un lieu.",
-              "Imparfait, adjectifs qualificatifs, repères spatiaux, figures d'analogie.",
-              "Portrait, paysage dans un récit, guide touristique."
+              "**Descriptif**",
+              "Donner à voir un lieu, un objet ou un personnage (portrait). Imparfait ou présent descriptif, adjectifs qualificatifs, localisateurs spatiaux (*au premier plan, à gauche, au loin*), figures d'analogie.",
+              "Portrait physique et moral, paysage, guide touristique."
             ],
             [
-              "Argumentatif",
-              "Convaincre, persuader ou défendre une thèse face à une antithèse.",
-              "Connecteurs logiques, vocabulaire appréciatif (mélioratif/péjoratif), arguments et exemples.",
-              "Essai, éditorial, plaidoyer, lettre ouverte."
+              "**Argumentatif**",
+              "Convaincre ou persuader le lecteur d'adhérer à une **thèse**. Connecteurs logiques (cause, conséquence, opposition), arguments, exemples, lexique appréciatif (mélioratif/péjoratif).",
+              "Essai, éditorial, plaidoyer, réquisitoire, lettre ouverte."
             ],
             [
-              "Explicatif",
-              "Faire comprendre un phénomène, transmettre un savoir objectif.",
-              "Présent de vérité générale, vocabulaire technique, tournures neutres.",
-              "Article d'encyclopédie, manuel scolaire."
+              "**Explicatif**",
+              "Faire comprendre un phénomène et transmettre un savoir objectif. Présent de vérité générale, ton neutre, définitions, vocabulaire technique ou scientifique.",
+              "Manuel scolaire, article d'encyclopédie, texte scientifique."
             ],
             [
-              "Prescriptif (injonctif)",
-              "Donner des ordres, des conseils, des règles ou des consignes.",
-              "Impératif, infinitif, subjonctif d'obligation, verbes de devoir et pouvoir.",
-              "Recette de cuisine, mode d'emploi, loi, charte."
+              "**Prescriptif** (injonctif)",
+              "Donner des ordres, des conseils, des consignes ou des règles. Impératif, infinitif, présent ou subjonctif d'obligation, verbes *devoir* et *falloir*.",
+              "Recette de cuisine, mode d'emploi, règlement, code de loi."
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "2. Architecture interne : schéma narratif, portrait et argumentation"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le texte **narratif** progresse habituellement selon les cinq étapes du **schéma narratif** : la *situation initiale* (équilibre à l'imparfait), l'*élément perturbateur* (rupture au passé simple), les *péripéties* (actions successives), l'*élément de résolution* et la *situation finale*. Le fait divers journalistique obéit lui aussi à cette dominante narrative, car il relate un événement réel daté, localisé et découpé en péripéties chronologiques."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le texte **descriptif** s'organise quant à lui autour d'un thème-titre (le lieu ou le personnage) décomposé en sous-thèmes reliés par des repères spatiaux (de haut en bas, du général au particulier). Lorsqu'il s'agit d'un personnage, on parle de **portrait**, qui associe traits physiques, allure vestimentaire et caractère psychologique ou moral. Enfin, le texte **argumentatif** repose sur une structure logique : une **thèse** (l'opinion défendue), étayée par des **arguments** rationnels et illustrée par des **exemples** concrets, parfois confrontés à une antithèse que l'auteur réfute."
+        },
+        {
           "type": "exemple",
-          "texte": "**Exemple dans un texte littéraire :**\nDans une nouvelle de Maupassant, le cadre global est **narratif** (on raconte le destin de personnages), mais l'auteur y insère des pauses **descriptives** (le portrait physique des paysans) et des passages **argumentatifs** (débats moraux entre les parents)."
+          "texte": "**Analyse de deux courts extraits contrastés :**\n• *Dominante narrative :* « Soudain, la porte grinça et une silhouette encapuchonnée s'engouffra dans la taverne. » → L'adverbe de rupture *soudain* et les deux verbes d'action au passé simple (*grinça*, *s'engouffra*) font bondir l'action au premier plan.\n• *Dominante descriptive :* « La maison se dressait au bout d'une allée de hêtres centenaires. Sa façade de grès rose s'effritait sous les assauts du vent marin. » → L'imparfait (*se dressait, s'effritait*), les repères spatiaux (*au bout d'une allée*) et les précisions visuelles (*grès rose*) peignent un décor immobile."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. L'hétérogénéité textuelle : dominante et séquences insérées"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans une œuvre littéraire, les types de textes s'entrelacent constamment. Un récit s'interrompt fréquemment pour laisser place à une **pause descriptive** qui plante le décor ou révèle la psychologie d'un héros ; de même, un dialogue entre personnages peut contenir une séquence **argumentative** (lorsqu'un protagoniste cherche à persuader un autre) ou **prescriptive** (lorsqu'un maître donne un ordre). En lecture méthodique, il convient donc toujours d'identifier d'abord la **dominante globale**, puis de relever la fonction précise des séquences secondaires."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Hétérogénéité dans une nouvelle de Maupassant (*Aux champs*) :**\nLe cadre général de la nouvelle est **narratif** (on suit sur vingt ans le destin des familles Tuvache et Vallin). Toutefois, Maupassant y insère dès l'ouverture une séquence **descriptive** (les deux chaumières misérables et les enfants jouant dans la poussière), puis des passages **argumentatifs** au discours direct (lorsque M. d'Hubières tente de convaincre les paysans de lui céder un enfant contre une rente)."
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège fréquent au lycée :** Ne confondez pas le **texte explicatif** et le **texte argumentatif**. L'explicatif répond à la question *« Comment / pourquoi ce phénomène existe-t-il ? »* sur un ton neutre et objectif (ex. : la photosynthèse dans un manuel). L'argumentatif répond à une question controversée en prenant parti (*« Pour ou contre ? »*) avec une thèse défendue contre d'autres opinions. De même, ne confondez pas *genre* (nouvelle, fable) et *type* (narratif, argumentatif)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Un texte possède une **dominante textuelle** mais peut imbriquer plusieurs types de séquences.\n• **Narratif** = raconter (passé simple, chronologie) ; **Descriptif** = donner à voir (imparfait, repères spatiaux, portrait).\n• **Argumentatif** = convaincre (thèse + arguments + exemples + connecteurs logiques).\n• **Explicatif** = faire comprendre objectivement (présent de vérité générale) ; **Prescriptif / injonctif** = ordonner ou conseiller (impératif, infinitif)."
         }
       ],
       "exercices": [
@@ -231,34 +265,86 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Au XIXe siècle, le **réalisme** s'attache à peindre la réalité sociale, y compris dans ses aspects les plus humbles et les plus durs. Guy de Maupassant excelle dans ce genre en observant la société normande et bourgeoise."
+          "texte": "Né au XIXe siècle en réaction contre l'idéalisme et les élans passionnés du romantisme, le **réalisme** ambitionne de peindre la société telle qu'elle est, sans embellissement, dans ses aspects les plus quotidiens comme les plus cruels. Disciple de Gustave Flaubert, **Guy de Maupassant** (1850-1893) porte à sa perfection la **nouvelle réaliste** : un récit bref, resserré autour d'un fait unique, qui éclaire les travers de la paysannerie normande et de la bourgeoisie."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les lois de la nouvelle réaliste et l'effet de réel"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Contrairement au roman qui déploie de multiples intrigues et une galerie nombreuse de personnages sur une longue durée, la **nouvelle** se définit par sa **brièveté**, sa concentration dramatique (un conflit central, peu de personnages) et son dénouement frappant appelé la **chute**. Dans la nouvelle réaliste, cette chute refuse tout miracle ou fin féerique : elle révèle avec ironie ou amertume la dureté des rapports humains et sociaux."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour donner au lecteur l'illusion d'une stricte vérité documentaire — ce que la critique appelle l'**effet de réel** —, l'écrivain réaliste multiplie les procédés d'authentification : ancrage géographique exact (la Normandie, le bourg de **Goderville**, les routes de campagne), notations temporelles précises (un jour de marché), détails matériels concrets (vêtements, repas, sommes d'argent) et reproduction fidèle du langage populaire ou du **patois paysan** dans les dialogues."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Étude comparée : Aux champs (1882) et La Ficelle (1883)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les deux nouvelles de Maupassant étudiées au Tronc Commun illustrent deux versants complémentaires de sa critique sociale : la toute-puissance corruptrice de l'argent dans *Aux champs*, et la mécanique implacable de la rumeur et des préjugés dans *La Ficelle*."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Œuvre étudiée",
-            "Personnages principaux",
-            "Nœud dramatique",
-            "Visée & Critique sociale"
+            "Aspect analysé",
+            "Aux champs (1882)",
+            "La Ficelle (1883)"
           ],
           "lignes": [
             [
-              "Aux champs (1882)",
-              "Les Tuvache (Charlot) et les Vallin (Jean) ; M. et Mme d'Hubières.",
-              "La proposition d'achat d'un enfant contre une rente viagère.",
-              "Dénonciation de la misère paysanne et de la cynique puissance de l'argent ; paradoxe de l'ingratitude filiale."
+              "**Cadre & Milieu**",
+              "Deux chaumières misérables voisines en campagne normande.",
+              "Le marché agricole de Goderville, l'auberge de Jourdain, la mairie."
             ],
             [
-              "La Ficelle (1883)",
-              "Maître Hauchecorne, Maître Malandain, le maire de Goderville.",
-              "L'accusation injuste du vol d'un portefeuille pour avoir ramassé un bout de ficelle.",
-              "Critique des préjugés, de la méfiance campagnarde et de l'acharnement collectif conduisant à la mort d'un innocent."
+              "**Personnages clés**",
+              "Les Tuvache (Charlot), les Vallin (Jean) et le couple bourgeois stérile M. et Mme d'Hubières.",
+              "Maître Hauchecorne (paysan économe), Maître Malandain (bourrelier rival), le maire."
+            ],
+            [
+              "**Nœud dramatique**",
+              "Les d'Hubières proposent d'acheter un enfant contre une rente. Les Tuvache refusent ; les Vallin cèdent Jean.",
+              "Hauchecorne ramasse un bout de ficelle ; Malandain l'accuse à tort d'avoir volé un portefeuille perdu."
+            ],
+            [
+              "**Chute réaliste**",
+              "Jean revient riche vingt ans plus tard ; Charlot insulte ses parents de ne pas l'avoir vendu et les quitte.",
+              "Même après restitution du portefeuille, nul ne croit Hauchecorne, qui meurt rongé par le chagrin et le délire."
+            ],
+            [
+              "**Critique sociale**",
+              "Misère paysanne, cynisme de l'argent bourgeois, paradoxe de l'ingratitude filiale.",
+              "Méfiance campagnarde, calomnie, cruauté de la foule face à l'innocent impuissant."
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Les caractéristiques du réalisme chez Maupassant :**\n• **Ancrage spatio-temporel précis :** La Normandie, le bourg de Goderville, les marchés agricoles.\n• **Fidélité du langage :** Usage du patois et du parler populaire des paysans.\n• **Chute réaliste :** Fin tragique ou désillusionnée, refus de l'idéalisation romantique."
+          "texte": "**Analyse de la chute dans *Aux champs* :**\nPendant vingt ans, la mère Tuvache s'est enorgueillie de sa vertu maternelle face aux Vallin qu'elle jugeait dénaturés. Mais lorsque Jean Vallin revient en calèche, élégant et fortuné, Charlot Tuvache, condamné à la misère, explose contre ses parents : *« C'est-i pas malheureux de m'avoir laissé là ! [...] Vous êtes des manants ! »* La chute renverse brutalement la morale attendue : dans un monde dominé par l'argent, l'amour parental désintéressé est payé d'ingratitude."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Regard ironique et pessimisme de Maupassant"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans *La Ficelle*, Maupassant montre comment un geste anodin — ramasser une ficelle *« par esprit d'économie normande, pensant que tout était bon à ramasser qui peut servir »* — déclenche un engrenage tragique. Bien que le portefeuille soit retrouvé par un valet de ferme, les paysans ricanent et accusent Hauchecorne d'avoir eu un complice. Plus le vieil homme se justifie, plus il paraît coupable. Son agonie finale, où il répète dans son délire *« Une 'tite ficelle... une 'tite ficelle... la voilà, m'sieu le Maire »*, mêle pathétique et cruauté sociale."
+        },
+        {
+          "type": "exemple",
+          "texte": "**L'effet de réel par le langage chez Maupassant :**\nEn transcrivant les élisions et tournures normandes (*« m'sieu le Maire », « une 'tite ficelle », « c'est-i pas malheureux »*), l'écrivain refuse le style artificiel et fait entendre la voix authentique des campagnes. Ce réalisme linguistique renforce la crédibilité sociologique du récit tout en soulignant la distance entre les paysans et les bourgeois cultivés comme les d'Hubières."
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège fréquent à l'examen :** Ne dites jamais que Maupassant « raconte une histoire vraie » au sens journalistique : une nouvelle réaliste reste une **fiction**, mais construite pour paraître *vraisemblable* grâce à l'effet de réel. Attention aussi à ne pas confondre les deux familles dans *Aux champs* : ce sont les **Vallin** qui vendent Jean, et les **Tuvache** qui refusent et subissent la colère de Charlot."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Le **réalisme** (XIXe siècle) peint fidèlement la société, l'argent et les mœurs sans idéalisation romantique.\n• La **nouvelle réaliste** est un récit bref, centré sur un seul drame, clos par une **chute** amère ou ironique.\n• **Effet de réel** : lieux authentiques (Normandie, Goderville), détails matériels précis, dialogues en patois.\n• *Aux champs* dénonce la misère et le pouvoir de l'argent ; *La Ficelle* dénonce la calomnie et la cruauté collective."
         }
       ],
       "exercices": [
@@ -434,34 +520,81 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Selon Tzvetan Todorov, le **fantastique** se caractérise par l'**hésitation** éprouvée par un être qui ne connaît que les lois naturelles face à un événement en apparence surnaturel. Si l'on choisit l'explication rationnelle, on entre dans l'**étrange** ; si l'on accepte le surnaturel, on bascule dans le **merveilleux**."
+          "texte": "Développée au XIXe siècle en marge du romantisme, la **nouvelle fantastique** fait vaciller les certitudes de la raison en introduisant un événement inexplicable au cœur d'un univers parfaitement réel et quotidien. Contrairement au conte de fées où la magie va de soi, le fantastique repose sur le trouble, l'angoisse et l'impossibilité de trancher entre une explication logique et une intervention surnaturelle."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. La définition de Tzvetan Todorov : fantastique, étrange et merveilleux"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Selon le théoricien **Tzvetan Todorov**, le fantastique réside tout entier dans l'**hésitation** éprouvée par un être qui ne connaît que les lois naturelles face à un phénomène en apparence surnaturel. Cette hésitation doit être partagée à la fois par le personnage-narrateur et par le lecteur. Si, au dénouement, une cause purement rationnelle résout le mystère (rêve, folie, illusion d'optique, supercherie), le récit bascule dans l'**étrange**. Si les lois de la réalité sont abandonnées et que le surnaturel est accepté sans surprise (fées, dragons, baguettes magiques), on appartient au **merveilleux**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Deux chefs-d'œuvre au programme : Mérimée et Gautier"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au Tronc Commun, deux nouvelles emblématiques illustrent les grands motifs du fantastique — l'**objet animé** et le **double** (*doppelgänger*) — tout en montrant deux manières différentes de conduire le dénouement."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Œuvre",
-            "Auteur",
-            "Événement surnaturel / Inexplicable",
-            "Interprétation ambiguë"
+            "Critère d'étude",
+            "La Vénus d'Ille (1837) — Mérimée",
+            "Le Chevalier double (1840) — Gautier"
           ],
           "lignes": [
             [
-              "La Vénus d'Ille (1837)",
-              "Prosper Mérimée",
-              "Une statue antique en bronze aux yeux cruels semble s'animer et écraser le jeune marié Alphonse de Peyrehorade.",
-              "Crime crapuleux commis par un rival (l'Espagnol) OU vengeance maléfique de la statue païenne jalouse."
+              "**Cadre & Narrateur**",
+              "Roussillon réaliste ; narrateur à la 1re personne (archéologue parisien rationnel et sceptique).",
+              "Château nordique brumeux (atmosphère médiévale et légendaire) ; narrateur externe."
             ],
             [
-              "Le Chevalier double (1840)",
-              "Théophile Gautier",
-              "Oluf est né sous la double influence de l'étoile verte et de l'étoile rouge ; il doit combattre son double maléfique.",
-              "Combat allégorique de l'homme contre ses propres penchants sombres et le mal intérieur."
+              "**Déclencheur surnaturel**",
+              "Alphonse glisse sa bague de mariage au doigt d'une statue de bronze antique (*Cave amantem*) qui semble refermer sa main.",
+              "Un mystérieux maître chanteur bohémien au corbeau visite Edwige enceinte ; son fils Oluf naît sous deux étoiles (verte et rouge)."
+            ],
+            [
+              "**Manifestation de l'angoisse**",
+              "Bruits de pas métalliques dans la nuit de noces ; Alphonse est retrouvé écrasé, la bague à terre ; la mariée devient folle.",
+              "Oluf souffre d'une nature duelle (ange et démon) et affronte en duel son sosie maléfique, le chevalier à l'étoile rouge."
+            ],
+            [
+              "**Dénouement & Sens**",
+              "**Dénouement ambigu** : crime d'un rival (l'Espagnol) OU vengeance de la statue païenne. Le doute reste intact.",
+              "Oluf vainc son double maléfique et gagne l'amour de la pure Brenda : combat allégorique contre le mal intérieur."
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Procédés de l'écriture fantastique :**\n• **Narration à la première personne :** Témoignage d'un narrateur cultivé mais troublé qui doute de ses propres sens.\n• **Atmosphère nocturne et lugubre :** Tempête, ombres, bruits métalliques inexpliqués.\n• **Champ lexical de l'effroi :** *terreur, frisson, angoisse, spectre, hallucination*."
+          "texte": "**L'ambiguïté savante dans *La Vénus d'Ille* :**\nL'inscription latine gravée sur le socle, *« Cave amantem »* (*« Prends garde si elle t'aime »*), fonctionne comme un présage funeste. Pourtant, Prosper Mérimée choisit un narrateur savant et incrédule qui relève des indices matériels contradictoires : empreintes profondes dans le jardin, mais aussi rancœur de l'Aragonais battu à la paume. Parce que les deux hypothèses (rationnelle et surnaturelle) restent plausibles jusqu'au bout, le texte maintient un fantastique pur."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les procédés d'écriture de l'angoisse fantastique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour rendre crédible l'irruption de l'impossible, l'auteur fantastique ancre d'abord son récit dans un décor banal, précis et rassurant, avant de multiplier les failles. La **narration à la première personne** donne au texte la valeur d'un témoignage vécu : si un homme instruit doute de ses propres yeux, le lecteur doute à son tour. L'atmosphère se charge progressivement d'indices inquiétants : nuit, tempête, brouillard, ombres mouvantes, sons métalliques ou cris d'animaux."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Sur le plan stylistique, le récit fantastique mobilise abondamment les **modalisateurs d'incertitude** — verbes de perception et d'apparence (*sembler, paraître, croire voir, on eût dit*), adverbes de doute (*peut-être, sans doute*) —, les phrases interrogatives et exclamatives, ainsi que le **champ lexical de l'effroi** (*terreur, frisson, angoisse, spectre, hallucination, épouvante*). La statue de Mérimée, loin d'être bienveillante, est ainsi décrite comme chargée d'une *« ironie cruelle »* et d'une méchanceté hautaine."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Le thème du double dans *Le Chevalier double* :**\nDans la nouvelle de Théophile Gautier, l'opposition symbolique entre l'**étoile verte** (pureté, espérance, bonté) et l'**étoile rouge** (colère, sang, mal) traduit le déchirement intérieur d'Oluf. Lorsque le héros terrasse le spectre qui porte son propre visage, le motif fantastique du *double* acquiert une portée morale : pour devenir libre et digne d'aimer Brenda, l'homme doit triompher de ses propres ténèbres."
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège fréquent :** Ne confondez pas **fantastique** et **merveilleux** (ou *fantasy*). Si un dragon parle dans un conte de Perrault ou dans un univers magique sans étonner personne, c'est du **merveilleux**. Pour qu'il y ait **fantastique**, il faut que le surnaturel fasse *scandale* dans un monde réel et suscite l'**hésitation**."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Fantastique (Todorov)** = hésitation durable entre explication rationnelle (**étrange**) et acceptation du surnaturel (**merveilleux**).\n• *La Vénus d'Ille* (Mérimée) : narrateur archéologue, statue de bronze (*Cave amantem*), bague d'Alphonse, dénouement ambigu.\n• *Le Chevalier double* (Gautier) : Oluf, étoile verte vs étoile rouge, thème du **double** vaincu pour mériter Brenda.\n• **Outils clés** : narration en *je*, verbes d'apparence (*sembler, paraître*), décor nocturne, lexique de la terreur (*spectre, angoisse*)."
         }
       ],
       "exercices": [
@@ -638,46 +771,90 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Créée en 1670 devant la cour de Louis XIV, *Le Bourgeois gentilhomme* est une **comédie-ballet** de Molière (musique de Lully). Molière y applique le principe classique : **« Castigat ridendo mores »** (*corriger les mœurs par le rire*)."
+          "texte": "Créée en 1670 devant la cour de Louis XIV au château de Chambord, *Le Bourgeois gentilhomme* est une **comédie-ballet** en cinq actes écrite par **Molière** (Jean-Baptiste Poquelin) sur une musique de **Jean-Baptiste Lully**. Mêlant théâtre parlé, chant et danse, cette pièce magistrale illustre la devise latine de la comédie classique : **« Castigat ridendo mores »**, c'est-à-dire *corriger les mœurs par le rire*."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Intrigue, personnages et satire sociale"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Monsieur Jourdain, riche marchand drapier bourgeois, est dévoré par une obsession ridicule : renier ses origines pour devenir un **gentilhomme** (un noble) et fréquenter l'aristocratie. Il dépense sa fortune sans compter pour engager des maîtres (musique, danse, armes, philosophie) qui se flattent mutuellement avant de se quereller avec vanité dès les premiers actes, tandis que le marquis ruiné **Dorante** le flatte cyniquement pour lui soutirer de l'argent et séduire la marquise **Dorimène** à ses frais."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Face à l'aveuglement de Jourdain, **Madame Jourdain** et la servante **Nicole** incarnent la voix du bon sens populaire et de la raison, rappelant sans cesse au maître sa condition bourgeoise. Le conflit amoureux noue l'intrigue : Jourdain refuse de donner sa fille **Lucile** à l'honnête **Cléonte** parce que celui-ci n'est pas noble. Avec son valet **Covielle**, Cléonte monte alors une mascarade burlesque — la **cérémonie turque** — où il se déguise en fils du Grand Turc et élève Jourdain à la dignité imaginaire de **Mamamouchi**, obtenant ainsi son consentement au mariage."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les cinq grands ressorts du comique chez Molière"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le génie de Molière consiste à superposer le rire immédiat de la farce populaire et la satire fine des travers humains. On distingue traditionnellement cinq formes de comique dans la pièce :"
         },
         {
           "type": "tableau",
           "entetes": [
             "Forme de comique",
-            "Définition",
-            "Exemples dans Le Bourgeois gentilhomme"
+            "Mécanisme",
+            "Exemples dans la pièce"
           ],
           "lignes": [
             [
-              "Comique de gestes",
-              "Coups de bâton, chutes, mimiques, révérences maladroites, déguisements burlesques.",
-              "La scène où Jourdain s'emmêle dans sa robe de chambre ; la bastonnade lors du mamamouchi."
+              "**Comique de gestes**",
+              "Coups de bâton, chutes, mimiques, costumes grotesques, révérences maladroites.",
+              "Jourdain exhibant sa robe d'indienne et ses bas trop serrés ; les coups de bâton de la cérémonie turque."
             ],
             [
-              "Comique de mots",
-              "Répétitions, jeux de mots, calembours, jurons, bégaiements, déformation du latin ou du turc.",
-              "La leçon d'orthographe (prononciation des voyelles A, E, I, O, U) ; le charabia de la turquerie."
+              "**Comique de mots**",
+              "Répétitions, jeux de mots, jurons, déformations de langues, charabia.",
+              "La leçon de phonétique (prononciation des voyelles A, E, I, O, U) ; le faux turc (*« Bel-men », « Mamamouchi »*)."
             ],
             [
-              "Comique de situation",
-              "Quiproquos, malentendus, cachettes, personnages dupés.",
-              "Jourdain prêtant sans fin de l'argent à Dorante croyant séduire Dorimène ; la supercherie du fils du Grand Turc."
+              "**Comique de situation**",
+              "Quiproquos, malentendus, déguisements, personnages dupés sur scène.",
+              "Jourdain offrant des diamants à Dorimène par l'intermédiaire de Dorante qui s'en attribue le mérite ; la ruse du fils du Grand Turc."
             ],
             [
-              "Comique de caractère",
-              "Exagération ridicule d'un défaut obsessionnel (avarice, prétention, vanité).",
-              "La manie aveugle de Jourdain de singer les nobles gentilshommes au mépris du bon sens."
+              "**Comique de caractère**",
+              "Exagération obsessionnelle d'un défaut psychologique (vanité, naïveté).",
+              "La folie aveugle de Jourdain qui veut singer la noblesse au mépris de sa famille et du bon sens."
             ],
             [
-              "Comique de mœurs",
-              "Satire d'un groupe social ou d'une époque donnée.",
-              "Critique des bourgeois parvenus qui renient leur classe et des nobles parasites ruinés qui les exploitent."
+              "**Comique de mœurs**",
+              "Satire d'une classe sociale, d'un métier ou d'une époque.",
+              "Critique des bourgeois parvenus, des nobles parasites (Dorante) et des maîtres pédants et cupides."
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Extrait célèbre (Acte II, scène 4) :**\n*Maître de philosophie :* « Tout ce qui est prose n'est point vers ; et tout ce qui n'est point vers est prose. »\n*Monsieur Jourdain :* « Par ma foi ! il y a plus de quarante ans que je dis de la prose sans que j'en susse rien, et je vous suis le plus obligé du monde de m'avoir appris cela ! »"
+          "texte": "**La célèbre leçon de philosophie (Acte II, scène 4) :**\n*Maître de philosophie :* « Tout ce qui est prose n'est point vers ; et tout ce qui n'est point vers est prose. »\n*M. Jourdain :* « Par ma foi ! il y a plus de quarante ans que je dis de la prose sans que j'en susse rien, et je vous suis le plus obligé du monde de m'avoir appris cela ! »\n→ Cette réplique combine **comique de mots** (évidence tautologique présentée comme un grand savoir) et **comique de caractère** (naïveté émerveillée de Jourdain face à un pédant qui l'exploite)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Le lexique essentiel du texte théâtral"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une pièce de théâtre — écrite par un **dramaturge** — présente une double énonciation : les personnages se parlent entre eux tout en s'adressant indirectement au public. Le texte comporte les **répliques** (paroles prononcées) et les **didascalies** (indications scéniques en italique précisant le décor, les gestes, les entrées ou le ton). L'intrigue suit une progression rigoureuse : la **scène d'exposition** (acte I, qui présente personnages, lieu et conflit), le nœud, les péripéties et le **dénouement** (règlement final du conflit, heureux dans la comédie)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Plusieurs procédés dynamisent le dialogue dramatique : le **monologue** (longue tirade d'un personnage seul sur scène livrant ses pensées secrètes), l'**aparté** (réplique adressée au public que les autres personnages feignent de ne pas entendre, créant une connivence comique), le **quiproquo** (malentendu où deux personnages se méprennent sur l'objet de leur échange) et la **stichomythie** (enchaînement rapide de répliques très courtes qui accélère le rythme d'une dispute)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Double visée critique de Molière :**\nOn réduit parfois la pièce à la moquerie d'un bourgeois naïf. En réalité, Molière renvoie dos à dos **deux classes sociales** : le bourgeois parvenu qui renie son mérite pour des apparences creuses, mais aussi l'aristocrate malhonnête (**Dorante**) qui vend son titre et son honneur pour escroquer un roturier. Le titre même de la pièce — *Le Bourgeois gentilhomme* — est un **oxymore social** soulignant l'absurdité du projet de Jourdain."
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège fréquent :** Ne confondez pas **didascalies** et **répliques** (les didascalies ne sont jamais prononcées par les comédiens), ni **monologue** (le personnage est seul sur scène) et **aparté** (d'autres personnages sont présents mais ne sont pas censés entendre)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• *Le Bourgeois gentilhomme* (1670) est une **comédie-ballet** de Molière et Lully : *Castigat ridendo mores* (corriger les mœurs par le rire).\n• **Personnages** : M. Jourdain (vanité), Mme Jourdain & Nicole (bon sens), Dorante (noble escroc), Cléonte & Covielle (ruse du **Mamamouchi**).\n• **5 comiques** : gestes, mots, situation, caractère, mœurs.\n• **Lexique théâtral** : dramaturge, didascalies, exposition, dénouement, monologue, aparté, quiproquo, stichomythie."
         }
       ],
       "exercices": [
@@ -848,34 +1025,67 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Dans la narration littéraire au passé, l'**imparfait** et le **passé simple** se complètent rigoureusement pour organiser la hiérarchie des événements et le regard du lecteur."
+          "texte": "Dans le récit littéraire au passé, l'**imparfait** et le **passé simple** forment un couple indissociable qui structure la perspective narrative. À la manière d'un metteur en scène au cinéma, l'écrivain emploie l'imparfait pour installer le décor et la durée en **arrière-plan**, puis fait surgir le passé simple pour projeter au **premier plan** les événements décisifs qui font progresser l'intrigue."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Opposition aspectuelle : arrière-plan (imparfait) et premier plan (passé simple)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La différence fondamentale entre les deux temps tient à leur **aspect verbal**, c'est-à-dire la façon dont l'action est envisagée dans son déroulement. L'**imparfait** présente un aspect **non sécant (duratif, non borné)** : on voit l'action en train de se dérouler, sans préciser ni son début ni sa fin. À l'inverse, le **passé simple** présente un aspect **sécant (borné, achevé)** : l'action est saisie globalement, délimitée dans le temps, même si elle a duré plusieurs années (*« Il régna trente ans »*)."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Temps verbal",
-            "Plan dans le récit",
-            "Aspect & Durée",
-            "Valeurs fondamentales"
+            "Temps du récit",
+            "Plan & Aspect",
+            "Valeurs principales"
           ],
           "lignes": [
             [
-              "Passé simple",
-              "Premier plan (progression)",
-              "Aspect sécant/délimité, action achevée, ponctuelle.",
-              "1. Action soudaine et brève.\n2. Actions successives faisant avancer l'intrigue.\n3. Action délimitée dans le temps."
+              "**Imparfait**",
+              "Arrière-plan (cadre, décor) ; aspect duratif, non délimité.",
+              "1. **Description** (portrait, paysage, atmosphère).\n2. **Habitude / répétition** (imparfait itératif : *tous les soirs, chaque été*).\n3. **Action durable ou simultanéité** (*pendant que...*)."
             ],
             [
-              "Imparfait",
-              "Arrière-plan (décor, cadre)",
-              "Aspect non sécant/duratif, non délimité dans le temps.",
-              "1. Description (portrait, paysage).\n2. Action durable ou inachevée (simultanéité).\n3. Répétition / habitude (itératif)."
+              "**Passé simple**",
+              "Premier plan (progression) ; aspect borné, action achevée.",
+              "1. **Action soudaine et brève** (souvent annoncée par *soudain, tout à coup*).\n2. **Succession chronologique** d'actions faisant avancer l'intrigue.\n3. **Action délimitée** dans le passé."
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Exemple d'alternance :**\n*Le vent soufflait* avec violence et la mer *griffait* les rochers (arrière-plan descriptif à l'imparfait). Soudain, un éclair *déchira* la nuit et un cri terrifiant *retentit* dans la cabine (premier plan, actions ponctuelles et successives au passé simple)."
+          "texte": "**Analyse d'une alternance narrative :**\n« Le vent *soufflait* avec violence et la mer *griffait* les rochers. Tous les soirs, le vieux gardien *allumait* le phare. Soudain, un éclair *déchira* la nuit ; le marin *saisit* sa lanterne, *franchit* le seuil et *courut* vers la jetée. »\n• *soufflait, griffait* : imparfait de **description** (décor en arrière-plan).\n• *allumait* : imparfait d'**habitude** (itératif, signalé par *tous les soirs*).\n• *déchira* : passé simple d'**action soudaine** (rupture annoncée par *soudain*).\n• *saisit, franchit, courut* : passé simple de **succession rapide** (premier plan)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Nuances contextuelles : simultanéité et imparfait de rupture"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque deux actions durables se déroulent en même temps dans le passé, elles se mettent toutes deux à l'imparfait : *« Pendant que les soldats **dormaient**, le général **préparait** la stratégie. »* C'est la valeur de **simultanéité**. Si une action brève vient interrompre une action en cours, l'action en cours reste à l'imparfait tandis que l'événement perturbateur passe au passé simple : *« Il **marchait** dans la forêt quand, tout à coup, un coup de fusil **éclata**. »*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Maîtriser la morphologie du passé simple"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour rédiger un récit au passé sans faute, il faut connaître les quatre séries de terminaisons du passé simple de l'indicatif :\n• **Verbes en -er (1er groupe + aller)** : *-ai, -as, -a, -âmes, -âtes, -èrent* (*il décida, ils marchèrent*).\n• **Verbes du 2e groupe et nombreux verbes du 3e groupe (en -i-)** : *-is, -is, -it, -îmes, -îtes, -irent* (*ils finirent, il prit, il écrivit, il vit*).\n• **Verbes du 3e groupe en -u-** : *-us, -us, -ut, -ûmes, -ûtes, -urent* (*il voulut, il put, il sut, ils furent, ils eurent*).\n• **Verbes tenir, venir et leurs composés (en -in-)** : *-ins, -ins, -int, -înmes, -întes, -inrent* (*il vint, ils tinrent*)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Conjugaisons irrégulières fréquentes dans les récits littéraires :**\n• *Être* → je fus, il fut, **ils furent** (*« Ils furent surpris par l'ouragan »*).\n• *Avoir* → j'eus, il eut, ils eurent.\n• *Prendre* → je pris, **il prit**, ils prirent (et non *prendit*).\n• *Vouloir* → **il voulut** ; *Écrire* → **il écrivit** ; *Faire* → il fit ; *Savoir* → il sut."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges orthographiques majeurs au passé simple :**\n1. **Jamais d'accent circonflexe à la 3e personne du singulier** de l'indicatif : on écrit *il prit, il fut, il voulut* (l'accent circonflexe *qu'il prît, qu'il fût* appartient au subjonctif imparfait !).\n2. À la 1re personne du singulier des verbes du 1er groupe, ne confondez pas le passé simple (**je parlai**, sans *-s*) avec l'imparfait (**je parlais**, avec *-s*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Imparfait** = arrière-plan, aspect duratif/non borné : **description**, **habitude** (itératif) et **simultanéité**.\n• **Passé simple** = premier plan, aspect borné/achevé : **action soudaine** (*soudain, tout à coup*) et **succession d'actions**.\n• Terminaisons du 1er groupe au passé simple : *-ai, -as, -a, -âmes, -âtes, -èrent*.\n• Attention aux formes clés : *il prit* (sans accent), *il écrivit*, *il voulut*, *ils furent*."
         }
       ],
       "exercices": [
@@ -1047,46 +1257,86 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "L'**énonciation** est l'acte de production d'un énoncé par un locuteur s'adressant à un destinataire dans un lieu et un temps donnés. Un énoncé peut être **ancré dans la situation d'énonciation** (discours) ou **coupé de la situation** (récit objectif)."
+          "texte": "Tout texte est le produit d'un acte individuel de parole appelé **énonciation** : un **locuteur** (ou énonciateur) s'adresse à un **destinataire** (ou interlocuteur) dans un lieu et à un moment précis. Analyser l'énonciation et la **modalisation**, c'est repérer si l'auteur s'efface derrière une apparente neutralité ou s'il laisse transparaître son jugement, ses émotions et son degré de certitude."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Énoncé ancré et énoncé coupé de la situation d'énonciation"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un énoncé **ancré dans la situation d'énonciation** (le *discours* : dialogue, lettre, article d'opinion, théâtre) ne se comprend pleinement que par référence au moment et au lieu où parle le locuteur. Il se reconnaît aux pronoms de 1re et 2e personnes (*je, tu, nous, vous*), aux temps liés au présent (présent, passé composé, futur) et aux **déictiques** — des repères spatiaux et temporels dépendant de la situation (*ici, maintenant, hier, demain, ce matin*)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À l'inverse, un énoncé **coupé de la situation d'énonciation** (le *récit historique ou littéraire objectif*) efface les traces directes du locuteur : il emploie la 3e personne (*il, elle, ils*), les temps du récit (passé simple, imparfait, plus-que-parfait) et des repères temporels autonomes (*la veille, le lendemain, en 1882*). Toutefois, même un récit à la 3e personne peut devenir subjectif dès que le narrateur utilise des **modalisateurs**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Objectivité, subjectivité et outils de la modalisation"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'**objectivité** consiste à exposer des faits vérifiables sans laisser transparaître d'émotion ni d'avis personnel (comme dans une définition de physique ou un rapport scientifique). La **subjectivité**, au contraire, traduit la prise de position du locuteur grâce aux **modalisateurs** : des mots ou tournures qui expriment un jugement de valeur (appréciatif), un sentiment (affectif) ou un degré de certitude (épistémique)."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Procédé de modalisation",
-            "Définition",
-            "Exemples d'outils linguistiques"
+            "Outil de modalisation",
+            "Nuance exprimée",
+            "Exemples précis"
           ],
           "lignes": [
             [
-              "Vocabulaire mélioratif (élogieux)",
-              "Traduit un jugement de valeur positif, valorisant.",
-              "*Admirable, sublime, prodige, triomphal, éclatant.*"
+              "**Lexique mélioratif** (laudatif)",
+              "Jugement favorable, éloge, admiration.",
+              "*Remarquable, sublime, admirable, triomphal, prodige.*"
             ],
             [
-              "Vocabulaire péjoratif (dépréciatif)",
-              "Traduit un jugement de valeur négatif, critique.",
-              "*Médiocre, monstrueux, prétentieux, hideux, pitoyable.*"
+              "**Lexique péjoratif** (dépréciatif)",
+              "Jugement négatif, mépris, critique ; suffixes *-âtre, -aille*.",
+              "*Méprisable, hideux, parvenu, s'arroger (un droit), verdâtre, ferraille.*"
             ],
             [
-              "Adverbes et locutions de doute ou certitude",
-              "Nuancent le degré d'adhésion du locuteur à sa proposition.",
-              "*Certainement, indubitablement, peut-être, sans doute, probablement.*"
+              "**Adverbes modalisateurs**",
+              "Certitude, doute ou appréciation affective.",
+              "*Incontestablement, certainement* (certitude) ; *peut-être, vraisemblablement* (doute) ; *malheureusement, hélas* (regret)."
             ],
             [
-              "Verbes d'opinion et de sentiment",
-              "Indiquent l'attitude mentale de celui qui s'exprime.",
-              "*Je pense, j'estime, je redoute, il me semble, prétendre.*"
+              "**Verbes d'opinion et d'apparence**",
+              "Point de vue personnel, réserve ou impression.",
+              "*Je pense, j'estime, je redoute, prétendre, il semble que, il paraît que.*"
             ],
             [
-              "Modes conditionnel et subjonctif",
-              "Marquent l'incertitude, l'hypothèse ou le souhait.",
-              "*Il viendrait demain (conditionnel d'information non confirmée).*"
+              "**Modes & figures**",
+              "Information non confirmée, politesse, moquerie indirecte.",
+              "Conditionnel d'incertitude (*le ministre démissionnerait*), conditionnel de politesse (*je voudrais*), **antiphrase** (ironie)."
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Différence entre énoncé neutre et énoncé modalisé :**\n• *Neutre :* « Cet homme a construit une maison au sommet de la colline. »\n• *Modalisé :* « Ce richissime parvenu a hélas défiguré la colline avec une hideuse bâtisse prétentieuse. »"
+          "texte": "**Comparaison entre énoncé neutre et énoncé fortement modalisé :**\n• *Neutre (objectif) :* « Cet homme a construit une maison au sommet de la colline. »\n• *Modalisé (subjectif) :* « Ce richissime *parvenu* a *hélas défiguré* la colline avec une *hideuse bâtisse prétentieuse*. »\n→ L'adverbe affectif (*hélas*), le verbe critique (*défiguré*) et les adjectifs péjoratifs (*hideuse, prétentieuse*) révèlent la condamnation indignée du locuteur."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Le conditionnel et l'ironie : deux modalisateurs subtils"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans la presse, le **conditionnel d'information non confirmée** (*« Selon certaines rumeurs, le ministre démissionnerait »*) permet au journaliste de rapporter un fait sous réserve, sans s'engager sur sa vérité. Dans la conversation, le **conditionnel de politesse** (*« Je voudrais vous demander un renseignement »*) atténue une demande directe. Enfin, l'**ironie** constitue une forme redoutable de modalisation critique : elle repose souvent sur l'**antiphrase**, qui consiste à dire le contraire de ce que l'on pense pour mieux tourner une personne ou une situation en dérision."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Repérage en contexte :**\n1. *« Cet individu **s'est arrogé** le droit de parler au nom de tous. »* → Le seul choix du verbe *s'arroger* (s'attribuer illégitimement) suffit à exprimer un jugement péjoratif sans même ajouter d'adjectif.\n2. *« **Malheureusement**, le projet a été abandonné. »* → L'adverbe en tête de phrase modalise toute la proposition en traduisant le regret personnel de l'énonciateur."
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège fréquent :** Ne croyez pas que la présence du pronom *« je »* soit indispensable pour qu'un texte soit subjectif. Un article écrit à la 3e personne peut être violemment modalisé par ses adjectifs (*déplorable, remarquable*), ses guillemets de distance ou son conditionnel de doute."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Énoncé ancré** (discours) : pronoms *je/tu/nous/vous* et **déictiques** (*ici, maintenant, demain*) ; **énoncé coupé** (récit) : 3e personne et passé simple.\n• Les **modalisateurs** traduisent la subjectivité : lexique **mélioratif** ou **péjoratif** (y compris suffixes *-âtre, -aille*), adverbes (*incontestablement, malheureusement*), verbes (*il semble que, prétendre*).\n• Le **conditionnel** marque le doute journalistique ou la politesse ; l'**ironie** critique par **antiphrase**."
         }
       ],
       "exercices": [
@@ -1264,34 +1514,81 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Un énoncé véhicule souvent deux niveaux de sens : ce qui est dit explicitement (**l'explicite**) et ce qui est suggéré sans être formulé de manière littérale (**l'implicite**). L'implicite se divise en deux catégories majeures : le **présupposé** et le **sous-entendu**."
+          "texte": "Tout message humain ne se limite pas à ce qui est écrit ou prononcé littéralement. Derrière le niveau **explicite** (le sens clair, formulé noir sur blanc) se cache souvent un niveau **implicite**, que le lecteur ou l'auditeur doit reconstruire par déduction. En linguistique comme en analyse littéraire, on distingue deux mécanismes majeurs de l'implicite : le **présupposé** et le **sous-entendu**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Explicite, présupposé et sous-entendu : définitions et fonctionnement"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **présupposé** est une information inscrite directement dans la **structure linguistique** de la phrase grâce à un mot déclencheur (un verbe aspectuel, un adverbe, un groupe nominal). Il fait partie intégrante de la signification grammaticale de l'énoncé : on ne peut pas le nier sans se contredire. Le **sous-entendu**, quant à lui, ne dépend pas d'un mot isolé mais du **contexte d'énonciation** (situation, intonation, culture partagée). Il relève de la pragmatique : l'auditeur le devine entre les lignes, mais le locuteur conserve toujours la possibilité de le désavouer en disant *« Ce n'est pas ce que j'ai dit ! »*."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Catégorie d'implicite",
-            "Définition & Mécanisme",
-            "Résistance à la négation",
-            "Exemple d'énoncé"
+            "Critère",
+            "Présupposé",
+            "Sous-entendu"
           ],
           "lignes": [
             [
-              "Présupposé",
-              "Information inscrite dans la structure sémantique même de la phrase. Elle reste vraie même si on nie la phrase.",
-              "Reste vrai : « Il n'a pas cessé de fumer » présuppose toujours qu'il fumait.",
-              "« Pierre a cessé de fumer » → Présupposé : Pierre fumait auparavant."
+              "**Origine du sens**",
+              "Inscrit dans la **langue** via un déclencheur lexical ou grammatical.",
+              "Produit par le **contexte**, la situation ou l'intonation (pragmatique)."
             ],
             [
-              "Sous-entendu",
-              "Information transmise indirectement dépendant du contexte d'énonciation. L'émetteur peut nier avoir voulu la dire.",
-              "Peut être désavoué par l'émetteur selon la situation.",
-              "« Il fait un peu froid ici » (dans une pièce où une fenêtre est ouverte) → Sous-entendu : « Fermez la fenêtre s'il vous plaît »."
+              "**Test de négation**",
+              "**Résiste** à la négation et à l'interrogation (reste toujours vrai).",
+              "**Ne résiste pas** : peut être nié ou contesté par le locuteur."
+            ],
+            [
+              "**Déclencheurs typiques**",
+              "Verbes (*cesser, recommencer, continuer*), adverbes (*encore, enfin, même, cette fois-ci*).",
+              "Remarque anodine, question indirecte, **ironie** par antiphrase."
+            ],
+            [
+              "**Exemple clé**",
+              "« Pierre a cessé de fumer. » → Présupposé : Pierre fumait auparavant.",
+              "« Il fait un peu froid ici. » (fenêtre ouverte) → Sous-entendu : *Fermez la fenêtre*."
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "2. Le test linguistique de la négation et les déclencheurs de présupposé"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour vérifier avec certitude qu'une information est bien un **présupposé**, on applique le **test de la négation** (ou de l'interrogation). Prenons la phrase : *« Le ciel recommence à s'assombrir. »* Si on la met à la forme négative (*« Le ciel ne recommence pas à s'assombrir »*) ou interrogative (*« Le ciel recommence-t-il à s'assombrir ? »*), une information demeure inchangée : **le ciel s'était déjà assombri auparavant**. C'est le verbe *recommencer* qui encode obligatoirement cette antériorité."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "De nombreux outils de la langue fonctionnent comme des déclencheurs de présupposés : les verbes aspectuels (*continuer de, cesser de, redevenir*), les adverbes de temps ou de réitération (*encore, déjà, toujours, enfin, cette fois-ci*) et les adverbes scalaires comme *même*. Ainsi, dans *« As-tu **enfin** fini tes devoirs ? »*, l'adverbe *enfin* présuppose une attente jugée trop longue ; dans *« **Même** Karim a obtenu une excellente note »*, *même* place Karim au rang le plus inattendu et laisse entendre que l'épreuve était facile ou que Karim réussit rarement."
+        },
+        {
           "type": "exemple",
-          "texte": "**Autre exemple :**\n« Ali a réussi son examen cette fois-ci. »\n• *Présupposé :* Ali avait déjà passé l'examen auparavant et avait échoué (induit par le connecteur temporel *cette fois-ci*).\n• *Sous-entendu possible :* Habituellement, Ali ne travaille pas assez ou a eu beaucoup de chance."
+          "texte": "**Décomposition complète d'un énoncé :**\n*« Ali a réussi son examen cette fois-ci. »*\n• **Sens explicite :** Ali a obtenu son examen à cette session.\n• **Présupposé :** Ali avait déjà passé cet examen auparavant et avait échoué (déclenché par *cette fois-ci* ; même si l'on dit *« Ali n'a pas réussi cette fois-ci »*, l'échec antérieur reste présupposé).\n• **Sous-entendu possible :** Habituellement, Ali manque de sérieux, ou bien il a eu de la chance cette fois."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. L'implicite en littérature et dans la persuasion"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'implicite est une arme redoutable dans la vie quotidienne, la publicité et la littérature. Dans la conversation, il permet de formuler un reproche ou une demande avec politesse ou finesse : dire à midi *« Tiens, ta montre est encore arrêtée ! »* sous-entend poliment que l'interlocuteur est en retard. En littérature, des écrivains comme **Molière** ou **Voltaire** ont abondamment exploité le sous-entendu et la **tonalité ironique** (feindre de louer pour mieux blâmer) afin de critiquer les puissants, déjouer la censure royale et éveiller l'esprit critique du lecteur."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Sous-entendu et ironie par antiphrase :**\nPrononcer *« Quel temps magnifique pour une promenade ! »* sous un déluge d'orage produit un contraste immédiat entre le sens explicite (éloge du temps) et la réalité vécue. Le destinataire comprend aussitôt le **sous-entendu ironique** (antiphrase) : *« Ce temps est épouvantable, impossible de sortir. »* De même, écrire *« Monsieur Jourdain continue d'engager des maîtres à grands frais »* présuppose qu'il le faisait déjà et sous-entend sa folie dépensière."
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège fréquent à l'examen :** Ne confondez pas présupposé et sous-entendu ! Appliquez toujours le **test de la négation** au brouillon : si l'information implicite disparaît ou peut être reniée, c'est un **sous-entendu** ; si elle reste immuablement vraie grâce à un mot précis (*encore, continuer, cesser*), c'est un **présupposé**."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Explicite** = dit clairement ; **Implicite** = suggéré sans être formulé littéralement.\n• **Présupposé** : lié à un mot déclencheur (*cesser, recommencer, continuer, encore, enfin, même*) ; il **résiste à la négation et à l'interrogation**.\n• **Sous-entendu** : dépend du **contexte** et de l'intonation ; le locuteur peut toujours le nier.\n• L'**ironie** (antiphrase) et la satire classique (Molière, Voltaire) exploitent l'implicite pour critiquer avec finesse."
         }
       ],
       "exercices": [
@@ -1463,52 +1760,87 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Une **phrase complexe** contient au moins deux propositions comportant chacune un verbe conjugué. Les propositions peuvent être reliées par **juxtaposition** (virgule, point-virgule), **coordination** (mais, ou, et, donc, or, ni, car) ou **subordination** (proposition principale + subordonnée)."
+          "texte": "Alors qu'une phrase simple ne comporte qu'un seul verbe conjugué (une seule proposition indépendante), une **phrase complexe** réunit au moins deux verbes conjugués, donc plusieurs propositions. Maîtriser l'architecture de la phrase complexe permet d'articuler des idées nuancées (cause, conséquence, concession, but) et d'éviter les fautes de construction ou de mode verbal en rédaction."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les trois modes de liaison : juxtaposition, coordination et subordination"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans une phrase complexe, les propositions peuvent s'enchaîner selon trois procédés distincts :\n• La **juxtaposition** : deux propositions indépendantes sont placées côte à côte et séparées par un signe de ponctuation faible (virgule, point-virgule ou deux-points), sans mot de liaison (*« La foule riait ; Hauchecorne pâlissait. »*).\n• La **coordination** : deux propositions indépendantes sont reliées par une **conjonction de coordination** (*mais, ou, et, donc, or, ni, car*) ou un adverbe de liaison (*puis, cependant, en effet*).\n• La **subordination** : une proposition **subordonnée** dépend grammaticalement d'une proposition **principale**, à laquelle elle est rattachée par un mot subordonnant (pronom relatif ou conjonction de subordination)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Panorama des propositions subordonnées"
         },
         {
           "type": "tableau",
           "entetes": [
             "Type de subordonnée",
-            "Mot subordonnant",
-            "Fonction dans la phrase",
-            "Exemple illustratif"
+            "Mot subordonnant & Fonction",
+            "Exemple analysé"
           ],
           "lignes": [
             [
-              "Relative",
-              "Pronom relatif (qui, que, dont, où, lequel...)",
-              "Complément de l'antécédent (expansion du nom).",
-              "L'homme *qui ramassait la ficelle* était méprisé."
+              "**Relative**",
+              "Pronom relatif (*qui, que, dont, où, lequel*). Complément de l'**antécédent** nominal.",
+              "« La statue *qui se dresse dans le parc* effraie les passants. »"
             ],
             [
-              "Complétive (conjonctive pure)",
-              "Conjonction « que »",
-              "COD du verbe de la proposition principale.",
-              "Le maire pense *que l'accusé ment*."
+              "**Complétive** (conjonctive pure)",
+              "Conjonction *que* après un verbe (sans antécédent). Fonction **COD** du verbe principal.",
+              "« Les juges estiment *que l'affaire est classée*. »"
             ],
             [
-              "Circonstancielle de cause",
-              "Parce que, puisque, comme, vu que...",
-              "Complément circonstanciel de cause.",
-              "Il fut condamné *parce que nul ne le croyait*."
+              "**Circonstancielle de cause**",
+              "*Parce que, puisque, comme, vu que* (+ indicatif). Exprime la raison.",
+              "« Les Tuvache refusèrent *parce qu'ils aimaient leur fils*. »"
             ],
             [
-              "Circonstancielle de conséquence",
-              "De sorte que, si bien que, tellement... que",
-              "Complément circonstanciel de conséquence.",
-              "Il eut si peur *qu'il pâlit affreusement*."
+              "**Circonstancielle de conséquence**",
+              "*Si... que, tellement... que, de sorte que* (+ indicatif). Exprime le résultat.",
+              "« Il a tellement travaillé *qu'il a réussi avec mention*. »"
             ],
             [
-              "Circonstancielle de concession / opposition",
-              "Bien que (+ subj.), quoique, alors que...",
-              "Complément circonstanciel d'opposition / concession.",
-              "*Bien qu'il criât son innocence*, la foule riait."
+              "**Circonstancielle de concession / opposition**",
+              "*Bien que, quoique* (+ **subjonctif**), *alors que* (+ indicatif). Obstacle non empêchant.",
+              "« *Bien que la nuit fût glaciale*, Oluf poursuivit sa route. »"
+            ],
+            [
+              "**Circonstancielle de but**",
+              "*Pour que, afin que* (+ **subjonctif** obligatoire). Exprime l'intention visée.",
+              "« Covielle se déguise *pour que Cléonte épouse Lucile*. »"
             ]
           ]
         },
         {
+          "type": "sous_titre",
+          "texte": "3. Choisir le bon pronom relatif et le bon mode verbal"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans la **subordonnée relative**, le choix du pronom dépend de sa fonction dans la subordonnée : **qui** est sujet, **que** est COD, **où** remplace un complément circonstanciel de lieu ou de temps (*« La ville **où** est né Molière est Paris »*), et **dont** remplace tout complément introduit par la préposition *de* (*débattre de* → *« Voici le document **dont** nous avons débattu »* ; *parler de* → *« Le livre **dont** il parle »*)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans les subordonnées conjonctives, le **mode verbal** est rigoureusement codifié : les verbes d'opinion ou de déclaration à la forme affirmative commandent l'**indicatif** (*« Je sais qu'il vient »*), tandis que les verbes de volonté, d'exigence ou de sentiment commandent le **subjonctif** (*« Le maître d'armes exige que Jourdain **prenne** son épée »*). De même, les conjonctions de **but** (*pour que, afin que*) et de **concession** (*bien que, quoique*) exigent systématiquement le **subjonctif**."
+        },
+        {
           "type": "exemple",
-          "texte": "**Attention à la distinction essentielle entre « que » pronom relatif et « que » conjonction :**\n• *Relative :* « La nouvelle [que Maupassant a écrite] est poignante. » → 'que' a pour antécédent le nom « nouvelle » (fonction COD de 'a écrite').\n• *Complétive :* « Je sais [que Maupassant a écrit cette nouvelle]. » → 'que' suit le verbe 'sais' et introduit la complétive sans antécédent nominal."
+          "texte": "**Distinction capitale entre « que » pronom relatif et « que » conjonction :**\n• *Subordonnée relative :* « La nouvelle [**que** Maupassant a écrite] est poignante. » → *que* suit immédiatement le nom *nouvelle* (son antécédent) et peut être remplacé par *laquelle* ; il est COD de *a écrite*.\n• *Subordonnée complétive :* « Je sais [**que** Maupassant a écrit cette nouvelle]. » → *que* suit le verbe *sais*, n'a aucun antécédent nominal, et la subordonnée entière est COD de *sais*."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Articuler cause, conséquence et concession dans un même contexte :**\n• *Cause :* « Hauchecorne fut accusé **parce que** Malandain le détestait. »\n• *Conséquence :* « La comédie est **si** divertissante **que** les spectateurs éclatent de rire. »\n• *Concession :* « **Bien qu'**il clamât son innocence, nul ne voulut le croire. »"
+        },
+        {
+          "type": "piege",
+          "texte": "**Trois pièges classiques à éviter absolument :**\n1. N'utilisez jamais l'indicatif après **bien que** ou **pour que** : on ne dit pas *« bien qu'il pleut »* mais *« bien qu'il **pleuve** »*.\n2. N'utilisez pas *que* à la place de **dont** devant un verbe construit avec *de* : on dit *« le film **dont** je te parle »* (et non *que je te parle*).\n3. Ne confondez pas *ou* (conjonction de coordination = choix) et **où** (pronom relatif de lieu/temps, avec accent grave)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Trois liaisons dans la phrase complexe : **juxtaposition** (ponctuation faible), **coordination** (*mais, ou, et, donc, or, ni, car*) et **subordination**.\n• **Relative** = complète un nom antécédent (*qui, que, dont, où*) ; **Complétive** = COD d'un verbe après *que*, sans antécédent.\n• **dont** remplace un complément introduit par *de* ; **où** marque le lieu ou le temps.\n• **Subjonctif obligatoire** après les verbes d'exigence (*exiger que*), la concession (*bien que, quoique*) et le but (*pour que, afin que*)."
         }
       ],
       "exercices": [
@@ -1682,46 +2014,82 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Pour assurer la fluidité d'un texte et éviter les répétitions monotones, l'écrivain utilise des **reprises anaphoriques**. Une anaphore est la reprise d'un élément déjà mentionné précédemment dans le discours."
+          "texte": "Un texte n'est pas une simple suite de phrases isolées : il forme un tissu continu dont les fils sont noués par la **cohésion textuelle**. Cette cohésion repose sur deux piliers complémentaires : les **connecteurs logiques** (qui articulent les idées) et les **reprises anaphoriques**, qui permettent de désigner un même être, objet ou concept tout au long du texte sans tomber dans la répétition lourde et monotone."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Qu'est-ce qu'une anaphore ? Antécédent, anaphore et cataphore"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En grammaire textuelle, une **anaphore** est un mot ou un groupe de mots qui reprend un élément déjà mentionné auparavant dans le texte, appelé son **antécédent** (ou **référent**). Sans reprises anaphoriques, le style devient maladroit et répétitif (*« Hauchecorne vit une ficelle. Hauchecorne ramassa la ficelle... »*). À l'inverse, lorsque le substitut précède son référent et l'annonce vers l'avant pour créer un effet d'attente ou de suspense (*« Dès qu'**il** entra, **Jean** comprit le drame »*), on parle de **cataphore**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Reprises pronominales et reprises lexicales"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "On classe les reprises anaphoriques en deux grandes familles : les **anaphores pronominales** (qui emploient des pronoms grammaticaux) et les **anaphores lexicales** (qui emploient des noms ou groupes nominaux variés)."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Type d'anaphore",
+            "Type de reprise",
             "Procédé linguistique",
-            "Exemple concret"
+            "Exemple en contexte"
           ],
           "lignes": [
             [
-              "Anaphore pronominale",
-              "Remplacement par un pronom personnel, démonstratif, possessif ou relatif.",
-              "Hauchecorne vit une ficelle. *Il la* ramassa avec soin."
+              "**Anaphore pronominale**",
+              "Pronoms personnels (*il, elle, le, la, lui, les, leur, en, y*), démonstratifs (*celui-ci, celle-ci*), possessifs ou relatifs.",
+              "« Alphonse glissa la bague au doigt de la statue ; **celle-ci** sembla refermer sa main. »"
             ],
             [
-              "Anaphore lexicale fidèle",
-              "Répétition du même nom précédé d'un déterminant défini ou démonstratif.",
-              "Un étranger arriva. *Cet étranger* demanda asile."
+              "**Anaphore lexicale fidèle**",
+              "Répétition du même nom avec un déterminant défini ou démonstratif (*le, ce, cet*).",
+              "« Un étranger frappa à la porte. **Cet étranger** portait un corbeau. »"
             ],
             [
-              "Anaphore par synonyme",
-              "Remplacement par un mot de même sens.",
-              "Le paysan marchait lentement. *Le campagnard* semblait épuisé."
+              "**Anaphore par synonyme**",
+              "Substitution par un nom de sens proche ou équivalent.",
+              "« Le lion bondit hors des fourrés. **Le fauve** rugit avec fureur. »"
             ],
             [
-              "Anaphore par terme générique (hyperonyme)",
-              "Remplacement d'un terme spécifique par une catégorie plus vaste.",
-              "Un chien hurlait dans la cour. *L'animal* refusait de se taire."
+              "**Anaphore par hyperonyme**",
+              "Substitution par un **terme générique** englobant une classe plus large.",
+              "« Les tulipes fleurissaient au jardin. **Ces fleurs** embaumaient l'air. »"
             ],
             [
-              "Anaphore par périphrase",
-              "Remplacement par une expression descriptive valorisante ou dévalorisante.",
-              "Maupassant écrivit de nombreux chefs-d'œuvre. *Le maître du conte normand* marqua son siècle."
+              "**Anaphore par périphrase**",
+              "Substitution par une expression descriptive ou imagée remplaçant un seul mot.",
+              "« Molière triompha devant le Roi. **Le célèbre dramaturge** reçut tous les honneurs. »"
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Rôle textuel de l'anaphore :**\nEn plus de garantir la continuité du propos, l'anaphore lexicale permet à l'auteur d'apporter une **nuance appréciative** : appeler Jourdain « ce bourgeois », « cet homme naïf » ou « le prétendu gentilhomme » oriente le regard du lecteur."
+          "texte": "**Hyperonyme vs Hyponyme :**\nNe confondez pas le sens de la hiérarchie lexicale :\n• **Hyperonyme** = mot de sens **plus large / générique** : *arbre* est l'hyperonyme de *chêne, olivier, palmier* ; *fleur* est l'hyperonyme de *tulipe* ; *animal* est l'hyperonyme de *chien*.\n• **Hyponyme** = mot de sens **plus précis / restreint** : *tulipe* est un hyponyme de *fleur* ; *chaise* est un hyponyme de *meuble*."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Valeur stylistique et argumentative des reprises lexicales"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'anaphore lexicale ne sert pas uniquement à éviter les répétitions : elle permet à l'auteur d'apporter des **informations nouvelles** et d'orienter subtilement le jugement du lecteur (modalisation méliorative ou péjorative). Par exemple, désigner le soleil par la périphrase *« l'astre du jour »* poétise le propos ; désigner une bicyclette par *« ce véhicule à deux roues »* apporte une précision descriptive. Dans un récit ou un texte argumentatif, suivre la chaîne des reprises d'un personnage révèle immédiatement le regard que l'auteur porte sur lui."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Chaîne anaphorique orientée sur Monsieur Jourdain :**\nAu fil d'une analyse littéraire, on peut reprendre *Monsieur Jourdain* par : *« ce riche drapier »* (rappel objectif de sa condition), *« le naïf bourgeois »* (nuance critique), *« le prétendu gentilhomme »* (ironie) ou *« la dupe de Dorante »* (éclairage sur sa position dans l'intrigue). Chaque reprise lexicale enrichit la compréhension du personnage."
+        },
+        {
+          "type": "piege",
+          "texte": "**Deux pièges à éviter en grammaire et en rédaction :**\n1. Ne confondez pas **l'anaphore grammaticale** (reprise d'un élément dans le texte, étudiée ici) et **l'anaphore figure de style** (répétition d'un même mot en début de vers ou de phrase).\n2. En rédaction, vérifiez toujours que vos pronoms (*il, elle, celui-ci*) ne créent aucune **ambiguïté** : si deux personnages masculins viennent d'être cités, préférez une reprise lexicale précise plutôt qu'un simple *« il »*."
+        },
+        {
+          "type": "retenir",
+          "texte": "• La **cohésion textuelle** repose sur les **reprises anaphoriques** et les **connecteurs logiques**.\n• L'**anaphore** reprend un **antécédent** (vers l'arrière) ; la **cataphore** annonce un référent à venir (vers l'avant).\n• **Substituts pronominaux** (*il, la, lui, celle-ci, y, en*) vs **reprises lexicales** (fidèle, synonyme, **hyperonyme** générique, **périphrase**).\n• Les reprises lexicales enrichissent le sens et permettent d'introduire un jugement **mélioratif ou péjoratif**."
         }
       ],
       "exercices": [
@@ -1897,58 +2265,79 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Une **figure de style** est un procédé d'écriture qui s'écarte de l'usage ordinaire de la langue pour frapper l'imagination, susciter une émotion ou enrichir la signification du propos."
+          "texte": "Une **figure de style** (ou figure de rhétorique) est un procédé d'écriture qui s'écarte de l'usage ordinaire et littéral de la langue afin de produire un effet esthétique, émotionnel ou persuasif. Au Tronc Commun, l'analyse littéraire s'appuie en priorité sur trois grandes familles de figures : les figures d'**analogie** (qui rapprochent), les figures d'**opposition** (qui créent un contraste) et les figures d'**amplification** (qui intensifient)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les figures d'analogie : comparaison, métaphore et personnification"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les figures d'analogie établissent un lien de ressemblance entre deux réalités différentes : un **comparé** (ce dont on parle) et un **comparant** (l'image choisie). La **comparaison** rapproche ces deux termes à l'aide d'un **mot-outil comparatif** (*comme, tel, semblable à, pareil à, ressembler à*). La **métaphore**, plus directe et plus poétique, supprime l'outil de comparaison pour fusionner les deux réalités. Quant à la **personnification**, elle attribue des traits, des gestes ou des sentiments humains à un objet inanimé, un élément naturel ou une abstraction (lorsqu'une idée abstraite comme la Mort ou la Justice est représentée de façon concrète et suivie, on parle aussi d'**allégorie**)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les figures d'opposition et d'amplification"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour créer un relief dramatique ou traduire un déchirement intérieur, les écrivains recourent aux figures d'opposition : l'**antithèse** place en regard deux mots ou deux idées contraires au sein d'une même phrase ou d'un même vers, tandis que l'**oxymore** soude côte à côte deux termes contradictoires à l'intérieur d'un **même groupe grammatical**, créant un paradoxe saisissant. Du côté de l'intensité, l'**hyperbole** exagère volontairement une réalité au-delà du vraisemblable pour frapper l'imagination — à l'inverse de l'**euphémisme** (qui adoucit une réalité pénible) ou de la **litote** (qui dit moins pour suggérer davantage)."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Figure de style",
-            "Famille",
-            "Définition & Mécanisme",
+            "Figure & Famille",
+            "Mécanisme précis",
             "Exemple littéraire"
           ],
           "lignes": [
             [
-              "Comparaison",
-              "Analogie",
-              "Rapproche deux éléments (comparé et comparant) par un mot-outil (comme, tel, pareil à).",
-              "« Ses yeux brillaient *comme* des escarbilles incandescentes. »"
+              "**Comparaison** (Analogie)",
+              "Comparé + outil comparatif (*comme, tel, pareil à*) + comparant.",
+              "« La statue semblait vivante, **tel** un monstre prêt à bondir. »"
             ],
             [
-              "Métaphore",
-              "Analogie",
-              "Assimilation directe de deux réalités sans outil de comparaison.",
-              "« Cet homme est un roc face aux tempêtes de l'existence. »"
+              "**Métaphore** (Analogie)",
+              "Assimilation directe de deux réalités **sans outil comparatif**.",
+              "« Le temps est un mendiant qui vole nos beaux jours. »"
             ],
             [
-              "Personnification",
-              "Analogie",
-              "Attribution de traits, sentiments ou actions humaines à un objet ou animal.",
-              "« La mer en furie dévorait la berge et gémissait sous l'orage. »"
+              "**Personnification** (Analogie)",
+              "Attribution de comportements ou sentiments humains à un non-humain.",
+              "« Le soir fermait doucement ses paupières d'or sur la plaine. »"
             ],
             [
-              "Hyperbole",
-              "Amplification",
-              "Exagération démesurée des termes pour produire une forte impression.",
-              "« Je meurs de faim ; j'ai versé des torrents de larmes. »"
+              "**Antithèse** (Opposition)",
+              "Rapprochement contrasté de deux idées opposées dans un énoncé.",
+              "« Je **vis**, je **meurs** ; je me **brûle** et me **noie**. » (Louise Labé)"
             ],
             [
-              "Antithèse",
-              "Opposition",
-              "Rapprochement de deux idées ou mots de sens contraires au sein d'une même phrase.",
-              "« Paris est le plus splendide des théâtres et le plus triste des tombeaux. »"
+              "**Oxymore** (Opposition)",
+              "Alliance paradoxale de deux termes contraires dans un **même groupe**.",
+              "« Cette **obscure clarté** qui tombe des étoiles » (Corneille)."
             ],
             [
-              "Oxymore",
-              "Opposition",
-              "Union intime et paradoxale de deux mots contradictoires côte à côte.",
-              "« Cette *obscure clarté* qui tombe des étoiles » (Corneille)."
+              "**Hyperbole** (Amplification)",
+              "Exagération démesurée pour marquer l'émotion ou la grandeur.",
+              "« Il a versé **un océan de larmes** en apprenant la nouvelle. »"
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Différence cruciale entre comparaison et métaphore :**\n• *Comparaison :* « L'enfance est **semblable à** une rose fragile. » (présence du mot-outil *semblable à*).\n• *Métaphore :* « L'enfance est une rose fragile. » (identification immédiate, charge poétique accrue)."
+          "texte": "**Comment passer d'une comparaison à une métaphore ?**\n• *Comparaison :* « L'enfance est **semblable à** une rose fragile. » (le mot-outil *semblable à* maintient une distance logique entre l'enfance et la rose).\n• *Métaphore :* « L'enfance est une rose fragile. » (suppression de l'outil : l'identification est totale, la charge poétique est plus intense). Si l'image se prolonge sur plusieurs phrases (*pétales, épines, faner*), on parle de **métaphore filée**."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Comment commenter une figure de style à l'examen ?**\nNe vous contentez jamais de nommer la figure ! Suivez la règle en trois temps : **1. Relever** la citation ; **2. Identifier** la figure ; **3. Interpréter** son effet.\n*Exemple :* Dans *« Un silence assourdissant régnait dans la salle du tribunal »*, l'auteur emploie un **oxymore** (*silence assourdissant*) qui unit deux sensations contradictoires pour traduire la tension insoutenable et pesante de l'attente du verdict."
+        },
+        {
+          "type": "piege",
+          "texte": "**Deux confusions classiques à bannir :**\n1. **Antithèse vs Oxymore** : Dans *« Le jour fuit, la nuit tombe »*, les contraires sont séparés dans deux propositions → **antithèse**. Dans *« un soleil noir »* ou *« une douce violence »*, les deux mots opposés sont collés dans le même groupe nominal → **oxymore**.\n2. **Hyperbole vs Euphémisme** : L'hyperbole **amplifie** (*mourir de faim*), alors que l'euphémisme **atténue** une vérité dure (*il nous a quittés* pour *il est mort*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Analogie** : **comparaison** (avec mot-outil *comme, tel, pareil à*), **métaphore** (sans mot-outil), **personnification** (traits humains prêtés à un objet ou une abstraction).\n• **Opposition** : **antithèse** (contraste dans la phrase) vs **oxymore** (deux contraires collés dans le même groupe grammatical).\n• **Amplification** : **hyperbole** (exagération forte), à ne pas confondre avec l'**euphémisme** (atténuation).\n• En commentaire, toujours associer **identification + citation + effet de sens**."
         }
       ],
       "exercices": [
@@ -2121,61 +2510,87 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "La **versification** est l'ensemble des règles qui régissent l'écriture poétique traditionnelle en français : décompte des syllabes (mètre), règles du « e » muet, disposition des rimes et formes fixes (comme le sonnet)."
+          "texte": "La **versification française** désigne l'ensemble des règles musicales et rythmiques qui organisent la poésie traditionnelle : le décompte des syllabes (le **mètre**), le rythme interne du vers, le jeu sonore des **rimes** et l'architecture des **strophes** et des formes fixes. Connaître ces règles permet d'entendre la musicalité d'un poème et de comprendre comment la forme sert l'émotion du poète."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Le mètre et la règle fondamentale du « e » muet"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En poésie française régulière, on mesure un vers par son nombre de syllabes prononcées. La règle d'or concerne le **« e » muet** (ou *e* caduc) en fin de mot :\n• Le *« e »* muet **compte pour une syllabe** lorsqu'il est suivi d'un mot commençant par une **consonne** (ou un *h* aspiré).\n• Le *« e »* muet **s'élide (ne compte pas)** lorsqu'il est suivi d'un mot commençant par une **voyelle** ou un *h* muet, ainsi qu'en **toute fin de vers**.\nLes trois grands mètres classiques sont l'**alexandrin** (12 syllabes), le **décasyllabe** (10 syllabes) et l'**octosyllabe** (8 syllabes)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Rythme, rimes et strophes : tableau de synthèse"
         },
         {
           "type": "tableau",
           "entetes": [
-            "Élément poétique",
+            "Notion métrique",
             "Règle & Définition",
-            "Exemples"
+            "Exemple exact"
           ],
           "lignes": [
             [
-              "Alexandrin",
-              "Vers noble de 12 syllabes, généralement coupé au milieu par une césure (6 + 6).",
-              "« Souvent, pour s'amuser, les hommes d'équipage » (Baudelaire)."
+              "**Alexandrin** (12 syll.)",
+              "Grand vers noble divisé en deux **hémistiches** (6 // 6) par la **césure**.",
+              "« De/main, dès/ l'au/be, à/ l'heu/re // où/ blan/chit/ la/ cam/pa/gne » (Hugo)."
             ],
             [
-              "Décasyllabe",
-              "Vers de 10 syllabes.",
-              "« Mignonne, allons voir si la rose » (Ronsard)."
+              "**Décasyllabe** (10 syll.)",
+              "Vers de 10 syllabes, souvent coupé 4 // 6, fréquent à la Renaissance.",
+              "« Ce/ toit/ tran/quil/le, où/ mar/chent/ des/ co/lom/bes » (Valéry : 10 syllabes)."
             ],
             [
-              "Octosyllabe",
-              "Vers vif et musical de 8 syllabes.",
-              "« Demain, dès l'aube, à l'heure où blanchit la campagne »."
+              "**Octosyllabe** (8 syll.)",
+              "Vers court, vif et musical de 8 syllabes.",
+              "« Mi/gnon/ne, al/lons/ voir/ si/ la/ ro/se » (Ronsard : 8 syllabes)."
             ],
             [
-              "Règle du 'e' muet",
-              "Le 'e' compte devant une consonne ; il s'élide (ne compte pas) devant une voyelle ou en fin de vers.",
-              "« Un**e** per**le** » : 1er e compte, 2e s'élide en fin de vers."
+              "**Disposition des rimes**",
+              "**Plates / suivies** (AABB), **croisées** (ABAB), **embrassées** (ABBA).",
+              "ABBA : *cœur (A) / nuit (B) / bruit (B) / douleur (A)*."
             ],
             [
-              "Rimes plates (suivies)",
-              "Schéma : AABB",
-              "jour (A) / amour (A) / flamme (B) / âme (B)."
+              "**Richesse des rimes**",
+              "**Pauvre** (1 son), **suffisante** (2 sons), **riche** (3 sons ou plus).",
+              "*beau / eau* (pauvre) ; *mer / fer* (suffisante) ; *flamme / âme* [a-m] (suff.) ; *étoile / voile* [w-a-l] (riche)."
             ],
             [
-              "Rimes croisées (alternées)",
-              "Schéma : ABAB",
-              "mer (A) / vent (B) / amer (A) / tourment (B)."
-            ],
-            [
-              "Rimes embrassées",
-              "Schéma : ABBA",
-              "cœur (A) / nuit (B) / bruit (B) / douleur (A)."
-            ],
-            [
-              "Le Sonnet",
-              "Forme fixe classique : 2 quatrains (strophes de 4 vers) suivis de 2 tercets (strophes de 3 vers). Total : 14 vers.",
-              "Sonnet d'Arvers, Sonnets de Ronsard ou de Du Bellay."
+              "**Strophes & Formes**",
+              "**Distique** (2 vers), **tercet** (3), **quatrain** (4), **quintil** (5). **Sonnet** = 14 vers.",
+              "Sonnet classique = 2 quatrains + 2 tercets (4 + 4 + 3 + 3 = 14 vers)."
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**La césure à l'hémistiche dans l'alexandrin classique :**\n« Toujours aimer, toujours souffrir, // toujours mourir. » (Corneille)\n6 syllabes au premier hémistiche // 6 syllabes au second hémistiche."
+          "texte": "**Scansion pas à pas d'un alexandrin de Victor Hugo :**\n*« Demain, dès l'aube, à l'heure où blanchit la campagne »*\nDe (1) / main (2) / dès (3) / l'au (4) / b(e) à (5 : élision devant voyelle) / l'heu (6 : **césure**) // r(e) où (7 : élision devant voyelle) / blan (8) / chit (9) / la (10) / cam (11) / pa (12) / gn(e) (fin de vers : ne compte pas).\n→ Total exact : **12 syllabes** (6 // 6), avec une césure à l'**hémistiche**. De même, chez Corneille : *« Toujours aimer, toujours souffrir, // toujours mourir. »*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Discordances rythmiques et formes poétiques (sonnet, ode, vers libres)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque la phrase ne coïncide plus avec la fin du vers, le poète crée des effets rythmiques expressifs :\n• L'**enjambement** : la phrase déborde largement sur le vers suivant sans pause marquée.\n• Le **rejet** : un ou deux mots seulement sont rejetés au tout début du vers suivant, ce qui les met brutalement en relief.\n• Le **contre-rejet** : un élément grammatical s'amorce à la toute fin d'un vers et se développe dans le vers suivant."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Parmi les grandes formes poétiques, le **sonnet** — d'origine italienne et popularisé en France par Ronsard et Du Bellay au XVIe siècle — compte rigoureusement **14 vers** (2 quatrains suivis de 2 tercets) et se termine souvent par une chute saisissante. L'**ode**, héritée de l'Antiquité grecque (Pindare), est un poème lyrique destiné à célébrer un grand événement, la nature ou une personne admirée. À partir de la fin du XIXe siècle, de nombreux poètes adoptent enfin le **vers libre**, qui s'affranchit du mètre fixe et de la régularité des rimes pour suivre un rythme musical personnel."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Exemple de rejet expressif (Victor Hugo) :**\n« Il est temps de jouir des semaines prochaines.\n**Partons !** »\n→ Isolé au début du vers suivant et suivi d'un point d'exclamation, le verbe *Partons !* forme un **rejet** qui traduit l'urgence et l'élan du départ."
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège majeur du décompte syllabique :** À l'oral moderne, nous avalons souvent les *« e »* muets intérieurs (*« une perle »* prononcé en 2 syllabes). En poésie classique, **tout « e » muet devant une consonne se prononce et compte pour 1 syllabe** : *U/ne/ per/le* compte 3 syllabes en fin de vers (*u-ne-per*, le dernier *e* s'élidant) et 4 syllabes devant une consonne (*U/ne/ per/le/ blan/che* = 5 syllabes)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Mètres clés** : **alexandrin** (12 syllabes, césure à l'**hémistiche** 6 // 6), **décasyllabe** (10), **octosyllabe** (8).\n• **Règle du « e » muet** : compte devant consonne ; s'élide devant voyelle, *h* muet et en fin de vers.\n• **Rimes** : plates (AABB), croisées (ABAB), embrassées (ABBA) ; pauvre (1 son), suffisante (2), riche (3+).\n• **Formes** : **sonnet** (2 quatrains + 2 tercets = 14 vers), **ode** (célébration lyrique), **vers libre** ; effets rythmiques : **enjambement** et **rejet**."
         }
       ],
       "exercices": [
@@ -2347,41 +2762,78 @@
       "contenu": [
         {
           "type": "paragraphe",
-          "texte": "Au lycée, l'épreuve de production écrite exige deux compétences majeures : synthétiser la pensée d'un auteur sans la trahir (**le résumé**) et structurer son propre point de vue de manière logique et convaincante (**le texte argumentatif**)."
+          "texte": "Au lycée marocain, la maîtrise de la **production écrite** conditionne la réussite aux contrôles continus comme aux examens futurs. Deux exercices fondamentaux structurent le programme du Tronc Commun : la rédaction d'un **texte argumentatif** (défendre une réflexion personnelle organisée) et le **résumé de texte** (contracter fidèlement la pensée d'un auteur sans jamais la déformer ni la commenter)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Construire un texte argumentatif rigoureux"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un bon texte argumentatif suit une architecture claire en trois temps :\n• **L'introduction** comporte trois étapes obligatoires : **amener le sujet** (mise en contexte générale ou constat d'actualité), **poser la problématique** (question centrale à laquelle le devoir répond) et **annoncer le plan**.\n• **Le développement** s'organise en deux ou trois paragraphes distincts (un paragraphe par idée directrice). Selon la consigne, on choisit un **plan dialectique** (thèse / antithèse / synthèse pour une question controversée) ou un **plan thématique/analytique** (causes, conséquences, solutions). Chaque paragraphe suit la règle **C-A-E** : un **Connecteur logique**, un **Argument** expliqué, et un **Exemple** concret (tiré des œuvres au programme, de l'histoire ou de l'actualité).\n• **La conclusion** dresse le **bilan** des idées majeures, répond nettement à la problématique et propose une **ouverture** vers une réflexion plus large."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Réussir le résumé de texte : fidélité, concision et neutralité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le résumé répond à des règles strictes et exactement inverses de celles de la dissertation personnelle. Il s'agit de réduire le texte source au **quart de sa longueur** (avec une marge de tolérance de **± 10 %**) en conservant uniquement les idées essentielles et les articulations logiques, tout en supprimant les exemples secondaires, les digressions et les répétitions."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Trois interdits absolus régissent le résumé : **1.** Ne jamais employer de formules extérieures comme *« Selon l'auteur... »*, *« Dans ce texte, l'écrivain montre que... »* ou *« Je pense que... »* (vous devez parler *au nom* de l'auteur, en gardant son système d'énonciation) ; **2.** Ne jamais recopier de phrases entières (il faut **reformuler** avec ses propres mots, sauf pour les mots-clés irremplaçables) ; **3.** Ne jamais modifier l'ordre des idées ni ajouter d'introduction ou de conclusion personnelles."
         },
         {
           "type": "tableau",
           "entetes": [
-            "Étape / Outil",
+            "Étape / Exigence",
             "Texte argumentatif",
             "Résumé de texte"
           ],
           "lignes": [
             [
-              "Introduction",
-              "1. Amener le sujet (contexte général).\n2. Poser la problématique.\n3. Annoncer le plan.",
-              "Aucune introduction personnelle ; on entre directement dans le vif du texte."
+              "**Introduction**",
+              "Amener le sujet + problématique + annonce du plan.",
+              "**Aucune** introduction extérieure : entrer directement dans le propos."
             ],
             [
-              "Développement",
-              "Organisé en 2 ou 3 paragraphes. Chaque argument est introduit par un connecteur et illustré d'un exemple précis.",
-              "Respect de l'ordre du texte initial, contraction au quart de la longueur (± 10%), neutralité absolue."
+              "**Corps du devoir**",
+              "2 ou 3 paragraphes (connecteur + argument + exemple précis).",
+              "Respect strict de l'**ordre** du texte initial ; contraction au **quart (± 10 %)**."
             ],
             [
-              "Règles strictes",
-              "Défendre une position nuancée (plan dialectique : thèse, antithèse, synthèse).",
-              "Interdiction d'insérer des commentaires personnels ou de recopier des phrases entières."
+              "**Position de l'élève**",
+              "Point de vue personnel nuancé et argumenté (plan dialectique ou analytique).",
+              "**Neutralité absolue** : aucun avis personnel, pas de *« Selon l'auteur »*."
             ],
             [
-              "Conclusion",
-              "Bilan des arguments présentés + ouverture du sujet vers une réflexion plus vaste.",
-              "Aucune conclusion extérieure ; le résumé s'arrête là où s'achève le texte."
+              "**Style & Reformulation**",
+              "Vocabulaire varié, connecteurs logiques, exemples littéraires ou réels.",
+              "**Reformulation** personnelle obligatoire ; interdiction du copier-coller."
+            ],
+            [
+              "**Conclusion**",
+              "Bilan synthétique + réponse à la problématique + ouverture.",
+              "**Aucune** conclusion personnelle : s'arrêter là où finit le texte source."
             ]
           ]
         },
         {
           "type": "exemple",
-          "texte": "**Boîte à connecteurs logiques indispensables :**\n• *Introduction d'argument :* Tout d'abord, en premier lieu, d'autre part, en outre, enfin.\n• *Opposition et concession :* Cependant, néanmoins, toutefois, certes... mais, bien que.\n• *Conséquence et conclusion :* Par conséquent, ainsi, en somme, pour conclure."
+          "texte": "**Boîte à connecteurs logiques indispensables pour argumenter :**\n• *Hiérarchiser / ajouter :* Tout d'abord, en premier lieu, ensuite, en outre, de plus, par ailleurs, enfin.\n• *Opposer / concéder :* Cependant, néanmoins, toutefois, en revanche, certes... mais, bien que (+ subjonctif).\n• *Expliquer la cause / la conséquence :* En effet, car, puisque ; par conséquent, c'est pourquoi, ainsi, dès lors.\n• *Conclure :* En somme, en définitive, pour conclure, tout compte fait."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Modèle d'un paragraphe argumentatif réussi (méthode C-A-E) :**\n*« **Tout d'abord**, la lecture d'œuvres littéraires développe l'esprit critique face aux injustices sociales. **En effet**, en observant les travers des personnages, le lecteur apprend à démasquer les préjugés et la manipulation dans sa propre société. **Par exemple**, dans La Ficelle de Maupassant, le destin tragique de Maître Hauchecorne montre à quel point la rumeur collective peut détruire un innocent. »*\n→ Connecteur (*Tout d'abord*) + Argument clair + Explication (*En effet*) + Exemple littéraire précis (*Par exemple*)."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges fréquents qui coûtent des points le jour du contrôle :**\n1. **Dans le résumé** : écrire *« L'auteur dit que... »* transforme le résumé en *compte rendu* et fait perdre des points. Parlez directement comme si vous étiez l'auteur en version condensée.\n2. **Dans le texte argumentatif** : rédiger un bloc unique sans alinéas, ou aligner des exemples sans formuler l'argument général qu'ils illustrent."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Texte argumentatif** = Introduction (sujet amené, problématique, plan) + Développement (paragraphes **Connecteur + Argument + Exemple**) + Conclusion (bilan + ouverture).\n• **Plan dialectique** : thèse / antithèse / synthèse (idéal pour les sujets de débat).\n• **Résumé** = contraction au **quart (± 10 %)**, respect de l'ordre des idées, **reformulation** sans recopier, **neutralité totale** (jamais *« Selon l'auteur »* ni *« Je pense que »*)."
         }
       ],
       "exercices": [

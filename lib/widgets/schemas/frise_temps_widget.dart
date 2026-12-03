@@ -25,16 +25,22 @@ class FriseTempsWidget extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: const [
-              Icon(Icons.timeline, color: AppColors.gold, size: 20),
+              Padding(
+                padding: EdgeInsets.only(top: 2),
+                child: Icon(Icons.timeline, color: AppColors.gold, size: 20),
+              ),
               SizedBox(width: 8),
-              Text(
-                'Frise chronologique des temps de l’indicatif',
-                style: TextStyle(
-                  fontFamily: AppTheme.fontTinos,
-                  fontWeight: FontWeight.bold,
-                  fontSize: 16,
-                  color: AppColors.navy,
+              Expanded(
+                child: Text(
+                  'Frise chronologique des temps de l’indicatif',
+                  style: TextStyle(
+                    fontFamily: AppTheme.fontTinos,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 16,
+                    color: AppColors.navy,
+                  ),
                 ),
               ),
             ],
@@ -111,7 +117,7 @@ class FriseTempsWidget extends StatelessWidget {
                   ),
                 ),
                 Text(
-                  '*$exemple*',
+                  exemple,
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 9,

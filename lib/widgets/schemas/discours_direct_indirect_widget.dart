@@ -34,16 +34,22 @@ class DiscoursDirectIndirectWidget extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: const [
-              Icon(Icons.compare, color: AppColors.gold, size: 20),
+              Padding(
+                padding: EdgeInsets.only(top: 2),
+                child: Icon(Icons.compare, color: AppColors.gold, size: 20),
+              ),
               SizedBox(width: 8),
-              Text(
-                'Transposition au Discours Indirect (Verbe au Passé)',
-                style: TextStyle(
-                  fontFamily: AppTheme.fontTinos,
-                  fontWeight: FontWeight.bold,
-                  fontSize: 15,
-                  color: AppColors.navy,
+              Expanded(
+                child: Text(
+                  'Transposition au Discours Indirect (Verbe au Passé)',
+                  style: TextStyle(
+                    fontFamily: AppTheme.fontTinos,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 15,
+                    color: AppColors.navy,
+                  ),
                 ),
               ),
             ],
