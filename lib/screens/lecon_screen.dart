@@ -160,7 +160,8 @@ class LeconScreen extends StatelessWidget {
             const SizedBox(height: 16),
 
             // Grand bouton élégant « Faire les exercices »
-            ElevatedButton(
+            if (lecon.exercices.isNotEmpty)
+              ElevatedButton(
               onPressed: () {
                 Navigator.push(
                   context,
@@ -405,10 +406,10 @@ class LeconScreen extends StatelessWidget {
       }
     }
 
-    final double cellPaddingH = colCount >= 4 ? 7.0 : 10.0;
-    final double cellPaddingV = 10.0;
-    final double headerFontSize = (colCount >= 4 ? 12.5 : 13.5) * fontScale;
-    final double bodyFontSize = (colCount >= 4 ? 12.5 : 13.5) * fontScale;
+    final double cellPaddingH = colCount >= 5 ? 5.0 : (colCount >= 4 ? 7.0 : 10.0);
+    final double cellPaddingV = colCount >= 5 ? 8.0 : 10.0;
+    final double headerFontSize = (colCount >= 5 ? 11.5 : (colCount >= 4 ? 12.5 : 13.5)) * fontScale;
+    final double bodyFontSize = (colCount >= 5 ? 11.5 : (colCount >= 4 ? 12.5 : 13.5)) * fontScale;
 
     return Container(
       margin: const EdgeInsets.symmetric(vertical: 14.0),
