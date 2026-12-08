@@ -1,5 +1,5 @@
-
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import '../models/lecon.dart';
 import '../services/pdf_export_service.dart';
@@ -9,30 +9,115 @@ import '../widgets/lettrine_text.dart';
 import '../widgets/ornament_divider.dart';
 import '../widgets/rich_text_parser.dart';
 import '../widgets/schemas/schema_dispatcher.dart';
+import '../widgets/theme_picker_sheet.dart';
 import 'exercice_screen.dart';
 
 class LeconScreen extends StatefulWidget {
   final Lecon lecon;
+  final int? initialBlockIndex;
 
-  const LeconScreen({super.key, required this.lecon});
+  const LeconScreen({
+    super.key,
+    required this.lecon,
+    this.initialBlockIndex,
+  });
 
   @override
   State<LeconScreen> createState() => _LeconScreenState();
 }
 
 class _LeconScreenState extends State<LeconScreen> {
+  final ScrollController _scrollController = ScrollController();
+  late final TextEditingController _noteController;
+  final Map<int, GlobalKey> _blockKeys = {};
+
   bool _isExportingPdf = false;
+  double? _savedBookmarkOffset;
+  bool _showResumeBanner = false;
+  double _lastSavedOffset = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    final storage = Provider.of<StorageService>(context, listen: false);
+    _noteController = TextEditingController(text: storage.getNote(widget.lecon.id));
+
+    for (int i = 0; i < widget.lecon.contenu.length; i++) {
+      _blockKeys[i] = GlobalKey();
+    }
+
+    // Marquer comme dernière leçon consultée
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      storage.setLastLeconId(widget.lecon.id);
+      if (widget.initialBlockIndex != null) {
+        final key = _blockKeys[widget.initialBlockIndex!];
+        final ctx = key?.currentContext;
+        if (ctx != null) {
+          Scrollable.ensureVisible(
+            ctx,
+            duration: const Duration(milliseconds: 450),
+            curve: Curves.easeOutCubic,
+            alignment: 0.15,
+          );
+        }
+      } else {
+        final saved = storage.getBookmarkOffset(widget.lecon.id);
+        if (saved != null && saved > 140 && mounted) {
+          setState(() {
+            _savedBookmarkOffset = saved;
+            _showResumeBanner = true;
+          });
+        }
+      }
+    });
+
+    _scrollController.addListener(_onScroll);
+  }
+
+  void _onScroll() {
+    if (!_scrollController.hasClients) return;
+    final offset = _scrollController.offset;
+    if ((offset - _lastSavedOffset).abs() > 120) {
+      _lastSavedOffset = offset;
+      final storage = Provider.of<StorageService>(context, listen: false);
+      storage.saveBookmarkOffset(widget.lecon.id, offset);
+    }
+  }
+
+  @override
+  void dispose() {
+    if (_scrollController.hasClients) {
+      final storage = Provider.of<StorageService>(context, listen: false);
+      storage.saveBookmarkOffset(widget.lecon.id, _scrollController.offset);
+    }
+    _scrollController.dispose();
+    _noteController.dispose();
+    super.dispose();
+  }
 
   Future<void> _exportPdf() async {
     if (_isExportingPdf) return;
+    final storage = Provider.of<StorageService>(context, listen: false);
+    final noteText = storage.getNote(widget.lecon.id);
+
+    bool includeNotes = false;
+    if (noteText.trim().isNotEmpty) {
+      final result = await _askIncludeNotes(context);
+      if (result == null) return; // Annulé
+      includeNotes = result;
+    }
+
     setState(() => _isExportingPdf = true);
     try {
-      await PdfExportService.exportLeconToPdf(widget.lecon);
+      await PdfExportService.exportLeconToPdf(
+        widget.lecon,
+        notesPersonnelles: includeNotes ? noteText : null,
+      );
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(
-            content: Text('Cours exporté en PDF avec succès.'),
-            backgroundColor: AppColors.navy,
+          SnackBar(
+            content: const Text('Cours exporté en PDF avec succès.'),
+            backgroundColor: context.rc.appBarBg,
           ),
         );
       }
@@ -41,7 +126,7 @@ class _LeconScreenState extends State<LeconScreen> {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
             content: Text('Erreur lors de l’export PDF : $e'),
-            backgroundColor: AppColors.error,
+            backgroundColor: context.rc.error,
           ),
         );
       }
@@ -52,44 +137,106 @@ class _LeconScreenState extends State<LeconScreen> {
     }
   }
 
+  Future<bool?> _askIncludeNotes(BuildContext context) {
+    bool checked = true;
+    final rc = context.rc;
+    return showDialog<bool>(
+      context: context,
+      builder: (ctx) => StatefulBuilder(
+        builder: (ctx, setLocal) => AlertDialog(
+          backgroundColor: rc.background,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(14),
+            side: BorderSide(color: rc.gold, width: 1.2),
+          ),
+          title: Text(
+            'Exporter en PDF',
+            style: TextStyle(
+              fontFamily: AppTheme.fontTinos,
+              fontWeight: FontWeight.bold,
+              color: rc.primaryText,
+            ),
+          ),
+          content: CheckboxListTile(
+            value: checked,
+            onChanged: (v) => setLocal(() => checked = v ?? true),
+            activeColor: rc.gold,
+            contentPadding: EdgeInsets.zero,
+            title: Text(
+              'Inclure mes notes personnelles',
+              style: TextStyle(fontFamily: AppTheme.fontTinos, fontSize: 15, color: rc.ink),
+            ),
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(ctx),
+              child: Text('Annuler', style: TextStyle(color: rc.ink)),
+            ),
+            ElevatedButton(
+              onPressed: () => Navigator.pop(ctx, checked),
+              child: const Text('Exporter'),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final lecon = widget.lecon;
+    final rc = context.rc;
     final storage = Provider.of<StorageService>(context);
     final double fontScale = storage.fontScale;
+    final bool isFav = storage.isFavorite(lecon.id);
+    final Set<int> highlights = storage.getHighlights(lecon.id);
 
     final baseTextStyle = TextStyle(
       fontFamily: AppTheme.fontTinos,
       fontSize: 16.5 * fontScale,
-      color: AppColors.ink,
+      color: rc.ink,
       height: 1.6,
     );
 
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: rc.background,
       appBar: AppBar(
         title: Text(lecon.categorieLibelle),
         actions: [
-          // Exporter la leçon en PDF
+          IconButton(
+            icon: Icon(
+              isFav ? Icons.bookmark_rounded : Icons.bookmark_border_rounded,
+              color: isFav ? rc.goldLight : Colors.white,
+            ),
+            tooltip: isFav ? 'Retirer des favoris' : 'Épingler dans Mes révisions',
+            onPressed: () {
+              HapticFeedback.selectionClick();
+              storage.toggleFavorite(lecon.id);
+            },
+          ),
+          IconButton(
+            icon: Icon(Icons.palette_outlined, color: rc.goldLight),
+            tooltip: 'Thème de lecture',
+            onPressed: () => ThemePickerSheet.show(context),
+          ),
           IconButton(
             icon: _isExportingPdf
-                ? const SizedBox(
+                ? SizedBox(
                     width: 18,
                     height: 18,
                     child: CircularProgressIndicator(
                       strokeWidth: 2,
-                      color: AppColors.goldLight,
+                      color: rc.goldLight,
                     ),
                   )
-                : const Icon(Icons.picture_as_pdf_outlined, color: AppColors.goldLight),
+                : Icon(Icons.picture_as_pdf_outlined, color: rc.goldLight),
             tooltip: 'Exporter en PDF',
             onPressed: _isExportingPdf ? null : _exportPdf,
           ),
-          // Contrôleur de taille de police A- / A+
           IconButton(
             icon: const Text(
               'A−',
-              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16, color: Colors.white),
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15, color: Colors.white),
             ),
             tooltip: 'Réduire le texte',
             onPressed: () => storage.decreaseFontSize(),
@@ -97,219 +244,372 @@ class _LeconScreenState extends State<LeconScreen> {
           IconButton(
             icon: const Text(
               'A+',
-              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18, color: Colors.white),
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 17, color: Colors.white),
             ),
             tooltip: 'Agrandir le texte',
             onPressed: () => storage.increaseFontSize(),
           ),
         ],
       ),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.symmetric(horizontal: 22.0, vertical: 24.0),
-        child: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 720),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-            // Badge catégorie et niveau
-            Wrap(
-              alignment: WrapAlignment.center,
-              spacing: 8,
-              runSpacing: 6,
-              children: [
-                Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
-                  decoration: BoxDecoration(
-                    color: AppColors.navy,
-                    borderRadius: BorderRadius.circular(20),
-                  ),
-                  child: Text(
-                    lecon.categorieLibelle.toUpperCase(),
-                    style: const TextStyle(
-                      fontSize: 11,
-                      fontWeight: FontWeight.bold,
-                      letterSpacing: 1.0,
-                      color: Colors.white,
-                    ),
-                  ),
-                ),
-                Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
-                  decoration: BoxDecoration(
-                    color: AppColors.card,
-                    borderRadius: BorderRadius.circular(20),
-                    border: Border.all(color: AppColors.gold),
-                  ),
-                  child: Text(
-                    lecon.niveau,
-                    style: const TextStyle(
-                      fontSize: 11,
-                      fontWeight: FontWeight.bold,
-                      color: AppColors.navy,
-                    ),
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 14),
-
-            // Grand Titre en petites capitales espacées
-            Text(
-              lecon.titre.toUpperCase(),
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                fontFamily: AppTheme.fontTinos,
-                fontSize: 22 * fontScale,
-                fontWeight: FontWeight.bold,
-                letterSpacing: 1.5,
-                color: AppColors.navy,
-                height: 1.3,
-              ),
-            ),
-
-            const OrnamentDivider(symbol: '❦', width: 160),
-            const SizedBox(height: 12),
-
-            // Blocs de contenu
-            ...lecon.contenu.asMap().entries.map((entry) {
-              final int index = entry.key;
-              final BlocContenu bloc = entry.value;
-
-              if (bloc is BlocParagraphe) {
-                // Le tout premier paragraphe reçoit la lettrine dorée comme dans les livres anciens
-                if (index == 0) {
-                  return Padding(
-                    padding: const EdgeInsets.only(bottom: 16.0),
-                    child: LettrineText(
-                      text: bloc.texte,
-                      baseStyle: baseTextStyle,
-                    ),
-                  );
-                } else {
-                  return Padding(
-                    padding: const EdgeInsets.only(bottom: 16.0),
-                    child: RichTextParser.buildRichText(
-                      bloc.texte,
-                      baseStyle: baseTextStyle,
-                    ),
-                  );
-                }
-              } else if (bloc is BlocSousTitre) {
-                return _buildSousTitre(bloc.texte, fontScale);
-              } else if (bloc is BlocExemple) {
-                return _buildExempleCard(bloc.texte, fontScale);
-              } else if (bloc is BlocRetenir) {
-                return _buildRetenirCard(bloc.texte, fontScale);
-              } else if (bloc is BlocPiege) {
-                return _buildPiegeCard(bloc.texte, fontScale);
-              } else if (bloc is BlocTableau) {
-                return _buildTableau(bloc, fontScale);
-              } else if (bloc is BlocSchema) {
-                return SchemaDispatcher(schemaId: bloc.id);
-              }
-
-              return const SizedBox.shrink();
-            }),
-
-            const SizedBox(height: 24),
-            const OrnamentDivider(symbol: '✦', width: 180),
-            const SizedBox(height: 16),
-
-            // Grand bouton élégant « Faire les exercices »
-            if (lecon.exercices.isNotEmpty)
-              ElevatedButton(
-              onPressed: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(
-                    builder: (_) => ExerciceScreen(
-                      lecon: lecon,
-                      exerciceIndex: 0,
-                    ),
-                  ),
-                );
-              },
-              style: ElevatedButton.styleFrom(
-                backgroundColor: AppColors.navy,
-                padding: const EdgeInsets.symmetric(vertical: 18),
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(10),
-                  side: const BorderSide(color: AppColors.gold, width: 1.5),
-                ),
-                elevation: 3,
+      body: Column(
+        children: [
+          if (_showResumeBanner && _savedBookmarkOffset != null)
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+              decoration: BoxDecoration(
+                color: rc.card,
+                border: Border(bottom: BorderSide(color: rc.gold.withValues(alpha: 0.6))),
               ),
               child: Row(
-                mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  const Icon(Icons.mode_edit_outline, color: AppColors.gold, size: 20),
-                  const SizedBox(width: 10),
-                  Flexible(
+                  Icon(Icons.bookmark_added_outlined, color: rc.gold, size: 18),
+                  const SizedBox(width: 8),
+                  Expanded(
                     child: Text(
-                      'FAIRE LES EXERCICES (${lecon.exercices.length})',
-                      textAlign: TextAlign.center,
+                      'Reprendre là où vous vous êtes arrêté ?',
                       style: TextStyle(
                         fontFamily: AppTheme.fontTinos,
-                        fontSize: 16 * fontScale,
+                        fontSize: 13.5,
                         fontWeight: FontWeight.bold,
-                        letterSpacing: 1.0,
-                        color: Colors.white,
+                        color: rc.primaryText,
                       ),
                     ),
+                  ),
+                  TextButton(
+                    onPressed: () {
+                      final target = _savedBookmarkOffset!;
+                      setState(() => _showResumeBanner = false);
+                      if (_scrollController.hasClients) {
+                        _scrollController.animateTo(
+                          target.clamp(0.0, _scrollController.position.maxScrollExtent),
+                          duration: const Duration(milliseconds: 450),
+                          curve: Curves.easeOutCubic,
+                        );
+                      }
+                    },
+                    child: Text('Reprendre', style: TextStyle(color: rc.gold, fontWeight: FontWeight.bold)),
+                  ),
+                  IconButton(
+                    icon: Icon(Icons.close, size: 17, color: rc.ink),
+                    onPressed: () => setState(() => _showResumeBanner = false),
                   ),
                 ],
               ),
             ),
-            const SizedBox(height: 12),
-
-            // Bouton secondaire élégant « Exporter le cours en PDF »
-            OutlinedButton.icon(
-              onPressed: _isExportingPdf ? null : _exportPdf,
-              icon: _isExportingPdf
-                  ? const SizedBox(
-                      width: 18,
-                      height: 18,
-                      child: CircularProgressIndicator(
-                        strokeWidth: 2,
-                        color: AppColors.navy,
+          Expanded(
+            child: SingleChildScrollView(
+              controller: _scrollController,
+              padding: const EdgeInsets.symmetric(horizontal: 22.0, vertical: 24.0),
+              child: Center(
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 720),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      // Badges catégorie, compétence et niveau
+                      Wrap(
+                        alignment: WrapAlignment.center,
+                        spacing: 8,
+                        runSpacing: 6,
+                        children: [
+                          Container(
+                            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
+                            decoration: BoxDecoration(
+                              color: rc.buttonBg,
+                              borderRadius: BorderRadius.circular(20),
+                            ),
+                            child: Text(
+                              lecon.categorieLibelle.toUpperCase(),
+                              style: const TextStyle(
+                                fontSize: 11,
+                                fontWeight: FontWeight.bold,
+                                letterSpacing: 1.0,
+                                color: Colors.white,
+                              ),
+                            ),
+                          ),
+                          Container(
+                            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
+                            decoration: BoxDecoration(
+                              color: rc.card,
+                              borderRadius: BorderRadius.circular(20),
+                              border: Border.all(color: rc.gold),
+                            ),
+                            child: Text(
+                              lecon.niveau,
+                              style: TextStyle(
+                                fontSize: 11,
+                                fontWeight: FontWeight.bold,
+                                color: rc.primaryText,
+                              ),
+                            ),
+                          ),
+                        ],
                       ),
-                    )
-                  : const Icon(Icons.picture_as_pdf_outlined, color: AppColors.gold, size: 20),
-              label: Text(
-                _isExportingPdf ? 'GÉNÉRATION DU PDF...' : 'EXPORTER LE COURS EN PDF',
-                style: TextStyle(
-                  fontFamily: AppTheme.fontTinos,
-                  fontSize: 14.5 * fontScale,
-                  fontWeight: FontWeight.bold,
-                  letterSpacing: 0.9,
-                  color: AppColors.navy,
+                      const SizedBox(height: 14),
+
+                      // Grand Titre en petites capitales espacées
+                      Text(
+                        lecon.titre.toUpperCase(),
+                        textAlign: TextAlign.center,
+                        style: TextStyle(
+                          fontFamily: AppTheme.fontTinos,
+                          fontSize: 22 * fontScale,
+                          fontWeight: FontWeight.bold,
+                          letterSpacing: 1.5,
+                          color: rc.primaryText,
+                          height: 1.3,
+                        ),
+                      ),
+
+                      const OrnamentDivider(symbol: '❦', width: 160),
+                      const SizedBox(height: 12),
+
+                      // Blocs de contenu
+                      ...lecon.contenu.asMap().entries.map((entry) {
+                        final int index = entry.key;
+                        final BlocContenu bloc = entry.value;
+                        final bool isHighlighted = highlights.contains(index);
+
+                        Widget child;
+                        if (bloc is BlocParagraphe) {
+                          final contentWidget = index == 0
+                              ? LettrineText(text: bloc.texte, baseStyle: baseTextStyle)
+                              : RichTextParser.buildRichText(
+                                  bloc.texte,
+                                  baseStyle: baseTextStyle,
+                                  boldColor: rc.primaryText,
+                                );
+
+                          child = GestureDetector(
+                            onLongPress: () {
+                              HapticFeedback.lightImpact();
+                              storage.toggleHighlight(lecon.id, index);
+                              ScaffoldMessenger.of(context).showSnackBar(
+                                SnackBar(
+                                  duration: const Duration(seconds: 1),
+                                  content: Text(
+                                    isHighlighted
+                                        ? 'Surlignage retiré.'
+                                        : 'Paragraphe surligné en doré.',
+                                  ),
+                                  backgroundColor: rc.appBarBg,
+                                ),
+                              );
+                            },
+                            child: AnimatedContainer(
+                              duration: const Duration(milliseconds: 200),
+                              margin: const EdgeInsets.only(bottom: 16.0),
+                              padding: isHighlighted
+                                  ? const EdgeInsets.symmetric(horizontal: 10, vertical: 8)
+                                  : EdgeInsets.zero,
+                              decoration: isHighlighted
+                                  ? BoxDecoration(
+                                      color: rc.gold.withValues(alpha: 0.16),
+                                      borderRadius: BorderRadius.circular(8),
+                                      border: Border(left: BorderSide(color: rc.gold, width: 3)),
+                                    )
+                                  : null,
+                              child: contentWidget,
+                            ),
+                          );
+                        } else if (bloc is BlocSousTitre) {
+                          child = _buildSousTitre(bloc.texte, fontScale, rc);
+                        } else if (bloc is BlocExemple) {
+                          child = _buildExempleCard(bloc.texte, fontScale, rc);
+                        } else if (bloc is BlocRetenir) {
+                          child = _buildRetenirCard(bloc.texte, fontScale, rc);
+                        } else if (bloc is BlocPiege) {
+                          child = _buildPiegeCard(bloc.texte, fontScale, rc);
+                        } else if (bloc is BlocTableau) {
+                          child = _buildTableau(bloc, fontScale, rc);
+                        } else if (bloc is BlocSchema) {
+                          child = SchemaDispatcher(schemaId: bloc.id);
+                        } else {
+                          child = const SizedBox.shrink();
+                        }
+
+                        return KeyedSubtree(
+                          key: _blockKeys[index],
+                          child: child,
+                        );
+                      }),
+
+                      const SizedBox(height: 12),
+
+                      // Zone « Mes notes personnelles »
+                      _buildPersonalNotesBox(storage, rc),
+
+                      const SizedBox(height: 20),
+                      const OrnamentDivider(symbol: '✦', width: 180),
+                      const SizedBox(height: 16),
+
+                      // Grand bouton élégant « Faire les exercices »
+                      if (lecon.exercices.isNotEmpty)
+                        ElevatedButton(
+                          onPressed: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (_) => ExerciceScreen(
+                                  lecon: lecon,
+                                  exerciceIndex: 0,
+                                ),
+                              ),
+                            );
+                          },
+                          style: ElevatedButton.styleFrom(
+                            backgroundColor: rc.buttonBg,
+                            padding: const EdgeInsets.symmetric(vertical: 18),
+                            shape: RoundedRectangleBorder(
+                              borderRadius: BorderRadius.circular(10),
+                              side: BorderSide(color: rc.gold, width: 1.5),
+                            ),
+                            elevation: 2,
+                          ),
+                          child: Row(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              Icon(Icons.mode_edit_outline, color: rc.goldLight, size: 20),
+                              const SizedBox(width: 10),
+                              Flexible(
+                                child: Text(
+                                  'FAIRE LES EXERCICES (${lecon.exercices.length})',
+                                  textAlign: TextAlign.center,
+                                  style: TextStyle(
+                                    fontFamily: AppTheme.fontTinos,
+                                    fontSize: 16 * fontScale,
+                                    fontWeight: FontWeight.bold,
+                                    letterSpacing: 1.0,
+                                    color: Colors.white,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      const SizedBox(height: 12),
+
+                      // Bouton secondaire « Exporter le cours en PDF »
+                      OutlinedButton.icon(
+                        onPressed: _isExportingPdf ? null : _exportPdf,
+                        icon: _isExportingPdf
+                            ? SizedBox(
+                                width: 18,
+                                height: 18,
+                                child: CircularProgressIndicator(
+                                  strokeWidth: 2,
+                                  color: rc.primaryText,
+                                ),
+                              )
+                            : Icon(Icons.picture_as_pdf_outlined, color: rc.gold, size: 20),
+                        label: Text(
+                          _isExportingPdf ? 'GÉNÉRATION DU PDF...' : 'EXPORTER LE COURS EN PDF',
+                          style: TextStyle(
+                            fontFamily: AppTheme.fontTinos,
+                            fontSize: 14.5 * fontScale,
+                            fontWeight: FontWeight.bold,
+                            letterSpacing: 0.9,
+                            color: rc.primaryText,
+                          ),
+                        ),
+                        style: OutlinedButton.styleFrom(
+                          backgroundColor: rc.surfaceElevated,
+                          side: BorderSide(color: rc.gold, width: 1.2),
+                          padding: const EdgeInsets.symmetric(vertical: 15, horizontal: 16),
+                          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                        ),
+                      ),
+                      const SizedBox(height: 32),
+                    ],
+                  ),
                 ),
               ),
-              style: OutlinedButton.styleFrom(
-                backgroundColor: AppColors.surfaceElevated,
-                side: const BorderSide(color: AppColors.gold, width: 1.2),
-                padding: const EdgeInsets.symmetric(vertical: 15, horizontal: 16),
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
-              ),
-            ),
-            const SizedBox(height: 32),
-              ],
             ),
           ),
-        ),
+        ],
       ),
     );
   }
 
-  Widget _buildExempleCard(String texte, double fontScale) {
+  Widget _buildPersonalNotesBox(StorageService storage, RhetoriqueColors rc) {
+    return Container(
+      margin: const EdgeInsets.symmetric(vertical: 8),
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: rc.card.withValues(alpha: 0.55),
+        borderRadius: BorderRadius.circular(10),
+        border: Border.all(color: rc.border),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Icon(Icons.edit_note_rounded, color: rc.gold, size: 20),
+              const SizedBox(width: 6),
+              Text(
+                'MES NOTES PERSONNELLES',
+                style: TextStyle(
+                  fontFamily: AppTheme.fontTinos,
+                  fontSize: 11,
+                  fontWeight: FontWeight.bold,
+                  letterSpacing: 1.1,
+                  color: rc.gold,
+                ),
+              ),
+              const Spacer(),
+              Text(
+                'Sauvegarde auto',
+                style: TextStyle(
+                  fontFamily: AppTheme.fontTinos,
+                  fontSize: 11,
+                  fontStyle: FontStyle.italic,
+                  color: rc.ink.withValues(alpha: 0.55),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          TextField(
+            controller: _noteController,
+            maxLines: 4,
+            minLines: 2,
+            onChanged: (val) => storage.saveNote(widget.lecon.id, val),
+            style: TextStyle(fontFamily: AppTheme.fontTinos, fontSize: 14.5, color: rc.ink, height: 1.45),
+            decoration: InputDecoration(
+              hintText: 'Écrivez vos remarques, exemples ou points à retenir… (Appui long sur un paragraphe pour le surligner)',
+              hintStyle: TextStyle(
+                fontFamily: AppTheme.fontTinos,
+                fontSize: 13,
+                fontStyle: FontStyle.italic,
+                color: rc.ink.withValues(alpha: 0.45),
+              ),
+              filled: true,
+              fillColor: rc.surfaceElevated,
+              border: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(8),
+                borderSide: BorderSide(color: rc.border),
+              ),
+              focusedBorder: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(8),
+                borderSide: BorderSide(color: rc.gold, width: 1.3),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildExempleCard(String texte, double fontScale, RhetoriqueColors rc) {
     return Container(
       margin: const EdgeInsets.symmetric(vertical: 14.0),
       padding: const EdgeInsets.fromLTRB(16.0, 12.0, 14.0, 12.0),
       decoration: BoxDecoration(
-        color: AppColors.card.withValues(alpha: 0.42),
-        border: const Border(
-          left: BorderSide(color: AppColors.gold, width: 3.0),
-        ),
+        color: rc.card.withValues(alpha: 0.48),
+        border: Border(left: BorderSide(color: rc.gold, width: 3.0)),
         borderRadius: const BorderRadius.only(
           topRight: Radius.circular(8),
           bottomRight: Radius.circular(8),
@@ -318,14 +618,14 @@ class _LeconScreenState extends State<LeconScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text(
+          Text(
             'EXEMPLES & ILLUSTRATIONS',
             style: TextStyle(
               fontFamily: AppTheme.fontTinos,
               fontSize: 10.5,
               fontWeight: FontWeight.bold,
               letterSpacing: 1.2,
-              color: AppColors.gold,
+              color: rc.gold,
             ),
           ),
           const SizedBox(height: 6),
@@ -335,16 +635,17 @@ class _LeconScreenState extends State<LeconScreen> {
               fontFamily: AppTheme.fontTinos,
               fontSize: 15.5 * fontScale,
               fontStyle: FontStyle.italic,
-              color: AppColors.navy,
+              color: rc.primaryText,
               height: 1.55,
             ),
+            boldColor: rc.primaryText,
           ),
         ],
       ),
     );
   }
 
-  Widget _buildSousTitre(String texte, double fontScale) {
+  Widget _buildSousTitre(String texte, double fontScale, RhetoriqueColors rc) {
     return Padding(
       padding: const EdgeInsets.only(top: 22.0, bottom: 10.0),
       child: Column(
@@ -356,7 +657,7 @@ class _LeconScreenState extends State<LeconScreen> {
               fontFamily: AppTheme.fontTinos,
               fontSize: 18.5 * fontScale,
               fontWeight: FontWeight.bold,
-              color: AppColors.navy,
+              color: rc.primaryText,
               letterSpacing: 0.3,
               height: 1.3,
             ),
@@ -366,7 +667,7 @@ class _LeconScreenState extends State<LeconScreen> {
             width: 36,
             height: 2,
             decoration: BoxDecoration(
-              color: AppColors.gold.withValues(alpha: 0.7),
+              color: rc.gold.withValues(alpha: 0.7),
               borderRadius: BorderRadius.circular(1),
             ),
           ),
@@ -375,15 +676,13 @@ class _LeconScreenState extends State<LeconScreen> {
     );
   }
 
-  Widget _buildRetenirCard(String texte, double fontScale) {
+  Widget _buildRetenirCard(String texte, double fontScale, RhetoriqueColors rc) {
     return Container(
       margin: const EdgeInsets.symmetric(vertical: 14.0),
       padding: const EdgeInsets.fromLTRB(16.0, 12.0, 14.0, 12.0),
       decoration: BoxDecoration(
-        color: AppColors.navy.withValues(alpha: 0.035),
-        border: const Border(
-          left: BorderSide(color: AppColors.navy, width: 3.0),
-        ),
+        color: rc.primaryText.withValues(alpha: rc.isDark ? 0.08 : 0.04),
+        border: Border(left: BorderSide(color: rc.primaryText, width: 3.0)),
         borderRadius: const BorderRadius.only(
           topRight: Radius.circular(8),
           bottomRight: Radius.circular(8),
@@ -392,14 +691,14 @@ class _LeconScreenState extends State<LeconScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text(
+          Text(
             'À RETENIR',
             style: TextStyle(
               fontFamily: AppTheme.fontTinos,
               fontSize: 10.5,
               fontWeight: FontWeight.bold,
               letterSpacing: 1.2,
-              color: AppColors.navy,
+              color: rc.primaryText,
             ),
           ),
           const SizedBox(height: 6),
@@ -408,24 +707,23 @@ class _LeconScreenState extends State<LeconScreen> {
             baseStyle: TextStyle(
               fontFamily: AppTheme.fontTinos,
               fontSize: 15 * fontScale,
-              color: AppColors.ink,
+              color: rc.ink,
               height: 1.55,
             ),
+            boldColor: rc.primaryText,
           ),
         ],
       ),
     );
   }
 
-  Widget _buildPiegeCard(String texte, double fontScale) {
+  Widget _buildPiegeCard(String texte, double fontScale, RhetoriqueColors rc) {
     return Container(
       margin: const EdgeInsets.symmetric(vertical: 14.0),
       padding: const EdgeInsets.fromLTRB(16.0, 12.0, 14.0, 12.0),
       decoration: BoxDecoration(
-        color: AppColors.error.withValues(alpha: 0.035),
-        border: const Border(
-          left: BorderSide(color: AppColors.error, width: 3.0),
-        ),
+        color: rc.error.withValues(alpha: rc.isDark ? 0.12 : 0.045),
+        border: Border(left: BorderSide(color: rc.error, width: 3.0)),
         borderRadius: const BorderRadius.only(
           topRight: Radius.circular(8),
           bottomRight: Radius.circular(8),
@@ -434,14 +732,14 @@ class _LeconScreenState extends State<LeconScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text(
+          Text(
             'PIÈGES À ÉVITER',
             style: TextStyle(
               fontFamily: AppTheme.fontTinos,
               fontSize: 10.5,
               fontWeight: FontWeight.bold,
               letterSpacing: 1.2,
-              color: AppColors.error,
+              color: rc.error,
             ),
           ),
           const SizedBox(height: 6),
@@ -450,23 +748,23 @@ class _LeconScreenState extends State<LeconScreen> {
             baseStyle: TextStyle(
               fontFamily: AppTheme.fontTinos,
               fontSize: 15 * fontScale,
-              color: AppColors.ink,
+              color: rc.ink,
               height: 1.55,
             ),
+            boldColor: rc.primaryText,
           ),
         ],
       ),
     );
   }
 
-  Widget _buildTableau(BlocTableau bloc, double fontScale) {
+  Widget _buildTableau(BlocTableau bloc, double fontScale, RhetoriqueColors rc) {
     final int colCount = bloc.entetes.isNotEmpty
         ? bloc.entetes.length
         : (bloc.lignes.isNotEmpty ? bloc.lignes.first.length : 0);
 
     if (colCount == 0) return const SizedBox.shrink();
 
-    // Calcul de la densité moyenne des cellules pour savoir s'il faut passer en fiches sur mobile
     int totalChars = 0;
     int cellCount = 0;
     for (final row in bloc.lignes) {
@@ -483,10 +781,9 @@ class _LeconScreenState extends State<LeconScreen> {
         final bool useStackedCards = isNarrow && colCount >= 3 && avgCellLen > 18;
 
         if (useStackedCards) {
-          return _buildTableauFiches(bloc, colCount, fontScale);
+          return _buildTableauFiches(bloc, colCount, fontScale, rc);
         }
 
-        // Tableau épuré (2 colonnes, conjugaisons courtes, ou grand écran)
         final Map<int, TableColumnWidth> columnWidths = {};
         if (colCount == 2) {
           columnWidths[0] = const FlexColumnWidth(1.05);
@@ -510,23 +807,23 @@ class _LeconScreenState extends State<LeconScreen> {
           margin: const EdgeInsets.symmetric(vertical: 16.0),
           decoration: BoxDecoration(
             border: Border(
-              top: BorderSide(color: AppColors.navy.withValues(alpha: 0.25), width: 1.2),
-              bottom: BorderSide(color: AppColors.navy.withValues(alpha: 0.25), width: 1.2),
+              top: BorderSide(color: rc.primaryText.withValues(alpha: 0.3), width: 1.2),
+              bottom: BorderSide(color: rc.primaryText.withValues(alpha: 0.3), width: 1.2),
             ),
           ),
           child: Table(
             columnWidths: columnWidths,
             defaultVerticalAlignment: TableCellVerticalAlignment.top,
             border: TableBorder(
-              horizontalInside: BorderSide(color: AppColors.border.withValues(alpha: 0.5), width: 0.7),
+              horizontalInside: BorderSide(color: rc.border.withValues(alpha: 0.5), width: 0.7),
             ),
             children: [
               if (bloc.entetes.isNotEmpty)
                 TableRow(
                   decoration: BoxDecoration(
-                    color: AppColors.card.withValues(alpha: 0.45),
+                    color: rc.card.withValues(alpha: 0.55),
                     border: Border(
-                      bottom: BorderSide(color: AppColors.gold.withValues(alpha: 0.7), width: 1.1),
+                      bottom: BorderSide(color: rc.gold.withValues(alpha: 0.7), width: 1.1),
                     ),
                   ),
                   children: bloc.entetes.map((h) {
@@ -537,7 +834,7 @@ class _LeconScreenState extends State<LeconScreen> {
                         style: TextStyle(
                           fontFamily: AppTheme.fontTinos,
                           fontWeight: FontWeight.bold,
-                          color: AppColors.navy,
+                          color: rc.primaryText,
                           fontSize: headerFontSize,
                           letterSpacing: 0.4,
                           height: 1.25,
@@ -552,7 +849,7 @@ class _LeconScreenState extends State<LeconScreen> {
 
                 return TableRow(
                   decoration: BoxDecoration(
-                    color: rowIndex.isOdd ? AppColors.card.withValues(alpha: 0.22) : Colors.transparent,
+                    color: rowIndex.isOdd ? rc.card.withValues(alpha: 0.25) : Colors.transparent,
                   ),
                   children: List.generate(colCount, (colIdx) {
                     final String cellText = colIdx < row.length ? row[colIdx] : '';
@@ -566,9 +863,10 @@ class _LeconScreenState extends State<LeconScreen> {
                           fontFamily: AppTheme.fontTinos,
                           fontSize: bodyFontSize,
                           fontWeight: isFirstCol ? FontWeight.bold : FontWeight.normal,
-                          color: isFirstCol ? AppColors.navy : AppColors.ink,
+                          color: isFirstCol ? rc.primaryText : rc.ink,
                           height: 1.42,
                         ),
+                        boldColor: rc.primaryText,
                       ),
                     );
                   }),
@@ -581,9 +879,12 @@ class _LeconScreenState extends State<LeconScreen> {
     );
   }
 
-  /// Affichage mobile en fiches empilées pour les tableaux riches (3+ colonnes avec phrases) :
-  /// aucune coupure de mot, aucun scroll horizontal, lecture fluide et aérée.
-  Widget _buildTableauFiches(BlocTableau bloc, int colCount, double fontScale) {
+  Widget _buildTableauFiches(
+    BlocTableau bloc,
+    int colCount,
+    double fontScale,
+    RhetoriqueColors rc,
+  ) {
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 12.0),
       child: Column(
@@ -595,33 +896,32 @@ class _LeconScreenState extends State<LeconScreen> {
             margin: const EdgeInsets.only(bottom: 10.0),
             padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
             decoration: BoxDecoration(
-              color: AppColors.surfaceElevated,
+              color: rc.surfaceElevated,
               borderRadius: BorderRadius.circular(10),
-              border: Border.all(color: AppColors.border.withValues(alpha: 0.75), width: 0.9),
+              border: Border.all(color: rc.border.withValues(alpha: 0.8), width: 0.9),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Titre de la fiche (colonne 0)
                 RichTextParser.buildRichText(
                   titreLigne,
                   baseStyle: TextStyle(
                     fontFamily: AppTheme.fontTinos,
                     fontSize: 15.5 * fontScale,
                     fontWeight: FontWeight.bold,
-                    color: AppColors.navy,
+                    color: rc.primaryText,
                     height: 1.35,
                   ),
+                  boldColor: rc.primaryText,
                 ),
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 7.0),
                   child: Divider(
                     height: 1,
                     thickness: 0.8,
-                    color: AppColors.gold.withValues(alpha: 0.45),
+                    color: rc.gold.withValues(alpha: 0.45),
                   ),
                 ),
-                // Détails des colonnes suivantes
                 ...List.generate(colCount - 1, (idx) {
                   final int colIdx = idx + 1;
                   final String label = colIdx < bloc.entetes.length ? bloc.entetes[colIdx] : '';
@@ -641,7 +941,7 @@ class _LeconScreenState extends State<LeconScreen> {
                               fontSize: 10.5 * fontScale,
                               fontWeight: FontWeight.bold,
                               letterSpacing: 0.8,
-                              color: AppColors.gold,
+                              color: rc.gold,
                             ),
                           ),
                         const SizedBox(height: 2),
@@ -650,9 +950,10 @@ class _LeconScreenState extends State<LeconScreen> {
                           baseStyle: TextStyle(
                             fontFamily: AppTheme.fontTinos,
                             fontSize: 14.5 * fontScale,
-                            color: AppColors.ink,
+                            color: rc.ink,
                             height: 1.45,
                           ),
+                          boldColor: rc.primaryText,
                         ),
                       ],
                     ),

@@ -40,12 +40,13 @@ class _SchemasGalleryScreenState extends State<SchemasGalleryScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final rc = context.rc;
     final visible = _selectedFilter == 'all'
         ? _items
         : _items.where((it) => it.$2 == _selectedFilter).toList();
 
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: rc.background,
       appBar: AppBar(
         title: const Text('Schémas & Diagrammes'),
       ),
@@ -54,9 +55,9 @@ class _SchemasGalleryScreenState extends State<SchemasGalleryScreen> {
           Container(
             width: double.infinity,
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-            decoration: const BoxDecoration(
-              color: AppColors.background,
-              border: Border(bottom: BorderSide(color: AppColors.border)),
+            decoration: BoxDecoration(
+              color: rc.background,
+              border: Border(bottom: BorderSide(color: rc.border)),
             ),
             child: SingleChildScrollView(
               scrollDirection: Axis.horizontal,
@@ -69,15 +70,15 @@ class _SchemasGalleryScreenState extends State<SchemasGalleryScreen> {
                       label: Text(f.$2),
                       selected: sel,
                       onSelected: (_) => setState(() => _selectedFilter = f.$1),
-                      selectedColor: AppColors.navy,
-                      backgroundColor: AppColors.card,
+                      selectedColor: rc.navy,
+                      backgroundColor: rc.card,
                       labelStyle: TextStyle(
                         fontFamily: AppTheme.fontTinos,
                         fontSize: 13,
                         fontWeight: sel ? FontWeight.bold : FontWeight.w500,
-                        color: sel ? Colors.white : AppColors.navy,
+                        color: sel ? Colors.white : rc.primaryText,
                       ),
-                      side: BorderSide(color: sel ? AppColors.gold : AppColors.border),
+                      side: BorderSide(color: sel ? rc.gold : rc.border),
                     ),
                   );
                 }).toList(),
@@ -93,7 +94,7 @@ class _SchemasGalleryScreenState extends State<SchemasGalleryScreen> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      const Text(
+                      Text(
                         'ATELIER VISUEL INTERACTIF',
                         textAlign: TextAlign.center,
                         style: TextStyle(
@@ -101,18 +102,18 @@ class _SchemasGalleryScreenState extends State<SchemasGalleryScreen> {
                           fontSize: 12,
                           fontWeight: FontWeight.bold,
                           letterSpacing: 1.4,
-                          color: AppColors.gold,
+                          color: rc.gold,
                         ),
                       ),
                       const SizedBox(height: 4),
-                      const Text(
+                      Text(
                         'Touchez les éléments de chaque schéma pour explorer les règles, exemples et mécanismes visuellement.',
                         textAlign: TextAlign.center,
                         style: TextStyle(
                           fontFamily: AppTheme.fontTinos,
                           fontSize: 14,
                           fontStyle: FontStyle.italic,
-                          color: AppColors.ink,
+                          color: rc.ink,
                         ),
                       ),
                       const OrnamentDivider(symbol: '✦', width: 140),
@@ -123,12 +124,12 @@ class _SchemasGalleryScreenState extends State<SchemasGalleryScreen> {
                                 padding: const EdgeInsets.only(top: 6, left: 4),
                                 child: Text(
                                   item.$3.toUpperCase(),
-                                  style: const TextStyle(
+                                  style: TextStyle(
                                     fontFamily: AppTheme.fontTinos,
                                     fontSize: 10.5,
                                     fontWeight: FontWeight.bold,
                                     letterSpacing: 0.9,
-                                    color: AppColors.gold,
+                                    color: rc.gold,
                                   ),
                                 ),
                               ),

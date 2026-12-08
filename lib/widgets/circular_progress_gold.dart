@@ -17,6 +17,7 @@ class CircularProgressGold extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final rc = context.rc;
     final double value = (percentage / 100.0).clamp(0.0, 1.0);
 
     return SizedBox(
@@ -30,7 +31,7 @@ class CircularProgressGold extends StatelessWidget {
             value: 1.0,
             strokeWidth: strokeWidth,
             valueColor: AlwaysStoppedAnimation<Color>(
-              AppColors.border.withValues(alpha: 0.5),
+              rc.border.withValues(alpha: 0.5),
             ),
           ),
           // Cercle doré de progression
@@ -38,7 +39,7 @@ class CircularProgressGold extends StatelessWidget {
             value: value,
             strokeWidth: strokeWidth,
             strokeCap: StrokeCap.round,
-            valueColor: const AlwaysStoppedAnimation<Color>(AppColors.gold),
+            valueColor: AlwaysStoppedAnimation<Color>(rc.gold),
           ),
           if (showText)
             Text(
@@ -47,7 +48,7 @@ class CircularProgressGold extends StatelessWidget {
                 fontFamily: AppTheme.fontTinos,
                 fontSize: size * 0.26,
                 fontWeight: FontWeight.bold,
-                color: AppColors.navy,
+                color: rc.primaryText,
               ),
             ),
         ],

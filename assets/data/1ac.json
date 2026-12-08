@@ -4201,6 +4201,2339 @@
         "present",
         "irreguliers"
       ]
+    },
+    {
+      "id": "1ac-determinants-articles",
+      "categorie": "gram",
+      "titre": "Les déterminants : articles, indéfinis et numéraux",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "competence": "grammaire",
+      "tags": [
+        "determinants",
+        "articles",
+        "indefinis",
+        "numeraux",
+        "groupe_nominal"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le **déterminant** est un mot grammatical placé devant le **nom commun** pour l'introduire dans la phrase et former le **groupe nominal (GN)**. Il indique presque toujours le **genre** (masculin ou féminin) et le **nombre** (singulier ou pluriel) du nom qu'il accompagne. En 1ère Année Collège, après les déterminants possessifs et démonstratifs, il est essentiel de maîtriser trois grandes familles : les **articles** (définis, indéfinis, partitifs), les **déterminants indéfinis** et les **déterminants numéraux**."
+        },
+        {
+          "type": "schema",
+          "id": "carte_classes_mots"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les articles : définis, indéfinis et partitifs"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les **articles** sont les déterminants les plus fréquents du français. L'**article défini** (*le, la, l', les*) désigne un être ou une chose précis, déjà connu ou unique. L'**article indéfini** (*un, une, des*) introduit un élément nouveau, non encore identifié. Enfin, l'**article partitif** (*du, de la, de l'*) s'emploie devant un nom désignant une matière ou une notion non comptable (*du pain, de la patience*)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Catégorie d'article",
+            "Formes",
+            "Valeur / Emploi",
+            "Exemples"
+          ],
+          "lignes": [
+            [
+              "Article défini",
+              "le, la, l', les",
+              "Désigne un élément précis, connu ou général.",
+              "Le livre de français ; l'eau ; les étoiles."
+            ],
+            [
+              "Article défini contracté",
+              "au (à+le), aux (à+les), du (de+le), des (de+les)",
+              "Fusion d'une préposition (à / de) et d'un article défini.",
+              "Il parle au directeur ; elle revient du marché."
+            ],
+            [
+              "Article indéfini",
+              "un, une, des",
+              "Introduit un élément non précisé ou évoqué pour la première fois.",
+              "Un voyageur frappa à une porte ; des enfants jouent."
+            ],
+            [
+              "Article partitif",
+              "du, de la, de l'",
+              "Indique une quantité indéterminée d'un élément non comptable.",
+              "Je bois du thé, de la limonade et de l'eau fraîche."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Comparaison entre article indéfini et article défini dans un récit :**\n• *« **Un** berger gardait **des** moutons près d'**une** rivière. »* → On découvre les personnages et le lieu pour la première fois (articles indéfinis).\n• *« **Le** berger remarqua soudain que **les** moutons s'approchaient de **la** rivière. »* → Les mêmes éléments sont désormais connus du lecteur (articles définis)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les déterminants indéfinis"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les **déterminants indéfinis** expriment une **quantité imprécise**, une **totalité**, une **absence** ou une **ressemblance**. Certains sont toujours au singulier (*chaque, aucun, nul*), d'autres toujours au pluriel (*plusieurs, quelques, différents*), et certains varient en genre et en nombre (*tout, certain, tel, même*)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Nuance exprimée",
+            "Déterminants indéfinis",
+            "Particularités d'accord",
+            "Exemples"
+          ],
+          "lignes": [
+            [
+              "Quantité nulle",
+              "aucun(e), nul(le)",
+              "Toujours suivis du singulier (sauf noms toujours pluriels).",
+              "Aucun élève n'est absent ; nulle trace de pas."
+            ],
+            [
+              "Petite quantité",
+              "quelque(s), plusieurs, certain(e)s",
+              "« Plusieurs » est invariable et toujours pluriel.",
+              "Quelques nuages passent ; plusieurs élèves lisent."
+            ],
+            [
+              "Totalité / Distribution",
+              "chaque, tout / toute / tous / toutes",
+              "« Chaque » est invariable et toujours singulier.",
+              "Chaque matin ; tous les jours ; toute la classe."
+            ],
+            [
+              "Identité / Différence",
+              "même(s), autre(s), tel(le)(s), divers(es)",
+              "S'accordent avec le nom qu'ils déterminent.",
+              "Les mêmes erreurs ; d'autres idées ; diverses solutions."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les déterminants numéraux cardinaux"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les **déterminants numéraux cardinaux** indiquent un **nombre précis** (*un, deux, quinze, cent, mille*). En règle générale, ils sont **invariables** (*les quatre saisons, douze mois*). Toutefois, **vingt** et **cent** prennent un **-s** lorsqu'ils sont multipliés et ne sont suivis d'aucun autre nombre (*quatre-vingts, trois cents*, mais *quatre-vingt-deux, trois cent dix*). Le mot **mille** est toujours invariable."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Application des règles d'accord des numéraux :**\n• *« Cette bibliothèque contient **deux cents** romans et **quatre-vingts** contes. »* → *cents* et *vingts* sont multipliés et en fin de nombre : ils prennent un **-s**.\n• *« Nous avons parcouru **deux cent cinquante** kilomètres et **mille** mètres. »* → *cent* est suivi de *cinquante* (pas de -s) et *mille* est toujours invariable."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Transformations à la forme négative et devant un adjectif"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans une phrase **négative**, les articles indéfinis (*un, une, des*) et partitifs (*du, de la, de l'*) se transforment généralement en **de** (ou **d'**), sauf après le verbe *être* : *Je mange du pain* → *Je ne mange pas de pain*. De plus, l'article indéfini **des** devient souvent **de** (ou **d'**) devant un **adjectif qualificatif** placé avant le nom : *de beaux paysages, d'anciennes légendes*."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n1. **Confondre « des » (article indéfini) et « des » (article contracté = de + les) :** dans *J'ai vu des lions*, « des » est un article indéfini ; dans *Le rugissement des lions*, « des » signifie *de les* (article défini contracté).\n2. **Accorder « plusieurs », « chaque » ou « mille » :** on n'écrit jamais *plusieures*, *chaques* ou *milles* (pour le nombre).\n3. **Oublier la règle de « vingt » et « cent » :** on écrit *quatre-vingts pages* (avec -s) mais *quatre-vingt-trois pages* (sans -s)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Le **déterminant** introduit le nom et s'accorde en genre et en nombre avec lui.\n• On distingue trois types d'articles : **définis** (*le, la, l', les* et formes contractées *au, aux, du, des*), **indéfinis** (*un, une, des*) et **partitifs** (*du, de la, de l'*).\n• Les **déterminants indéfinis** expriment une quantité vague, nulle ou totale (*chaque, aucun, plusieurs, quelques, tout...*).\n• Les **déterminants numéraux cardinaux** sont invariables sauf **vingt** et **cent** (multipliés et non suivis d'un autre nombre) ; **mille** est toujours invariable."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-determinants-articles-ex1",
+          "titre": "Exercice 1 — Identifier les déterminants",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quelle est la nature du mot en gras dans : « Je bois **du** thé à la menthe » ?",
+              "options": [
+                "Article défini contracté",
+                "Article partitif",
+                "Article indéfini",
+                "Déterminant indéfini"
+              ],
+              "reponse": 1,
+              "explication": "« Du » désigne ici une quantité indéterminée d'un liquide non comptable : c'est un article partitif."
+            },
+            {
+              "enonce": "Dans « Il parle **au** professeur », le mot « au » est :",
+              "options": [
+                "Un article indéfini",
+                "Un article partitif",
+                "Un article défini contracté (à + le)",
+                "Un déterminant indéfini"
+              ],
+              "reponse": 2,
+              "explication": "« Au » résulte de la contraction de la préposition « à » et de l'article défini « le »."
+            },
+            {
+              "enonce": "Lequel de ces déterminants est un déterminant indéfini toujours suivi du singulier ?",
+              "options": [
+                "plusieurs",
+                "quelques",
+                "chaque",
+                "tous"
+              ],
+              "reponse": 2,
+              "explication": "« Chaque » est invariable et accompagne toujours un nom au singulier (ex. : chaque élève)."
+            },
+            {
+              "enonce": "Quelle écriture du nombre 380 est correcte ?",
+              "options": [
+                "trois cents quatre-vingts",
+                "trois cent quatre-vingts",
+                "trois cent quatre-vingt",
+                "trois cents quatre-vingt"
+              ],
+              "reponse": 1,
+              "explication": "« Cent » est suivi de « quatre-vingts » (pas de -s) ; « vingt » est multiplié et en fin de nombre (il prend un -s)."
+            },
+            {
+              "enonce": "Dans « Nous avons visité **de** magnifiques jardins », pourquoi écrit-on « de » au lieu de « des » ?",
+              "options": [
+                "Parce que la phrase est négative",
+                "Parce que le nom est singulier",
+                "Parce que l'adjectif qualificatif est placé avant le nom",
+                "Parce que « jardins » est non comptable"
+              ],
+              "reponse": 2,
+              "explication": "Devant un adjectif qualificatif antéposé au pluriel, l'article indéfini « des » devient « de »."
+            }
+          ]
+        },
+        {
+          "id": "1ac-determinants-articles-ex2",
+          "titre": "Exercice 2 — Vrai ou Faux sur les déterminants",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Le déterminant numéral « mille » prend un -s lorsqu'il est multiplié (ex. : deux milles).",
+              "reponse": false,
+              "explication": "Faux : le déterminant numéral « mille » est toujours invariable (on écrit : deux mille)."
+            },
+            {
+              "enonce": "Dans une phrase négative, l'article partitif devient généralement « de » ou « d' ».",
+              "reponse": true,
+              "explication": "Vrai : « Il achète du pain » devient « Il n'achète pas de pain »."
+            },
+            {
+              "enonce": "Le déterminant indéfini « plusieurs » s'accorde au féminin en « plusieures ».",
+              "reponse": false,
+              "explication": "Faux : « plusieurs » est invariable en genre et toujours pluriel (plusieurs filles, plusieurs garçons)."
+            },
+            {
+              "enonce": "Dans « La porte du collège », « du » est un article défini contracté (de + le).",
+              "reponse": true,
+              "explication": "Vrai : on peut remplacer « collège » par un nom féminin : « la porte de l'école »."
+            }
+          ]
+        },
+        {
+          "id": "1ac-determinants-articles-ex3",
+          "titre": "Exercice 3 — Compléter avec le bon déterminant",
+          "consigne": "Complète chaque phrase avec le déterminant qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "À la forme négative : « Je bois du lait » → « Je ne bois pas ___ lait. »",
+              "reponse": "de",
+              "explication": "Dans une phrase négative, l'article partitif « du » se transforme en « de »."
+            },
+            {
+              "enonce": "Écris en lettres le nombre 400 : « Le stade compte ___ spectateurs. »",
+              "reponse": "quatre cents",
+              "explication": "« Cent » est multiplié par quatre et n'est suivi d'aucun autre nombre : il prend un -s."
+            },
+            {
+              "enonce": "Complète avec l'article défini contracté (à + les) : « Le professeur explique la leçon ___ élèves. »",
+              "reponse": "aux",
+              "explication": "La contraction de « à + les » donne « aux »."
+            },
+            {
+              "enonce": "Complète avec le déterminant indéfini « tout » bien accordé : « ___ la famille est réunie. »",
+              "reponse": "Toute",
+              "acceptees": [
+                "toute"
+              ],
+              "explication": "« Famille » est un nom féminin singulier : on écrit « Toute »."
+            },
+            {
+              "enonce": "Écris en lettres le nombre 2000 : « Cette ville a plus de ___ ans d'histoire. »",
+              "reponse": "deux mille",
+              "explication": "Le numéral « mille » est toujours invariable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ac-present-indicatif",
+      "categorie": "conj",
+      "titre": "Le présent de l’indicatif : formation et valeurs",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "competence": "conjugaison",
+      "tags": [
+        "present",
+        "indicatif",
+        "valeurs",
+        "conjugaison",
+        "terminaisons"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le **présent de l'indicatif** est le temps le plus utilisé de la langue française, aussi bien à l'oral qu'à l'écrit. S'il sert d'abord à situer une action au moment où l'on parle, il possède en réalité de nombreuses **valeurs** (vérité générale, habitude, présent de narration...). Pour bien l'employer, il faut maîtriser à la fois ses **terminaisons** selon les trois groupes de verbes et ses différents **emplois** dans un texte."
+        },
+        {
+          "type": "schema",
+          "id": "frise_temps"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Formation et terminaisons selon les trois groupes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au présent de l'indicatif, la formation varie selon le **groupe du verbe**. Les verbes du **1er groupe** (*-er*, sauf *aller*) ont des terminaisons régulières en **-e, -es, -e, -ons, -ez, -ent**. Les verbes du **2e groupe** (*-ir* avec participe présent en *-issant*) ajoutent le suffixe **-iss-** aux personnes du pluriel. Les verbes du **3e groupe** présentent plusieurs séries de terminaisons et changent souvent de radical."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Groupe",
+            "Terminaisons au singulier",
+            "Terminaisons au pluriel",
+            "Exemples"
+          ],
+          "lignes": [
+            [
+              "1er groupe (-er)",
+              "-e, -es, -e",
+              "-ons, -ez, -ent",
+              "je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent"
+            ],
+            [
+              "2e groupe (-ir / -issant)",
+              "-is, -is, -it",
+              "-issons, -issez, -issent",
+              "je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent"
+            ],
+            [
+              "3e groupe (cas général)",
+              "-s, -s, -t",
+              "-ons, -ez, -ent",
+              "je pars, tu pars, il part, nous partons, vous partez, ils partent"
+            ],
+            [
+              "3e groupe en -dre (sauf -indre/-soudre)",
+              "-ds, -ds, -d",
+              "-ons, -ez, -ent",
+              "je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent"
+            ],
+            [
+              "pouvoir, vouloir, valoir",
+              "-x, -x, -t",
+              "-ons, -ez, -ent",
+              "je peux, tu peux, il peut ; je veux, tu veux, il veut"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Particularités orthographiques du 1er groupe"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Certains verbes du 1er groupe subissent de légères modifications pour conserver la prononciation correcte. Les verbes en **-cer** prennent une cédille devant *o* (*nous lançons*) ; ceux en **-ger** gardent un **e** devant *o* (*nous nageons*). Les verbes en **-oyer** et **-uyer** changent le **y** en **i** devant un *e* muet (*j'envoie, tu essuies*), et des verbes comme *appeler* ou *jeter* doublent la consonne (*j'appelle, il jette*)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Modifications orthographiques courantes au présent :**\n• *commencer* → nous **commençons** (cédille pour garder le son [s]).\n• *voyager* → nous **voyageons** (ajout du *e* pour garder le son [ʒ]).\n• *nettoyer* → je **nettoie**, mais nous **nettoyons**.\n• *acheter* → j'**achète** (accent grave), alors que *jeter* → je **jette** (double *t*)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les grandes valeurs du présent de l'indicatif"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **valeur** d'un temps verbal correspond à ce qu'il exprime dans le contexte de la phrase. En 1ère AC, il faut savoir reconnaître cinq valeurs principales du présent de l'indicatif, particulièrement utiles en lecture et en étude de textes (contes, fables, dialogues)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Valeur du présent",
+            "Ce qu'il exprime",
+            "Indices fréquents",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "Présent d'énonciation (actuel)",
+              "Action qui se déroule au moment exact où l'on parle.",
+              "maintenant, en ce moment, aujourd'hui",
+              "En ce moment, j'écris mon résumé."
+            ],
+            [
+              "Présent d'habitude (itératif)",
+              "Action qui se répète régulièrement.",
+              "chaque jour, souvent, toujours, tous les matins",
+              "Tous les matins, Sami prend le bus à sept heures."
+            ],
+            [
+              "Présent de vérité générale",
+              "Fait toujours vrai : proverbe, morale, loi scientifique.",
+              "proverbes, définitions, morales de fables",
+              "L'eau bout à cent degrés. La raison du plus fort est toujours la meilleure."
+            ],
+            [
+              "Présent de narration",
+              "Action passée racontée au présent pour la rendre plus vive.",
+              "au milieu d'un récit au passé simple / imparfait",
+              "Il marchait calmement ; soudain, un loup bondit devant lui !"
+            ],
+            [
+              "Présent à valeur de futur / passé proche",
+              "Action très proche dans le futur ou dans le passé.",
+              "bientôt, demain, à l'instant",
+              "J'arrive dans cinq minutes ! / Il sort tout juste de la salle."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Repérer le présent de narration dans un extrait de récit :**\n*« Le voyageur traversait la forêt silencieuse depuis des heures. Tout à coup, une branche **craque**, un ours **surgit** du buisson et **se dresse** devant lui ! »*\n→ Alors que le début est à l'imparfait (*traversait*), les verbes **craque**, **surgit** et **se dresse** passent au présent pour créer un effet de surprise et rapprocher la scène du lecteur."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Quelques verbes irréguliers indispensables du 3e groupe"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les verbes *être, avoir, aller, faire, dire, venir, voir, savoir, devoir* reviennent dans presque tous les textes. Notez en particulier les formes en **-tes** à la 2e personne du pluriel : **vous êtes**, **vous faites**, **vous dites** (et jamais *vous faisez* ou *vous disez*)."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n1. **Oublier le -s à « tu » au 1er groupe :** on écrit toujours *tu chantes*, *tu joues* (avec **-es**).\n2. **Ajouter un -t inutile après -d :** on écrit *il prend, il vend, il répond* (jamais *il prendt*).\n3. **Confondre « il » et « ils » à l'oral :** *il chante* (singulier, -e) / *ils chantent* (pluriel, -ent muet).\n4. **Mal conjuguer « dire » et « faire » avec « vous » :** on dit *vous dites* et *vous faites*."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Au présent, le 1er groupe prend **-e, -es, -e, -ons, -ez, -ent** ; le 2e groupe prend **-is, -is, -it, -issons, -issez, -issent**.\n• Au 3e groupe, les terminaisons du singulier sont **-s, -s, -t**, **-ds, -ds, -d** ou **-x, -x, -t** (*pouvoir, vouloir, valoir*).\n• Le présent possède 5 valeurs majeures : **énonciation**, **habitude**, **vérité générale**, **narration** et **futur/passé proche**.\n• Dans un récit au passé, le **présent de narration** rend une action brusque plus vivante et dramatique."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-present-indicatif-ex1",
+          "titre": "Exercice 1 — Reconnaître les valeurs du présent",
+          "consigne": "Identifie la valeur du présent de l'indicatif dans chaque phrase.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "« La Terre tourne autour du Soleil. » Quelle est la valeur du présent ?",
+              "options": [
+                "Présent d'énonciation",
+                "Présent de vérité générale",
+                "Présent de narration",
+                "Présent de futur proche"
+              ],
+              "reponse": 1,
+              "explication": "C'est une vérité scientifique valable à toute époque : présent de vérité générale."
+            },
+            {
+              "enonce": "« Chaque vendredi, nous déjeunons chez mes grands-parents. »",
+              "options": [
+                "Présent d'habitude",
+                "Présent de narration",
+                "Présent de vérité générale",
+                "Présent d'énonciation"
+              ],
+              "reponse": 0,
+              "explication": "L'indice « Chaque vendredi » marque une action qui se répète régulièrement."
+            },
+            {
+              "enonce": "« Il avançait dans la nuit sombre. Soudain, une porte s'ouvre devant lui. »",
+              "options": [
+                "Présent d'habitude",
+                "Présent de vérité générale",
+                "Présent de narration",
+                "Présent d'énonciation"
+              ],
+              "reponse": 2,
+              "explication": "Inséré dans un récit au passé, le présent « s'ouvre » rend l'action plus vive : c'est un présent de narration."
+            },
+            {
+              "enonce": "« Regarde, il pleut sur la cour du collège ! »",
+              "options": [
+                "Présent d'énonciation",
+                "Présent d'habitude",
+                "Présent de narration",
+                "Présent de vérité générale"
+              ],
+              "reponse": 0,
+              "explication": "L'action se déroule au moment précis où le locuteur parle."
+            },
+            {
+              "enonce": "« Attends-moi, je descends tout de suite ! »",
+              "options": [
+                "Présent de vérité générale",
+                "Présent d'habitude",
+                "Présent à valeur de futur proche",
+                "Présent de narration"
+              ],
+              "reponse": 2,
+              "explication": "L'action va avoir lieu dans quelques secondes : c'est un présent à valeur de futur proche."
+            }
+          ]
+        },
+        {
+          "id": "1ac-present-indicatif-ex2",
+          "titre": "Exercice 2 — Conjuguer au présent de l'indicatif",
+          "consigne": "Conjugue le verbe entre parenthèses au présent de l'indicatif.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Nous ___ (lancer) le ballon dans la cour.",
+              "reponse": "lançons",
+              "explication": "Les verbes en -cer prennent une cédille devant la terminaison -ons."
+            },
+            {
+              "enonce": "Vous ___ (dire) toujours la vérité.",
+              "reponse": "dites",
+              "explication": "Le verbe « dire » fait « vous dites » à la 2e personne du pluriel."
+            },
+            {
+              "enonce": "Tu ___ (pouvoir) réussir cet exercice facilement.",
+              "reponse": "peux",
+              "explication": "Avec « pouvoir », les 1re et 2e personnes du singulier prennent un -x (je peux, tu peux)."
+            },
+            {
+              "enonce": "Ils ___ (choisir) un roman à la bibliothèque.",
+              "reponse": "choisissent",
+              "explication": "« Choisir » est un verbe du 2e groupe : il prend -issent à la 3e personne du pluriel."
+            },
+            {
+              "enonce": "Elle ___ (prendre) son cartable et sort.",
+              "reponse": "prend",
+              "explication": "Les verbes en -dre (sauf -indre/-soudre) se terminent par -d à la 3e personne du singulier."
+            }
+          ]
+        },
+        {
+          "id": "1ac-present-indicatif-ex3",
+          "titre": "Exercice 3 — Vrai ou Faux sur le présent",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "À la 3e personne du singulier du présent, le verbe « craindre » s'écrit « il craind ».",
+              "reponse": false,
+              "explication": "Faux : les verbes en -indre perdent le d et prennent -t : « il craint »."
+            },
+            {
+              "enonce": "Dans une fable, la morale est très souvent rédigée au présent de vérité générale.",
+              "reponse": true,
+              "explication": "Vrai : la morale énonce une leçon valable pour tous et en tout temps."
+            },
+            {
+              "enonce": "On écrit « nous partageons » avec un « e » après le « g ».",
+              "reponse": true,
+              "explication": "Vrai : le « e » permet de conserver le son [ʒ] devant la voyelle « o »."
+            },
+            {
+              "enonce": "Le verbe « ouvrir » appartient au 2e groupe et se conjugue « j'ouvris » au présent.",
+              "reponse": false,
+              "explication": "Faux : « ouvrir » est du 3e groupe et se conjugue au présent comme le 1er groupe : « j'ouvre »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ac-futur-conditionnel",
+      "categorie": "conj",
+      "titre": "Le futur simple et le conditionnel présent",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "competence": "conjugaison",
+      "tags": [
+        "futur_simple",
+        "conditionnel_present",
+        "hypothese",
+        "conjugaison",
+        "terminaisons"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le **futur simple** (mode indicatif) et le **conditionnel présent** (mode conditionnel) sont deux temps étroitement liés : ils se construisent exactement sur le **même radical** (toujours terminé par la lettre **r**), mais se distinguent par leurs **terminaisons** et par leur **sens**. Le futur simple présente une action à venir comme **certaine**, tandis que le conditionnel présent exprime une action **incertaine**, **souhaitée**, **soumise à une condition** ou formulée avec **politesse**."
+        },
+        {
+          "type": "schema",
+          "id": "frise_temps"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Formation comparée : même radical, terminaisons différentes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour les verbes des **1er et 2e groupes**, le radical est tout simplement l'**infinitif complet** (*chanter-, finir-*). Pour les verbes du **3e groupe en -re**, on retire le **-e** final (*prendre → prendr-*). Ensuite, on ajoute les terminaisons du **futur simple** (*-ai, -as, -a, -ons, -ez, -ont*) ou celles de l'**imparfait** pour obtenir le **conditionnel présent** (*-ais, -ais, -ait, -ions, -iez, -aient*)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Personne",
+            "Terminaisons du futur simple",
+            "Exemple : parler",
+            "Terminaisons du conditionnel présent",
+            "Exemple : parler"
+          ],
+          "lignes": [
+            [
+              "je",
+              "-ai",
+              "je parlerai",
+              "-ais",
+              "je parlerais"
+            ],
+            [
+              "tu",
+              "-as",
+              "tu parleras",
+              "-ais",
+              "tu parlerais"
+            ],
+            [
+              "il / elle / on",
+              "-a",
+              "il parlera",
+              "-ait",
+              "il parlerait"
+            ],
+            [
+              "nous",
+              "-ons",
+              "nous parlerons",
+              "-ions",
+              "nous parlerions"
+            ],
+            [
+              "vous",
+              "-ez",
+              "vous parlerez",
+              "-iez",
+              "vous parleriez"
+            ],
+            [
+              "ils / elles",
+              "-ont",
+              "ils parleront",
+              "-aient",
+              "ils parleraient"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les radicaux irréguliers à connaître par cœur"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Plusieurs verbes très fréquents du 3e groupe modifient leur radical au futur simple et au conditionnel présent. L'avantage est qu'un seul radical suffit pour maîtriser les deux temps !"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Infinitif",
+            "Radical commun",
+            "Futur simple (je)",
+            "Conditionnel présent (je)"
+          ],
+          "lignes": [
+            [
+              "être",
+              "ser-",
+              "je serai",
+              "je serais"
+            ],
+            [
+              "avoir",
+              "aur-",
+              "j'aurai",
+              "j'aurais"
+            ],
+            [
+              "aller",
+              "ir-",
+              "j'irai",
+              "j'irais"
+            ],
+            [
+              "faire",
+              "fer-",
+              "je ferai",
+              "je ferais"
+            ],
+            [
+              "venir / tenir",
+              "viendr- / tiendr-",
+              "je viendrai",
+              "je viendrais"
+            ],
+            [
+              "pouvoir / voir",
+              "pourr- / verr-",
+              "je pourrai / je verrai",
+              "je pourrais / je verrais"
+            ],
+            [
+              "savoir / devoir / vouloir",
+              "saur- / devr- / voudr-",
+              "je saurai / je voudrai",
+              "je saurais / je voudrais"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Attention au « e » muet des verbes du 1er groupe et au double « r » :**\n• *jouer* → je **jouerai** / je **jouerais** (ne jamais oublier le *e* avant le *r*, même s'il ne s'entend pas).\n• *courir, mourir, pouvoir, voir* → je **courrai**, je **pourrai**, je **verrai** (deux *r* obligatoires)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les valeurs du futur simple"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **futur simple** situe principalement une action dans l'avenir (*Demain, nous visiterons le musée*). Il peut aussi exprimer un **ordre atténué ou solennel** (*Tu rangeras ta chambre avant de sortir*), une **promesse** (*Je te rendrai ton livre lundi*) ou une **vérité générale projetée dans l'avenir** (*Qui vivra verra*)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Les valeurs du conditionnel présent et la règle de « si »"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **conditionnel présent** sert à exprimer : un **fait soumis à une condition** (*Si j'avais un vélo, j'irais au collège plus vite*), un **souhait ou un rêve** (*J'aimerais voyager en train*), un **conseil** (*Tu devrais relire ta copie*), une **demande polie** (*Pourriez-vous m'aider ?*) ou une **information incertaine** (*Selon la météo, il neigerait demain*)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Concordance des temps avec « si » d'hypothèse :**\n• **Si + présent → futur simple** (hypothèse réalisable) : *« Si tu **travailles** régulièrement, tu **réussiras** ton examen. »*\n• **Si + imparfait → conditionnel présent** (hypothèse imaginaire ou peu probable) : *« Si tu **avais** des ailes, tu **volerais** au-dessus des nuages. »*"
+        },
+        {
+          "type": "piege",
+          "texte": "**Trois pièges classiques à éviter absolument :**\n1. **Confondre « je parlerai » (futur) et « je parlerais » (conditionnel) :** ils se prononcent presque pareil, mais « -ai » exprime la certitude (remplaçable par *nous parlerons*) tandis que « -ais » exprime l'hypothèse ou le souhait (remplaçable par *nous parlerions*).\n2. **Mettre le conditionnel après « si » :** les « si » n'aiment pas les « -rais » ! On ne dit JAMAIS *Si j'aurais su*, mais *Si j'avais su* (imparfait).\n3. **Oublier le « e » muet dans les verbes en -ier, -uer, -ouer :** on écrit *j'étudierai*, *il continuera*, *nous jouerons*."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Le **futur simple** et le **conditionnel présent** partagent exactement le **même radical** (terminé par **r**).\n• Terminaisons du **futur simple** : **-ai, -as, -a, -ons, -ez, -ont** (action future certaine, promesse, ordre).\n• Terminaisons du **conditionnel présent** : **-ais, -ais, -ait, -ions, -iez, -aient** (hypothèse, souhait, politesse, conseil).\n• Règle d'or avec « si » : **si + présent → futur simple** ; **si + imparfait → conditionnel présent**."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-futur-conditionnel-ex1",
+          "titre": "Exercice 1 — Choisir entre futur simple et conditionnel présent",
+          "consigne": "Choisis la forme verbale correcte pour chaque phrase.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "« Si j'avais plus de temps, je ___ ce roman en entier. »",
+              "options": [
+                "lirai",
+                "lirais",
+                "lisais",
+                "lira"
+              ],
+              "reponse": 1,
+              "explication": "Après « si + imparfait » (avais), la proposition principale se met au conditionnel présent : « je lirais »."
+            },
+            {
+              "enonce": "« Demain matin, je ___ tôt pour ne pas rater le car. »",
+              "options": [
+                "me lèverais",
+                "me lèverai",
+                "me levais",
+                "me lève"
+              ],
+              "reponse": 1,
+              "explication": "L'action est prévue et certaine dans le futur (« Demain matin ») : futur simple en -ai."
+            },
+            {
+              "enonce": "« ___ -vous me prêter votre règle, s'il vous plaît ? »",
+              "options": [
+                "Pourrez",
+                "Pourriez",
+                "Pouvez",
+                "Pouviez"
+              ],
+              "reponse": 1,
+              "explication": "Pour formuler une demande polie, on utilise le conditionnel présent : « Pourriez-vous »."
+            },
+            {
+              "enonce": "Quelle forme du verbe « voir » au futur simple est correcte ?",
+              "options": [
+                "nous voirons",
+                "nous verons",
+                "nous verrons",
+                "nous verrions"
+              ],
+              "reponse": 2,
+              "explication": "Le verbe « voir » a un radical irrégulier avec deux r : « verr- » → « nous verrons »."
+            },
+            {
+              "enonce": "Dans « Si tu révises bien, tu ___ une excellente note », quel temps faut-il ?",
+              "options": [
+                "aurais",
+                "auras",
+                "avais",
+                "aies"
+              ],
+              "reponse": 1,
+              "explication": "Avec « si + présent » (révises), on emploie le futur simple : « tu auras »."
+            }
+          ]
+        },
+        {
+          "id": "1ac-futur-conditionnel-ex2",
+          "titre": "Exercice 2 — Conjuguer au futur ou au conditionnel",
+          "consigne": "Complète chaque phrase en conjuguant le verbe au temps demandé.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "L'année prochaine, nous ___ (aller - futur simple) en 2ème AC.",
+              "reponse": "irons",
+              "explication": "Le radical de « aller » au futur est « ir- » → nous irons."
+            },
+            {
+              "enonce": "À ta place, je ___ (faire - conditionnel présent) plus attention.",
+              "reponse": "ferais",
+              "explication": "Le radical de « faire » est « fer- » + terminaison -ais → je ferais."
+            },
+            {
+              "enonce": "Ils ___ (pouvoir - futur simple) participer au tournoi samedi.",
+              "reponse": "pourront",
+              "explication": "« Pouvoir » prend deux r au futur : « pourr- » + « -ont » → pourront."
+            },
+            {
+              "enonce": "J'___ (aimer - conditionnel présent) devenir architecte.",
+              "reponse": "aimerais",
+              "explication": "Infinitif « aimer » + terminaison -ais pour exprimer un souhait."
+            },
+            {
+              "enonce": "Tu ___ (jouer - futur simple) le rôle principal dans la pièce.",
+              "reponse": "joueras",
+              "explication": "On garde le « e » muet de l'infinitif « jouer » + « -as » → joueras."
+            }
+          ]
+        },
+        {
+          "id": "1ac-futur-conditionnel-ex3",
+          "titre": "Exercice 3 — Transformer du futur au conditionnel",
+          "consigne": "Transforme chaque phrase en remplaçant « si + présent → futur » par « si + imparfait → conditionnel présent ».",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Si tu viens, nous serons ravis.",
+              "reponse": "Si tu venais, nous serions ravis.",
+              "explication": "« viens » (présent) devient « venais » (imparfait) et « serons » (futur) devient « serions » (conditionnel)."
+            },
+            {
+              "enonce": "S'il fait beau, j'irai à la plage.",
+              "reponse": "S'il faisait beau, j'irais à la plage.",
+              "explication": "« fait » → « faisait » ; « j'irai » → « j'irais »."
+            },
+            {
+              "enonce": "Si nous avons un jardin, nous planterons des oliviers.",
+              "reponse": "Si nous avions un jardin, nous planterions des oliviers.",
+              "explication": "« avons » → « avions » ; « planterons » → « planterions »."
+            },
+            {
+              "enonce": "Si elle peut, elle prendra le premier train.",
+              "reponse": "Si elle pouvait, elle prendrait le premier train.",
+              "explication": "« peut » → « pouvait » ; « prendra » → « prendrait »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ac-accord-sujet-verbe",
+      "categorie": "orth",
+      "titre": "L’accord du verbe avec son sujet (cas particuliers)",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "competence": "orthographe",
+      "tags": [
+        "accord",
+        "sujet",
+        "verbe",
+        "orthographe",
+        "cas_particuliers"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En français, le **verbe s'accorde toujours en personne et en nombre avec son sujet**. Si cette règle paraît simple lorsque le sujet est placé juste devant le verbe (*Les élèves écrivent*), elle devient beaucoup plus délicate dans plusieurs **cas particuliers** : sujet inversé, sujet éloigné par un écran, sujets multiples coordonnés, pronom relatif **qui** ou sujet collectif. Savoir repérer le vrai sujet en posant la question **« Qui est-ce qui + verbe ? »** est la clé pour éviter les fautes d'accord."
+        },
+        {
+          "type": "schema",
+          "id": "schema_fonctions"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Sujet inversé et sujet éloigné du verbe"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le sujet n'est pas toujours collé devant le verbe ! Dans les phrases interrogatives, les incises de dialogue ou après certains compléments circonstanciels, le sujet est **inversé** (placé *après* le verbe). De même, un **complément du nom** ou un **pronom écran** (*les, leur, nous, vous*) peut s'intercaler entre le sujet et le verbe : il ne faut jamais accorder le verbe avec ce mot intermédiaire."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Cas particulier",
+            "Mécanisme de piège",
+            "Méthode de vérification",
+            "Exemple correct"
+          ],
+          "lignes": [
+            [
+              "Sujet inversé",
+              "Le sujet est placé après le verbe.",
+              "Poser « Qui est-ce qui... ? » en lisant toute la phrase.",
+              "Dans la forêt vivent des loups. (Qui vit ? des loups → pluriel)"
+            ],
+            [
+              "Pronom écran (les, leur, te, nous...)",
+              "Le pronom COD/COI juste avant le verbe trompe l'oreille.",
+              "Supprimer mentalement le pronom pour retrouver le sujet.",
+              "Le maître les félicite. (C'est le maître qui félicite → singulier)"
+            ],
+            [
+              "Complément du nom dans le GN sujet",
+              "Un nom au pluriel suit le noyau singulier (ou inversement).",
+              "Repérer le mot noyau du groupe sujet.",
+              "Le chant des oiseaux résonne. (C'est le chant qui résonne → singulier)"
+            ],
+            [
+              "Plusieurs verbes pour un même sujet",
+              "Les verbes suivants sont éloignés du sujet.",
+              "Rappeler le sujet devant chaque verbe.",
+              "Les enfants courent, rient et s'amusent."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Déjouer le piège du pronom écran :**\n• *« Les chiens **le** poursuiv**ent**. »* → Sujet : *Les chiens* (pluriel) ; *le* est COD.\n• *« Le chien **les** poursu**it**. »* → Sujet : *Le chien* (singulier) ; *les* est COD (ne surtout pas écrire *poursuivent* !)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Sujets multiples et priorité des personnes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque le verbe a **plusieurs sujets** coordonnés par *et* (ou juxtaposés), il se met au **pluriel**. Si ces sujets appartiennent à des **personnes grammaticales différentes**, une règle de priorité s'applique : la **1re personne (moi / nous)** l'emporte toujours sur la 2e et la 3e (accord avec **nous**) ; la **2e personne (toi / vous)** l'emporte sur la 3e (accord avec **vous**)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Combinaison de sujets",
+            "Pronom équivalent",
+            "Personne d'accord",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "3e pers. + 3e pers.",
+              "ils / elles",
+              "3e personne du pluriel",
+              "Youssef et Karim révisent ensemble."
+            ],
+            [
+              "2e pers. + 3e pers.",
+              "vous",
+              "2e personne du pluriel",
+              "Toi et ta sœur arriverez à l'heure."
+            ],
+            [
+              "1re pers. + 2e pers. (ou 3e pers.)",
+              "nous",
+              "1re personne du pluriel",
+              "Mon ami et moi préparons l'exposé."
+            ],
+            [
+              "Sujets coordonnés par « ou » (exclusif)",
+              "il / elle (ou ils)",
+              "Singulier si un seul fait l'action, sinon pluriel",
+              "Le capitaine ou son adjoint prononcera le discours."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Le sujet est le pronom relatif « qui »"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque le pronom relatif **qui** est sujet du verbe, il ne possède ni genre, ni nombre, ni personne propres : il hérite de ceux de son **antécédent** (le nom ou pronom qu'il remplace juste avant). Pour accorder correctement le verbe, il suffit donc de repérer l'antécédent de *qui*."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Accord avec l'antécédent de « qui » :**\n• *« C'est **moi** qui **suis** responsable de la bibliothèque. »* → antécédent = *moi* (1re pers. sg.) → **suis**.\n• *« C'est **toi** qui **as** trouvé la solution. »* → antécédent = *toi* (2e pers. sg.) → **as**.\n• *« Les fleurs **qui poussent** dans ce jardin sentent bon. »* → antécédent = *Les fleurs* (3e pers. pl.) → **poussent**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Les noms collectifs et les adverbes de quantité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Après un **adverbe de quantité** (*beaucoup de, peu de, trop de, combien de, la plupart de*), le verbe s'accorde avec le **complément** qui suit (*Beaucoup d'élèves participent* ; *La plupart ont réussi*). Après un **nom collectif** (*une foule de, un groupe de, une bande de*), l'accord se fait selon le sens : au **singulier** si l'on insiste sur l'ensemble (*Un groupe de touristes visite la médina*), ou au **pluriel** si l'on insiste sur les individus (*Une foule de spectateurs applaudissent*)."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n1. **Accorder « on » au pluriel :** même si « on » désigne plusieurs personnes, le verbe se conjugue toujours à la **3e personne du singulier** (*On part demain*, jamais *On partons*).\n2. **Se laisser piéger par « leur » devant un verbe :** dans *Elle leur raconte une histoire*, « leur » est un pronom COI invariable ; le sujet reste « Elle » (singulier).\n3. **Oublier l'accord avec « c'est... qui » :** on écrit *C'est vous qui décidez* (et non *qui décide*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Pour trouver le sujet, on pose la question **« Qui est-ce qui + verbe ? »**.\n• Ne jamais accorder le verbe avec un **pronom écran** (*le, la, les, leur*) ni avec un **complément du nom**.\n• Priorité des personnes avec plusieurs sujets : **moi + autre = nous** ; **toi + 3e pers. = vous**.\n• Après **qui**, le verbe s'accorde en personne et en nombre avec l'**antécédent** de *qui*.\n• Après **beaucoup de / la plupart des**, le verbe s'accorde avec le nom complément."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-accord-sujet-verbe-ex1",
+          "titre": "Exercice 1 — Déjouer les pièges d'accord",
+          "consigne": "Choisis la forme verbale correctement accordée.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "« Dans le ciel nocturne ___ des milliers d'étoiles. »",
+              "options": [
+                "brille",
+                "brillent",
+                "brilles",
+                "brillons"
+              ],
+              "reponse": 1,
+              "explication": "Le sujet est inversé : « des milliers d'étoiles » (pluriel) → « brillent »."
+            },
+            {
+              "enonce": "« Le professeur les ___ attentivement pendant l'exposé. »",
+              "options": [
+                "écoutent",
+                "écoute",
+                "écoutes",
+                "écoutons"
+              ],
+              "reponse": 1,
+              "explication": "« Les » est un pronom écran (COD). Le sujet est « Le professeur » (singulier) → « écoute »."
+            },
+            {
+              "enonce": "« C'est toi qui ___ le mieux ce poème. »",
+              "options": [
+                "récite",
+                "récites",
+                "récitent",
+                "récitez"
+              ],
+              "reponse": 1,
+              "explication": "L'antécédent de « qui » est « toi » (2e personne du singulier) → « récites »."
+            },
+            {
+              "enonce": "« Ton frère et moi ___ au même club sportif. »",
+              "options": [
+                "sont inscrits",
+                "êtes inscrits",
+                "sommes inscrits",
+                "est inscrit"
+              ],
+              "reponse": 2,
+              "explication": "« Ton frère et moi » équivaut à « nous » (la 1re personne l'emporte) → « sommes inscrits »."
+            },
+            {
+              "enonce": "« Le parfum des roses ___ toute la terrasse. »",
+              "options": [
+                "embaume",
+                "embaument",
+                "embaumes",
+                "embaumons"
+              ],
+              "reponse": 0,
+              "explication": "Le noyau du sujet est « Le parfum » (singulier) ; « des roses » est seulement complément du nom."
+            }
+          ]
+        },
+        {
+          "id": "1ac-accord-sujet-verbe-ex2",
+          "titre": "Exercice 2 — Accorder le verbe au présent",
+          "consigne": "Conjugue chaque verbe entre parenthèses au présent de l'indicatif en respectant l'accord avec le sujet.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Au fond de la vallée ___ (couler) deux rivières limpides.",
+              "reponse": "coulent",
+              "explication": "Sujet inversé au pluriel : « deux rivières limpides » → couler → coule(nt)."
+            },
+            {
+              "enonce": "La mère leur ___ (préparer) un goûter chaud.",
+              "reponse": "prépare",
+              "explication": "« Leur » est COI ; le sujet est « La mère » (singulier) → prépare."
+            },
+            {
+              "enonce": "Toi et Selma ___ (devoir) présenter le projet demain.",
+              "reponse": "devez",
+              "explication": "« Toi et Selma » = « vous » (la 2e personne l'emporte sur la 3e) → devez."
+            },
+            {
+              "enonce": "Beaucoup d'élèves ___ (participer) au concours de lecture.",
+              "reponse": "participent",
+              "explication": "Après « beaucoup de », le verbe s'accorde avec « élèves » (pluriel) → participent."
+            },
+            {
+              "enonce": "C'est moi qui ___ (tenir) la clé de la salle.",
+              "reponse": "tiens",
+              "explication": "L'antécédent de « qui » est « moi » (1re personne du singulier) → tiens."
+            }
+          ]
+        },
+        {
+          "id": "1ac-accord-sujet-verbe-ex3",
+          "titre": "Exercice 3 — Vrai ou Faux sur l'accord sujet-verbe",
+          "consigne": "Indique si l'accord du verbe dans chaque phrase est correct (Vrai) ou incorrect (Faux).",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Phrase à juger : « La plupart des invités sont arrivés à l'heure. »",
+              "reponse": true,
+              "explication": "Vrai : après « la plupart des », le verbe s'accorde au pluriel avec « invités »."
+            },
+            {
+              "enonce": "Phrase à juger : « Le bruit des vagues m'empêchent de dormir. »",
+              "reponse": false,
+              "explication": "Faux : le noyau du sujet est « Le bruit » (singulier) ; il faut écrire « m'empêche »."
+            },
+            {
+              "enonce": "Phrase à juger : « Sur la table reposent trois cahiers ouverts. »",
+              "reponse": true,
+              "explication": "Vrai : le sujet inversé « trois cahiers ouverts » est au pluriel → « reposent »."
+            },
+            {
+              "enonce": "Phrase à juger : « C'est nous qui a gagné le match. »",
+              "reponse": false,
+              "explication": "Faux : l'antécédent de « qui » est « nous » ; il faut écrire « C'est nous qui avons gagné »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ac-niveaux-de-langue",
+      "categorie": "voc",
+      "titre": "Les niveaux de langue : familier, courant et soutenu",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "competence": "lexique",
+      "tags": [
+        "niveaux_de_langue",
+        "registres",
+        "familier",
+        "courant",
+        "soutenu"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "On ne s'exprime pas de la même manière selon la personne à qui l'on s'adresse, le lieu où l'on se trouve et le canal utilisé (oral ou écrit). Ces différentes façons de parler ou d'écrire s'appellent les **niveaux de langue** (ou **registres de langue**). En français, on distingue trois grands niveaux : le **niveau familier**, le **niveau courant** et le **niveau soutenu**. Savoir adapter son niveau de langue est une compétence indispensable pour communiquer efficacement et réussir ses rédactions."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les caractéristiques des trois niveaux de langue"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque niveau de langue se reconnaît à trois critères principaux : le **choix du vocabulaire**, la **construction des phrases (syntaxe)** et la **prononciation ou le respect des règles grammaticales** (comme la négation ou l'interrogation)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Niveau de langue",
+            "Situation de communication",
+            "Vocabulaire",
+            "Syntaxe et grammaire"
+          ],
+          "lignes": [
+            [
+              "Familier",
+              "Entre amis, en famille, à l'oral spontané.",
+              "Mots relâchés, argot, abréviations (prof, bouquin, bagnole).",
+              "Omission du « ne » de négation, phrases courtes ou incomplètes, « on » pour « nous »."
+            ],
+            [
+              "Courant",
+              "Au collège, dans la vie quotidienne, dans les journaux.",
+              "Mots usuels, précis et compris de tous (professeur, livre, voiture).",
+              "Phrases correctes et complètes, négation complète (ne... pas), « est-ce que »."
+            ],
+            [
+              "Soutenu",
+              "Discours officiels, lettres formelles, textes littéraires.",
+              "Mots recherchés, rares ou élégants (enseignant, ouvrage, véhicule).",
+              "Phrases complexes, inversion du sujet, passé simple, subjonctif."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Une même idée exprimée dans les trois niveaux"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour bien percevoir les écarts entre les trois registres, il est très utile de comparer des **synonymes** appartenant à des niveaux différents et d'observer comment toute la phrase se transforme lorsqu'on change de registre."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Sens",
+            "Niveau familier",
+            "Niveau courant",
+            "Niveau soutenu"
+          ],
+          "lignes": [
+            [
+              "Un livre",
+              "un bouquin",
+              "un livre",
+              "un ouvrage"
+            ],
+            [
+              "Une maison",
+              "une baraque",
+              "une maison",
+              "une demeure"
+            ],
+            [
+              "Un ami",
+              "un pote / un copain",
+              "un ami / un camarade",
+              "un compagnon / un confident"
+            ],
+            [
+              "Avoir peur",
+              "avoir la trouille / flipper",
+              "avoir peur / craindre",
+              "redouter / éprouver de l'effroi"
+            ],
+            [
+              "Travailler",
+              "bosser",
+              "travailler",
+              "œuvrer / labourer / se consacrer à sa tâche"
+            ],
+            [
+              "Partir vite",
+              "se tirer / filer",
+              "partir / s'enfuir",
+              "prendre la fuite / se retirer promptement"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Transformation d'une même phrase selon la situation :**\n• **Familier (à un ami) :** *« J'ai pas pigé ce truc, tu peux m'aider ? »*\n• **Courant (à un camarade de classe) :** *« Je n'ai pas compris cet exercice, est-ce que tu peux m'aider ? »*\n• **Soutenu (à un enseignant ou dans un courrier officiel) :** *« Je n'ai point saisi cette notion ; auriez-vous l'obligeance de m'éclairer ? »*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. L'interrogation et la négation : deux marqueurs fiables"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Même lorsque le vocabulaire semble neutre, la **forme de la question** et celle de la **négation** révèlent immédiatement le niveau de langue. À l'oral familier, on pose une question par la seule intonation (*Tu viens ?*) et on supprime *ne* (*Je sais pas*). En langue courante, on emploie *est-ce que* (*Est-ce que tu viens ?*) et la négation complète (*Je ne sais pas*). En langue soutenue, on pratique l'**inversion du sujet** (*Viens-tu ?*)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Comparer les trois façons de poser la même question :**\n• **Familier :** *« T'as vu où il est passé ? »* (élision de *tu*, pas d'inversion).\n• **Courant :** *« Est-ce que tu as vu où il est allé ? »* (formule *est-ce que*, verbe courant).\n• **Soutenu :** *« As-tu aperçu l'endroit vers lequel il s'est dirigé ? »* (inversion du sujet, vocabulaire précis)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Choisir le bon niveau dans un récit ou un dialogue"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En rédaction (production écrite), le narrateur utilise toujours le **niveau courant** ou **soutenu**. Le **niveau familier** n'est toléré que dans les **dialogues**, entre guillemets, pour rendre un personnage vivant et réaliste (un enfant, un camarade pressé), sans jamais tomber dans la vulgarité."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n1. **Mélanger deux niveaux dans la même phrase :** éviter d'écrire *« Le souverain a flippé devant l'ennemi »* (mélange incohérent de soutenu et de familier).\n2. **Utiliser le niveau familier dans une copie d'examen :** bannir les abréviations (*prof, exo, gym*), l'absence de *ne* (*j'ai pas*) et les mots argotiques (*truc, machin, bosser*).\n3. **Confondre familier et vulgaire :** un mot familier (*bouquin, vélo, sympa*) n'est pas grossier, mais il reste inadapté à un texte formel."
+        },
+        {
+          "type": "retenir",
+          "texte": "• On adapte son **niveau de langue** à son interlocuteur et à la situation de communication.\n• **Familier** : oral entre proches, vocabulaire relâché, suppression de « ne », question par intonation.\n• **Courant** : langage standard, correct et clair, utilisé au collège et dans la vie quotidienne.\n• **Soutenu** : vocabulaire riche, inversion du sujet, phrases soignées (littérature, discours, lettres officielles).\n• En production écrite, privilégiez toujours le **niveau courant** (ou soutenu) et évitez tout mélange de registres."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-niveaux-de-langue-ex1",
+          "titre": "Exercice 1 — Identifier le niveau de langue",
+          "consigne": "Identifie le niveau de langue de chaque phrase ou expression.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "« J'ai oublié mon bouquin chez mon pote. »",
+              "options": [
+                "Niveau soutenu",
+                "Niveau courant",
+                "Niveau familier",
+                "Niveau administratif"
+              ],
+              "reponse": 2,
+              "explication": "Les mots « bouquin » (livre) et « pote » (ami) appartiennent au niveau familier."
+            },
+            {
+              "enonce": "« Veuillez accepter l'expression de ma profonde gratitude. »",
+              "options": [
+                "Niveau familier",
+                "Niveau courant",
+                "Niveau soutenu",
+                "Niveau argotique"
+              ],
+              "reponse": 2,
+              "explication": "L'emploi de « veuillez » et du mot recherché « gratitude » relève du niveau soutenu."
+            },
+            {
+              "enonce": "« Est-ce que tu as terminé ton devoir de mathématiques ? »",
+              "options": [
+                "Niveau courant",
+                "Niveau familier",
+                "Niveau soutenu",
+                "Niveau vulgaire"
+              ],
+              "reponse": 0,
+              "explication": "La tournure « est-ce que » et le vocabulaire usuel caractérisent le niveau courant."
+            },
+            {
+              "enonce": "Quel est l'équivalent en niveau soutenu du verbe familier « se marrer » ?",
+              "options": [
+                "rigoler",
+                "rire",
+                "s'esclaffer",
+                "blaguer"
+              ],
+              "reponse": 2,
+              "explication": "« Rigoler » est familier, « rire » est courant et « s'esclaffer » appartient au niveau soutenu."
+            },
+            {
+              "enonce": "Laquelle de ces questions appartient au niveau soutenu ?",
+              "options": [
+                "Tu viens avec nous ?",
+                "Est-ce que tu viens avec nous ?",
+                "Viens-tu avec nous ?",
+                "T'arrives ou quoi ?"
+              ],
+              "reponse": 2,
+              "explication": "L'inversion directe du sujet (« Viens-tu ») est caractéristique du niveau soutenu."
+            }
+          ]
+        },
+        {
+          "id": "1ac-niveaux-de-langue-ex2",
+          "titre": "Exercice 2 — Associer les mots de même sens",
+          "consigne": "Associe chaque mot familier à son équivalent en niveau soutenu.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Associe ces noms familiers à leurs équivalents soutenus.",
+              "paires": [
+                {
+                  "gauche": "une baraque",
+                  "droite": "une demeure"
+                },
+                {
+                  "gauche": "un bouquin",
+                  "droite": "un ouvrage"
+                },
+                {
+                  "gauche": "des fringues",
+                  "droite": "des vêtements / des habits"
+                }
+              ]
+            },
+            {
+              "enonce": "Associe ces verbes familiers à leurs équivalents soutenus.",
+              "paires": [
+                {
+                  "gauche": "piger",
+                  "droite": "saisir / concevoir"
+                },
+                {
+                  "gauche": "dégoter",
+                  "droite": "découvrir / se procurer"
+                },
+                {
+                  "gauche": "se taire (la boucler)",
+                  "droite": "garder le silence"
+                }
+              ]
+            },
+            {
+              "enonce": "Associe ces adjectifs familiers à leurs équivalents soutenus.",
+              "paires": [
+                {
+                  "gauche": "crevé",
+                  "droite": "exténué"
+                },
+                {
+                  "gauche": "trouillard",
+                  "droite": "craintif / pusillanime"
+                },
+                {
+                  "gauche": "génial",
+                  "droite": "remarquable / prodigieux"
+                }
+              ]
+            },
+            {
+              "enonce": "Associe chaque situation au niveau de langue adapté.",
+              "paires": [
+                {
+                  "gauche": "Discuter à la récréation avec son meilleur ami",
+                  "droite": "Niveau familier"
+                },
+                {
+                  "gauche": "Rédiger un résumé de leçon en classe",
+                  "droite": "Niveau courant"
+                },
+                {
+                  "gauche": "Écrire une lettre officielle au directeur",
+                  "droite": "Niveau soutenu"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1ac-niveaux-de-langue-ex3",
+          "titre": "Exercice 3 — Réécrire en niveau courant",
+          "consigne": "Transforme chaque phrase familière en une phrase correcte de niveau courant.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "J'ai pas envie de bosser ce soir.",
+              "reponse": "Je n'ai pas envie de travailler ce soir.",
+              "explication": "On rétablit le « ne » de négation et on remplace « bosser » par « travailler »."
+            },
+            {
+              "enonce": "Mon pote a paumé ses clés.",
+              "reponse": "Mon ami a perdu ses clés.",
+              "explication": "« Pote » devient « ami » et « paumer » devient « perdre »."
+            },
+            {
+              "enonce": "Tu viens pas au ciné ?",
+              "reponse": "Est-ce que tu ne viens pas au cinéma ?",
+              "acceptees": [
+                "Ne viens-tu pas au cinéma ?",
+                "Tu ne viens pas au cinéma ?"
+              ],
+              "explication": "On rétablit « ne » et le mot complet « cinéma » au lieu de l'abréviation « ciné »."
+            },
+            {
+              "enonce": "Ce bouquin est super marrant.",
+              "reponse": "Ce livre est très drôle.",
+              "acceptees": [
+                "Ce livre est très amusant."
+              ],
+              "explication": "« Bouquin » → « livre », « super » → « très », « marrant » → « drôle / amusant »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ac-familles-mots-formation",
+      "categorie": "voc",
+      "titre": "Les familles de mots : radical, préfixes, suffixes et antonymes",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "competence": "lexique",
+      "tags": [
+        "famille_de_mots",
+        "radical",
+        "prefixes",
+        "suffixes",
+        "antonymes"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En français, les mots ne sont pas isolés : ils s'organisent en **familles de mots** autour d'un élément commun appelé le **radical**. En ajoutant un **préfixe** devant le radical ou un **suffixe** après le radical, on fabrique des **mots dérivés** qui enrichissent le vocabulaire et permettent souvent de deviner le sens d'un mot inconnu, voire de former son **antonyme** (son contraire) sans même ouvrir le dictionnaire."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Qu'est-ce qu'une famille de mots ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une **famille de mots** regroupe tous les mots formés à partir d'un même **radical** et partageant une **idée commune**. Attention : le radical peut parfois légèrement varier d'un mot à l'autre pour des raisons historiques (par exemple *mer / marin*, *fleur / floral*, *main / manuel*), mais le lien de sens reste toujours présent."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Exemple de famille de mots autour du radical *terr-* (la terre) :**\n• **Noms :** *terrain, territoire, terrasse, atterrissage, enterrement.*\n• **Verbes :** *atterrir, enterrer, déterrer, terrasser.*\n• **Adjectifs :** *terrestre, souterrain, terrien.*\n→ Tous ces mots partagent le radical **terr-** et renvoient à l'idée de *terre* ou de *sol*. En revanche, *terrible* (qui vient du latin *terror*, peur) n'appartient PAS à cette famille !"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les préfixes : modifier le sens sans changer la classe grammaticale"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **préfixe** se place **avant** le radical. Il modifie le sens du mot (contraire, répétition, lieu, quantité), mais **ne change pas sa classe grammaticale** : un verbe reste un verbe (*faire → refaire*), un adjectif reste un adjectif (*possible → impossible*)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Sens du préfixe",
+            "Préfixes courants",
+            "Exemples",
+            "Effet sur le sens"
+          ],
+          "lignes": [
+            [
+              "Contraire / Négation",
+              "in-, im-, il-, ir-, dé-, dés-, mal-, mé-",
+              "injuste, impossible, illisible, irrégulier, défaire, malheureux",
+              "Forme l'antonyme du mot de base."
+            ],
+            [
+              "Répétition / Retour",
+              "re-, ré-, r-",
+              "relire, réécrire, revenir",
+              "Indique que l'action se fait à nouveau."
+            ],
+            [
+              "Avant / Après",
+              "pré-, anté- / post-",
+              "prévoir, préhistoire, postscolaire",
+              "Situe dans le temps."
+            ],
+            [
+              "Sur / Sous / Entre",
+              "sur-, sous-, inter-, trans-",
+              "surcharger, souterrain, international, transporter",
+              "Indique une position ou un passage."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les suffixes : créer de nouvelles classes grammaticales"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **suffixe** se place **après** le radical. En plus d'apporter une nuance de sens (métier, action, diminution, qualité), il permet très souvent de **changer la classe grammaticale** d'un mot : transformer un verbe en nom (*chanter → chanteur*), un adjectif en adverbe (*lent → lentement*) ou un nom en adjectif (*courage → courageux*)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Classe obtenue",
+            "Suffixes fréquents",
+            "Nuance apportée",
+            "Exemples"
+          ],
+          "lignes": [
+            [
+              "Nom de métier / d'agent",
+              "-eur, -euse, -ier, -ière, -iste, -ien",
+              "Celui ou celle qui pratique une activité.",
+              "coiffeur, boulanger, dentiste, musicien"
+            ],
+            [
+              "Nom d'action ou de qualité",
+              "-tion, -ment, -age, -té, -esse",
+              "Action accomplie ou qualité abstraite.",
+              "construction, rangement, lavage, bonté, sagesse"
+            ],
+            [
+              "Adjectif qualificatif",
+              "-able, -ible, -eux, -al, -if",
+              "Possibilité, qualité ou caractéristique.",
+              "lisible, courageux, royal, sportif"
+            ],
+            [
+              "Diminutif",
+              "-et, -ette, -eau, -on",
+              "Version plus petite ou affective.",
+              "maisonnette, garçonnet, éléphanteau, ourson"
+            ],
+            [
+              "Adverbe de manière",
+              "-ment",
+              "Indique la manière dont l'action se fait.",
+              "doucement, rapidement, prudemment"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Former et utiliser les antonymes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les **antonymes** sont des mots de **sens contraire** appartenant obligatoirement à la **même classe grammaticale** (un adjectif s'oppose à un adjectif, un verbe à un verbe). On les obtient de deux façons : soit par un **mot totalement différent** (*grand / petit*, *monter / descendre*, *jour / nuit*), soit en ajoutant un **préfixe négatif** (*patient / impatient*, *obéir / désobéir*, *adroit / maladroit*)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Décomposer un mot long pour comprendre son sens et son orthographe :**\n• **in- / com- / préhen / sible** → préfixe négatif *in-* + radical lié à *comprendre* + suffixe *-ible* (« qui peut être ») = *qui ne peut pas être compris*.\n• **im- / patient** → le préfixe *in-* devient **im-** devant les lettres **m, b, p** (*immobile, imbattable, impatient*)."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n1. **Se fier seulement à la ressemblance des lettres :** *terre* et *terreur*, *lait* et *laid*, ou *port* et *porte* ne sont PAS de la même famille car ils n'ont aucun lien de sens.\n2. **Oublier la règle de « in- / im- / il- / ir- » :** *in-* devient **im-** devant *m, b, p* (*impatient*), **il-** devant *l* (*illégal*) et **ir-** devant *r* (*irréel*).\n3. **Donner un antonyme d'une autre classe grammaticale :** l'antonyme de *courage* (nom) est *lâcheté* (nom), et non *lâche* (adjectif)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Une **famille de mots** rassemble des mots ayant le même **radical** et un **lien de sens**.\n• Le **préfixe** (avant le radical) modifie le sens sans changer la classe grammaticale ; le **suffixe** (après le radical) change souvent la classe grammaticale.\n• Les **antonymes** sont des mots de sens contraire de même classe grammaticale, formés par un autre mot (*chaud/froid*) ou par préfixation (*juste/injuste*).\n• Connaître les familles de mots aide à retenir les **lettres muettes** finales (*grand → grande*, *chant → chanter*, *lait → laitier*)."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-familles-mots-formation-ex1",
+          "titre": "Exercice 1 — Repérer les intrus et les affixes",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Trouve l'intrus qui n'appartient PAS à la famille du mot « terre » :",
+              "options": [
+                "terrasse",
+                "atterrir",
+                "terrible",
+                "souterrain"
+              ],
+              "reponse": 2,
+              "explication": "« Terrible » vient de l'idée de terreur (peur) et n'a aucun lien de sens avec la terre."
+            },
+            {
+              "enonce": "Dans le mot « impolitesse », quels éléments entourent le radical « poli » ?",
+              "options": [
+                "Deux préfixes",
+                "Un préfixe (im-) et un suffixe (-tesse)",
+                "Deux suffixes",
+                "Uniquement un suffixe"
+              ],
+              "reponse": 1,
+              "explication": "« im- » est un préfixe négatif placé avant le radical « poli », et « -tesse » est un suffixe formant un nom."
+            },
+            {
+              "enonce": "Quel préfixe forme l'antonyme correct de l'adjectif « logique » ?",
+              "options": [
+                "inlogique",
+                "imlogique",
+                "illogique",
+                "délogique"
+              ],
+              "reponse": 2,
+              "explication": "Devant la lettre « l », le préfixe négatif « in- » devient « il- » → illogique."
+            },
+            {
+              "enonce": "Quel mot de la même famille permet de deviner la lettre muette finale de « galop » ?",
+              "options": [
+                "galette",
+                "galoper",
+                "galerie",
+                "galaxie"
+              ],
+              "reponse": 1,
+              "explication": "Le verbe « galoper » fait entendre le « p » muet à la fin de « galop »."
+            },
+            {
+              "enonce": "Quel est l'antonyme correct du nom « beauté » ?",
+              "options": [
+                "laid",
+                "laideur",
+                "moche",
+                "enlaidir"
+              ],
+              "reponse": 1,
+              "explication": "Un antonyme doit être de la même classe grammaticale : « beauté » (nom) ↔ « laideur » (nom)."
+            }
+          ]
+        },
+        {
+          "id": "1ac-familles-mots-formation-ex2",
+          "titre": "Exercice 2 — Former des antonymes par préfixation",
+          "consigne": "Écris l'antonyme du mot entre parenthèses en ajoutant le bon préfixe négatif.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Cette écriture est presque ___ (lisible).",
+              "reponse": "illisible",
+              "explication": "Devant « l », le préfixe « in- » devient « il- » → illisible."
+            },
+            {
+              "enonce": "Il est ___ (prudent) de traverser sans regarder.",
+              "reponse": "imprudent",
+              "explication": "Devant « p », le préfixe « in- » devient « im- » → imprudent."
+            },
+            {
+              "enonce": "Ne ___ (obéir) jamais aux règles de sécurité ! (infinitif)",
+              "reponse": "désobéir",
+              "acceptees": [
+                "désobéis"
+              ],
+              "explication": "Le préfixe « dés- » devant une voyelle forme le contraire : désobéir."
+            },
+            {
+              "enonce": "Ce comportement est totalement ___ (responsable).",
+              "reponse": "irresponsable",
+              "explication": "Devant « r », le préfixe « in- » devient « ir- » → irresponsable."
+            },
+            {
+              "enonce": "Le marchand ___ (honnête) a été démasqué.",
+              "reponse": "malhonnête",
+              "explication": "L'antonyme d'« honnête » se forme avec le préfixe « mal- » → malhonnête."
+            }
+          ]
+        },
+        {
+          "id": "1ac-familles-mots-formation-ex3",
+          "titre": "Exercice 3 — Vrai ou Faux sur la formation des mots",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Un préfixe change généralement la classe grammaticale du mot auquel il s'ajoute.",
+              "reponse": false,
+              "explication": "Faux : c'est le suffixe qui change souvent la classe grammaticale ; le préfixe la conserve."
+            },
+            {
+              "enonce": "Les mots « dent », « dentiste » et « dentifrice » appartiennent à la même famille.",
+              "reponse": true,
+              "explication": "Vrai : ils partagent le radical « dent- » et le sens lié aux dents."
+            },
+            {
+              "enonce": "Le suffixe « -ette » dans « maisonnette » a une valeur diminutive.",
+              "reponse": true,
+              "explication": "Vrai : une maisonnette est une petite maison."
+            },
+            {
+              "enonce": "Les mots « mer », « marin » et « maritime » appartiennent à la même famille malgré la variation du radical.",
+              "reponse": true,
+              "explication": "Vrai : le radical varie (mer- / mar-), mais ils partagent la même origine et le même sens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ac-ponctuation-paragraphe",
+      "categorie": "methode",
+      "titre": "La ponctuation et l’organisation du paragraphe narratif",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "competence": "production_ecrite",
+      "tags": [
+        "ponctuation",
+        "paragraphe",
+        "redaction",
+        "connecteurs",
+        "dialogue"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Une bonne rédaction ne dépend pas seulement de l'imagination ou de l'orthographe : elle repose aussi sur une **ponctuation précise** et une **mise en page structurée en paragraphes**. Les signes de ponctuation jouent le rôle de panneaux de signalisation pour le lecteur : ils marquent les pauses, l'intonation, les émotions et les changements de locuteur. Quant au **paragraphe**, il regroupe les phrases qui développent une **même idée** ou une **même étape du récit**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les signes de ponctuation essentiels et leur rôle"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "On distingue la **ponctuation de fin de phrase** (qui impose une majuscule ensuite), la **ponctuation interne** (qui sépare les groupes de mots à l'intérieur de la phrase) et la **ponctuation du dialogue**."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Signe",
+            "Nom",
+            "Rôle principal",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              ".",
+              "Point",
+              "Termine une phrase déclarative ou impérative (pause longue).",
+              "Le soleil se couche derrière les montagnes."
+            ],
+            [
+              "?",
+              "Point d'interrogation",
+              "Termine une question directe.",
+              "Où avez-vous caché la carte au trésor ?"
+            ],
+            [
+              "!",
+              "Point d'exclamation",
+              "Exprime une émotion vive (joie, colère, surprise) ou un ordre fort.",
+              "Quelle magnifique découverte !"
+            ],
+            [
+              "...",
+              "Points de suspension",
+              "Indiquent une hésitation, du suspense ou une phrase inachevée.",
+              "Il ouvrit lentement le coffre et aperçut..."
+            ],
+            [
+              ",",
+              "Virgule",
+              "Marque une pause courte, sépare les éléments d'une énumération ou un complément déplacé.",
+              "Ce matin, Karim a pris son sac, ses cahiers et sa trousse."
+            ],
+            [
+              ":",
+              "Deux-points",
+              "Annoncent une énumération, une explication ou des paroles rapportées.",
+              "Il avait emporté trois objets : une lampe, une corde et une boussole."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. La ponctuation du dialogue dans un récit"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Insérer un dialogue dans un récit obéit à des règles strictes de présentation. Le passage au dialogue est annoncé par **deux-points** suivis de l'ouverture des **guillemets (« »)** ; à chaque changement de personnage qui parle, on revient **à la ligne** et on place un **tiret (—)**. Les guillemets ne se ferment qu'à la toute fin du dialogue."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Mise en forme correcte d'un dialogue narratif :**\nLe voyageur s'arrêta devant le vieil homme et demanda :\n« Bonjour, pourriez-vous m'indiquer le chemin du village ?\n— Bien sûr, répondit le vieillard en souriant. Suivez ce sentier jusqu'au grand cèdre.\n— Merci infiniment ! »\n→ Notez l'incise *« , répondit le vieillard en souriant. »* encadrée par une virgule et un point, sans majuscule à *répondit*."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Organiser un texte en paragraphes clairs"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un texte écrit « en bloc » (sans aucun retour à la ligne) est difficile à lire et pénalisé en évaluation. Chaque **paragraphe** commence par un **alinéa** (un léger retrait vers la droite) et correspond à une **étape précise du récit** : un paragraphe pour la situation initiale, un autre pour l'élément modificateur, un ou deux paragraphes pour les péripéties, et un dernier paragraphe pour le dénouement et la situation finale."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Élément d'organisation",
+            "Fonction dans le récit",
+            "Outils utiles"
+          ],
+          "lignes": [
+            [
+              "L'alinéa",
+              "Signale visuellement le début d'un nouveau paragraphe.",
+              "Retrait de 2 carreaux au début de chaque grande étape."
+            ],
+            [
+              "Les connecteurs temporels",
+              "Assurent l'enchaînement chronologique entre les paragraphes.",
+              "Autrefois, un matin, soudain, ensuite, plus tard, enfin, depuis ce jour."
+            ],
+            [
+              "Les substituts (pronoms / synonymes)",
+              "Évitent les répétitions lourdes du nom du héros.",
+              "Le jeune garçon → il, le héros, l'enfant, cet apprenti courageux."
+            ],
+            [
+              "La phrase-clé du paragraphe",
+              "Annonce l'action principale ou le changement de décor.",
+              "Un matin d'hiver, une tempête éclata soudain sur le village."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Observer l'enchaînement de trois paragraphes bien structurés :**\n• **Paragraphe 1 (SI) :** *Autrefois, dans un petit village de montagne, vivait un jeune berger nommé Idriss. Chaque jour, il menait son troupeau près de la source.* \n• **Paragraphe 2 (EM) :** *Un soir d'automne, un brouillard épais recouvrit soudain les collines. Au moment de rentrer, Idriss s'aperçut qu'un agneau manquait à l'appel.*\n• **Paragraphe 3 (Péripétie & Résolution) :** *Sans hésiter, il alluma sa lanterne, remonta le sentier pierreux et entendit bientôt un faible bêlement derrière un rocher. Soulagé, il prit l'agneau dans ses bras et regagna le village.*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Relire sa copie avec une grille rapide"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Avant de rendre un devoir de production écrite, consacrez cinq minutes à vérifier quatre points : chaque phrase commence par une **majuscule** et finit par un **signe de ponctuation** ; les phrases ne sont pas trop longues (évitez d'enchaîner cinq actions séparées par de simples virgules) ; chaque étape du récit dispose de son **propre paragraphe** ; les **connecteurs** et les **substituts** évitent les répétitions."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n1. **Séparer le sujet du verbe par une virgule :** on n'écrit JAMAIS *Le jeune voyageur, arriva au port* (aucune virgule entre sujet et verbe).\n2. **Écrire un texte entier en une seule phrase interminable :** remplacez les *« et puis... et puis... »* par des points et des connecteurs variés.\n3. **Oublier la majuscule après un point (., ?, !)** ou mettre des guillemets à chaque réplique d'un même dialogue."
+        },
+        {
+          "type": "retenir",
+          "texte": "• La **ponctuation** donne du sens, du rythme et de l'expressivité au texte (**. ? ! ... , : ; « » —**).\n• Dans un **dialogue**, on annonce les paroles par **:**, on ouvre les **guillemets «** au début, on passe à la ligne avec un **tiret —** à chaque changement de locuteur, et on ferme **»** à la fin.\n• Un **paragraphe** = une idée ou une étape du schéma narratif, marquée par un **alinéa**.\n• Reliez vos paragraphes par des **connecteurs temporels** et évitez les répétitions grâce aux **substituts**."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-ponctuation-paragraphe-ex1",
+          "titre": "Exercice 1 — Maîtriser la ponctuation",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quel signe de ponctuation place-t-on pour annoncer une énumération ou un dialogue ?",
+              "options": [
+                "Le point-virgule (;)",
+                "Les deux-points (:)",
+                "Le point d'exclamation (!)",
+                "Les points de suspension (...)"
+              ],
+              "reponse": 1,
+              "explication": "Les deux-points (:) introduisent une explication, une énumération ou des paroles rapportées."
+            },
+            {
+              "enonce": "Dans un dialogue, à quoi sert le tiret (—) en début de ligne ?",
+              "options": [
+                "À terminer définitivement le récit",
+                "À marquer un changement d'interlocuteur",
+                "À remplacer le point d'interrogation",
+                "À séparer le sujet du verbe"
+              ],
+              "reponse": 1,
+              "explication": "Le tiret indique qu'un autre personnage prend la parole."
+            },
+            {
+              "enonce": "Laquelle de ces phrases est correctement ponctuée ?",
+              "options": [
+                "Le vieux marin, regardait la mer.",
+                "Le vieux marin regardait, la mer.",
+                "Le vieux marin regardait la mer.",
+                "le vieux marin regardait la mer."
+              ],
+              "reponse": 2,
+              "explication": "On ne place jamais de virgule entre le sujet et le verbe, ni entre le verbe et son COD."
+            },
+            {
+              "enonce": "À quel moment faut-il changer de paragraphe dans un récit ?",
+              "options": [
+                "Au milieu de chaque phrase",
+                "À chaque nouvelle étape du récit, changement de lieu ou de moment",
+                "Seulement à la toute fin de la page",
+                "Après chaque virgule"
+              ],
+              "reponse": 1,
+              "explication": "Un nouveau paragraphe signale une nouvelle étape narrative, un nouveau lieu ou un changement d'action."
+            },
+            {
+              "enonce": "Quel signe de ponctuation sert à créer un effet de suspense ou d'hésitation ?",
+              "options": [
+                "Le point (.)",
+                "Les points de suspension (...)",
+                "Les deux-points (:)",
+                "La virgule (,)"
+              ],
+              "reponse": 1,
+              "explication": "Les points de suspension (...) laissent la phrase en suspens et éveillent la curiosité du lecteur."
+            }
+          ]
+        },
+        {
+          "id": "1ac-ponctuation-paragraphe-ex2",
+          "titre": "Exercice 2 — Remettre en ordre un paragraphe narratif",
+          "consigne": "Replace les phrases dans l'ordre chronologique logique pour former un paragraphe cohérent.",
+          "type": "remise_en_ordre",
+          "questions": [
+            {
+              "enonce": "Remets en ordre ce début de récit (du cadre initial au départ).",
+              "elements": [
+                "Soudain, un pigeon voyageur se posa sur le rebord de sa fenêtre avec une lettre.",
+                "Autrefois, un jeune horloger vivait paisiblement dans un atelier silencieux.",
+                "Intrigué, le jeune homme ouvrit le message et décida de partir immédiatement."
+              ],
+              "reponse": [
+                "Autrefois, un jeune horloger vivait paisiblement dans un atelier silencieux.",
+                "Soudain, un pigeon voyageur se posa sur le rebord de sa fenêtre avec une lettre.",
+                "Intrigué, le jeune homme ouvrit le message et décida de partir immédiatement."
+              ],
+              "explication": "On commence par la situation initiale (Autrefois), puis l'élément modificateur (Soudain), puis la réaction (Intrigué)."
+            },
+            {
+              "enonce": "Remets en ordre ces actions d'une péripétie.",
+              "elements": [
+                "Enfin, elle aperçut la lumière rassurante du refuge au loin.",
+                "D'abord, Lina alluma sa lampe torche pour éclairer le sentier.",
+                "Ensuite, elle contourna prudemment le ruisseau gonflé par la pluie."
+              ],
+              "reponse": [
+                "D'abord, Lina alluma sa lampe torche pour éclairer le sentier.",
+                "Ensuite, elle contourna prudemment le ruisseau gonflé par la pluie.",
+                "Enfin, elle aperçut la lumière rassurante du refuge au loin."
+              ],
+              "explication": "Les connecteurs chronologiques guident l'ordre : D'abord → Ensuite → Enfin."
+            },
+            {
+              "enonce": "Remets en ordre ce court dialogue bien ponctué.",
+              "elements": [
+                "— Oui, je viens juste de le terminer ! »",
+                "Le professeur s'approcha d'Amine et lui demanda :",
+                "« As-tu fini ton dessin ?"
+              ],
+              "reponse": [
+                "Le professeur s'approcha d'Amine et lui demanda :",
+                "« As-tu fini ton dessin ?",
+                "— Oui, je viens juste de le terminer ! »"
+              ],
+              "explication": "On commence par le verbe introducteur suivi des deux-points, puis l'ouverture des guillemets, puis la réponse avec un tiret et les guillemets fermants."
+            },
+            {
+              "enonce": "Remets en ordre les étapes d'une fin de récit.",
+              "elements": [
+                "Depuis ce jour, tout le village célèbre son courage chaque printemps.",
+                "Grâce à son adresse, le héros parvint finalement à refermer la digue.",
+                "L'eau cessa alors de monter et les maisons furent sauvées."
+              ],
+              "reponse": [
+                "Grâce à son adresse, le héros parvint finalement à refermer la digue.",
+                "L'eau cessa alors de monter et les maisons furent sauvées.",
+                "Depuis ce jour, tout le village célèbre son courage chaque printemps."
+              ],
+              "explication": "Action de résolution → conséquence immédiate → situation finale durable (Depuis ce jour)."
+            }
+          ]
+        },
+        {
+          "id": "1ac-ponctuation-paragraphe-ex3",
+          "titre": "Exercice 3 — Vrai ou Faux sur la mise en page et la ponctuation",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Après un point d'interrogation ou un point d'exclamation en fin de phrase, le mot suivant prend une majuscule.",
+              "reponse": true,
+              "explication": "Vrai : ce sont des signes de ponctuation forte qui marquent la fin d'une phrase."
+            },
+            {
+              "enonce": "Dans un dialogue, on doit ouvrir et fermer les guillemets à chaque réplique.",
+              "reponse": false,
+              "explication": "Faux : on ouvre les guillemets au début du dialogue, on utilise un tiret à chaque changement de locuteur et on ferme les guillemets à la fin."
+            },
+            {
+              "enonce": "L'alinéa est un léger retrait au début de la première ligne d'un paragraphe.",
+              "reponse": true,
+              "explication": "Vrai : il rend la structure en paragraphes immédiatement visible."
+            },
+            {
+              "enonce": "Une bonne rédaction doit contenir un maximum de répétitions du prénom du héros pour être claire.",
+              "reponse": false,
+              "explication": "Faux : il faut varier en utilisant des substituts (pronoms, groupes nominaux synonymes)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ac-fable-morale",
+      "categorie": "recit",
+      "titre": "La fable et la morale : lire et rédiger un récit édifiant",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "competence": "litterature",
+      "tags": [
+        "fable",
+        "morale",
+        "recit",
+        "personnification",
+        "la_fontaine"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La **fable** est un **récit bref**, le plus souvent écrit en **vers** (mais parfois en prose), qui met en scène des **animaux doués de parole** pour illustrer une **leçon de vie** appelée la **morale**. Héritée de l'Antiquité (Ésope, Phèdre) et de la tradition orientale (*Kalila et Dimna* d'Ibn al-Muqaffa), la fable a atteint son sommet en français au XVIIe siècle grâce à **Jean de La Fontaine**. Son double objectif est célèbre : **plaire et instruire**."
+        },
+        {
+          "type": "schema",
+          "id": "schema_narratif"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les caractéristiques essentielles de la fable"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À la différence du conte merveilleux (qui est long et fait intervenir la magie), la fable va droit au but. Elle repose sur la **personnification** : les animaux parlent, raisonnent et incarnent des **défauts ou des qualités humains** afin de critiquer la société sans attaquer directement personne."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Animal de la fable",
+            "Trait humain symbolisé",
+            "Exemple célèbre"
+          ],
+          "lignes": [
+            [
+              "Le Renard",
+              "La ruse, l'intelligence, parfois la flatterie.",
+              "Le Corbeau et le Renard"
+            ],
+            [
+              "Le Corbeau",
+              "La vanité, la naïveté face aux compliments.",
+              "Le Corbeau et le Renard"
+            ],
+            [
+              "Le Loup",
+              "La force brutale, la cruauté, l'injustice.",
+              "Le Loup et l'Agneau"
+            ],
+            [
+              "L'Agneau",
+              "L'innocence, la faiblesse, la douceur.",
+              "Le Loup et l'Agneau"
+            ],
+            [
+              "La Fourmi / La Cigale",
+              "La prévoyance et le travail / l'insouciance.",
+              "La Cigale et la Fourmi"
+            ],
+            [
+              "Le Lion / Le Rat",
+              "La puissance royale / l'humilité utile.",
+              "Le Lion et le Rat"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Structure d'une fable : récit + morale"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fable se compose généralement de **deux parties** : le **récit** (qui suit un schéma narratif très condensé, souvent animé par un dialogue vif) et la **morale** (une phrase brève, au présent de vérité générale, qui tire la leçon de l'histoire). La morale peut être placée au **début**, à la **fin**, ou rester **implicite** (sous-entendue, c'est au lecteur de la déduire)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Type de morale",
+            "Position dans le texte",
+            "Exemple chez La Fontaine"
+          ],
+          "lignes": [
+            [
+              "Morale initiale (explicite)",
+              "Au tout début de la fable, avant l'histoire.",
+              "« La raison du plus fort est toujours la meilleure. » (Le Loup et l'Agneau)"
+            ],
+            [
+              "Morale finale (explicite)",
+              "À la fin de la fable, en conclusion.",
+              "« Apprenez que tout flatteur vit aux dépens de celui qui l'écoute. » (Le Corbeau et le Renard)"
+            ],
+            [
+              "Morale implicite",
+              "Non écrite : le lecteur la devine grâce à la chute.",
+              "La Cigale et la Fourmi (il faut être prévoyant, mais aussi généreux)."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Analyse express de *Le Corbeau et le Renard* :**\n• **Situation initiale :** Maître Corbeau est perché sur un arbre avec un fromage dans le bec.\n• **Élément modificateur :** Maître Renard, attiré par l'odeur, s'approche pour s'en emparer.\n• **Péripétie (dialogue rusé) :** Le Renard flatte la beauté et la voix du Corbeau.\n• **Résolution :** Fier, le Corbeau ouvre le bec pour chanter et laisse tomber son fromage.\n• **Situation finale & Morale :** Le Renard saisit le fromage et énonce la leçon : il faut toujours se méfier des flatteurs."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les procédés d'écriture de la fable"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour rendre la fable vivante comme une petite pièce de théâtre, le fabuliste combine plusieurs outils : la **personnification** (prêter des comportements humains aux animaux), le **dialogue direct** (qui crée du rythme et oppose deux points de vue), l'**alternance des temps** (imparfait / passé simple pour le récit, présent de narration pour la chute, présent de vérité générale pour la morale) et des **formules frappantes** faciles à retenir."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Méthode pour rédiger une courte fable en 1ère AC"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour écrire votre propre fable en prose, suivez 4 étapes simples : 1) choisissez **la morale** que vous voulez illustrer (ex. : *L'union fait la force* ou *Rien ne sert de courir, il faut partir à point*) ; 2) choisissez **deux animaux opposés** qui incarnent chacun un comportement ; 3) imaginez une **rencontre brève** avec un petit dialogue et une ruse ou une épreuve ; 4) terminez par une **chute claire** suivie de la morale au présent de vérité générale."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Canevas de rédaction d'une fable originale (en prose) :**\n• **Personnages :** Un Paon vaniteux et une petite Hirondelle discrète.\n• **Situation :** Le Paon se moque du plumage gris de l'Hirondelle avant l'arrivée d'un orage.\n• **Péripétie & Chute :** L'averse éclate : les lourdes plumes du Paon l'empêchent de fuir, tandis que l'Hirondelle agile s'abrite aussitôt sous un toit.\n• **Morale :** *« L'apparence brillante ne remplace jamais l'habileté et la modestie. »*"
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n1. **Confondre fable et conte merveilleux :** dans une fable, il n'y a ni fée, ni baguette magique, ni princesse à délivrer ; le récit est court et vise une leçon morale.\n2. **Oublier la morale ou la rédiger au passé :** une morale s'énonce toujours au **présent de vérité générale** pour montrer qu'elle reste valable pour tous.\n3. **Créer une histoire sans lien avec la morale annoncée :** l'issue du récit doit prouver concrètement la leçon choisie."
+        },
+        {
+          "type": "retenir",
+          "texte": "• La **fable** est un récit bref (en vers ou en prose) qui cherche à **plaire et instruire**.\n• Elle utilise la **personnification** : des animaux qui parlent incarnent des défauts et des qualités humains.\n• Elle associe un **récit condensé** (souvent avec dialogue) et une **morale** (explicite au début/à la fin, ou implicite).\n• La morale est formulée au **présent de vérité générale**."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-fable-morale-ex1",
+          "titre": "Exercice 1 — Connaître les caractéristiques de la fable",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quel est le double objectif traditionnel d'une fable ?",
+              "options": [
+                "Faire peur et surprendre",
+                "Plaire et instruire",
+                "Informer et vendre",
+                "Décrire un paysage réel"
+              ],
+              "reponse": 1,
+              "explication": "La fable divertit le lecteur par une histoire amusante tout en lui transmettant une leçon de vie."
+            },
+            {
+              "enonce": "Quelle figure de style consiste à faire parler et agir des animaux comme des humains ?",
+              "options": [
+                "La comparaison",
+                "La personnification",
+                "L'énumération",
+                "La répétition"
+              ],
+              "reponse": 1,
+              "explication": "Prêter la parole, la ruse ou la vanité à des animaux est une personnification."
+            },
+            {
+              "enonce": "À quel temps verbal la morale d'une fable est-elle presque toujours rédigée ?",
+              "options": [
+                "À l'imparfait",
+                "Au passé simple",
+                "Au présent de vérité générale",
+                "Au futur antérieur"
+              ],
+              "reponse": 2,
+              "explication": "Le présent de vérité générale exprime une règle valable en tout lieu et en tout temps."
+            },
+            {
+              "enonce": "Que signifie une « morale implicite » ?",
+              "options": [
+                "Une morale placée au tout début",
+                "Une morale écrite en majuscules",
+                "Une morale non formulée directement, que le lecteur doit déduire",
+                "Une morale qui contredit le récit"
+              ],
+              "reponse": 2,
+              "explication": "Lorsque la morale est implicite, l'auteur laisse au lecteur le soin de tirer lui-même la leçon."
+            },
+            {
+              "enonce": "Quel défaut humain le Corbeau incarne-t-il dans *Le Corbeau et le Renard* ?",
+              "options": [
+                "La cruauté",
+                "La paresse",
+                "La vanité (l'orgueil naïf)",
+                "L'avarice"
+              ],
+              "reponse": 2,
+              "explication": "Flatté par les compliments excessifs du Renard, le Corbeau cède à sa vanité et perd son fromage."
+            }
+          ]
+        },
+        {
+          "id": "1ac-fable-morale-ex2",
+          "titre": "Exercice 2 — Associer fables, animaux et morales",
+          "consigne": "Associe chaque élément de gauche à son correspondant à droite.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Associe chaque animal de fable au trait humain qu'il représente le plus souvent.",
+              "paires": [
+                {
+                  "gauche": "Le Renard",
+                  "droite": "La ruse et la flatterie"
+                },
+                {
+                  "gauche": "L'Agneau",
+                  "droite": "L'innocence et la faiblesse"
+                },
+                {
+                  "gauche": "La Fourmi",
+                  "droite": "Le travail et la prévoyance"
+                }
+              ]
+            },
+            {
+              "enonce": "Associe chaque fable célèbre à sa morale.",
+              "paires": [
+                {
+                  "gauche": "Le Lièvre et la Tortue",
+                  "droite": "Rien ne sert de courir ; il faut partir à point."
+                },
+                {
+                  "gauche": "Le Lion et le Rat",
+                  "droite": "On a souvent besoin d'un plus petit que soi."
+                },
+                {
+                  "gauche": "Le Loup et l'Agneau",
+                  "droite": "La raison du plus fort est toujours la meilleure."
+                }
+              ]
+            },
+            {
+              "enonce": "Associe chaque genre littéraire à sa caractéristique dominante.",
+              "paires": [
+                {
+                  "gauche": "La fable",
+                  "droite": "Récit bref avec animaux parlants et morale"
+                },
+                {
+                  "gauche": "Le conte merveilleux",
+                  "droite": "Récit magique avec héros, épreuves et objets enchantés"
+                },
+                {
+                  "gauche": "Le dialogue théâtral",
+                  "droite": "Suite de répliques destinées à être jouées sur scène"
+                }
+              ]
+            },
+            {
+              "enonce": "Associe chaque étape de rédaction d'une fable à son rôle.",
+              "paires": [
+                {
+                  "gauche": "Choisir deux animaux contrastés",
+                  "droite": "Créer une opposition de caractères"
+                },
+                {
+                  "gauche": "Insérer un court dialogue",
+                  "droite": "Rendre la scène vivante et dynamique"
+                },
+                {
+                  "gauche": "Formuler la morale au présent",
+                  "droite": "Donner une portée universelle à la leçon"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1ac-fable-morale-ex3",
+          "titre": "Exercice 3 — Vrai ou Faux sur la fable",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Une fable est obligatoirement écrite en vers et ne peut jamais être écrite en prose.",
+              "reponse": false,
+              "explication": "Faux : les fables d'Ésope ou de *Kalila et Dimna* sont en prose ; en classe, on peut aussi rédiger une fable en prose."
+            },
+            {
+              "enonce": "La morale d'une fable peut parfois se trouver dès les premiers vers, avant le récit.",
+              "reponse": true,
+              "explication": "Vrai : c'est le cas dans *Le Loup et l'Agneau* (« La raison du plus fort est toujours la meilleure »)."
+            },
+            {
+              "enonce": "Dans une fable, la situation finale est toujours heureuse pour tous les personnages.",
+              "reponse": false,
+              "explication": "Faux : le personnage naïf, orgueilleux ou imprudent subit souvent une perte ou une défaite pour illustrer la morale."
+            },
+            {
+              "enonce": "Les fables de Jean de La Fontaine s'inspirent notamment des récits d'Ésope et de la tradition orientale.",
+              "reponse": true,
+              "explication": "Vrai : La Fontaine s'est inspiré d'Ésope, de Phèdre et du recueil oriental *Kalila et Dimna*."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

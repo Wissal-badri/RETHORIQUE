@@ -3861,6 +3861,2426 @@
         "cod",
         "coi"
       ]
+    },
+    {
+      "id": "2ac-imperatif-ordre-conseil",
+      "categorie": "conj",
+      "competence": "conjugaison",
+      "titre": "Le mode impératif : formation, emplois et nuances (ordre, conseil, défense)",
+      "niveau": "2ème AC",
+      "aValider": false,
+      "tags": [
+        "impératif",
+        "conjugaison",
+        "ordre",
+        "conseil",
+        "défense"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le **mode impératif** est le mode de l'injonction : il permet à l'émetteur d'agir directement sur son interlocuteur pour formuler un **ordre**, un **conseil**, une **consigne**, une **prière** ou une **interdiction (défense)**. Très présent dans les dialogues de théâtre, les règlements scolaires, les recettes et les articles pratiques, il se reconnaît immédiatement à une particularité unique en français : il se conjugue **sans pronom sujet exprimé**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les trois personnes de l'impératif présent"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'impératif ne possède que **trois personnes** correspondant aux destinataires auxquels on s'adresse directement : la **2e personne du singulier** (tu), la **1re personne du pluriel** (nous, qui inclut le locuteur) et la **2e personne du pluriel** (vous, pour plusieurs personnes ou pour le vouvoiement de politesse). Ses formes sont presque toujours identiques à celles du **présent de l'indicatif**, à quelques exceptions près."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Groupe / Cas",
+            "2e pers. sing.",
+            "1re pers. plur.",
+            "2e pers. plur.",
+            "Règle à retenir"
+          ],
+          "lignes": [
+            [
+              "1er groupe (parler)",
+              "parle",
+              "parlons",
+              "parlez",
+              "Pas de -s final à la 2e pers. du singulier (-e)."
+            ],
+            [
+              "2e groupe (finir)",
+              "finis",
+              "finissons",
+              "finissez",
+              "Terminaisons -is, -issons, -issez."
+            ],
+            [
+              "3e groupe en -er/-ir comme ouvrir",
+              "ouvre",
+              "ouvrons",
+              "ouvrez",
+              "Comme le 1er groupe : pas de -s (ouvre, offre, cueille)."
+            ],
+            [
+              "3e groupe classique (prendre)",
+              "prends",
+              "prenons",
+              "prenez",
+              "Garde le -s final à la 2e pers. du singulier."
+            ],
+            [
+              "Verbe aller",
+              "va",
+              "allons",
+              "allez",
+              "Pas de -s à « va » (sauf devant y : vas-y)."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les verbes irréguliers et l'impératif des verbes pronominaux"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quatre verbes très fréquents forment leur impératif présent sur le radical du **subjonctif** : **être**, **avoir**, **savoir** et **vouloir**. Quant aux **verbes pronominaux**, leur pronom réfléchi se place **après le verbe** avec un trait d'union à la forme affirmative (*Lève-toi !*, *Dépêchons-nous !*), mais reprend sa place **avant le verbe** à la forme négative (*Ne te lève pas !*)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Verbe",
+            "2e pers. sing.",
+            "1re pers. plur.",
+            "2e pers. plur.",
+            "Remarque"
+          ],
+          "lignes": [
+            [
+              "être",
+              "sois",
+              "soyons",
+              "soyez",
+              "Forme issue du subjonctif."
+            ],
+            [
+              "avoir",
+              "aie",
+              "ayons",
+              "ayez",
+              "Attention : « aie » sans -s."
+            ],
+            [
+              "savoir",
+              "sache",
+              "sachons",
+              "sachez",
+              "« Sache que… », « Sachez que… »."
+            ],
+            [
+              "vouloir",
+              "veuille",
+              "veuillons (rare)",
+              "veuillez",
+              "« Veuillez » sert à formuler une demande polie."
+            ],
+            [
+              "se préparer (affirmatif)",
+              "prépare-toi",
+              "préparons-nous",
+              "préparez-vous",
+              "« te » devient « toi » après le verbe."
+            ],
+            [
+              "se préparer (négatif)",
+              "ne te prépare pas",
+              "ne nous préparons pas",
+              "ne vous préparez pas",
+              "Le pronom repasse devant le verbe."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Le cas particulier du « -s » euphonique devant « en » et « y »"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque les verbes du **1er groupe**, les verbes en **-ir** conjugués comme *ouvrir*, ainsi que **aller** (*va*) sont suivis immédiatement des pronoms **en** ou **y**, on ajoute un **-s euphonique** relié par un trait d'union pour faciliter la prononciation à l'oral."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Application du -s euphonique :**\n• *Mange des fruits.* → **Manges-en** tous les jours ! (liaison [z])\n• *Pense à ton exposé.* → **Penses-y** dès ce soir.\n• *Va au CDI.* → **Vas-y** avant la sonnerie.\n• *Mais attention :* *Va **en** classe* (ici « en » est une préposition, pas un pronom : pas de -s !)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Les nuances de sens : ordre, conseil, souhait, défense"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Selon la **situation de communication** (statut des interlocuteurs, ton de la voix, ponctuation, présence de la négation), le même mode impératif exprime des intentions très variées. Il est essentiel de savoir reconnaître ces nuances en lecture comme en rédaction."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Les grandes valeurs de l'impératif :**\n• **L'ordre (injonction ferme) :** *« Fermez vos cahiers et posez vos stylos ! »* (un professeur en évaluation).\n• **Le conseil / la recommandation :** *« Relis bien ta copie avant de la rendre. »*\n• **La défense (interdiction) :** *« Ne traversez jamais la rue sans regarder. »* (impératif négatif).\n• **La prière / la demande polie :** *« Veuillez agréer mes salutations distinguées. »* / *« Aidez-moi, je vous en prie. »*\n• **L'invitation ou le souhait :** *« Passez une excellente soirée ! »* / *« Entrons dans la salle. »*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "5. L'impératif passé : exprimer l'antériorité d'une action"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Moins fréquent mais utile, l'**impératif passé** se forme avec l'auxiliaire *être* ou *avoir* à l'impératif présent suivi du participe passé (*aie fini*, *soyez rentrés*). Il exprime un ordre ou une recommandation qui doit être **accompli avant un moment précis du futur** : *« Ayez terminé votre article avant vendredi midi. »*"
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n• Ne mettez **jamais de -s** à la 2e personne du singulier des verbes du 1er groupe (*Chante !*, *Écoute !*, *Regarde !*), ni à *va*, *aie*, *ouvre*, *offre*, *cueille*.\n• N'écrivez pas *« Tu finis ton devoir ! »* en pensant utiliser l'impératif : avec le pronom *tu*, c'est le présent de l'indicatif.\n• À la forme négative, ne dites jamais *« Ne tais-toi pas »* mais **« Ne te tais pas »**."
+        },
+        {
+          "type": "retenir",
+          "texte": "• L'**impératif** se conjugue à **3 personnes** (tu, nous, vous) **sans pronom sujet**.\n• Pas de **-s** au singulier pour le 1er groupe, *aller* et *ouvrir* (*parle, va, ouvre*), sauf devant les pronoms **en** et **y** (*parles-en, vas-y*).\n• Quatre verbes irréguliers majeurs : **sois/soyons/soyez**, **aie/ayons/ayez**, **sache/sachons/sachez**, **veuille/veuillez**.\n• Nuances principales : **ordre**, **conseil**, **consigne**, **défense** (forme négative), **prière/politesse** et **souhait**."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2ac-imperatif-ordre-conseil-ex-1",
+          "titre": "QCM : Formation et valeurs de l'impératif",
+          "consigne": "Choisissez la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quelle forme est correctement conjuguée à l'impératif présent (2e personne du singulier) ?",
+              "options": [
+                "Écoutes attentivement.",
+                "Écoute attentivement.",
+                "Tu écoutes attentivement.",
+                "Écoutent attentivement."
+              ],
+              "reponse": 1,
+              "explication": "Les verbes du 1er groupe ne prennent jamais de -s à la 2e personne du singulier de l'impératif, et aucun pronom sujet n'est exprimé."
+            },
+            {
+              "enonce": "Quelle phrase contient une faute d'orthographe à l'impératif ?",
+              "options": [
+                "Vas-y tout de suite !",
+                "Manges-en un morceau.",
+                "Va en classe immédiatement !",
+                "Pense-y avant de répondre."
+              ],
+              "reponse": 3,
+              "explication": "Devant le pronom « y », « pense » prend un -s euphonique : « Penses-y ». Dans « Va en classe », « en » est une préposition, donc pas de -s."
+            },
+            {
+              "enonce": "Quelle est la forme correcte du verbe « savoir » à la 2e personne du pluriel de l'impératif ?",
+              "options": [
+                "Savez",
+                "Sachez",
+                "Savoiez",
+                "Sachiez"
+              ],
+              "reponse": 1,
+              "explication": "Le verbe « savoir » forme son impératif sur le radical du subjonctif : sache, sachons, sachez."
+            },
+            {
+              "enonce": "Dans la phrase « Ne courez pas dans les couloirs du collège », quelle nuance l'impératif exprime-t-il ?",
+              "options": [
+                "Un souhait",
+                "Une défense (interdiction)",
+                "Une prière",
+                "Une invitation"
+              ],
+              "reponse": 1,
+              "explication": "Un verbe à l'impératif accompagné de la négation (ne… pas) exprime une défense ou une interdiction."
+            },
+            {
+              "enonce": "Quelle est la forme négative correcte de « Dépêche-toi ! » ?",
+              "options": [
+                "Ne dépêche-toi pas !",
+                "Ne te dépêches pas !",
+                "Ne te dépêche pas !",
+                "Te ne dépêche pas !"
+              ],
+              "reponse": 2,
+              "explication": "À la forme négative, le pronom « toi » redevient « te » et se place avant le verbe, sans -s à « dépêche »."
+            }
+          ]
+        },
+        {
+          "id": "2ac-imperatif-ordre-conseil-ex-2",
+          "titre": "Texte à trous : Conjuguer à l'impératif présent",
+          "consigne": "Complétez chaque phrase en conjuguant le verbe entre parenthèses à l'impératif présent à la personne demandée.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "(Être, 2e pers. sing.) [Sois] ponctuel demain matin pour la sortie scolaire.",
+              "reponse": "Sois",
+              "acceptees": [
+                "Sois",
+                "sois"
+              ],
+              "explication": "Le verbe « être » fait « sois » à la 2e personne du singulier de l'impératif."
+            },
+            {
+              "enonce": "(Avoir, 2e pers. plur.) [Ayez] confiance en vos capacités avant le contrôle.",
+              "reponse": "Ayez",
+              "acceptees": [
+                "Ayez",
+                "ayez"
+              ],
+              "explication": "Le verbe « avoir » se conjugue « aie, ayons, ayez » à l'impératif présent."
+            },
+            {
+              "enonce": "(Ouvrir, 2e pers. sing.) [Ouvre] ton manuel à la page quarante-deux.",
+              "reponse": "Ouvre",
+              "acceptees": [
+                "Ouvre",
+                "ouvre"
+              ],
+              "explication": "Les verbes en -ir comme « ouvrir, offrir, cueillir » se terminent par -e (sans -s) à la 2e personne du singulier."
+            },
+            {
+              "enonce": "(Finir, 1re pers. plur.) [Finissons] notre article avant la fin de la séance.",
+              "reponse": "Finissons",
+              "acceptees": [
+                "Finissons",
+                "finissons"
+              ],
+              "explication": "Verbe du 2e groupe : la 1re personne du pluriel prend la terminaison -issons."
+            },
+            {
+              "enonce": "(Vouloir, 2e pers. plur.) [Veuillez] trouver ci-joint ma demande d'inscription au club.",
+              "reponse": "Veuillez",
+              "acceptees": [
+                "Veuillez",
+                "veuillez"
+              ],
+              "explication": "« Veuillez » est la forme d'impératif de politesse du verbe « vouloir »."
+            }
+          ]
+        },
+        {
+          "id": "2ac-imperatif-ordre-conseil-ex-3",
+          "titre": "Transformation : Passer à l'impératif",
+          "consigne": "Transformez chaque phrase pour utiliser le mode impératif en respectant la consigne.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Transforme en ordre à l'impératif (2e pers. sing.) : Tu ranges tes affaires.",
+              "reponse": "Range tes affaires.",
+              "acceptees": [
+                "Range tes affaires.",
+                "Range tes affaires !"
+              ],
+              "explication": "On supprime le pronom sujet « tu » et le -s final du verbe du 1er groupe « ranger »."
+            },
+            {
+              "enonce": "Remplace le complément par « en » à l'impératif : Parle de ce projet à tes camarades.",
+              "reponse": "Parles-en à tes camarades.",
+              "acceptees": [
+                "Parles-en à tes camarades.",
+                "Parles-en à tes camarades !"
+              ],
+              "explication": "Devant le pronom « en », on ajoute un -s euphonique et un trait d'union : « Parles-en »."
+            },
+            {
+              "enonce": "Mets à la forme négative (défense) : Inquiète-toi pour cet examen.",
+              "reponse": "Ne t'inquiète pas pour cet examen.",
+              "acceptees": [
+                "Ne t'inquiète pas pour cet examen.",
+                "Ne t'inquiète pas pour cet examen !"
+              ],
+              "explication": "À la forme négative, le pronom réfléchi repasse devant le verbe et s'élide devant une voyelle : « Ne t'inquiète pas »."
+            },
+            {
+              "enonce": "Transforme en conseil poli à l'impératif (2e pers. plur.) : Vous devez être prudents sur la route.",
+              "reponse": "Soyez prudents sur la route.",
+              "acceptees": [
+                "Soyez prudents sur la route.",
+                "Soyez prudents sur la route !"
+              ],
+              "explication": "On remplace « vous devez être » par l'impératif présent du verbe « être » à la 2e personne du pluriel : « Soyez »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ac-subjonctif-present",
+      "categorie": "conj",
+      "competence": "conjugaison",
+      "titre": "Le subjonctif présent : formation et emplois essentiels",
+      "niveau": "2ème AC",
+      "aValider": false,
+      "tags": [
+        "subjonctif présent",
+        "conjugaison",
+        "souhait",
+        "obligation",
+        "modes verbaux"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Contrairement à l'indicatif, qui présente un fait comme **réel ou certain**, le **mode subjonctif** présente une action comme **envisagée dans l'esprit** : un souhait, une obligation, un doute, une crainte ou un sentiment. Il s'emploie le plus souvent dans une **proposition subordonnée introduite par « que »**, après un verbe ou une locution qui exprime une attitude personnelle du locuteur."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Comment former le subjonctif présent (règle générale)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La règle de formation du subjonctif présent est remarquablement régulière pour la grande majorité des verbes. On prend le **radical de la 3e personne du pluriel du présent de l'indicatif** (ils/elles) auquel on ajoute les terminaisons **-e, -es, -e, -ions, -iez, -ent**. Pour les verbes qui changent de radical à l'imparfait (comme *boire*, *prendre* ou *venir*), les personnes **nous** et **vous** reprennent le radical de la 1re personne du pluriel du présent (*nous buvons → que nous buvions*)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Groupe / Modèle",
+            "Radical (ils au présent)",
+            "je / tu / il",
+            "nous / vous",
+            "ils / elles"
+          ],
+          "lignes": [
+            [
+              "1er groupe : parler",
+              "parl- (ils parlent)",
+              "que je parle, parles, parle",
+              "que nous parlions, vous parliez",
+              "qu'ils parlent"
+            ],
+            [
+              "2e groupe : finir",
+              "finiss- (ils finissent)",
+              "que je finisse, finisses, finisse",
+              "que nous finissions, vous finissiez",
+              "qu'ils finissent"
+            ],
+            [
+              "3e groupe : lire",
+              "lis- (ils lisent)",
+              "que je lise, lises, lise",
+              "que nous lisions, vous lisiez",
+              "qu'ils lisent"
+            ],
+            [
+              "3e groupe à 2 radicaux : prendre",
+              "prenn- / pren-",
+              "que je prenne, prennes, prenne",
+              "que nous prenions, vous preniez",
+              "qu'ils prennent"
+            ],
+            [
+              "3e groupe à 2 radicaux : venir",
+              "vienn- / ven-",
+              "que je vienne, viennes, vienne",
+              "que nous venions, vous veniez",
+              "qu'ils viennent"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les verbes irréguliers indispensables à connaître"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une dizaine de verbes très usuels ont un radical propre au subjonctif présent. Il faut les mémoriser avec soin car ils reviennent constamment à l'oral comme à l'écrit. Notez qu'**être** et **avoir** ont en plus des terminaisons particulières."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Verbe",
+            "que je / tu / il",
+            "que nous / vous",
+            "qu'ils / elles"
+          ],
+          "lignes": [
+            [
+              "être",
+              "sois / sois / soit",
+              "soyons / soyez",
+              "soient"
+            ],
+            [
+              "avoir",
+              "aie / aies / ait",
+              "ayons / ayez",
+              "aient"
+            ],
+            [
+              "aller",
+              "aille / ailles / aille",
+              "allions / alliez",
+              "aillent"
+            ],
+            [
+              "faire",
+              "fasse / fasses / fasse",
+              "fassions / fassiez",
+              "fassent"
+            ],
+            [
+              "pouvoir",
+              "puisse / puisses / puisse",
+              "puissions / puissiez",
+              "puissent"
+            ],
+            [
+              "savoir",
+              "sache / saches / sache",
+              "sachions / sachiez",
+              "sachent"
+            ],
+            [
+              "vouloir",
+              "veuille / veuilles / veuille",
+              "voulions / vouliez",
+              "veuillent"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Quand emploie-t-on le subjonctif présent ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans une **proposition subordonnée complétive** (introduite par *que*), le subjonctif est déclenché par le sens du verbe principal. On le rencontre principalement dans **quatre grandes situations** : la **volonté / l'ordre / le souhait**, la **nécessité / l'obligation**, le **sentiment / l'émotion** et le **doute / la possibilité**."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Les déclencheurs essentiels du subjonctif :**\n• **Volonté, souhait, conseil :** *Je veux qu'il **réussisse**.* / *Nous souhaitons que vous **veniez**.*\n• **Obligation, nécessité :** *Il faut que tu **fasses** attention.* / *Il est indispensable qu'elle **soit** prête.*\n• **Sentiment, jugement :** *Je suis ravi que nous **partions** ensemble.* / *Elle craint qu'il ne **pleuve**.*\n• **Doute, incertitude :** *Je doute qu'ils **sachent** la vérité.* / *Il est possible que le train **ait** du retard.*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Le subjonctif dans les subordonnées circonstancielles et les indépendantes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Certaines **locutions conjonctives** exigent systématiquement le subjonctif : **pour que / afin que** (but), **bien que / quoique** (concession), **avant que / jusqu'à ce que** (temps), **à condition que** (condition) et **sans que**. Enfin, dans une **proposition indépendante**, le subjonctif sert à formuler un ordre à la 3e personne ou un souhait vif."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Autres emplois courants :**\n• **Après une locution conjonctive :** *Il révise **afin qu'**il **puisse** obtenir une bonne note.* / ***Bien qu'**il **fasse** froid, les élèves jouent dans la cour.*\n• **Dans une proposition indépendante (ordre / souhait) :** *« **Qu'**il **entre** immédiatement ! »* / *« **Vive** les vacances ! »* / *« **Pourvu qu'**il **réussisse** ! »*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "5. Indicatif ou subjonctif ? Le test de la certitude"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Après un verbe d'opinion à la forme **affirmative** (*je pense que*, *je crois que*, *je suis sûr que*, *j'espère que*), le fait est jugé probable ou certain : on emploie l'**indicatif** (*Je pense qu'il **viendra**.*). En revanche, lorsque ces verbes sont à la forme **négative** ou **interrogative avec inversion**, le doute s'installe et l'on passe au **subjonctif** (*Je ne pense pas qu'il **vienne**.*)."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n• **« Espérer que »** est suivi de l'**indicatif**, et non du subjonctif : on écrit *« J'espère que tu **viendras** »* (et non *« que tu viennes »*).\n• **« Après que »** (fait déjà accompli) est suivi de l'**indicatif**, contrairement à **« avant que »** qui demande le **subjonctif**.\n• N'oubliez pas le **-i-** à *nous* et *vous* pour les verbes du 1er groupe : *que nous étudi**i**ons*, *que vous cri**i**ez*.\n• Attention à l'orthographe de *qu'il **ait*** (sans -e final) et *qu'il **soit*** (sans -e final)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Terminaisons régulières du subjonctif présent : **-e, -es, -e, -ions, -iez, -ent** (sur le radical de *ils* au présent).\n• Verbes irréguliers clés : **sois/soit**, **aie/ait**, **aille**, **fasse**, **puisse**, **sache**, **veuille**.\n• Emplois principaux : **volonté/souhait**, **nécessité** (*il faut que*), **sentiment**, **doute**, et après **pour que, afin que, bien que, avant que**.\n• Piège classique : *espérer que* + **indicatif** ; *souhaiter que* + **subjonctif**."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2ac-subjonctif-present-ex-1",
+          "titre": "QCM : Reconnaître et conjuguer le subjonctif présent",
+          "consigne": "Choisissez la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quelle forme complète correctement : « Il faut que tu … tes devoirs avant ce soir » ?",
+              "options": [
+                "fais",
+                "fasses",
+                "ferais",
+                "fasse"
+              ],
+              "reponse": 1,
+              "explication": "Après « il faut que » (nécessité), le verbe « faire » se conjugue au subjonctif présent : « que tu fasses »."
+            },
+            {
+              "enonce": "Quelle phrase est grammaticalement correcte ?",
+              "options": [
+                "Je doute qu'il a raison.",
+                "Je doute qu'il ait raison.",
+                "Je doute qu'il aie raison.",
+                "Je doute qu'il aura raison."
+              ],
+              "reponse": 1,
+              "explication": "« Douter que » impose le subjonctif présent ; la 3e personne du singulier d'« avoir » s'écrit « ait » (sans -e)."
+            },
+            {
+              "enonce": "Quel verbe complète correctement : « Bien qu'elle … fatiguée, elle continue de lire » ?",
+              "options": [
+                "est",
+                "sois",
+                "soit",
+                "sera"
+              ],
+              "reponse": 2,
+              "explication": "La locution « bien que » exige toujours le subjonctif : « qu'elle soit »."
+            },
+            {
+              "enonce": "Quelle forme correspond à la 1re personne du pluriel du verbe « prendre » au subjonctif présent ?",
+              "options": [
+                "que nous prenions",
+                "que nous prennions",
+                "que nous prenons",
+                "que nous prendions"
+              ],
+              "reponse": 0,
+              "explication": "Au subjonctif présent, « nous » et « vous » prennent le radical « pren- » (un seul n) : « que nous prenions »."
+            },
+            {
+              "enonce": "Quelle phrase doit employer l'indicatif plutôt que le subjonctif ?",
+              "options": [
+                "Je souhaite qu'il réussisse.",
+                "Il faut qu'il réussisse.",
+                "J'espère qu'il réussira.",
+                "Je crains qu'il échoue."
+              ],
+              "reponse": 2,
+              "explication": "Le verbe « espérer que » se construit toujours avec l'indicatif (ici le futur simple)."
+            }
+          ]
+        },
+        {
+          "id": "2ac-subjonctif-present-ex-2",
+          "titre": "Texte à trous : Conjuguer au subjonctif présent",
+          "consigne": "Conjuguez le verbe entre parenthèses au subjonctif présent.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Le professeur veut que nous (finir) [finissions] l'exercice en silence.",
+              "reponse": "finissions",
+              "acceptees": [
+                "finissions"
+              ],
+              "explication": "Verbe du 2e groupe : radical « finiss- » + terminaison « -ions » → « finissions »."
+            },
+            {
+              "enonce": "Je suis heureux que tu (pouvoir) [puisses] participer au concours.",
+              "reponse": "puisses",
+              "acceptees": [
+                "puisses"
+              ],
+              "explication": "« Pouvoir » a un radical irrégulier « puiss- » au subjonctif présent : « que tu puisses »."
+            },
+            {
+              "enonce": "Il est nécessaire qu'ils (aller) [aillent] voir le directeur.",
+              "reponse": "aillent",
+              "acceptees": [
+                "aillent"
+              ],
+              "explication": "« Aller » au subjonctif présent fait « qu'ils aillent »."
+            },
+            {
+              "enonce": "Avant que vous ne (partir) [partiez], fermez les fenêtres de la classe.",
+              "reponse": "partiez",
+              "acceptees": [
+                "partiez"
+              ],
+              "explication": "Radical « part- » (de « ils partent ») + terminaison « -iez » → « partiez »."
+            },
+            {
+              "enonce": "Je ne crois pas qu'elle (savoir) [sache] la réponse exacte.",
+              "reponse": "sache",
+              "acceptees": [
+                "sache"
+              ],
+              "explication": "« Savoir » au subjonctif présent se conjugue sur le radical « sach- » : « qu'elle sache »."
+            }
+          ]
+        },
+        {
+          "id": "2ac-subjonctif-present-ex-3",
+          "titre": "Vrai ou Faux : Emplois et pièges du subjonctif",
+          "consigne": "Indiquez si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Le mode subjonctif s'emploie après « afin que » et « pour que ».",
+              "reponse": true,
+              "explication": "Vrai. Les locutions conjonctives de but « pour que » et « afin que » sont toujours suivies du subjonctif."
+            },
+            {
+              "enonce": "Au subjonctif présent, la 3e personne du singulier du verbe « avoir » s'écrit « qu'il aie ».",
+              "reponse": false,
+              "explication": "Faux. Elle s'écrit « qu'il ait » (« que j'aie », « que tu aies », « qu'il ait »)."
+            },
+            {
+              "enonce": "Dans « Je suis content que tu sois là », le subjonctif est déclenché par l'expression d'un sentiment.",
+              "reponse": true,
+              "explication": "Vrai. Les expressions de sentiment (être content, regretter, craindre…) commandent le subjonctif."
+            },
+            {
+              "enonce": "Après « je pense que » à la forme affirmative, on doit obligatoirement utiliser le subjonctif.",
+              "reponse": false,
+              "explication": "Faux. À la forme affirmative, « je pense que » exprime une opinion jugée probable et appelle l'indicatif."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ac-cause-consequence-but",
+      "categorie": "gram",
+      "competence": "grammaire",
+      "titre": "L’expression de la cause, de la conséquence et du but",
+      "niveau": "2ème AC",
+      "aValider": false,
+      "tags": [
+        "cause",
+        "conséquence",
+        "but",
+        "subordonnée circonstancielle",
+        "connecteurs logiques"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Pour expliquer un événement, argumenter ou rédiger un article de presse clair, il est indispensable de relier les faits par des **rapports logiques**. Trois relations fondamentales structurent la phrase : la **cause** (l'origine d'un fait : *pourquoi ?*), la **conséquence** (le résultat d'un fait : *quel effet ?*) et le **but** (l'objectif recherché : *dans quelle intention ?*). Chacune peut s'exprimer dans une **phrase simple** ou dans une **phrase complexe**."
+        },
+        {
+          "type": "schema",
+          "id": "roue_circonstancielles"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. L'expression de la cause (l'origine du fait)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **cause** répond à la question *« Pourquoi ? »*. Dans une phrase simple, elle s'exprime par un groupe nominal introduit par une **préposition** : **à cause de** (cause négative), **grâce à** (cause positive), **faute de** (manque) ou **par** (*par peur*). Dans une phrase complexe, on utilise la conjonction de coordination **car** ou une **subordonnée circonstancielle de cause** introduite par **parce que**, **puisque** (cause déjà connue), **comme** (toujours en tête de phrase) ou **étant donné que**, suivie de l'**indicatif**."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Variations autour de la cause :**\n• *Phrase simple (cause positive) :* Salma a réussi **grâce à** sa persévérance.\n• *Phrase simple (cause négative) :* Le match a été reporté **à cause de** la pluie.\n• *Coordination :* Il reste chez lui **car** il a de la fièvre.\n• *Subordonnée :* **Comme** la route était verglacée, le bus a roulé lentement."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. L'expression de la conséquence (le résultat du fait)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **conséquence** est l'inverse logique de la cause : elle présente l'**effet** ou le **résultat** produit par une action. Elle se place toujours **après** le fait qui la provoque. On peut l'exprimer par une coordination (**donc**, **c'est pourquoi**, **par conséquent**, **alors**) ou par une **subordonnée circonstancielle de conséquence** introduite par **si bien que**, **de sorte que**, **au point que**, ou encore avec un corrélatif d'intensité (**si… que**, **tellement… que**, **tant… que**), suivie de l'**indicatif** (ou du subjonctif après *trop… pour que* / *assez… pour que*)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Relation logique",
+            "Dans la phrase simple (GN / Infinitif)",
+            "Coordination / Juxtaposition",
+            "Subordination (phrase complexe)",
+            "Mode du verbe"
+          ],
+          "lignes": [
+            [
+              "Cause",
+              "à cause de, grâce à, faute de, pour + inf. passé",
+              "car, en effet",
+              "parce que, puisque, comme, vu que, sous prétexte que",
+              "Indicatif"
+            ],
+            [
+              "Conséquence",
+              "au point de + inf., trop… pour + inf., assez… pour + inf.",
+              "donc, alors, c'est pourquoi, par conséquent",
+              "si bien que, de sorte que, si/tellement/tant… que",
+              "Indicatif (Subjonctif après trop/assez… pour que)"
+            ],
+            [
+              "But",
+              "pour, afin de, dans le but de, de peur de + infinitif",
+              "(pas de coordination propre)",
+              "pour que, afin que, de peur que, de crainte que",
+              "Subjonctif (obligatoire)"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. L'expression du but (l'objectif visé ou à éviter)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **but** indique l'intention poursuivie par le sujet (*pour quoi faire ?*) ou, au contraire, un résultat que l'on cherche à **éviter** (*de peur que*, *de crainte que*). Le choix entre **infinitif** et **subjonctif** obéit à une règle d'or très simple selon que les deux actions ont le **même sujet** ou **deux sujets différents**."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Situation des sujets",
+            "Construction obligatoire",
+            "Exemple correct"
+          ],
+          "lignes": [
+            [
+              "Même sujet dans les deux actions",
+              "pour / afin de / de peur de + INFINITIF",
+              "Youssef révise **pour réussir** son contrôle. (c'est Youssef qui révise et qui réussit)"
+            ],
+            [
+              "Deux sujets différents",
+              "pour que / afin que / de peur que + SUBJONCTIF",
+              "Le professeur explique **pour que Youssef comprenne**. (sujet 1 : le professeur ≠ sujet 2 : Youssef)"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Passer de la cause à la conséquence"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cause et conséquence sont les deux faces d'une même pièce : toute phrase exprimant la cause peut être réécrite pour exprimer la conséquence, en inversant simplement le lien logique."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Transformer une cause en conséquence :**\n• *Cause :* Nadia a obtenu la meilleure note **parce qu'**elle a travaillé régulièrement.\n• *Conséquence (coordination) :* Nadia a travaillé régulièrement, **donc** elle a obtenu la meilleure note.\n• *Conséquence (subordination) :* Nadia a **tellement** travaillé **qu'**elle a obtenu la meilleure note.\n• *But (intention) :* Nadia travaille régulièrement **afin d'**obtenir la meilleure note."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n• N'utilisez **jamais « grâce à »** pour un événement négatif : on ne dit pas *« grâce à l'accident »*, mais **« à cause de l'accident »**.\n• Ne confondez pas **« pour que »** (deux sujets différents + subjonctif) et **« pour »** (même sujet + infinitif) : évitez *« Je cours pour que j'attrape le bus »*, écrivez **« Je cours pour attraper le bus »**.\n• **« Comme »** (cause) se place toujours en **début de phrase** ; **« car »** ne commence jamais une phrase.\n• Ne confondez pas **conséquence** (résultat réel déjà constaté) et **but** (intention future, non encore réalisée)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Cause** = origine du fait (*à cause de, grâce à, car, parce que, puisque, comme* + **indicatif**).\n• **Conséquence** = résultat du fait (*donc, par conséquent, si bien que, si/tellement… que* + **indicatif**).\n• **But** = objectif visé ou craint : **même sujet** → *pour / afin de / de peur de* + **infinitif** ; **sujets différents** → *pour que / afin que / de peur que* + **subjonctif**."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2ac-cause-consequence-but-ex-1",
+          "titre": "QCM : Identifier la relation logique",
+          "consigne": "Indiquez la relation logique exprimée ou la tournure correcte.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quelle relation logique est exprimée dans : « Il a tellement plu que la rivière a débordé » ?",
+              "options": [
+                "La cause",
+                "La conséquence",
+                "Le but",
+                "La condition"
+              ],
+              "reponse": 1,
+              "explication": "La structure « tellement… que » introduit une proposition subordonnée circonstancielle de conséquence."
+            },
+            {
+              "enonce": "Quelle locution convient pour compléter : « Le spectacle a été annulé … une panne d'électricité » ?",
+              "options": [
+                "grâce à",
+                "à cause de",
+                "afin de",
+                "pour que"
+              ],
+              "reponse": 1,
+              "explication": "Une annulation est un fait négatif : on emploie « à cause de » (jamais « grâce à »)."
+            },
+            {
+              "enonce": "Dans « Il parle à voix basse de peur que le bébé ne se réveille », quel rapport logique est exprimé ?",
+              "options": [
+                "La cause",
+                "La conséquence",
+                "Le but à éviter",
+                "La comparaison"
+              ],
+              "reponse": 2,
+              "explication": "« De peur que » (+ subjonctif) exprime un but négatif, c'est-à-dire un résultat que l'on veut éviter."
+            },
+            {
+              "enonce": "Quelle phrase exprime correctement le but ?",
+              "options": [
+                "Je révise pour que je réussisse.",
+                "Je révise pour réussir.",
+                "Je révise afin que réussir.",
+                "Je révise pour que je réussis."
+              ],
+              "reponse": 1,
+              "explication": "Les deux verbes ont le même sujet (« je ») : on utilise obligatoirement « pour » + infinitif."
+            },
+            {
+              "enonce": "Dans « Comme tu es arrivé en avance, tu peux préparer la salle », que marque « comme » ?",
+              "options": [
+                "La comparaison",
+                "Le temps",
+                "La cause",
+                "Le but"
+              ],
+              "reponse": 2,
+              "explication": "Placé en tête de phrase, « comme » introduit une proposition subordonnée de cause (= parce que tu es arrivé en avance)."
+            }
+          ]
+        },
+        {
+          "id": "2ac-cause-consequence-but-ex-2",
+          "titre": "Texte à trous : Choisir le bon outil logique",
+          "consigne": "Complétez chaque phrase avec l'outil logique qui convient (grâce à, afin de, pour que, si bien que, car).",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Notre équipe a remporté le tournoi [grâce à] son esprit collectif.",
+              "reponse": "grâce à",
+              "acceptees": [
+                "grâce à",
+                "grace a"
+              ],
+              "explication": "« Grâce à » introduit une cause positive devant un groupe nominal."
+            },
+            {
+              "enonce": "Le journaliste vérifie ses sources [afin de] publier un article fiable.",
+              "reponse": "afin de",
+              "acceptees": [
+                "afin de",
+                "pour"
+              ],
+              "explication": "Même sujet dans les deux actions + infinitif : « afin de » (ou « pour ») exprime le but."
+            },
+            {
+              "enonce": "Le professeur répète la consigne [pour que] tous les élèves la comprennent.",
+              "reponse": "pour que",
+              "acceptees": [
+                "pour que",
+                "afin que"
+              ],
+              "explication": "Deux sujets différents (« le professeur » et « tous les élèves ») + subjonctif : « pour que » (ou « afin que »)."
+            },
+            {
+              "enonce": "La salle était pleine à craquer, [si bien que] certains spectateurs sont restés debout.",
+              "reponse": "si bien que",
+              "acceptees": [
+                "si bien que",
+                "de sorte que",
+                "donc",
+                "alors"
+              ],
+              "explication": "« Si bien que » introduit une conséquence logique suivie de l'indicatif."
+            },
+            {
+              "enonce": "Amine porte un manteau épais [car] le vent souffle fort ce matin.",
+              "reponse": "car",
+              "acceptees": [
+                "car",
+                "parce que"
+              ],
+              "explication": "« Car » (ou « parce que ») introduit la cause de l'action."
+            }
+          ]
+        },
+        {
+          "id": "2ac-cause-consequence-but-ex-3",
+          "titre": "Transformation : Réécrire un rapport logique",
+          "consigne": "Réécrivez chaque phrase en suivant l'indication donnée.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Transforme cette phrase de cause en phrase de conséquence avec « donc » : Il est fatigué parce qu'il a veillé tard.",
+              "reponse": "Il a veillé tard, donc il est fatigué.",
+              "acceptees": [
+                "Il a veillé tard, donc il est fatigué.",
+                "Il a veillé tard donc il est fatigué."
+              ],
+              "explication": "On place d'abord la cause (« il a veillé tard »), puis le connecteur « donc » suivi du résultat (« il est fatigué »)."
+            },
+            {
+              "enonce": "Relie ces deux phrases pour exprimer le but avec « pour que » : Je t'envoie mes notes. Tu peux réviser facilement.",
+              "reponse": "Je t'envoie mes notes pour que tu puisses réviser facilement.",
+              "acceptees": [
+                "Je t'envoie mes notes pour que tu puisses réviser facilement."
+              ],
+              "explication": "Les sujets sont différents (« je » ≠ « tu ») : « pour que » impose le subjonctif présent (« puisses »)."
+            },
+            {
+              "enonce": "Remplace la subordonnée de cause par un groupe nominal avec « à cause de » : Nous sommes restés dedans parce que l'orage grondait.",
+              "reponse": "Nous sommes restés dedans à cause de l'orage.",
+              "acceptees": [
+                "Nous sommes restés dedans à cause de l'orage."
+              ],
+              "explication": "On nominalise la cause négative à l'aide de la préposition « à cause de »."
+            },
+            {
+              "enonce": "Exprime la conséquence avec « si… que » : Ce film était passionnant. Personne n'a quitté la salle.",
+              "reponse": "Ce film était si passionnant que personne n'a quitté la salle.",
+              "acceptees": [
+                "Ce film était si passionnant que personne n'a quitté la salle."
+              ],
+              "explication": "L'adverbe « si » se place devant l'adjectif « passionnant », suivi de « que » + la conséquence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ac-pronoms-relatifs-simples",
+      "categorie": "gram",
+      "competence": "grammaire",
+      "titre": "Les pronoms relatifs simples (qui, que, dont, où) et la subordonnée relative",
+      "niveau": "2ème AC",
+      "aValider": false,
+      "tags": [
+        "pronom relatif",
+        "subordonnée relative",
+        "antécédent",
+        "phrase complexe"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans une phrase complexe, la **proposition subordonnée relative** joue un rôle précieux : elle permet d'**enrichir un nom** (ou un pronom) appelé son **antécédent**, tout en évitant les répétitions lourdes. Elle est toujours introduite par un **pronom relatif**. Au collège, maîtriser les quatre **pronoms relatifs simples** (**qui**, **que**, **dont**, **où**) est essentiel pour rédiger des textes fluides et précis."
+        },
+        {
+          "type": "schema",
+          "id": "schema_phrase_complexe"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Comment reconnaître une subordonnée relative et son antécédent ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une subordonnée relative est une **expansion du nom** : elle complète directement le nom placé juste avant le pronom relatif, qu'on appelle l'**antécédent**. Elle a la fonction de **complément de l'antécédent**. Contrairement à la conjonction de subordination *que* (qui suit un verbe : *Je sais que tu viens*), le **pronom relatif** suit un nom ou un pronom (*Le livre **que** tu lis*) et occupe une **fonction grammaticale précise** dans la subordonnée."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Repérage de l'antécédent et de la relative :**\n• *L'article **[que j'ai rédigé pour le journal scolaire]** a plu au directeur.*\n  → Antécédent : **L'article** | Pronom relatif : **que** | Subordonnée relative : *que j'ai rédigé pour le journal scolaire*.\n• *La bibliothèque **[où nous révisons]** est très calme.*\n  → Antécédent : **La bibliothèque** | Pronom relatif : **où** | Subordonnée relative : *où nous révisons*."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Choisir le bon pronom relatif selon sa fonction"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le choix entre **qui**, **que**, **dont** et **où** ne dépend pas du sens de l'antécédent (sauf pour *où*), mais de la **fonction grammaticale** que ce pronom remplit à l'intérieur de la subordonnée relative."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Pronom relatif",
+            "Fonction dans la relative",
+            "Ce qu'il remplace",
+            "Exemple illustré"
+          ],
+          "lignes": [
+            [
+              "qui",
+              "Sujet du verbe de la relative",
+              "Une personne ou une chose (sujet)",
+              "L'élève **qui** parle prépare un exposé. (l'élève parle)"
+            ],
+            [
+              "que (qu')",
+              "COD du verbe de la relative",
+              "Une personne ou une chose (COD)",
+              "La pièce **que** nous jouons est comique. (nous jouons la pièce)"
+            ],
+            [
+              "dont",
+              "COI, complément du nom ou de l'adjectif (construit avec « de »)",
+              "Un complément introduit par la préposition « de »",
+              "Le roman **dont** je te parle est célèbre. (je te parle **de** ce roman)"
+            ],
+            [
+              "où",
+              "Complément circonstanciel de lieu ou de temps",
+              "Un lieu ou un moment précis",
+              "Le collège **où** j'étudie est grand. / Le jour **où** il est arrivé."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Zoom sur le pronom « dont » : la clé de la préposition « de »"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le pronom **dont** est celui qui pose le plus de difficultés aux collégiens. Pour savoir quand l'utiliser, il suffit de reconstruire la phrase simple : dès que le verbe, le nom ou l'adjectif de la subordonnée se construit avec la préposition **de** (*parler de, rêver de, avoir besoin de, être fier de, la couverture de…*), on emploie **dont**."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Phrases simples avec « de »",
+            "Phrase complexe avec « dont »",
+            "Fonction de « dont »"
+          ],
+          "lignes": [
+            [
+              "Voici le dictionnaire. J'ai besoin **de** ce dictionnaire.",
+              "Voici le dictionnaire **dont** j'ai besoin.",
+              "COI de « avoir besoin »"
+            ],
+            [
+              "C'est un élève. Ses parents sont fiers **de** cet élève.",
+              "C'est un élève **dont** les parents sont fiers.",
+              "Complément de l'adjectif « fiers »"
+            ],
+            [
+              "J'ai lu un livre. Le titre **de** ce livre m'a intrigué.",
+              "J'ai lu un livre **dont** le titre m'a intrigué.",
+              "Complément du nom « le titre »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Accord du verbe et du participe passé dans la relative"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Deux règles d'accord importantes accompagnent les pronoms relatifs : avec **qui** (sujet), le verbe s'accorde en personne et en nombre avec l'**antécédent** (*C'est moi qui **suis** responsable* ; *Les élèves qui **travaillent***). Avec **que** (COD placé avant l'auxiliaire *avoir*), le **participe passé** s'accorde en genre et en nombre avec l'antécédent (*Les lettres que tu as **écrites***)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Réunir deux phrases sans répétition :**\n• *Deux phrases :* J'admire cette actrice. Elle joue le rôle principal.\n  → *Avec « qui » :* J'admire cette actrice **qui** joue le rôle principal.\n• *Deux phrases :* Voici les photos. Nadia a pris ces photos hier.\n  → *Avec « que » :* Voici les photos **que** Nadia a **prises** hier. (accord au féminin pluriel !)\n• *Deux phrases :* Je me souviens de cet été. Nous sommes partis à Ifrane cet été-là.\n  → *Avec « où » :* Je me souviens de l'été **où** nous sommes partis à Ifrane."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n• **Ne répétez jamais le mot remplacé** dans la relative : on ne dit pas *« L'homme **dont** je te parle **de lui** »* ni *« Le film **que** je **l'**ai vu »*, mais **« L'homme dont je te parle »** et **« Le film que j'ai vu »**.\n• Ne remplacez pas **dont** par *que* à l'oral relâché : écrivez *« Le livre **dont** j'ai besoin »* (et jamais *« que j'ai besoin »*).\n• Ne confondez pas **où** (pronom relatif avec accent grave) et **ou** (conjonction de coordination = *ou bien*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• La **subordonnée relative** complète un nom ou pronom appelé son **antécédent**.\n• **qui** = sujet | **que (qu')** = COD | **dont** = complément introduit par *de* | **où** = CC de lieu ou de temps.\n• Avec **qui**, le verbe s'accorde avec l'antécédent ; avec **que** + *avoir*, le participe passé s'accorde avec l'antécédent.\n• On ne répète jamais l'antécédent par un pronom personnel dans la relative."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2ac-pronoms-relatifs-simples-ex-1",
+          "titre": "QCM : Identifier le pronom relatif et sa fonction",
+          "consigne": "Choisissez la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Dans « Le journaliste qui rédige l'éditorial est expérimenté », quelle est la fonction de « qui » ?",
+              "options": [
+                "COD",
+                "Sujet",
+                "COI",
+                "Complément circonstanciel"
+              ],
+              "reponse": 1,
+              "explication": "« Qui » remplace « le journaliste » et fait l'action de « rédige » : il est sujet du verbe de la relative."
+            },
+            {
+              "enonce": "Quel pronom relatif complète : « C'est le projet … toute la classe est fière » ?",
+              "options": [
+                "que",
+                "qui",
+                "dont",
+                "où"
+              ],
+              "reponse": 2,
+              "explication": "On dit « être fier DE quelque chose » : la présence de la préposition « de » impose le pronom relatif « dont »."
+            },
+            {
+              "enonce": "Quelle phrase est grammaticalement correcte ?",
+              "options": [
+                "La ville que je suis né est côtière.",
+                "La ville où je suis né est côtière.",
+                "La ville dont je suis né est côtière.",
+                "La ville où j'y suis né est côtière."
+              ],
+              "reponse": 1,
+              "explication": "« Où » remplace un complément circonstanciel de lieu (« dans cette ville »), sans ajouter « y »."
+            },
+            {
+              "enonce": "Dans « Voici les poèmes que Salma a … », quelle est la bonne orthographe du participe passé ?",
+              "options": [
+                "appris",
+                "apprise",
+                "apprises",
+                "apprendre"
+              ],
+              "reponse": 0,
+              "explication": "L'antécédent « les poèmes » est masculin pluriel ; le participe passé « appris » reste invariable en -s au masculin pluriel."
+            },
+            {
+              "enonce": "Dans « Je sais que tu as lu le roman que je t'ai prêté », quel est le pronom relatif ?",
+              "options": [
+                "Le premier « que » uniquement",
+                "Le second « que » uniquement",
+                "Les deux « que »",
+                "Aucun des deux"
+              ],
+              "reponse": 1,
+              "explication": "Le premier « que » suit le verbe « sais » (conjonction de subordination) ; le second suit le nom « le roman » (pronom relatif)."
+            }
+          ]
+        },
+        {
+          "id": "2ac-pronoms-relatifs-simples-ex-2",
+          "titre": "Texte à trous : Compléter par qui, que, dont ou où",
+          "consigne": "Complétez chaque phrase avec le pronom relatif simple approprié (qui, que, qu', dont, où).",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Le théâtre est un art [qui] réunit le texte et le jeu des acteurs.",
+              "reponse": "qui",
+              "acceptees": [
+                "qui"
+              ],
+              "explication": "« Qui » est sujet du verbe « réunit »."
+            },
+            {
+              "enonce": "Voici la pièce de Molière [que] nous étudions ce trimestre.",
+              "reponse": "que",
+              "acceptees": [
+                "que"
+              ],
+              "explication": "« Que » est COD du verbe « étudions » (nous étudions cette pièce)."
+            },
+            {
+              "enonce": "C'est un camarade [dont] tout le monde apprécie la générosité.",
+              "reponse": "dont",
+              "acceptees": [
+                "dont"
+              ],
+              "explication": "On apprécie « la générosité DE ce camarade » : « dont » est complément du nom « la générosité »."
+            },
+            {
+              "enonce": "Je n'oublierai jamais le jour [où] notre journal scolaire a été imprimé.",
+              "reponse": "où",
+              "acceptees": [
+                "où"
+              ],
+              "explication": "« Où » remplace un complément circonstanciel de temps (« ce jour-là »)."
+            },
+            {
+              "enonce": "Les outils [dont] tu as besoin sont rangés dans le placard.",
+              "reponse": "dont",
+              "acceptees": [
+                "dont"
+              ],
+              "explication": "« Avoir besoin DE quelque chose » se construit avec « dont »."
+            }
+          ]
+        },
+        {
+          "id": "2ac-pronoms-relatifs-simples-ex-3",
+          "titre": "Transformation : Relier deux phrases par un pronom relatif",
+          "consigne": "Reliez les deux phrases en une seule phrase complexe à l'aide du pronom relatif qui convient (sans répétition).",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Relie avec un pronom relatif : J'ai acheté un cahier. Ce cahier a une couverture bleue.",
+              "reponse": "J'ai acheté un cahier qui a une couverture bleue.",
+              "acceptees": [
+                "J'ai acheté un cahier qui a une couverture bleue."
+              ],
+              "explication": "« Ce cahier » est sujet de « a » : on le remplace par « qui »."
+            },
+            {
+              "enonce": "Relie avec un pronom relatif : Voici la chanson. Omar écoute cette chanson tous les matins.",
+              "reponse": "Voici la chanson qu'Omar écoute tous les matins.",
+              "acceptees": [
+                "Voici la chanson qu'Omar écoute tous les matins."
+              ],
+              "explication": "« Cette chanson » est COD d'« écoute » : on emploie « que », élidé en « qu' » devant « Omar »."
+            },
+            {
+              "enonce": "Relie avec un pronom relatif : C'est un film passionnant. Je t'ai parlé de ce film hier.",
+              "reponse": "C'est un film passionnant dont je t'ai parlé hier.",
+              "acceptees": [
+                "C'est un film passionnant dont je t'ai parlé hier."
+              ],
+              "explication": "« De ce film » (COI avec « de ») est remplacé par « dont »."
+            },
+            {
+              "enonce": "Relie avec un pronom relatif : Nous visitons la médina. Mon grand-père a grandi dans cette médina.",
+              "reponse": "Nous visitons la médina où mon grand-père a grandi.",
+              "acceptees": [
+                "Nous visitons la médina où mon grand-père a grandi."
+              ],
+              "explication": "« Dans cette médina » est un complément circonstanciel de lieu : on utilise « où »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ac-homophones-avances",
+      "categorie": "orth",
+      "competence": "orthographe",
+      "titre": "Les homophones grammaticaux avancés (ce/se, ces/ses, c’est/s’est, quel/qu’elle, leur/leurs)",
+      "niveau": "2ème AC",
+      "aValider": false,
+      "tags": [
+        "homophones",
+        "orthographe grammaticale",
+        "ce/se",
+        "ces/ses",
+        "leur/leurs"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les **homophones grammaticaux** sont des mots qui se prononcent exactement de la même manière à l'oral, mais qui appartiennent à des **classes grammaticales différentes** et ne s'écrivent pas pareil. En 2ème AC, éviter les confusions entre **ce/se**, **ces/ses**, **c'est/s'est**, **quel(le)/qu'elle** et **leur/leurs** est un atout décisif pour améliorer la qualité de ses rédactions et de ses dictées."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Distinguer ce / se et ces / ses"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La première paire oppose un **déterminant démonstratif** (**ce**, placé devant un nom masculin singulier) ou un **pronom démonstratif** (**ce**, devant *qui/que/dont/être*) au **pronom personnel réfléchi** (**se**, toujours placé devant un verbe pronominal). La seconde paire oppose deux déterminants pluriels : **ces** (démonstratif : *ceux-là, qu'on montre*) et **ses** (possessif : *les siens, à lui/elle*)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Homophone",
+            "Nature grammaticale",
+            "Astuce de remplacement",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "ce",
+              "Déterminant ou pronom démonstratif",
+              "Remplacer par « ce …-là » ou « cela »",
+              "**Ce** journal est intéressant. / **Ce** qui compte, c'est l'effort."
+            ],
+            [
+              "se (s')",
+              "Pronom personnel réfléchi (devant un verbe)",
+              "Conjuguer à la 1re pers. : « je me… »",
+              "Il **se** prépare. (→ je **me** prépare)"
+            ],
+            [
+              "ces",
+              "Déterminant démonstratif pluriel",
+              "Mettre au singulier : « ce / cet / cette »",
+              "**Ces** élèves (→ **cet** élève-là) répètent la scène."
+            ],
+            [
+              "ses",
+              "Déterminant possessif pluriel",
+              "Mettre au singulier : « son / sa » (les siens)",
+              "Il range **ses** cahiers (→ **son** cahier, les siens)."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Distinguer c'est / s'est (et ses variantes)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**C'est** est la contraction de *cela est* : il sert à présenter, définir ou juger (*C'est un bon article*). **S'est** est composé du pronom réfléchi *se* + l'auxiliaire *être* : il est toujours suivi d'un **participe passé** et appartient à un **verbe pronominal au passé composé** (*Il s'est trompé*). Pour ne plus les confondre, il suffit de passer la phrase à la 1re personne ou de remplacer par *cela est*."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Test rapide sur c'est / s'est :**\n• *« **C'est** une excellente idée. »* → On peut dire *« **Cela est** une excellente idée »* → **c'est**.\n• *« Salma **s'est** inscrite au club de théâtre. »* → On peut dire *« Je **me suis** inscrite »* → **s'est**.\n• *Attention aussi à « **sais / sait** » (verbe savoir, remplaçable par « savait ») :* *Il **sait** sa réplique par cœur.*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Distinguer quel(s) / quelle(s) et qu'elle(s)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Quel, quelle, quels, quelles** est un **déterminant interrogatif ou exclamatif** qui s'accorde en genre et en nombre avec le nom qu'il accompagne (*Quelle belle pièce !*, *Quels livres lis-tu ?*). En revanche, **qu'elle / qu'elles** est la réunion de la conjonction (ou du pronom relatif) **que** + le pronom personnel sujet **elle(s)** : il est toujours suivi d'un **verbe conjugué** et peut être remplacé par **qu'il / qu'ils**."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Homophone",
+            "Nature et accord",
+            "Astuce infaillible",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "quel / quelle / quels / quelles",
+              "Déterminant interrogatif ou exclamatif (s'accorde avec le nom)",
+              "Ne peut PAS être remplacé par « qu'il(s) »",
+              "**Quelle** heure est-il ? / **Quels** beaux décors !"
+            ],
+            [
+              "qu'elle / qu'elles",
+              "« que » + pronom sujet « elle(s) » (devant un verbe)",
+              "Remplacer par « qu'il » ou « qu'ils »",
+              "Je pense **qu'elle** réussira. (→ **qu'il** réussira)"
+            ],
+            [
+              "leur (sans -s)",
+              "Pronom personnel COI placé devant un VERBE",
+              "Remplacer par « lui » (toujours invariable)",
+              "Le professeur **leur** explique la règle. (→ **lui** explique)"
+            ],
+            [
+              "leur / leurs",
+              "Déterminant possessif placé devant un NOM",
+              "Remplacer par « son / sa / ses » (s'accorde avec le nom)",
+              "**Leur** projet avance ; **leurs** idées sont originales."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Le piège classique de leur / leurs"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le mot **leur** a deux emplois très différents qu'il faut absolument distinguer par le mot qui le suit. Placé **devant un verbe**, **leur** est un **pronom personnel** (pluriel de *lui*) : il est **toujours invariable** et ne prend **jamais de -s**. Placé **devant un nom**, **leur / leurs** est un **déterminant possessif** : il reste au singulier si le nom est au singulier (*leur classe*) et prend un **-s** si le nom est au pluriel (*leurs cahiers*)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Observer « leur » et « leurs » dans une même phrase :**\n• *« Les comédiens ont oublié **leurs** costumes ; le metteur en scène **leur** prête **leur** tenue de secours. »*\n  → **leurs** costumes : devant un nom pluriel → **-s**.\n  → **leur** prête : devant le verbe *prête* (= *lui prête*) → **jamais de -s** !\n  → **leur** tenue : devant un nom singulier → **sans -s**."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n• N'écrivez **jamais « je leurs ai dit »** : devant un verbe (ou un auxiliaire), le pronom *leur* est **invariable** → **« je leur ai dit »**.\n• Ne confondez pas *« **Quelle** surprise ! »* (exclamatif devant un nom) et *« Je crois **qu'elle** arrive »* (remplaçable par *qu'il*).\n• Dans une phrase avec **ses** et **ces**, vérifiez le sens : *Il aime **ces** livres* (ceux que je montre) ≠ *Il aime **ses** livres* (les siens)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **ce** (démonstratif = *cela / ce…-là*) ≠ **se** (pronom réfléchi devant un verbe = *me*).\n• **ces** (démonstratif = *ce/cette* au singulier) ≠ **ses** (possessif = *son/sa*, les siens).\n• **c'est** (= *cela est*) ≠ **s'est** (verbe pronominal au passé composé = *me suis*).\n• **quel(le)(s)** (devant un nom ou *être*) ≠ **qu'elle(s)** (= *qu'il(s)* devant un verbe).\n• **leur** devant un verbe (= *lui*) est **invariable** ; **leur / leurs** devant un nom s'accorde avec ce nom."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2ac-homophones-avances-ex-1",
+          "titre": "QCM : Choisir le bon homophone grammatical",
+          "consigne": "Sélectionnez la phrase correctement orthographiée ou le bon homophone.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quelle forme complète : « Karim … levé tôt pour relire son exposé » ?",
+              "options": [
+                "c'est",
+                "s'est",
+                "ses",
+                "ces"
+              ],
+              "reponse": 1,
+              "explication": "« Se lever » est un verbe pronominal conjugué au passé composé (je me suis levé → il s'est levé)."
+            },
+            {
+              "enonce": "Quelle phrase ne contient AUCUNE faute d'orthographe ?",
+              "options": [
+                "Je leurs ai prêté mes notes.",
+                "Je leur ai prêté mes notes.",
+                "Je leur ai prêté mais notes.",
+                "Je leurs ai prêté ses notes."
+              ],
+              "reponse": 1,
+              "explication": "Devant le verbe « ai prêté », le pronom personnel « leur » (= lui) est toujours invariable."
+            },
+            {
+              "enonce": "Complétez : « Regarde … nuages noirs à l'horizon, l'orage approche ! »",
+              "options": [
+                "ses",
+                "c'est",
+                "ces",
+                "s'est"
+              ],
+              "reponse": 2,
+              "explication": "On désigne les nuages qu'on montre du doigt (au singulier : ce nuage-là) : déterminant démonstratif « ces »."
+            },
+            {
+              "enonce": "Complétez : « Je suis sûr … sera choisie pour le rôle principal. »",
+              "options": [
+                "quelle",
+                "quelles",
+                "qu'elle",
+                "qu'elles"
+              ],
+              "reponse": 2,
+              "explication": "On peut remplacer par « qu'il » (« Je suis sûr qu'il sera choisi ») : il faut donc écrire « qu'elle »."
+            },
+            {
+              "enonce": "Complétez : « … matin, les élèves … sont réunis dans la cour. »",
+              "options": [
+                "Se / ce",
+                "Ce / se",
+                "Ce / ce",
+                "Se / se"
+              ],
+              "reponse": 1,
+              "explication": "« Ce » est un déterminant démonstratif devant le nom « matin » ; « se » est le pronom réfléchi devant le verbe « sont réunis »."
+            }
+          ]
+        },
+        {
+          "id": "2ac-homophones-avances-ex-2",
+          "titre": "Texte à trous : Orthographier les homophones en contexte",
+          "consigne": "Complétez chaque phrase avec l'homophone exact (ce/se, ces/ses, c'est/s'est, quel/quelle/qu'elle, leur/leurs).",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Khadija a rangé [ses] affaires dans son cartable avant de sortir.",
+              "reponse": "ses",
+              "acceptees": [
+                "ses"
+              ],
+              "explication": "Ce sont les affaires de Khadija (les siennes → au singulier : son affaire) : déterminant possessif « ses »."
+            },
+            {
+              "enonce": "[Quelle] magnifique représentation théâtrale nous avons vue hier !",
+              "reponse": "Quelle",
+              "acceptees": [
+                "Quelle",
+                "quelle"
+              ],
+              "explication": "Déterminant exclamatif accordé au féminin singulier avec le nom « représentation »."
+            },
+            {
+              "enonce": "Les journalistes juniors relisent [leurs] articles avant l'impression.",
+              "reponse": "leurs",
+              "acceptees": [
+                "leurs"
+              ],
+              "explication": "Déterminant possessif placé devant le nom pluriel « articles » : il prend un -s."
+            },
+            {
+              "enonce": "[C'est] un fait divers surprenant qui fait la Une du journal.",
+              "reponse": "C'est",
+              "acceptees": [
+                "C'est",
+                "c'est"
+              ],
+              "explication": "On peut remplacer par « Cela est un fait divers… » : il faut écrire « C'est »."
+            },
+            {
+              "enonce": "Le directeur [leur] a remis un diplôme d'encouragement.",
+              "reponse": "leur",
+              "acceptees": [
+                "leur"
+              ],
+              "explication": "Placé devant le verbe « a remis », « leur » (= lui) est un pronom personnel toujours invariable."
+            }
+          ]
+        },
+        {
+          "id": "2ac-homophones-avances-ex-3",
+          "titre": "Vrai ou Faux : Vérifier les règles des homophones",
+          "consigne": "Indiquez si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Le mot « leur » prend un -s lorsqu'il est placé devant un verbe au pluriel.",
+              "reponse": false,
+              "explication": "Faux. Devant un verbe, « leur » est un pronom personnel invariable (= lui) et ne prend jamais de -s."
+            },
+            {
+              "enonce": "On peut remplacer « qu'elle » par « qu'il » pour vérifier son orthographe.",
+              "reponse": true,
+              "explication": "Vrai. « Qu'elle » = « que » + pronom sujet « elle », donc le remplacement par « qu'il » fonctionne toujours."
+            },
+            {
+              "enonce": "Dans « Il s'est blessé au genou », on écrit « s'est » parce qu'on peut dire « Je me suis blessé ».",
+              "reponse": true,
+              "explication": "Vrai. Il s'agit du verbe pronominal « se blesser » conjugué au passé composé."
+            },
+            {
+              "enonce": "« Ces » est un déterminant possessif qui marque l'appartenance.",
+              "reponse": false,
+              "explication": "Faux. « Ces » est un déterminant démonstratif ; c'est « ses » qui marque l'appartenance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ac-figures-style-college",
+      "categorie": "style",
+      "competence": "style",
+      "titre": "Les figures de style essentielles au collège (comparaison, métaphore, personnification, hyperbole)",
+      "niveau": "2ème AC",
+      "aValider": false,
+      "tags": [
+        "figures de style",
+        "comparaison",
+        "métaphore",
+        "personnification",
+        "hyperbole"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Une **figure de style** est un procédé d'expression qui s'écarte de l'usage ordinaire de la langue pour produire un effet particulier : créer une **image frappante**, rendre une description plus vivante, **émouvoir**, **faire rire** ou **convaincre**. En 2ème AC, quatre figures fondamentales reviennent dans les textes littéraires, les articles de presse et les dialogues de théâtre : la **comparaison**, la **métaphore**, la **personnification** et l'**hyperbole**."
+        },
+        {
+          "type": "schema",
+          "id": "cartes_figures_style"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les figures d'analogie : comparaison et métaphore"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **comparaison** et la **métaphore** rapprochent deux réalités différentes qui partagent un point commun : le **comparé** (ce dont on parle) et le **comparant** (ce à quoi on le rapproche). La différence est simple : la **comparaison** utilise explicitement un **outil de comparaison** (*comme, tel, pareil à, semblable à, ressembler à, plus… que*), alors que la **métaphore** supprime cet outil pour fusionner directement les deux éléments."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Figure de style",
+            "Mécanisme précis",
+            "Indice de repérage",
+            "Exemple commenté"
+          ],
+          "lignes": [
+            [
+              "Comparaison",
+              "Rapproche un comparé et un comparant grâce à un outil de comparaison.",
+              "Présence de : comme, tel, semblable à, pareil à, ressembler à…",
+              "« Ce gardien de but est agile **comme** un chat. » (comparé : gardien ; comparant : chat)"
+            ],
+            [
+              "Métaphore",
+              "Rapproche un comparé et un comparant SANS outil de comparaison.",
+              "Absence d'outil : identification directe (souvent avec *être* ou un nom).",
+              "« Ce gardien de but **est un mur** infranchissable. » (image directe, plus intense)"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. La personnification : donner vie à l'inanimé"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **personnification** consiste à attribuer des **comportements, des sentiments, des organes ou une parole humains** à un objet, un élément de la nature, un animal ou une idée abstraite. Elle rend les paysages expressifs et dynamise les récits comme les titres de journaux."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Exemples de personnification :**\n• *« Le vent **hurle** et **frappe** avec colère aux volets de la maison. »* (le vent agit comme une personne furieuse).\n• *« La vieille horloge du couloir **somnolait** en silence. »* (un objet adopte une attitude humaine).\n• *« Les arbres **tendaient leurs bras** vers le ciel d'hiver. »* (les branches sont assimilées à des bras humains)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. L'hyperbole : l'exagération expressive"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'**hyperbole** est une figure d'amplification qui consiste à **exagérer volontairement** une réalité bien au-delà du vraisemblable afin de marquer fortement l'esprit du lecteur ou du spectateur. Elle sert aussi bien à exprimer une émotion intense qu'à créer un **effet comique** (très fréquent au théâtre, notamment chez Molière)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Figure de style",
+            "Effet produit sur le lecteur",
+            "Domaines fréquents",
+            "Exemple typique"
+          ],
+          "lignes": [
+            [
+              "Personnification",
+              "Rend le décor vivant, poétique, inquiétant ou familier.",
+              "Descriptions, fables, poésie, titres de presse.",
+              "« La mer **en colère** dévore la plage. »"
+            ],
+            [
+              "Hyperbole",
+              "Frappe l'imagination, souligne une émotion forte ou déclenche le rire.",
+              "Théâtre comique, récits, langage courant, publicité.",
+              "« Je t'ai attendu **une éternité** ! » / « Il **meurt de faim**. »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Méthode en 3 étapes pour analyser une figure de style"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans une question de compréhension au contrôle, il ne suffit pas de nommer la figure : il faut aussi **expliquer son effet**. Suivez toujours ces trois étapes simples : **1. Identifier** la figure exacte ; **2. Relever** les mots précis (comparé, comparant, verbe humain, terme exagéré) ; **3. Interpréter** ce que l'auteur cherche à mettre en valeur."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Modèle de réponse rédigée pour un contrôle :**\n• *Phrase :* « Un **océan de spectateurs** acclamait les jeunes acteurs. »\n• *Analyse :* L'auteur emploie une **métaphore** (associée à une **hyperbole**) : il assimile la foule des spectateurs à un « océan » sans outil de comparaison. Cette image met en valeur le nombre immense de personnes présentes et l'enthousiasme débordant du public."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n• Ne confondez pas **comparaison** et **métaphore** : dès qu'il y a *comme*, *tel*, *semblable à* ou *ressembler à*, c'est une **comparaison** (jamais une métaphore).\n• Attention : *« Il est grand comme son frère »* est une simple comparaison logique, pas une figure de style poétique (les deux éléments sont de même nature).\n• Ne confondez pas **personnification** (prêter des traits **humains** à un objet/animal) et simple description réaliste d'un animal (*« Le chien aboie »* n'est pas une personnification)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Comparaison** = comparé + **outil de comparaison** (*comme, tel…*) + comparant.\n• **Métaphore** = rapprochement direct **sans outil de comparaison**.\n• **Personnification** = attribuer des **traits ou actions humains** à un objet, un animal ou un élément naturel.\n• **Hyperbole** = **exagération** volontaire pour impressionner, émouvoir ou faire rire."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2ac-figures-style-college-ex-1",
+          "titre": "QCM : Reconnaître les figures de style",
+          "consigne": "Identifiez la figure de style dominante dans chaque phrase.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "« Son cartable pèse trois tonnes ce matin ! »",
+              "options": [
+                "Comparaison",
+                "Métaphore",
+                "Personnification",
+                "Hyperbole"
+              ],
+              "reponse": 3,
+              "explication": "Dire qu'un cartable pèse « trois tonnes » est une exagération volontaire : c'est une hyperbole."
+            },
+            {
+              "enonce": "« Le soleil sourit au-dessus des montagnes de l'Atlas. »",
+              "options": [
+                "Comparaison",
+                "Personnification",
+                "Hyperbole",
+                "Métaphore"
+              ],
+              "reponse": 1,
+              "explication": "On prête au soleil une action humaine (« sourit ») : c'est une personnification."
+            },
+            {
+              "enonce": "« La salle de classe était une véritable ruche avant la représentation. »",
+              "options": [
+                "Métaphore",
+                "Comparaison",
+                "Personnification",
+                "Hyperbole"
+              ],
+              "reponse": 0,
+              "explication": "La classe est directement assimilée à une ruche (agitation, bourdonnement) sans outil de comparaison : c'est une métaphore."
+            },
+            {
+              "enonce": "« Ses yeux brillaient tels deux étoiles dans la nuit. »",
+              "options": [
+                "Métaphore",
+                "Hyperbole",
+                "Comparaison",
+                "Personnification"
+              ],
+              "reponse": 2,
+              "explication": "Le comparé (« ses yeux ») et le comparant (« deux étoiles ») sont reliés par l'outil « tels » : c'est une comparaison."
+            },
+            {
+              "enonce": "« Je t'ai répété cette réplique mille fois ! »",
+              "options": [
+                "Personnification",
+                "Hyperbole",
+                "Comparaison",
+                "Métaphore"
+              ],
+              "reponse": 1,
+              "explication": "« Mille fois » exagère fortement la répétition pour exprimer l'impatience : c'est une hyperbole."
+            }
+          ]
+        },
+        {
+          "id": "2ac-figures-style-college-ex-2",
+          "titre": "Vrai ou Faux : Maîtriser les définitions",
+          "consigne": "Indiquez si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Une métaphore comporte toujours un mot outil comme « comme » ou « tel ».",
+              "reponse": false,
+              "explication": "Faux. C'est la comparaison qui utilise un outil ; la métaphore établit un rapprochement direct sans outil."
+            },
+            {
+              "enonce": "Dans « Les murs ont des oreilles », on retrouve une personnification.",
+              "reponse": true,
+              "explication": "Vrai. On attribue des organes humains (« des oreilles ») à des objets inanimés (« les murs »)."
+            },
+            {
+              "enonce": "L'hyperbole consiste à atténuer une réalité pour la rendre moins choquante.",
+              "reponse": false,
+              "explication": "Faux. L'hyperbole exagère et amplifie une réalité au contraire de l'atténuation (euphémisme)."
+            },
+            {
+              "enonce": "Dans « Le courage est un bouclier », le comparant est « un bouclier ».",
+              "reponse": true,
+              "explication": "Vrai. On compare « le courage » (comparé) à « un bouclier » (comparant) de manière métaphorique."
+            }
+          ]
+        },
+        {
+          "id": "2ac-figures-style-college-ex-3",
+          "titre": "Association : Relier exemples et figures de style",
+          "consigne": "Associez chaque phrase à la figure de style qu'elle illustre.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Série 1 — Images de la nature :",
+              "paires": [
+                {
+                  "gauche": "La neige recouvre les toits comme un manteau blanc.",
+                  "droite": "Comparaison"
+                },
+                {
+                  "gauche": "Un tapis d'or recouvrait le jardin en automne.",
+                  "droite": "Métaphore"
+                },
+                {
+                  "gauche": "La rivière chantait doucement entre les pierres.",
+                  "droite": "Personnification"
+                },
+                {
+                  "gauche": "Il fait un froid à glacer les océans.",
+                  "droite": "Hyperbole"
+                }
+              ],
+              "explication": "« Comme » marque la comparaison ; « tapis d'or » est une métaphore ; « chantait » personnifie la rivière ; « glacer les océans » est une hyperbole."
+            },
+            {
+              "enonce": "Série 2 — Vie scolaire et sport :",
+              "paires": [
+                {
+                  "gauche": "Ce coureur est une fusée sur la piste.",
+                  "droite": "Métaphore"
+                },
+                {
+                  "gauche": "J'ai une montagne de devoirs à faire ce soir.",
+                  "droite": "Hyperbole"
+                },
+                {
+                  "gauche": "La cloche du collège nous appelle avec insistance.",
+                  "droite": "Personnification"
+                },
+                {
+                  "gauche": "Laila travaille avec autant de précision qu'un horloger.",
+                  "droite": "Comparaison"
+                }
+              ],
+              "explication": "Repérez l'outil (« autant… que »), l'assimilation directe (« est une fusée »), le verbe humain (« appelle ») et l'exagération (« montagne de devoirs »)."
+            },
+            {
+              "enonce": "Série 3 — Au théâtre :",
+              "paires": [
+                {
+                  "gauche": "Le rideau rouge avale la scène à la fin de l'acte.",
+                  "droite": "Personnification"
+                },
+                {
+                  "gauche": "Sa voix résonne pareillement à un coup de tonnerre.",
+                  "droite": "Comparaison"
+                },
+                {
+                  "gauche": "Le public a ri à en faire trembler les murs.",
+                  "droite": "Hyperbole"
+                },
+                {
+                  "gauche": "Cet acteur est un véritable caméléon sur les planches.",
+                  "droite": "Métaphore"
+                }
+              ],
+              "explication": "« Avale » personnifie le rideau ; « pareillement à » introduit une comparaison ; « trembler les murs » est hyperbolique ; « est un caméléon » est une métaphore."
+            },
+            {
+              "enonce": "Série 4 — Définition et procédé :",
+              "paires": [
+                {
+                  "gauche": "Rapprochement avec un outil (comme, tel, semblable à)",
+                  "droite": "Comparaison"
+                },
+                {
+                  "gauche": "Rapprochement direct sans outil",
+                  "droite": "Métaphore"
+                },
+                {
+                  "gauche": "Attribution de traits humains à un objet ou un élément",
+                  "droite": "Personnification"
+                },
+                {
+                  "gauche": "Exagération volontaire pour frapper l'esprit",
+                  "droite": "Hyperbole"
+                }
+              ],
+              "explication": "Chaque définition correspond au mécanisme central de la figure de style."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ac-comique-theatre",
+      "categorie": "theatre",
+      "competence": "litterature",
+      "titre": "Les procédés du comique au théâtre (mots, gestes, situation, caractère)",
+      "niveau": "2ème AC",
+      "aValider": false,
+      "tags": [
+        "théâtre",
+        "comédie",
+        "procédés du comique",
+        "quiproquo",
+        "Molière"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans la **comédie**, le dramaturge cherche à **divertir** le public tout en **critiquant les défauts humains** (*castigat ridendo mores* : « corriger les mœurs par le rire »). Pour provoquer le rire ou le sourire du spectateur, les auteurs comme **Molière** combinent quatre grands **procédés du comique** : le **comique de mots**, le **comique de gestes**, le **comique de situation** et le **comique de caractère** (auxquels s'ajoute souvent le **comique de répétition**)."
+        },
+        {
+          "type": "schema",
+          "id": "schema_theatre"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Le comique de mots et le comique de gestes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **comique de mots** repose entièrement sur le **langage** des personnages : jeux de mots, calembours, déformations de vocabulaire, mélanges de registres (un personnage qui veut parler savamment mais emploie des mots grossiers), exagérations ou jargon incompréhensible (comme le faux latin des médecins chez Molière). Le **comique de gestes**, lui, est **visuel** et se repère dans les **didascalies** : mimiques, grimaces, chutes, coups de bâton, courses-poursuites ou déguisements ridicules."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Type de comique",
+            "Support principal",
+            "Procédés typiques",
+            "Effet sur le spectateur"
+          ],
+          "lignes": [
+            [
+              "Comique de mots",
+              "Les répliques (le texte dit)",
+              "Jeux de mots, insultes burlesques, jargon savant, déformations, lapsus.",
+              "Amuse l'oreille et ridiculise la prétention ou l'ignorance."
+            ],
+            [
+              "Comique de gestes",
+              "Le corps et les didascalies",
+              "Chutes, grimaces, coups de bâton, déguisements, gestes maladroits.",
+              "Déclenche un rire immédiat, proche de la farce."
+            ],
+            [
+              "Comique de situation",
+              "L'intrigue et la mise en scène",
+              "Quiproquo (malentendu), personnage caché, inversion maître/valet, surprise.",
+              "Crée la complicité avec le public qui en sait plus que les personnages."
+            ],
+            [
+              "Comique de caractère",
+              "La psychologie du personnage",
+              "Obsession poussée à l'excès : avarice, vanité, hypocrisie, naïveté.",
+              "Fait rire tout en critiquant un défaut humain universel."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Le comique de situation : quiproquos et renversements"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **comique de situation** naît des circonstances imprévues dans lesquelles les personnages se retrouvent piégés. Son ressort le plus célèbre est le **quiproquo** : deux personnages discutent en croyant parler de la même chose (ou de la même personne), alors qu'ils parlent de deux réalités totalement différentes ! Le spectateur, qui connaît la vérité, s'amuse de voir le malentendu s'aggraver de réplique en réplique."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Un quiproquo célèbre (*L'Avare* de Molière, Acte V, scène 3) :**\nHarpagon accuse Valère de lui avoir volé sa **cassette d'argent**, tandis que Valère croit qu'Harpagon lui reproche d'aimer secrètement sa fille **Élise**. Quand Valère déclare *« Tout mon désir était de la posséder »*, Harpagon s'écrie, fou de rage : *« Mes beaux yeux de cassette ! »*. Le rire vient du décalage complet entre ce que comprend chaque personnage."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Le comique de caractère et le comique de répétition"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **comique de caractère** met en scène un personnage dominé par un **travers excessif** qui l'aveugle : Harpagon obsédé par son argent (*L'Avare*), Monsieur Jourdain obsédé par le désir de devenir noble (*Le Bourgeois gentilhomme*), ou Argan persuadé d'être toujours malade (*Le Malade imaginaire*). Très souvent, ce défaut est renforcé par le **comique de répétition** : un même mot, une même phrase (comme le fameux *« Sans dot ! »* d'Harpagon) ou un même geste revient mécaniquement."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Pièce de Molière",
+            "Personnage comique",
+            "Défaut dominant (caractère)",
+            "Autre procédé associé"
+          ],
+          "lignes": [
+            [
+              "Le Bourgeois gentilhomme",
+              "Monsieur Jourdain",
+              "Vanité et naïveté (veut imiter les nobles)",
+              "Comique de mots (la leçon de prononciation des voyelles) et de gestes (saluts maladroits)."
+            ],
+            [
+              "L'Avare",
+              "Harpagon",
+              "Avarice extrême et méfiance",
+              "Comique de répétition (« Sans dot ! ») et quiproquo de la cassette."
+            ],
+            [
+              "Le Médecin malgré lui",
+              "Sganarelle",
+              "Ruse, vantardise et paresse",
+              "Comique de gestes (coups de bâton) et faux latin (comique de mots)."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Comment repérer les procédés du comique dans un extrait ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Face à une scène de comédie, lisez toujours **le texte des répliques ET les didascalies**. Demandez-vous successivement : *Est-ce drôle à cause de ce que le personnage **dit** (mots) ? De ce qu'il **fait** (gestes) ? Du **malentendu** entre les personnages (situation) ? De son **défaut exagéré** (caractère) ? Ou d'un élément qui **revient plusieurs fois** (répétition) ?* Plusieurs procédés se combinent souvent dans une même scène."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Analyse d'un court extrait de comédie :**\n*Didascalie :* *(Il trébuche sur son chapeau en voulant faire une révérence solennelle.)*\n*Réplique :* « Monsieur, j'ai l'honneur de vous présenter mes… aïe ! mes excuses les plus… plates ! »\n→ Ici se mêlent le **comique de gestes** (il trébuche en faisant une révérence) et le **comique de mots** (jeu de mots sur « excuses plates » alors qu'il est tombé par terre)."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n• Ne confondez pas **quiproquo** (malentendu entre personnages, comique de situation) et **aparté** (parole prononcée à part pour le seul public, sans que les autres personnages entendent).\n• Ne limitez pas le comique de gestes aux coups de bâton : un **costume ridicule**, une **mimique** ou une **cachette maladroite** indiqués en didascalie en relèvent aussi.\n• N'oubliez pas que le rire au théâtre a souvent une **visée critique** (dénoncer un défaut ou une injustice) et pas seulement un rôle de divertissement."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Comique de mots** : jeux de mots, jargon, déformations, rupture de registre dans les répliques.\n• **Comique de gestes** : chutes, grimaces, coups, déguisements, mimiques (visibles dans les didascalies).\n• **Comique de situation** : **quiproquo** (malentendu), personnage caché, inversion des rôles.\n• **Comique de caractère** : travers humain exagéré (avarice, vanité, hypocrisie), souvent renforcé par le **comique de répétition**."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2ac-comique-theatre-ex-1",
+          "titre": "QCM : Identifier les procédés du comique",
+          "consigne": "Choisissez le procédé du comique qui correspond à chaque situation.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Deux personnages discutent sans se rendre compte qu'ils ne parlent pas de la même personne. De quel procédé s'agit-il ?",
+              "options": [
+                "Comique de gestes",
+                "Comique de situation (quiproquo)",
+                "Comique de caractère",
+                "Comique de mots"
+              ],
+              "reponse": 1,
+              "explication": "Un malentendu où deux personnages se méprennent sur l'objet de leur conversation est un quiproquo (comique de situation)."
+            },
+            {
+              "enonce": "Dans une didascalie, on lit : « (Il reçoit un coup de bâton, fait une grimace et se cache sous la table.) » Quel comique est utilisé ?",
+              "options": [
+                "Comique de gestes",
+                "Comique de mots",
+                "Comique de caractère",
+                "Comique de répétition"
+              ],
+              "reponse": 0,
+              "explication": "Les actions physiques visibles sur scène (coups, grimaces, mouvements) relèvent du comique de gestes."
+            },
+            {
+              "enonce": "Un personnage invente du faux latin pour paraître savant devant des villageois. De quel comique s'agit-il ?",
+              "options": [
+                "Comique de situation",
+                "Comique de gestes",
+                "Comique de mots",
+                "Comique de répétition"
+              ],
+              "reponse": 2,
+              "explication": "Le détournement du langage (faux latin, jargon ridicule) appartient au comique de mots."
+            },
+            {
+              "enonce": "Dans *L'Avare*, Harpagon est si obsédé par son argent qu'il fouille même les poches de son valet. Quel comique domine ?",
+              "options": [
+                "Comique de caractère",
+                "Comique de mots",
+                "Comique de situation uniquement",
+                "Aucun procédé comique"
+              ],
+              "reponse": 0,
+              "explication": "L'exagération d'un travers psychologique (l'avarice obsessionnelle) caractérise le comique de caractère."
+            },
+            {
+              "enonce": "Un personnage répète obstinément la même formule « Sans dot ! » à chaque argument qu'on lui oppose. Quel procédé renforce le rire ?",
+              "options": [
+                "Le quiproquo",
+                "Le comique de répétition",
+                "Le monologue tragique",
+                "La didascalie"
+              ],
+              "reponse": 1,
+              "explication": "Le retour mécanique d'une même réplique crée un comique de répétition."
+            }
+          ]
+        },
+        {
+          "id": "2ac-comique-theatre-ex-2",
+          "titre": "Vrai ou Faux : Comprendre la comédie",
+          "consigne": "Indiquez si chaque proposition est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Les didascalies permettent souvent de repérer le comique de gestes à la lecture d'une pièce.",
+              "reponse": true,
+              "explication": "Vrai. Les didascalies décrivent les mouvements, chutes, mimiques et costumes des comédiens."
+            },
+            {
+              "enonce": "Dans une même scène de théâtre, un auteur ne peut utiliser qu'un seul procédé comique à la fois.",
+              "reponse": false,
+              "explication": "Faux. Les dramaturges combinent fréquemment plusieurs procédés (mots + gestes + caractère) pour amplifier le rire."
+            },
+            {
+              "enonce": "La comédie vise uniquement à amuser et ne critique jamais les défauts de la société.",
+              "reponse": false,
+              "explication": "Faux. La comédie cherche souvent à « corriger les mœurs par le rire » en dénonçant l'avarice, la vanité ou l'hypocrisie."
+            },
+            {
+              "enonce": "L'inversion des rôles entre un maître naïf et un valet rusé relève du comique de situation.",
+              "reponse": true,
+              "explication": "Vrai. Le renversement de la hiérarchie habituelle est un ressort classique du comique de situation."
+            }
+          ]
+        },
+        {
+          "id": "2ac-comique-theatre-ex-3",
+          "titre": "Texte à trous : Le lexique du comique théâtral",
+          "consigne": "Complétez chaque phrase avec le terme précis issu de la leçon.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Un malentendu entre deux personnages qui croient parler de la même chose s'appelle un [quiproquo].",
+              "reponse": "quiproquo",
+              "acceptees": [
+                "quiproquo"
+              ],
+              "explication": "Le quiproquo est le procédé phare du comique de situation."
+            },
+            {
+              "enonce": "Les jeux de mots, les déformations de vocabulaire et le jargon savant relèvent du comique de [mots].",
+              "reponse": "mots",
+              "acceptees": [
+                "mots"
+              ],
+              "explication": "Tout procédé comique fondé sur le langage est du comique de mots."
+            },
+            {
+              "enonce": "Les indications scéniques qui précisent les chutes ou les mimiques des acteurs sont les [didascalies].",
+              "reponse": "didascalies",
+              "acceptees": [
+                "didascalies"
+              ],
+              "explication": "Les didascalies (en italique) renseignent sur le jeu corporel et la mise en scène."
+            },
+            {
+              "enonce": "Lorsque le rire provient d'un défaut humain exagéré comme l'avarice ou la vanité, on parle de comique de [caractère].",
+              "reponse": "caractère",
+              "acceptees": [
+                "caractère",
+                "caractere"
+              ],
+              "explication": "Le comique de caractère s'appuie sur la psychologie excessive d'un personnage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ac-lettre-personnelle-administrative",
+      "categorie": "methode",
+      "competence": "production_ecrite",
+      "titre": "La correspondance : lettre personnelle et lettre formelle",
+      "niveau": "2ème AC",
+      "aValider": false,
+      "tags": [
+        "lettre personnelle",
+        "lettre formelle",
+        "correspondance",
+        "production écrite",
+        "registre de langue"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Écrire une **lettre** (sur papier ou par courriel), c'est communiquer par écrit avec un **destinataire** absent. Selon la relation qui lie l'**émetteur** (l'expéditeur) au **récepteur** (le destinataire) et l'objectif du message, on distingue deux grandes catégories de correspondance : la **lettre personnelle** (amicale ou familiale) et la **lettre formelle** (ou administrative / officielle), chacune obéissant à des codes précis de présentation et de langue."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Comparer la lettre personnelle et la lettre formelle"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Avant de rédiger la première ligne, il faut toujours identifier la **situation de communication** : *Qui écrit ? À qui ? Dans quel but ?* Une lettre adressée à un ami pour raconter ses vacances n'a ni la même mise en page, ni le même registre de langue qu'une lettre adressée au directeur du collège pour demander l'autorisation de créer un club de théâtre."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Critère",
+            "Lettre personnelle (amicale / familiale)",
+            "Lettre formelle (administrative / officielle)"
+          ],
+          "lignes": [
+            [
+              "Destinataire",
+              "Un ami, un cousin, un parent, un correspondant.",
+              "Un directeur, un responsable, une administration, une entreprise."
+            ],
+            [
+              "Pronom d'adresse",
+              "Tutoiement (« tu ») le plus souvent.",
+              "Vouvoiement de politesse (« vous ») obligatoire."
+            ],
+            [
+              "Registre de langue",
+              "Courant (ou familier mesuré selon la proximité).",
+              "Courant soigné à soutenu."
+            ],
+            [
+              "Coordonnées et objet",
+              "Lieu et date en haut à droite ; pas d'objet obligatoire.",
+              "Coordonnées de l'expéditeur (haut gauche), du destinataire (haut droite), lieu/date et ligne « Objet : »."
+            ],
+            [
+              "Formule d'appel",
+              "Cher Amine, / Salut Salma, / Ma chère tante,",
+              "Monsieur le Directeur, / Madame la Présidente, / Madame, Monsieur,"
+            ],
+            [
+              "Formule de congé",
+              "Amitiés, / Je t'embrasse, / À bientôt,",
+              "Veuillez agréer, Monsieur le Directeur, l'expression de mes salutations distinguées."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. La silhouette (mise en page) de la lettre formelle"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **lettre formelle** respecte une présentation normalisée en **huit éléments ordonnés** qui permettent au destinataire d'identifier immédiatement l'auteur, le sujet et la demande. Chaque élément a une place précise sur la page."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Ordre",
+            "Élément",
+            "Emplacement sur la page",
+            "Rôle"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Coordonnées de l'expéditeur",
+              "En haut à gauche",
+              "Nom, prénom, classe/fonction, adresse ou contact."
+            ],
+            [
+              "2",
+              "Lieu et date",
+              "En haut à droite",
+              "Ville et date complète (ex. : Rabat, le 14 avril 2026)."
+            ],
+            [
+              "3",
+              "Coordonnées du destinataire",
+              "À droite, sous la date",
+              "Fonction et adresse (ex. : À Monsieur le Directeur du Collège…)."
+            ],
+            [
+              "4",
+              "Objet",
+              "À gauche, avant l'appel",
+              "Résume en quelques mots le motif de la lettre (ex. : Demande d'autorisation)."
+            ],
+            [
+              "5",
+              "Formule d'appel",
+              "À gauche, suivie d'une virgule",
+              "Salutation officielle (ex. : Monsieur le Directeur,)."
+            ],
+            [
+              "6",
+              "Corps de la lettre",
+              "En 2 ou 3 paragraphes aérés",
+              "1. Motif de la lettre ; 2. Explications/arguments ; 3. Attente d'une réponse."
+            ],
+            [
+              "7",
+              "Formule de politesse (congé)",
+              "Dernier paragraphe",
+              "Reprend exactement le titre utilisé dans la formule d'appel."
+            ],
+            [
+              "8",
+              "Signature",
+              "En bas à droite",
+              "Signature manuscrite + prénom et nom."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Exemple modèle d'une lettre personnelle"
+        },
+        {
+          "type": "exemple",
+          "texte": "**Lettre personnelle (invitation à une représentation scolaire) :**\n*Fès, le 10 mars 2026*\n\n*Cher Karim,*\n\n*J'espère que tu vas bien ainsi que toute ta famille. Je t'écris aujourd'hui pour te donner de mes nouvelles et t'inviter à un événement très spécial.*\n\n*Avec notre club de théâtre du collège, nous préparons depuis deux mois une adaptation comique du « Bourgeois gentilhomme ». Je joue le rôle du maître de philosophie ! La représentation aura lieu samedi prochain à 15 heures dans la salle polyvalente. Cela me ferait vraiment plaisir que tu viennes nous applaudir.*\n\n*Écris-moi vite pour me dire si tu pourras être présent.*\n\n*Bien amicalement,*\n*Youssef*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Exemple modèle d'une lettre formelle (demande d'autorisation)"
+        },
+        {
+          "type": "exemple",
+          "texte": "**Lettre formelle (adressée au directeur du collège) :**\n*Salma El Idrissi — Élève de 2ème AC 3* *(en haut à gauche)*\n*Casablanca, le 12 mars 2026* *(en haut à droite)*\n*À Monsieur le Directeur du Collège Al-Massira* *(à droite)*\n\n***Objet :** Demande d'autorisation pour organiser une exposition de journaux scolaires*\n\n*Monsieur le Directeur,*\n\n*Au nom des élèves du club de presse de la 2ème AC, j'ai l'honneur de solliciter votre autorisation pour organiser une exposition de nos journaux scolaires dans le hall du collège, le vendredi 27 mars prochain.*\n\n*Cette activité, encadrée par notre professeure de français, permettra de valoriser le travail rédactionnel des élèves et d'encourager la lecture au sein de l'établissement.*\n\n*Dans l'attente d'une réponse favorable de votre part, je vous prie d'agréer, Monsieur le Directeur, l'expression de mes salutations les plus respectueuses.*\n\n*Salma El Idrissi (Signature)*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "5. Réussir sa lettre en production écrite : la grille de relecture"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Avant de recopier votre lettre au propre lors d'un contrôle, vérifiez cinq points essentiels : la **mise en page** (chaque élément est-il bien placé à gauche ou à droite ?), l'adéquation du **pronom d'adresse** (*tu* ou *vous*), la **cohérence du registre de langue**, la **clarté du corps du texte** (un paragraphe par idée) et la **correction orthographique** des formules d'appel et de congé."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs fréquentes à éviter :**\n• Ne commencez **jamais** une lettre formelle par *« Bonjour Monsieur »* ou *« Salut »* : utilisez uniquement la formule d'appel officielle (*« Monsieur le Directeur, »*).\n• Après la formule d'appel, on met une **virgule**, et le premier paragraphe commence à la ligne par une **majuscule**.\n• Dans la formule de politesse finale, **répétez le même titre** que dans la formule d'appel (*Monsieur le Directeur* → *… agréer, Monsieur le Directeur,…*).\n• Ne mélangez jamais **tu** et **vous** dans la même lettre, ni un registre familier dans une lettre administrative."
+        },
+        {
+          "type": "retenir",
+          "texte": "• La **lettre personnelle** s'adresse à un proche : **tutoiement**, ton chaleureux, registre courant, sans « Objet » obligatoire.\n• La **lettre formelle** s'adresse à une autorité ou une institution : **vouvoiement**, registre soutenu, coordonnées complètes, **Objet**, **formule d'appel** et **formule de politesse** officielles.\n• Le corps d'une lettre formelle suit une progression claire : **exposer l'objet → justifier par des arguments → remercier et prendre congé**."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2ac-lettre-personnelle-administrative-ex-1",
+          "titre": "QCM : Codes de la lettre personnelle et formelle",
+          "consigne": "Choisissez la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quelle formule d'appel convient pour écrire au directeur de votre collège ?",
+              "options": [
+                "Salut Monsieur le Directeur,",
+                "Bonjour le Directeur,",
+                "Monsieur le Directeur,",
+                "Cher ami Directeur,"
+              ],
+              "reponse": 2,
+              "explication": "Dans une lettre formelle, la formule d'appel officielle est sobre et directe : « Monsieur le Directeur, »."
+            },
+            {
+              "enonce": "À quoi sert la ligne « Objet : » dans une lettre administrative ?",
+              "options": [
+                "À indiquer le nom de l'expéditeur",
+                "À résumer en quelques mots le motif de la lettre",
+                "À signer la lettre",
+                "À saluer le destinataire"
+              ],
+              "reponse": 1,
+              "explication": "L'objet permet au destinataire de comprendre immédiatement la raison de la lettre (ex. : Demande d'autorisation)."
+            },
+            {
+              "enonce": "Quelle formule de congé est adaptée à une lettre formelle adressée à une directrice ?",
+              "options": [
+                "À plus tard, Madame !",
+                "Je vous embrasse, Madame la Directrice.",
+                "Veuillez agréer, Madame la Directrice, l'expression de mes salutations distinguées.",
+                "Amitiés sincères."
+              ],
+              "reponse": 2,
+              "explication": "La formule finale d'une lettre formelle utilise le vouvoiement, un registre soutenu et reprend la formule d'appel."
+            },
+            {
+              "enonce": "Où place-t-on généralement le lieu et la date dans une lettre en français ?",
+              "options": [
+                "Tout en bas à gauche",
+                "En haut à droite",
+                "Au milieu du texte",
+                "Sous la signature"
+              ],
+              "reponse": 1,
+              "explication": "Par convention épistolaire, le lieu et la date s'écrivent en haut à droite de la page."
+            },
+            {
+              "enonce": "Quelle phrase appartient clairement au registre d'une lettre formelle ?",
+              "options": [
+                "Dis-moi vite si c'est bon pour toi !",
+                "J'ai l'honneur de solliciter votre bienveillante autorisation.",
+                "Tu viens samedi voir notre pièce ?",
+                "On a trop hâte de te retrouver."
+              ],
+              "reponse": 1,
+              "explication": "L'expression « j'ai l'honneur de solliciter » relève du registre soutenu propre à la correspondance officielle."
+            }
+          ]
+        },
+        {
+          "id": "2ac-lettre-personnelle-administrative-ex-2",
+          "titre": "Vrai ou Faux : Les règles de la correspondance",
+          "consigne": "Indiquez si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Dans une lettre formelle, on doit obligatoirement vouvoyer le destinataire.",
+              "reponse": true,
+              "explication": "Vrai. Le vouvoiement marque le respect et la distance officielle."
+            },
+            {
+              "enonce": "La signature se place tout en haut à gauche de la lettre, avant la date.",
+              "reponse": false,
+              "explication": "Faux. La signature clôt la lettre : elle se place en bas à droite, sous la formule de politesse."
+            },
+            {
+              "enonce": "Une lettre personnelle adressée à un ami exige obligatoirement une ligne « Objet : ».",
+              "reponse": false,
+              "explication": "Faux. L'« Objet » est propre à la lettre formelle/administrative ; il n'est pas nécessaire dans une lettre amicale."
+            },
+            {
+              "enonce": "Dans une lettre formelle, la formule de congé doit reprendre le titre utilisé dans la formule d'appel.",
+              "reponse": true,
+              "explication": "Vrai. Par exemple, si l'on commence par « Monsieur le Directeur, », on reprend « Monsieur le Directeur » dans la formule finale."
+            }
+          ]
+        },
+        {
+          "id": "2ac-lettre-personnelle-administrative-ex-3",
+          "titre": "Remise en ordre : Structurer une lettre",
+          "consigne": "Replacez les éléments de chaque lettre dans le bon ordre de haut en bas.",
+          "type": "remise_en_ordre",
+          "questions": [
+            {
+              "enonce": "Remets dans l'ordre les étapes de l'en-tête d'une lettre formelle.",
+              "elements": [
+                "Objet : Demande d'autorisation de sortie",
+                "Monsieur le Directeur,",
+                "Youssef Benali, 2ème AC 2 (expéditeur)",
+                "Marrakech, le 5 avril 2026"
+              ],
+              "reponse": [
+                "Youssef Benali, 2ème AC 2 (expéditeur)",
+                "Marrakech, le 5 avril 2026",
+                "Objet : Demande d'autorisation de sortie",
+                "Monsieur le Directeur,"
+              ],
+              "explication": "On indique d'abord l'expéditeur, puis le lieu et la date, ensuite l'objet, et enfin la formule d'appel."
+            },
+            {
+              "enonce": "Remets dans l'ordre les parties d'une lettre personnelle.",
+              "elements": [
+                "Bien amicalement, Nadia",
+                "Tanger, le 20 février 2026",
+                "Je t'écris pour te raconter notre visite au théâtre.",
+                "Chère Laila,"
+              ],
+              "reponse": [
+                "Tanger, le 20 février 2026",
+                "Chère Laila,",
+                "Je t'écris pour te raconter notre visite au théâtre.",
+                "Bien amicalement, Nadia"
+              ],
+              "explication": "Une lettre personnelle suit l'ordre : lieu et date → formule d'appel → corps de la lettre → formule de congé et signature."
+            },
+            {
+              "enonce": "Remets dans l'ordre les paragraphes du corps d'une lettre de demande d'autorisation.",
+              "elements": [
+                "Dans l'attente de votre réponse favorable, je vous prie d'agréer mes salutations respectueuses.",
+                "J'ai l'honneur de vous demander l'autorisation d'utiliser la salle polyvalente.",
+                "Cette salle nous permettra de répéter notre pièce de théâtre dans de bonnes conditions."
+              ],
+              "reponse": [
+                "J'ai l'honneur de vous demander l'autorisation d'utiliser la salle polyvalente.",
+                "Cette salle nous permettra de répéter notre pièce de théâtre dans de bonnes conditions.",
+                "Dans l'attente de votre réponse favorable, je vous prie d'agréer mes salutations respectueuses."
+              ],
+              "explication": "On formule d'abord la demande, puis on la justifie, et on conclut par la formule de politesse."
+            },
+            {
+              "enonce": "Remets dans l'ordre la fin d'une lettre formelle.",
+              "elements": [
+                "Signature (Amine Tazi)",
+                "Veuillez agréer, Madame la Présidente, mes salutations distinguées.",
+                "Je reste à votre disposition pour tout renseignement complémentaire."
+              ],
+              "reponse": [
+                "Je reste à votre disposition pour tout renseignement complémentaire.",
+                "Veuillez agréer, Madame la Présidente, mes salutations distinguées.",
+                "Signature (Amine Tazi)"
+              ],
+              "explication": "On termine le corps par une phrase de disponibilité, puis la formule de congé officielle, et enfin la signature."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

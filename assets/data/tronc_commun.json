@@ -3123,6 +3123,3078 @@
         "resume",
         "methode"
       ]
+    },
+    {
+      "id": "tc-points-de-vue-focalisations",
+      "categorie": "lecture",
+      "titre": "Les points de vue narratifs : focalisations zéro, interne et externe",
+      "niveau": "Tronc Commun",
+      "aValider": false,
+      "competence": "lecture_comprehension",
+      "tags": [
+        "focalisation",
+        "point de vue",
+        "narrateur",
+        "recit"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans tout récit — nouvelle réaliste, nouvelle fantastique ou roman — le lecteur ne découvre jamais l'histoire directement : il la perçoit à travers le filtre d'un **narrateur** qui choisit d'adopter un certain **point de vue** (appelé aussi **focalisation**). Étudier la focalisation, c'est répondre à la question fondamentale posée par Gérard Genette : *« Qui voit ? »* (ou *« Par la conscience de qui perçoit-on la scène ? »*), à ne pas confondre avec *« Qui parle ? »* (le statut du narrateur)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Distinguer le statut du narrateur et le point de vue"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Avant d'analyser la focalisation, il faut d'abord identifier la **position du narrateur** par rapport à l'histoire. Un narrateur **interne** (ou personnage, récit à la 1re personne « je ») participe aux événements qu'il raconte. Un narrateur **externe** (récit à la 3e personne « il/elle ») ne fait pas partie de l'histoire. Toutefois, un narrateur à la 3e personne peut adopter n'importe quelle focalisation : omnisciente, interne ou externe."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Critère d'analyse",
+            "Question directrice",
+            "Notions correspondantes"
+          ],
+          "lignes": [
+            [
+              "**Voix narrative (statut)**",
+              "*Qui raconte l'histoire ?*",
+              "Narrateur personnage (1re pers.) / Narrateur extérieur (3e pers.)."
+            ],
+            [
+              "**Focalisation (point de vue)**",
+              "*Qui perçoit la scène ? Que sait le narrateur ?*",
+              "Focalisation **zéro** (omnisciente), **interne** ou **externe**."
+            ],
+            [
+              "**Effet sur le lecteur**",
+              "*Quelle distance crée ce choix ?*",
+              "Domination globale, identification émotionnelle ou mystère."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les trois types de focalisation"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **focalisation zéro** (ou **point de vue omniscient**) donne au narrateur un savoir illimité : il en sait plus que tous les personnages réunis (`N > P`). Il connaît leur passé, leur avenir, leurs pensées secrètes et peut se trouver simultanément dans plusieurs lieux. Ce point de vue est très fréquent dans le roman réaliste du XIXe siècle (Balzac, Maupassant) car il permet de brosser un tableau complet de la société."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **focalisation interne** limite le savoir du narrateur à celui d'un personnage précis (`N = P`). Le lecteur voit, entend, ressent et interprète le monde exclusivement à travers la conscience de ce personnage-foyer. Elle se repère grâce aux **verbes de perception** (*il vit, elle entendit*), aux **verbes de pensée ou de sentiment** (*il craignait, elle comprit*) et au **lexique subjectif** (modalisateurs, jugements). Elle est privilégiée dans la nouvelle fantastique pour installer le doute."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **focalisation externe** réduit le savoir du narrateur au strict observable (`N < P`). Tel l'objectif neutre d'une caméra, le narrateur décrit les gestes, les paroles et l'apparence extérieure des personnages sans jamais pénétrer dans leurs pensées ni connaître leur identité au départ. Elle crée un effet d'objectivité, d'énigme ou de suspense, notamment dans les incipit ou les romans policiers."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Type de focalisation",
+            "Équation du savoir",
+            "Indices textuels",
+            "Effets recherchés"
+          ],
+          "lignes": [
+            [
+              "**Focalisation zéro (omnisciente)**",
+              "Narrateur > Personnage",
+              "Pensées de plusieurs personnages, anticipations, retours en arrière, jugements du narrateur.",
+              "Vue panoramique, analyse sociale, ironie ou fatalité."
+            ],
+            [
+              "**Focalisation interne**",
+              "Narrateur = Personnage",
+              "Verbes de perception et de pensée d'un seul personnage, discours indirect libre, subjectivité.",
+              "Empathie, identification, doute (fantastique), suspense psychologique."
+            ],
+            [
+              "**Focalisation externe**",
+              "Narrateur < Personnage",
+              "Descriptions purement visuelles/auditives, absence de pensées, désignations vagues (*un homme*, *l'inconnu*).",
+              "Mystère, curiosité du lecteur, impression de cinéma ou de neutralité."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Comparaison d'une même scène selon les trois focalisations :**\n• *Focalisation zéro :* « Karim entra dans la salle d'examen en tremblant ; il ignorait que le sujet porterait justement sur le chapitre qu'il avait le mieux révisé, tandis que le surveillant, au fond, songeait déjà à ses vacances. » → Le narrateur connaît les pensées de deux personnages et l'avenir.\n• *Focalisation interne :* « Karim poussa la porte. La salle lui parut immense et glaciale ; son cœur battait à tout rompre et il redoutait de découvrir un sujet trop difficile. » → Tout passe par la perception et l'angoisse de Karim (*lui parut*, *redoutait*).\n• *Focalisation externe :* « Un jeune homme vêtu d'une veste grise ouvrit la porte, s'assit au troisième rang et posa deux stylos sur la table sans prononcer un mot. » → Aucun accès à ses pensées ni même à son prénom."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les variations de focalisation dans un même récit"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un texte littéraire conserve rarement une seule focalisation du début à la fin. L'auteur fait souvent varier le point de vue selon les besoins dramatiques : une nouvelle réaliste de Maupassant peut s'ouvrir en **focalisation externe** (un inconnu arrive dans un village), basculer en **focalisation zéro** pour résumer son passé, puis adopter la **focalisation interne** au moment d'une crise émotionnelle. On parle également de **focalisation interne multiple** lorsque le récit adopte successivement le regard de plusieurs personnages."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Analyse littéraire (Maupassant, *La Parure* et *Le Horla*) :**\n• Dans *La Parure*, la scène du bal mêle **focalisation zéro** et **focalisation interne** sur Mathilde Loisel : le lecteur partage son ivresse de triomphe (*« Elle dansait avec ivresse, avec emportement »*), avant que le narrateur omniscient ne prenne de la distance pour montrer la cruauté de sa chute.\n• Dans *Le Horla*, le journal intime impose une **focalisation interne** rigoureuse : parce que nous ne voyons l'être invisible qu'à travers la conscience troublée du narrateur, l'hésitation fantastique entre folie et surnaturel reste entière."
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège fréquent :** Ne confondez pas **récit à la 3e personne** et **focalisation externe** ! Un texte écrit avec « il » ou « elle » peut parfaitement être en **focalisation interne** (si l'on accède aux pensées et sensations d'un seul personnage) ou en **focalisation zéro** (si le narrateur sait tout). De même, un récit à la 1re personne peut parfois glisser vers une focalisation rétrospective où le narrateur adulte en sait plus que son moi passé."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Focalisation zéro (omnisciente)** : le narrateur sait tout (`N > P`), voit partout et lit dans tous les esprits.\n• **Focalisation interne** : le narrateur épouse la conscience et les perceptions d'un personnage (`N = P`).\n• **Focalisation externe** : le narrateur observe de l'extérieur comme une caméra (`N < P`), sans accès aux pensées.\n• Pour justifier une focalisation en contrôle, relevez toujours des **indices précis** (verbes de perception, pensées, marques de subjectivité ou d'objectivité)."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "tc-points-de-vue-focalisations-ex-1",
+          "titre": "QCM : Identifier la focalisation",
+          "consigne": "Choisissez la focalisation qui correspond à chaque extrait ou définition.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "« Un homme en manteau noir traversa la place déserte, consulta sa montre et disparut sous l'arcade. » Quelle focalisation est utilisée ?",
+              "options": [
+                "Focalisation externe",
+                "Focalisation interne",
+                "Focalisation zéro",
+                "Focalisation multiple"
+              ],
+              "reponse": 0,
+              "explication": "Le narrateur décrit uniquement des gestes observables de l'extérieur, sans nommer le personnage ni livrer ses pensées."
+            },
+            {
+              "enonce": "« Nadia sentit une bouffée d'inquiétude l'envahir : cette lettre cachetée de rouge lui semblait annoncer un malheur. » Quelle est la focalisation ?",
+              "options": [
+                "Focalisation externe",
+                "Focalisation interne",
+                "Focalisation zéro",
+                "Focalisation neutre"
+              ],
+              "reponse": 1,
+              "explication": "Les verbes de sensation et de jugement subjectif (« sentit », « lui semblait ») placent le lecteur dans la conscience de Nadia."
+            },
+            {
+              "enonce": "« Tandis que le marchand souriait en calculant déjà son bénéfice, l'acheteur, à deux pas de là, cachait son mépris et préparait sa revanche pour l'hiver suivant. » Quelle est la focalisation ?",
+              "options": [
+                "Focalisation externe",
+                "Focalisation interne",
+                "Focalisation zéro (omnisciente)",
+                "Focalisation cinématographique"
+              ],
+              "reponse": 2,
+              "explication": "Le narrateur connaît simultanément les pensées secrètes de deux personnages et l'avenir (« l'hiver suivant »)."
+            },
+            {
+              "enonce": "Quelle focalisation est privilégiée dans une nouvelle fantastique pour maintenir le lecteur dans le doute ?",
+              "options": [
+                "La focalisation zéro",
+                "La focalisation interne",
+                "La focalisation encyclopédique",
+                "Aucune focalisation"
+              ],
+              "reponse": 1,
+              "explication": "La focalisation interne limite le lecteur aux perceptions troublées du personnage, ce qui nourrit l'hésitation fantastique."
+            },
+            {
+              "enonce": "Quelle équation résume correctement la focalisation externe ?",
+              "options": [
+                "Narrateur > Personnage",
+                "Narrateur = Personnage",
+                "Narrateur < Personnage",
+                "Narrateur = Auteur"
+              ],
+              "reponse": 2,
+              "explication": "En focalisation externe, le narrateur en sait moins que les personnages puisqu'il ignore leurs pensées et motivations."
+            }
+          ]
+        },
+        {
+          "id": "tc-points-de-vue-focalisations-ex-2",
+          "titre": "Vrai ou Faux : Narrateur et point de vue",
+          "consigne": "Indiquez si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Un récit écrit à la 3e personne (« il / elle ») est forcément en focalisation externe.",
+              "reponse": false,
+              "explication": "Faux. Un narrateur à la 3e personne peut adopter une focalisation zéro, interne ou externe."
+            },
+            {
+              "enonce": "Les verbes de perception (« aperçut », « distingua », « crut entendre ») sont des indices majeurs de la focalisation interne.",
+              "reponse": true,
+              "explication": "Vrai. Ils montrent que la scène est filtrée par les sens et la conscience d'un personnage précis."
+            },
+            {
+              "enonce": "Dans un même roman ou une même nouvelle, l'auteur est obligé de garder exactement la même focalisation du début à la fin.",
+              "reponse": false,
+              "explication": "Faux. Les auteurs font régulièrement varier la focalisation selon les effets dramatiques recherchés."
+            },
+            {
+              "enonce": "La focalisation zéro permet au narrateur de révéler des événements futurs que le personnage ignore encore.",
+              "reponse": true,
+              "explication": "Vrai. L'omniscience inclut la maîtrise du passé, du présent et de l'avenir des personnages."
+            },
+            {
+              "enonce": "La question « Qui parle ? » concerne la focalisation, et la question « Qui voit ? » concerne le statut du narrateur.",
+              "reponse": false,
+              "explication": "Faux, c'est l'inverse : « Qui parle ? » désigne le statut du narrateur (voix) et « Qui voit ? » désigne la focalisation."
+            }
+          ]
+        },
+        {
+          "id": "tc-points-de-vue-focalisations-ex-3",
+          "titre": "Association : Indices et effets des focalisations",
+          "consigne": "Associez chaque caractéristique ou effet à la notion narrative correspondante.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Reliez chaque notion à sa définition ou à son effet dominant.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "Focalisation zéro",
+                  "droite": "Savoir illimité sur le passé, l'avenir et tous les esprits"
+                },
+                {
+                  "gauche": "Focalisation interne",
+                  "droite": "Partage des perceptions et émotions d'un personnage"
+                },
+                {
+                  "gauche": "Focalisation externe",
+                  "droite": "Regard objectif de caméra créant un effet de mystère"
+                },
+                {
+                  "gauche": "Voix narrative",
+                  "droite": "Statut du narrateur (interne en « je » ou externe en « il »)"
+                }
+              ],
+              "explication": "Chaque focalisation détermine le degré de savoir du narrateur, distinct de la voix narrative."
+            },
+            {
+              "enonce": "Reliez chaque indice textuel à la focalisation qu'il révèle le plus souvent.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "« Un inconnu grand et maigre franchit le seuil. »",
+                  "droite": "Focalisation externe"
+                },
+                {
+                  "gauche": "« Il ignorait encore que ce choix briserait sa vie. »",
+                  "droite": "Focalisation zéro"
+                },
+                {
+                  "gauche": "« L'ombre sur le mur lui sembla soudain bouger. »",
+                  "droite": "Focalisation interne"
+                },
+                {
+                  "gauche": "Alternance des regards de deux personnages",
+                  "droite": "Focalisation interne multiple"
+                }
+              ],
+              "explication": "L'inconnu renvoie au regard extérieur ; l'anticipation à l'omniscience ; « lui sembla » au filtre subjectif."
+            },
+            {
+              "enonce": "Associez chaque genre ou moment du récit à la focalisation typiquement privilégiée.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "Journal intime fantastique",
+                  "droite": "Focalisation interne"
+                },
+                {
+                  "gauche": "Tableau panoramique réaliste",
+                  "droite": "Focalisation zéro"
+                },
+                {
+                  "gauche": "Incipit énigmatique policier",
+                  "droite": "Focalisation externe"
+                },
+                {
+                  "gauche": "Récit polyphonique croisé",
+                  "droite": "Focalisation interne multiple"
+                }
+              ],
+              "explication": "Les genres littéraires exploitent chaque focalisation pour produire des effets spécifiques."
+            },
+            {
+              "enonce": "Associez chaque formule de Genette à son sens.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "N > P",
+                  "droite": "Focalisation zéro"
+                },
+                {
+                  "gauche": "N = P",
+                  "droite": "Focalisation interne"
+                },
+                {
+                  "gauche": "N < P",
+                  "droite": "Focalisation externe"
+                },
+                {
+                  "gauche": "Qui voit ?",
+                  "droite": "Question qui identifie la focalisation"
+                }
+              ],
+              "explication": "Les formules N > P, N = P et N < P résument les trois degrés de savoir du narrateur par rapport au personnage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tc-discours-indirect-libre",
+      "categorie": "gram",
+      "titre": "Les paroles rapportées : discours direct, indirect, indirect libre et narrativisé",
+      "niveau": "Tronc Commun",
+      "aValider": false,
+      "competence": "grammaire",
+      "tags": [
+        "discours rapporte",
+        "discours indirect libre",
+        "concordance des temps",
+        "narration"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans un récit, le narrateur doit fréquemment rapporter les **paroles** ou les **pensées** de ses personnages. Le français dispose de quatre grandes formes de **discours rapporté** : le **discours direct**, le **discours indirect**, le **discours indirect libre** et le **discours narrativisé**. Savoir les identifier, les transformer et analyser leurs effets stylistiques est une compétence centrale du Tronc Commun, notamment pour l'étude de la nouvelle réaliste."
+        },
+        {
+          "type": "schema",
+          "id": "discours_direct_indirect"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Discours direct et discours indirect : les règles de transposition"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **discours direct (DD)** restitue les paroles telles qu'elles ont été prononcées, avec une rupture typographique nette : verbe introducteur (*dire, crier, murmurer*), deux-points, guillemets ou tirets de dialogue. Il conserve le système d'énonciation du personnage (pronoms *je/tu*, temps du présent, indicateurs *ici/demain*, exclamations) et crée un effet de **vivacité** et d'**authenticité**."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **discours indirect (DI)** intègre les paroles dans la phrase du narrateur au moyen d'une **proposition subordonnée** (introduite par *que*, *si*, un mot interrogatif ou *de + infinitif*). Les marques typographiques disparaissent, les pronoms et les repères spatio-temporels s'adaptent, et lorsque le verbe introducteur est au **passé**, les temps subissent la **concordance des temps**."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Temps au Discours Direct",
+            "Temps au Discours Indirect (verbe introducteur au passé)",
+            "Exemple de transposition"
+          ],
+          "lignes": [
+            [
+              "Présent de l'indicatif",
+              "Imparfait",
+              "« Je *pars*. » → Il dit qu'il *partait*."
+            ],
+            [
+              "Passé composé",
+              "Plus-que-parfait",
+              "« J'*ai fini*. » → Elle affirma qu'elle *avait fini*."
+            ],
+            [
+              "Futur simple",
+              "Conditionnel présent (futur dans le passé)",
+              "« Je *viendrai*. » → Il promit qu'il *viendrait*."
+            ],
+            [
+              "Futur antérieur",
+              "Conditionnel passé",
+              "« J'*aurai terminé*. » → Il assura qu'il *aurait terminé*."
+            ],
+            [
+              "Impératif",
+              "*de* + Infinitif (ou subjonctif)",
+              "« *Sortez* ! » → Il leur ordonna *de sortir*."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Outre les verbes, les **indicateurs de temps et de lieu** changent lors du passage au discours indirect dans un récit au passé : *aujourd'hui* devient *ce jour-là*, *hier* devient *la veille*, *demain* devient *le lendemain*, *ici* devient *là*, et *ce / cette* devient souvent *ce ...-là*. De même, une interrogation totale (« Viens-tu ? ») s'introduit par *si* (*Il demanda s'il venait*), tandis que « Qu'est-ce que... ? » devient *ce que* (*Il demanda ce qu'il faisait*)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Le discours indirect libre (DIL) : la fusion des voix"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Très prisé par Flaubert et Maupassant, le **discours indirect libre (DIL)** combine des traits du discours indirect et du discours direct. Comme le DI, il supprime les guillemets, utilise la 3e personne et respecte la concordance des temps (imparfait, plus-que-parfait, conditionnel). Mais comme le DD, il **supprime le verbe introducteur et la conjonction « que »**, tout en conservant les **exclamations, interrogations directes, interjections et le vocabulaire expressif** du personnage."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Comparaison des quatre formes sur une même pensée de Mathilde Loisel :**\n• *Discours direct :* Mathilde se dit : « Ah ! Comme je suis malheureuse ! Je n'ai rien à me mettre demain pour le bal ! »\n• *Discours indirect :* Mathilde se dit qu'elle était très malheureuse et qu'elle n'avait rien à se mettre le lendemain pour le bal.\n• *Discours indirect libre :* Mathilde soupira. Ah ! comme elle était malheureuse ! Elle n'avait donc rien à se mettre le lendemain pour le bal !\n• *Discours narrativisé :* Mathilde se plaignit amèrement de son manque de toilette pour le bal."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Le discours narrativisé et le tableau comparatif complet"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **discours narrativisé** (ou récit de paroles) résume l'acte de parole comme une simple action du récit, sans reproduire ni les mots exacts ni le détail des propositions (*Il lui avoua son secret*, *Ils discutèrent longuement de l'héritage*). Il permet d'accélérer le rythme narratif lorsque le contenu précis du dialogue est secondaire."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Forme",
+            "Indices grammaticaux",
+            "Effet stylistique principal"
+          ],
+          "lignes": [
+            [
+              "**Discours direct**",
+              "Deux-points, guillemets/tirets, 1re/2e pers., temps du présent.",
+              "Effet de réel, vivacité, dramatisation du dialogue."
+            ],
+            [
+              "**Discours indirect**",
+              "Verbe introducteur + *que / si / de*, 3e pers., concordance des temps.",
+              "Fluidité narrative, mise à distance par le narrateur."
+            ],
+            [
+              "**Discours indirect libre**",
+              "Ni guillemets ni *que*, 3e pers. + imparfait/conditionnel, ponctuation expressive (`!`, `?`).",
+              "Plongée dans la conscience du personnage, ambiguïté ou ironie."
+            ],
+            [
+              "**Discours narrativisé**",
+              "Simple verbe de parole + GN résumé (sans subordonnée de contenu).",
+              "Rapidité, condensation, recul maximal du narrateur."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Repérage du discours indirect libre dans un extrait réaliste :**\n« Maître Hauchecorne restait atterré. On l'accusait, lui, un homme si honnête, d'avoir volé un portefeuille ! Comment prouverait-il son innocence ? Personne ne le croirait jamais ! »\n→ Aucun verbe de parole ni conjonction *que*, mais l'imparfait (*accusait*), le conditionnel (*prouverait, croirait*), les exclamations et l'interrogation directe font entendre la voix intérieure du personnage directement dans la narration."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges fréquents :**\n1. Lorsque le verbe introducteur est au **présent** ou au **futur** (*Il dit que...*), il n'y a **pas** de changement de temps : « Il dit : « Je viendrai demain » » → « Il dit qu'il *viendra* demain ».\n2. Attention à l'interrogation indirecte : on ne garde jamais l'inversion sujet-verbe ni le point d'interrogation ! On écrit *Il demande où il va.* (et non *Il demande où va-t-il ?*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **DD** : paroles exactes entre guillemets ou tirets → vivacité.\n• **DI** : subordination (*que, si, de + inf.*) + concordance des temps si le verbe introducteur est au passé.\n• **DIL** : pas de guillemets ni de *que*, 3e personne + temps du récit, mais expressivité du personnage (`!`, `?`, lexique oral) → focalisation interne et parfois ironie.\n• **Discours narrativisé** : résumé condensé de l'acte de parole intégré aux actions."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "tc-discours-indirect-libre-ex-1",
+          "titre": "QCM : Identifier les formes de paroles rapportées",
+          "consigne": "Identifiez la forme de discours rapporté employée dans chaque extrait.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "« Elle regarda la pendule avec effroi. Déjà minuit ! Que dirait son père en la voyant rentrer si tard ? »",
+              "options": [
+                "Discours direct",
+                "Discours indirect",
+                "Discours indirect libre",
+                "Discours narrativisé"
+              ],
+              "reponse": 2,
+              "explication": "Il n'y a ni guillemets ni subordination, mais l'exclamation et la question au conditionnel (« dirait ») livrent la pensée du personnage."
+            },
+            {
+              "enonce": "« Les deux voisins négocièrent le prix du terrain pendant toute la matinée. »",
+              "options": [
+                "Discours direct",
+                "Discours indirect",
+                "Discours indirect libre",
+                "Discours narrativisé"
+              ],
+              "reponse": 3,
+              "explication": "Les paroles échangées sont entièrement résumées en une seule action narrative (« négocièrent »)."
+            },
+            {
+              "enonce": "« Le professeur nous a demandé si nous avions lu la nouvelle de Maupassant. »",
+              "options": [
+                "Discours direct",
+                "Discours indirect",
+                "Discours indirect libre",
+                "Discours narrativisé"
+              ],
+              "reponse": 1,
+              "explication": "La question est intégrée via le verbe introducteur « a demandé » et la conjonction « si », avec concordance au plus-que-parfait."
+            },
+            {
+              "enonce": "Si le verbe introducteur est au présent (« Il affirme »), que devient « Je partirai demain » au discours indirect ?",
+              "options": [
+                "Il affirme qu'il partirait le lendemain.",
+                "Il affirme qu'il partira demain.",
+                "Il affirme qu'il partait demain.",
+                "Il affirme qu'il serait parti."
+              ],
+              "reponse": 1,
+              "explication": "Quand le verbe introducteur est au présent, les temps et les repères temporels ne changent pas."
+            },
+            {
+              "enonce": "Quelle transposition de « Qu'est-ce que tu fais ? » après « Il lui demanda » est correcte ?",
+              "options": [
+                "Il lui demanda qu'est-ce qu'il faisait.",
+                "Il lui demanda ce qu'il faisait.",
+                "Il lui demanda ce que faisait-il ?",
+                "Il lui demanda si il faisait."
+              ],
+              "reponse": 1,
+              "explication": "« Qu'est-ce que » devient « ce que » au discours indirect, sans inversion sujet-verbe ni point d'interrogation."
+            }
+          ]
+        },
+        {
+          "id": "tc-discours-indirect-libre-ex-2",
+          "titre": "Transformation : Du discours direct au discours indirect",
+          "consigne": "Transposez chaque phrase au discours indirect en respectant la concordance des temps.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Salma déclara : « Je terminerai ce travail demain. »",
+              "reponse": "Salma déclara qu'elle terminerait ce travail le lendemain.",
+              "acceptees": [
+                "Salma déclara qu'elle terminerait ce travail le lendemain.",
+                "Salma déclara qu'elle terminerait ce travail le lendemain"
+              ],
+              "explication": "« Je » → « elle », futur simple (« terminerai ») → conditionnel présent (« terminerait »), « demain » → « le lendemain »."
+            },
+            {
+              "enonce": "Le capitaine ordonna aux matelots : « Levez l'ancre immédiatement ! »",
+              "reponse": "Le capitaine ordonna aux matelots de lever l'ancre immédiatement.",
+              "acceptees": [
+                "Le capitaine ordonna aux matelots de lever l'ancre immédiatement.",
+                "Le capitaine ordonna aux matelots de lever l'ancre immédiatement"
+              ],
+              "explication": "L'impératif (« Levez ») se transforme au discours indirect en « de + infinitif » (« de lever »)."
+            },
+            {
+              "enonce": "Karim demanda à son ami : « As-tu reçu ma lettre hier ? »",
+              "reponse": "Karim demanda à son ami s'il avait reçu sa lettre la veille.",
+              "acceptees": [
+                "Karim demanda à son ami s'il avait reçu sa lettre la veille.",
+                "Karim demanda à son ami s'il avait reçu sa lettre la veille"
+              ],
+              "explication": "Interrogation totale → « si » ; passé composé → plus-que-parfait (« avait reçu ») ; « hier » → « la veille »."
+            },
+            {
+              "enonce": "Le témoin affirma : « Je suis innocent et je dis la vérité. »",
+              "reponse": "Le témoin affirma qu'il était innocent et qu'il disait la vérité.",
+              "acceptees": [
+                "Le témoin affirma qu'il était innocent et qu'il disait la vérité.",
+                "Le témoin affirma qu'il était innocent et qu'il disait la vérité",
+                "Le témoin affirma qu'il était innocent et disait la vérité."
+              ],
+              "explication": "Avec le verbe introducteur au passé simple (« affirma »), les verbes au présent passent à l'imparfait."
+            }
+          ]
+        },
+        {
+          "id": "tc-discours-indirect-libre-ex-3",
+          "titre": "Texte à trous : Repères temporels et concordance",
+          "consigne": "Complétez chaque phrase transposée au discours indirect (récit au passé).",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "« J'ai visité ce musée hier. » → Elle raconta qu'elle avait visité ce musée la [veille].",
+              "reponse": "veille",
+              "acceptees": [
+                "veille"
+              ],
+              "explication": "Dans un récit au passé, « hier » devient « la veille »."
+            },
+            {
+              "enonce": "« Je pars aujourd'hui. » → Il annonça qu'il partait ce [jour-là].",
+              "reponse": "jour-là",
+              "acceptees": [
+                "jour-là",
+                "jour-la"
+              ],
+              "explication": "L'indicateur « aujourd'hui » se transpose en « ce jour-là »."
+            },
+            {
+              "enonce": "« Viendras-tu ? » → Il lui demanda [s'il] viendrait.",
+              "reponse": "s'il",
+              "acceptees": [
+                "s'il",
+                "si il"
+              ],
+              "explication": "L'interrogation totale est introduite par « si », qui s'élide devant « il » en « s'il »."
+            },
+            {
+              "enonce": "« Qu'avez-vous vu ? » → Le juge leur demanda [ce] qu'ils avaient vu.",
+              "reponse": "ce",
+              "acceptees": [
+                "ce"
+              ],
+              "explication": "Le pronom interrogatif « que » devient « ce que » dans l'interrogation indirecte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tc-registres-litteraires",
+      "categorie": "style",
+      "titre": "Les registres (tonalités) littéraires : comique, tragique, lyrique, épique, pathétique, fantastique",
+      "niveau": "Tronc Commun",
+      "aValider": false,
+      "competence": "style",
+      "tags": [
+        "registres",
+        "tonalites",
+        "style",
+        "emotions"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Un **registre littéraire** (ou **tonalité**) désigne l'effet émotionnel ou intellectuel qu'un texte cherche à susciter chez le lecteur ou le spectateur : rire, pitié, admiration, effroi, mélancolie ou doute. Contrairement au **genre** (théâtre, roman, poésie), un registre est transversal : une scène de roman peut être **tragique**, une pièce de théâtre **comique** ou **pathétique**, et une nouvelle **fantastique** ou **épique**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les registres de l'émotion intime et de la fatalité : lyrique, pathétique, tragique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **registre lyrique** exprime les sentiments personnels et profonds du locuteur (amour, nostalgie, fuite du temps, communion avec la nature). Il s'appuie sur la 1re personne (*je*), les champs lexicaux des émotions, les apostrophes, les exclamations et la musicalité des phrases. Le **registre pathétique** cherche à éveiller une **compassion intense** (pitié, attendrissement) face à la souffrance d'un être vulnérable, souvent par des hyperboles, des phrases hachées et le lexique de la douleur."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **registre tragique** met en scène un héros lucide mais impuissant, écrasé par une **fatalité** insurmontable (destin, passion dévorante, devoir impossible, mort imminente). Il inspire à la fois la **terreur** et la **pitié** (la *catharsis*) et recourt à un niveau de langue soutenu, aux antithèses, aux interrogations rhétoriques et au champ lexical du destin et de l'enfermement."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Registre",
+            "Émotion suscitée",
+            "Procédés caractéristiques",
+            "Exemples d'œuvres / situations"
+          ],
+          "lignes": [
+            [
+              "**Lyrique**",
+              "Émotion intime, partage de sentiments.",
+              "1re pers., champ lexical du cœur/temps, apostrophes, musicalité, anaphores.",
+              "Poèmes de Lamartine, Hugo (*Demain, dès l'aube*), confidences."
+            ],
+            [
+              "**Pathétique**",
+              "Pitié, compassion profonde, larmes.",
+              "Champ lexical de la souffrance, exclamations, hyperboles, rythmes brisés.",
+              "Misère de Cosette, désespoir de Mathilde Loisel ruinée."
+            ],
+            [
+              "**Tragique**",
+              "Terreur et pitié face à la fatalité.",
+              "Lexique du destin/mort, antithèses, dilemmes, niveau de langue soutenu.",
+              "Tragédies de Racine (*Phèdre*), *Antigone*."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les registres du rire, de la grandeur et du mystère : comique, épique, fantastique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **registre comique** vise à provoquer le rire ou le sourire, souvent pour corriger les défauts humains (*castigat ridendo mores*). Dans la comédie classique comme *Le Bourgeois gentilhomme* de Molière, on distingue le comique de **mots** (jeux de mots, jargon), de **gestes** (bâtonnades, grimaces), de **situation** (quiproquos, déguisements), de **caractère** (vanité obsessionnelle de M. Jourdain) et de **répétition**."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **registre épique** amplifie des actions collectives ou héroïques pour susciter l'**admiration** et l'enthousiasme : il multiplie les **hyperboles**, les **gradations**, les **pluriels**, les personnifications des forces naturelles et les métaphores guerrières. Quant au **registre fantastique**, étudié au Tronc Commun à travers Maupassant ou Gautier, il naît de l'irruption d'un événement inexplicable dans un cadre réaliste et provoque **l'inquiétude et l'hésitation** grâce à la modalisation du doute (*sembler, peut-être*), au champ lexical de la peur et aux phrases interrogatives."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Registre",
+            "Effet recherché",
+            "Procédés dominants",
+            "Contexte au Tronc Commun"
+          ],
+          "lignes": [
+            [
+              "**Comique**",
+              "Rire, amusement, critique des travers.",
+              "Quiproquos, répétitions, décalages de registres de langue, caricatures.",
+              "Molière, *Le Bourgeois gentilhomme*."
+            ],
+            [
+              "**Épique**",
+              "Admiration, souffle héroïque, grandeur.",
+              "Hyperboles, gradations, pluriels, comparaisons grandioses, rythme ample.",
+              "Scènes de bataille, luttes collectives, exploits."
+            ],
+            [
+              "**Fantastique**",
+              "Angoisse, trouble, hésitation entre réel et surnaturel.",
+              "Modalisateurs du doute, focalisation interne, lexique de l'ombre et de la peur.",
+              "Maupassant (*Le Horla*, *La Peur*), Gautier (*Le Chevalier double*)."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Analyse de deux extraits contrastés :**\n• *Registre comique (Molière, Le Bourgeois gentilhomme) :* Lorsque Monsieur Jourdain découvre avec émerveillement qu'il fait de la prose depuis quarante ans sans le savoir, le décalage entre sa fierté naïve et la banalité de la découverte crée un **comique de caractère** et de **mots**.\n• *Registre épique :* « Cent mille bras se levèrent dans la tempête ; la terre tremblait sous l'assaut des cavaliers pareils à une mer déchaînée. » → L'hyperbole numérique (*cent mille*), la personnification (*la terre tremblait*) et la comparaison naturelle (*mer déchaînée*) magnifient l'action."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Comment identifier et justifier un registre en lecture méthodique ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un même texte peut associer **plusieurs registres** : une scène peut être à la fois *tragique* et *pathétique*, ou mêler *comique* et *ironique* (satirique). Pour rédiger une réponse rigoureuse en examen, il faut toujours suivre trois étapes : 1) **nommer** le registre dominant, 2) **citer** 2 ou 3 procédés précis du texte (champ lexical, figure de style, ponctuation, temps), 3) **expliquer** l'effet produit sur le lecteur."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Distinction pathétique / tragique sur un exemple :**\n• *« L'enfant grelottait sous la pluie glacée, les mains bleues de froid, appelant sa mère d'une voix brisée. »* → **Registre pathétique** : on éprouve de la pitié face à la souffrance concrète d'un innocent, sans fatalité inexorable.\n• *« Quoi que je tente, les dieux ont déjà scellé mon sort : obéir à mon devoir, c'est condamner celui que j'aime ; le sauver, c'est me perdre à jamais. »* → **Registre tragique** : dilemme sans issue, intervention du destin (*les dieux ont scellé mon sort*), ton solennel."
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège fréquent :** Ne confondez pas **registre littéraire** (tonalité : comique, tragique, lyrique...) et **niveau de langue** (familier, courant, soutenu), même si l'on appelle parfois ce dernier « registre de langue ». Ne confondez pas non plus le **fantastique** (hésitation angoissante dans un monde réel) avec le **merveilleux** (contes de fées où la magie est acceptée sans doute ni effroi)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Un **registre** correspond à l'émotion produite sur le lecteur et se retrouve dans tous les genres littéraires.\n• **Lyrique** = sentiments personnels ; **Pathétique** = pitié face à la souffrance ; **Tragique** = fatalité sans issue.\n• **Comique** = rire et critique ; **Épique** = grandeur héroïque amplifiée ; **Fantastique** = doute angoissant face à l'inexplicable.\n• Toujours justifier un registre par des **procédés précis** (lexique, figures de style, ponctuation)."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "tc-registres-litteraires-ex-1",
+          "titre": "QCM : Reconnaître les registres littéraires",
+          "consigne": "Identifiez le registre dominant de chaque extrait ou définition.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "« Ô temps ! suspends ton vol, et vous, heures propices ! Suspendez votre cours ! » Quel registre domine ici ?",
+              "options": [
+                "Le registre comique",
+                "Le registre lyrique",
+                "Le registre épique",
+                "Le registre fantastique"
+              ],
+              "reponse": 1,
+              "explication": "L'apostrophe (« Ô temps »), les exclamations et le thème mélancolique de la fuite du temps caractérisent le registre lyrique."
+            },
+            {
+              "enonce": "« Une armée gigantesque déferla comme un raz-de-marée, faisant vibrer les montagnes sous le fracas de mille tambours. » Quel est le registre ?",
+              "options": [
+                "Épique",
+                "Pathétique",
+                "Comique",
+                "Lyrique"
+              ],
+              "reponse": 0,
+              "explication": "Les hyperboles (« gigantesque », « mille tambours ») et la comparaison grandiose (« raz-de-marée ») créent un souffle épique."
+            },
+            {
+              "enonce": "« La carafe qui était pleine hier soir se trouvait vide ce matin, bien que ma porte fût fermée à double tour. Étais-je devenu fou, ou un être invisible hantait-il ma chambre ? »",
+              "options": [
+                "Tragique",
+                "Comique",
+                "Fantastique",
+                "Épique"
+              ],
+              "reponse": 2,
+              "explication": "L'irruption d'un fait inexplicable dans un quotidien réaliste et l'interrogation entre folie et surnaturel définissent le fantastique."
+            },
+            {
+              "enonce": "Quelle émotion caractérise spécifiquement le registre pathétique ?",
+              "options": [
+                "L'admiration héroïque",
+                "La pitié et la compassion face à la souffrance",
+                "Le rire moqueur",
+                "L'hésitation face au surnaturel"
+              ],
+              "reponse": 1,
+              "explication": "Du grec « pathos » (souffrance), le registre pathétique vise à émouvoir profondément le lecteur jusqu'à la compassion."
+            },
+            {
+              "enonce": "Dans *Le Bourgeois gentilhomme*, la répétition obstinée des prétentions ridicules de Monsieur Jourdain relève surtout du :",
+              "options": [
+                "Comique de caractère",
+                "Registre tragique",
+                "Registre fantastique",
+                "Registre lyrique"
+              ],
+              "reponse": 0,
+              "explication": "Le défaut psychologique exagéré du personnage (sa vanité naïve) produit un comique de caractère."
+            }
+          ]
+        },
+        {
+          "id": "tc-registres-litteraires-ex-2",
+          "titre": "Association : Registres, procédés et émotions",
+          "consigne": "Associez chaque registre littéraire à son procédé ou à son effet caractéristique.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Reliez chaque registre à l'émotion principale qu'il provoque.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "Registre tragique",
+                  "droite": "Terreur et pitié devant la fatalité"
+                },
+                {
+                  "gauche": "Registre épique",
+                  "droite": "Admiration face à des exploits amplifiés"
+                },
+                {
+                  "gauche": "Registre fantastique",
+                  "droite": "Inquiétude et hésitation entre réel et surnaturel"
+                },
+                {
+                  "gauche": "Registre pathétique",
+                  "droite": "Compassion intense devant une détresse"
+                }
+              ],
+              "explication": "Chaque registre se définit d'abord par l'effet émotionnel qu'il cherche à provoquer."
+            },
+            {
+              "enonce": "Reliez chaque procédé stylistique au registre qu'il sert le plus typiquement.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "Quiproquo et répétition mécanique",
+                  "droite": "Comique"
+                },
+                {
+                  "gauche": "Hyperboles, pluriels et comparaisons guerrières",
+                  "droite": "Épique"
+                },
+                {
+                  "gauche": "Modalisateurs du doute et lexique de la peur",
+                  "droite": "Fantastique"
+                },
+                {
+                  "gauche": "Apostrophes, 1re personne et musicalité",
+                  "droite": "Lyrique"
+                }
+              ],
+              "explication": "Le repérage des procédés linguistiques permet de justifier rigoureusement un registre."
+            },
+            {
+              "enonce": "Reliez chaque type de comique à son exemple.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "Comique de mots",
+                  "droite": "Jeux de mots, malentendus linguistiques, jargon"
+                },
+                {
+                  "gauche": "Comique de gestes",
+                  "droite": "Chutes, grimaces, coups de bâton"
+                },
+                {
+                  "gauche": "Comique de situation",
+                  "droite": "Quiproquo, personnage caché sous une table"
+                },
+                {
+                  "gauche": "Comique de caractère",
+                  "droite": "Obsession ridicule (avarice, vanité, hypocondrie)"
+                }
+              ],
+              "explication": "Molière combine ces quatre ressorts comiques dans ses pièces."
+            },
+            {
+              "enonce": "Distinguez ces notions proches en les associant correctement.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "Genre littéraire",
+                  "droite": "Roman, nouvelle, théâtre, poésie"
+                },
+                {
+                  "gauche": "Registre littéraire",
+                  "droite": "Comique, tragique, lyrique, épique..."
+                },
+                {
+                  "gauche": "Niveau de langue",
+                  "droite": "Familier, courant, soutenu"
+                },
+                {
+                  "gauche": "Merveilleux",
+                  "droite": "Surnaturel accepté sans doute (conte de fées)"
+                }
+              ],
+              "explication": "Ne pas confondre genre, registre littéraire, niveau de langue et merveilleux."
+            }
+          ]
+        },
+        {
+          "id": "tc-registres-litteraires-ex-3",
+          "titre": "Vrai ou Faux : Maîtriser les tonalités",
+          "consigne": "Indiquez si chaque proposition est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Le registre lyrique ne se rencontre que dans la poésie en vers.",
+              "reponse": false,
+              "explication": "Faux. Un registre est indépendant du genre : on trouve du lyrisme dans le roman, le théâtre ou l'autobiographie."
+            },
+            {
+              "enonce": "Un même extrait littéraire peut associer deux registres, par exemple tragique et pathétique.",
+              "reponse": true,
+              "explication": "Vrai. Les registres se combinent fréquemment au sein d'un même passage."
+            },
+            {
+              "enonce": "Dans un conte de fées où les tapis volent sans étonner personne, le registre est fantastique.",
+              "reponse": false,
+              "explication": "Faux. Il s'agit du registre merveilleux ; le fantastique exige l'inquiétude et l'hésitation dans un cadre réaliste."
+            },
+            {
+              "enonce": "Le registre tragique implique souvent un sentiment d'impasse face au destin ou à la mort.",
+              "reponse": true,
+              "explication": "Vrai. La fatalité inexorable est au cœur du tragique."
+            },
+            {
+              "enonce": "L'hyperbole est une figure privilégiée du registre épique.",
+              "reponse": true,
+              "explication": "Vrai. L'exagération amplifie les actions et les personnages pour susciter l'admiration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tc-champ-lexical-semantique",
+      "categorie": "voc",
+      "titre": "Champ lexical, champ sémantique, dénotation et connotation",
+      "niveau": "Tronc Commun",
+      "aValider": false,
+      "competence": "lexique",
+      "tags": [
+        "champ lexical",
+        "champ semantique",
+        "denotation",
+        "connotation",
+        "lexique"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En analyse littéraire comme en production écrite, les mots ne valent pas seulement par leur définition de dictionnaire : ils entrent en réseau dans le texte et se chargent de nuances affectives ou culturelles. Maîtriser les notions de **champ lexical**, **champ sémantique**, **dénotation** et **connotation** permet de décrypter les thèmes dominants d'un extrait, de repérer l'implicite d'un auteur et d'enrichir son propre vocabulaire."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Le champ lexical : un réseau de mots autour d'un même thème"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un **champ lexical** est l'ensemble des mots et expressions qui, dans un texte donné, se rapportent à une **même idée** ou à un **même thème**. Ces mots peuvent appartenir à des **classes grammaticales différentes** (noms, verbes, adjectifs, adverbes) et ne sont pas nécessairement de la même famille. Relever un champ lexical permet d'identifier immédiatement l'atmosphère, le thème principal ou le registre d'un texte (par exemple, le champ lexical de la peur dans une nouvelle fantastique)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Le champ sémantique : les différents sens d'un même mot (polysémie)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Contrairement au champ lexical qui regroupe *plusieurs mots* autour d'*un thème*, le **champ sémantique** rassemble l'ensemble des **différents sens que peut prendre un seul et même mot** selon le contexte. On parle alors de **polysémie**. C'est le contexte de la phrase qui permet de sélectionner le sens exact (sens propre ou sens figuré) parmi toutes les valeurs du champ sémantique."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Notion",
+            "Point de départ",
+            "Contenu",
+            "Exemple concret"
+          ],
+          "lignes": [
+            [
+              "**Champ lexical**",
+              "Un **thème** (dans un texte)",
+              "Plusieurs mots de natures variées liés à ce thème.",
+              "Thème de la **mer** : *vague, écume, naviguer, salé, naufrage, rivage*."
+            ],
+            [
+              "**Champ sémantique**",
+              "Un **seul mot** (polysémique)",
+              "Tous les sens possibles de ce mot selon le contexte.",
+              "Mot **mer** : étendue d'eau salée (*la mer Méditerranée*), grande quantité (*une mer de blé*, *une mer de larmes*)."
+            ],
+            [
+              "**Famille de mots**",
+              "Un **radical** commun",
+              "Mots formés par dérivation ou composition sur ce radical.",
+              "Radical *mer/mar-* : *marin, maritime, marée, amerrir*."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Champ sémantique du mot « glace » selon le contexte :**\n1. *Eau gelée :* « Les patineurs glissaient sur la **glace** du lac. »\n2. *Dessert glacé :* « Il a commandé une **glace** à la vanille. »\n3. *Miroir :* « Mathilde se regardait longuement dans la **glace**. »\n4. *Froideur morale (sens figuré) :* « Son accueil fut d'une **glace** absolue. »\n→ Un seul mot recouvre ici quatre sens distincts : c'est son **champ sémantique**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Dénotation et connotation : sens objectif et valeurs implicites"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tout mot possède d'abord une **dénotation** : c'est son **sens premier, objectif et neutre**, tel qu'il figure dans le dictionnaire et qui est partagé par tous les locuteurs. À ce sens de base s'ajoute souvent une **connotation** : l'ensemble des **valeurs secondaires, affectives, culturelles ou subjectives** (positives ou négatives) que le mot évoque dans un contexte donné."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La connotation peut être **méliorative** (valorisante : *une demeure, un destrier, un parfum*), **péjorative** (dévalorisante : *une masure, une rosse, une puanteur*) ou **symbolique** (le *rouge* peut connoter la passion, le danger ou le sang ; la *nuit* peut connoter le mystère, l'angoisse ou le repos). En argumentation, le choix de mots connotés permet d'orienter subtilement le jugement du lecteur."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Mot",
+            "Sens dénoté (objectif)",
+            "Connotation(s) possible(s)",
+            "Effet produit"
+          ],
+          "lignes": [
+            [
+              "**Renard**",
+              "Mammifère carnivore au pelage roux.",
+              "Ruse, malice, fourberie.",
+              "Qualifie un personnage habile ou calculateur."
+            ],
+            [
+              "**Masure**",
+              "Petite maison pauvre et délabrée.",
+              "Connotation **péjorative** (misère, dégoût, abandon).",
+              "Crée un effet réaliste ou pathétique."
+            ],
+            [
+              "**Demeure**",
+              "Lieu où l'on habite.",
+              "Connotation **méliorative** (prestige, élégance, ancienneté).",
+              "Valorise le lieu et son propriétaire."
+            ],
+            [
+              "**Automne**",
+              "Saison entre l'été et l'hiver.",
+              "Mélancolie, déclin, vieillesse, passage du temps.",
+              "Nourrit le registre lyrique."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Analyse lexicale d'un court passage narratif :**\n« Le vieil homme traînait sa silhouette voûtée dans la ruelle sombre et humide, tandis que l'ombre engloutissait les façades lépreuses. »\n• **Champ lexical de la dégradation et de l'obscurité** : *vieil, voûtée, sombre, humide, ombre, lépreuses*.\n• **Connotations** : l'adjectif *lépreuses* (dénotation médicale : atteint de la lèpre) est employé au sens figuré avec une forte **connotation péjorative** de maladie et d'abandon, renforçant une atmosphère sinistre."
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège fréquent :** Ne confondez jamais **champ lexical** et **champ sémantique** ! Retenez ce moyen mnémotechnique simple : **champ LEXICAL** = plusieurs mots du **lexique** autour d'un thème ; **champ SÉMANTIQUE** = plusieurs **sens** (*séma* = sens) d'un seul mot. De plus, lorsqu'une consigne demande de relever un champ lexical, citez toujours au moins **4 termes précis** du texte entre guillemets."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Champ lexical** : ensemble de mots de classes variées liés à un même thème dans un texte.\n• **Champ sémantique** : ensemble des sens différents (polysémie) d'un même mot selon le contexte.\n• **Dénotation** : sens premier, neutre et objectif du dictionnaire.\n• **Connotation** : valeurs implicites (mélioratives, péjoratives, symboliques) ajoutées par le contexte ou la culture."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "tc-champ-lexical-semantique-ex-1",
+          "titre": "QCM : Champ lexical, sémantique, dénotation et connotation",
+          "consigne": "Choisissez la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Dans un texte, les mots « frissonner, terreur, blême, angoisse, trembler » constituent :",
+              "options": [
+                "Un champ sémantique",
+                "Un champ lexical de la peur",
+                "Une famille de mots",
+                "Une dénotation neutre"
+              ],
+              "reponse": 1,
+              "explication": "Ces mots de natures différentes (verbes, noms, adjectif) renvoient tous au même thème : la peur."
+            },
+            {
+              "enonce": "Le fait que le mot « pièce » puisse désigner une salle, une monnaie, une œuvre de théâtre ou un morceau de tissu illustre :",
+              "options": [
+                "Un champ lexical",
+                "Un champ sémantique",
+                "Une connotation méliorative",
+                "Une antithèse"
+              ],
+              "reponse": 1,
+              "explication": "L'ensemble des sens multiples d'un seul mot forme son champ sémantique (polysémie)."
+            },
+            {
+              "enonce": "Parmi ces mots désignant une habitation, lequel porte une connotation nettement péjorative ?",
+              "options": [
+                "Maison",
+                "Logement",
+                "Taudis",
+                "Résidence"
+              ],
+              "reponse": 2,
+              "explication": "« Taudis » ajoute à la dénotation d'habitation une forte valeur négative (insalubrité, misère)."
+            },
+            {
+              "enonce": "Qu'appelle-t-on la dénotation d'un mot ?",
+              "options": [
+                "L'émotion personnelle qu'il évoque",
+                "Son sens objectif et premier tel qu'il figure dans le dictionnaire",
+                "L'ensemble de ses synonymes familiers",
+                "Son origine grecque ou latine"
+              ],
+              "reponse": 1,
+              "explication": "La dénotation correspond au sens de base, neutre et commun à tous les locuteurs."
+            },
+            {
+              "enonce": "Dans la phrase « Cet homme a un cœur de pierre », le mot « pierre » porte une connotation de :",
+              "options": [
+                "Fragilité",
+                "Insensibilité et dureté morale",
+                "Richesse matérielle",
+                "Rapidité"
+              ],
+              "reponse": 1,
+              "explication": "Au-delà de la matière minérale (dénotation), « pierre » connote ici la froideur et l'absence de compassion."
+            }
+          ]
+        },
+        {
+          "id": "tc-champ-lexical-semantique-ex-2",
+          "titre": "Vrai ou Faux : Maîtriser les notions lexicales",
+          "consigne": "Indiquez si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Un champ lexical ne peut contenir que des noms communs.",
+              "reponse": false,
+              "explication": "Faux. Un champ lexical regroupe des mots de toutes classes grammaticales (noms, verbes, adjectifs, adverbes)."
+            },
+            {
+              "enonce": "Deux mots peuvent avoir la même dénotation tout en ayant des connotations opposées (ex. : « livre » et « bouquin »).",
+              "reponse": true,
+              "explication": "Vrai. Les synonymes diffèrent souvent par leur niveau de langue et leur connotation."
+            },
+            {
+              "enonce": "Le champ sémantique concerne un seul mot qui possède plusieurs sens selon le contexte.",
+              "reponse": true,
+              "explication": "Vrai. Le champ sémantique correspond à la polysémie d'un mot."
+            },
+            {
+              "enonce": "Une connotation est toujours négative (péjorative).",
+              "reponse": false,
+              "explication": "Faux. Une connotation peut être méliorative (valorisante), péjorative (dévalorisante) ou symbolique."
+            },
+            {
+              "enonce": "Tous les mots d'un champ lexical appartiennent obligatoirement à la même famille de mots.",
+              "reponse": false,
+              "explication": "Faux. « Mer », « vague » et « naufrage » appartiennent au même champ lexical mais pas à la même famille de mots."
+            }
+          ]
+        },
+        {
+          "id": "tc-champ-lexical-semantique-ex-3",
+          "titre": "Texte à trous : Vocabulaire de l'analyse lexicale",
+          "consigne": "Complétez chaque phrase avec le terme précis qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Le sens objectif et neutre d'un mot donné par le dictionnaire s'appelle sa [dénotation].",
+              "reponse": "dénotation",
+              "acceptees": [
+                "dénotation",
+                "denotation"
+              ],
+              "explication": "La dénotation s'oppose à la connotation, qui relève des valeurs implicites."
+            },
+            {
+              "enonce": "Un mot qui valorise ce qu'il désigne (comme « splendeur » ou « palais ») a une connotation [méliorative].",
+              "reponse": "méliorative",
+              "acceptees": [
+                "méliorative",
+                "meliorative",
+                "positive"
+              ],
+              "explication": "On qualifie de mélioratif un terme qui porte un jugement favorable."
+            },
+            {
+              "enonce": "Le fait qu'un même mot possède plusieurs sens selon le contexte s'appelle la [polysémie].",
+              "reponse": "polysémie",
+              "acceptees": [
+                "polysémie",
+                "polysemie"
+              ],
+              "explication": "La polysémie (du grec « poly » = plusieurs, « séma » = sens) fonde le champ sémantique."
+            },
+            {
+              "enonce": "Un terme qui dévalorise ce qu'il nomme (comme « paperasse » ou « marmaille ») a une connotation [péjorative].",
+              "reponse": "péjorative",
+              "acceptees": [
+                "péjorative",
+                "pejorative",
+                "négative",
+                "negative"
+              ],
+              "explication": "Les suffixes comme -asse ou -aille créent souvent une connotation péjorative."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tc-modes-temps-valeurs",
+      "categorie": "conj",
+      "titre": "Les modes verbaux et leurs valeurs (indicatif, subjonctif, conditionnel, impératif)",
+      "niveau": "Tronc Commun",
+      "aValider": false,
+      "competence": "conjugaison",
+      "tags": [
+        "modes verbaux",
+        "indicatif",
+        "subjonctif",
+        "conditionnel",
+        "imperatif"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En français, le **mode verbal** indique la manière dont le locuteur envisage l'action exprimée par le verbe : comme un fait réel et situé dans le temps (**indicatif**), comme un fait souhaité, douteux ou envisagé dans la pensée (**subjonctif**), comme un fait hypothétique ou soumis à condition (**conditionnel**), ou encore comme un ordre ou un conseil (**impératif**). Maîtriser les valeurs des modes personnels est indispensable pour analyser les nuances d'un texte et construire des phrases complexes justes."
+        },
+        {
+          "type": "schema",
+          "id": "frise_temps"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. L'indicatif et l'impératif : le réel et l'injonction"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'**indicatif** est le mode du **fait avéré, réel ou présenté comme certain**. C'est le seul mode qui situe précisément l'action dans les trois époques (passé, présent, futur) grâce à ses huit temps (quatre temps simples et quatre temps composés). On l'emploie dans les déclarations objectives, les récits et après les verbes de certitude (*je sais qu'il vient*, *il est évident qu'elle a réussi*)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'**impératif** est le mode de l'**injonction** : il sert à formuler un ordre (*Sortez !*), une défense (*Ne touche pas à cela*), un conseil (*Relis ton devoir*), une prière (*Aidez-moi*) ou une invitation (*Entrons*). Il ne se conjugue qu'à trois personnes (2e du singulier, 1re et 2e du pluriel), **sans pronom sujet exprimé**, et possède deux temps : le présent (le plus courant) et le passé (ordre devant être achevé avant un repère : *Ayez fini avant midi*)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Le subjonctif : le mode de la subjectivité et de l'éventualité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **subjonctif** envisage l'action non comme un fait établi, mais à travers le filtre de la **subjectivité** (volonté, désir, émotion, doute, obligation, concession). Il apparaît le plus souvent dans une **proposition subordonnée** introduite par *que*, après des verbes de sentiment (*je crains qu'il ne parte*), de volonté (*il faut que tu viennes*), de doute (*je doute qu'elle sache*) ou des locutions conjonctives (*bien que, afin que, avant que, à moins que*)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En **proposition indépendante**, le subjonctif peut aussi exprimer un **ordre à la 3e personne** (*Qu'il entre !*), un **souhait** (*Pourvu qu'il réussisse !*, *Vive la liberté !*) ou une **indignation** (*Moi, que je cède !*). En français contemporain, on utilise surtout le **subjonctif présent** (action simultanée ou postérieure) et le **subjonctif passé** (action accomplie/antérieure : *Je regrette qu'il soit parti*)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Mode personnel",
+            "Valeur fondamentale",
+            "Emplois principaux",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "**Indicatif**",
+              "Réalité, certitude, ancrage temporel.",
+              "Récit, constat, vérité générale, verbes de certitude.",
+              "« Je suis certain qu'il **réussira**. »"
+            ],
+            [
+              "**Subjonctif**",
+              "Subjectivité, doute, souhait, nécessité.",
+              "Après *falloir que, vouloir que, bien que, afin que*, sentiment, doute.",
+              "« Il faut que vous **sachiez** la vérité. »"
+            ],
+            [
+              "**Conditionnel**",
+              "Hypothèse, éventualité, atténuation.",
+              "Irréel/potentiel (avec *si*), politesse, regret, information incertaine, futur dans le passé.",
+              "« Si j'avais le temps, je **lirais** davantage. »"
+            ],
+            [
+              "**Impératif**",
+              "Injonction directe (sans pronom sujet).",
+              "Ordre, conseil, défense, supplication (3 personnes seulement).",
+              "« **Prends** ton temps et **relis** ta copie. »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Le conditionnel : entre valeur modale et valeur temporelle"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **conditionnel** joue un double rôle en français. Dans sa **valeur modale**, il exprime un fait soumis à une condition (*Si tu travaillais, tu réussirais*), un **souhait** (*J'aimerais voyager*), une **demande polie** (*Pourriez-vous m'aider ?*), un **regret ou reproche** au conditionnel passé (*Tu aurais dû me prévenir*) ou une **information non confirmée** dans la presse (*Le suspect aurait fui*). Dans sa **valeur temporelle**, il sert de **futur dans le passé** au discours indirect (*Il promit qu'il reviendrait*)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Nuance exprimée",
+            "Mode attendu",
+            "Paire comparative révélatrice"
+          ],
+          "lignes": [
+            [
+              "Certitude vs Doute",
+              "Indicatif vs Subjonctif",
+              "« Je pense qu'il **est** prêt. » (indic.) / « Je ne pense pas qu'il **soit** prêt. » (subj.)"
+            ],
+            [
+              "Fait avéré vs Information incertaine",
+              "Indicatif vs Conditionnel",
+              "« Le train **est** en retard. » / « Le train **serait** en retard. »"
+            ],
+            [
+              "Exigence directe vs Demande polie",
+              "Impératif vs Conditionnel",
+              "« **Passe**-moi ce dossier. » / « **Pourrais**-tu me passer ce dossier ? »"
+            ],
+            [
+              "Conséquence réelle vs But visé",
+              "Indicatif vs Subjonctif",
+              "« Il crie si fort qu'on l'**entend**. » / « Il crie afin qu'on l'**entende**. »"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Analyse des modes dans un court dialogue :**\n« — **Écoute**-moi bien *(impératif : injonction)* : je **sais** *(indicatif : certitude)* que ce projet **est** difficile, mais je **voudrais** *(conditionnel : souhait atténué)* que tu **fasses** *(subjonctif : volonté)* un essai avant de renoncer. »\n→ En une seule réplique, les quatre modes personnels nuancent précisément l'attitude du locuteur."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Verbes d'opinion à la forme affirmative vs négative / interrogative :**\n• *Affirmative (certitude relative) :* « Je crois qu'il **a** raison. » → **Indicatif**.\n• *Négative (doute) :* « Je ne crois pas qu'il **ait** raison. » → **Subjonctif**.\n• *Interrogative avec inversion (incertitude) :* « Crois-tu qu'il **ait** raison ? » → **Subjonctif**."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges fréquents :**\n1. Après **« après que »**, le fait est déjà accompli : la norme exige l'**indicatif** (*Après qu'il est parti*, et non *après qu'il soit parti*), contrairement à **« avant que »** qui exige le **subjonctif** (*Avant qu'il ne parte*).\n2. À l'**impératif présent**, les verbes du 1er groupe (et *aller, ouvrir, offrir, savoir, vouloir*) ne prennent **pas de -s** à la 2e personne du singulier : *Parle ! Va ! Ouvre !* (sauf devant *en* et *y* : *Parles-en ! Vas-y !*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Indicatif** = mode du réel et de la certitude (ancré dans le passé, le présent et le futur).\n• **Subjonctif** = mode de la subjectivité (volonté, sentiment, doute, but, concession).\n• **Conditionnel** = hypothèse, politesse, regret, information incertaine, ou futur dans le passé.\n• **Impératif** = ordre, conseil ou défense (3 personnes, sans pronom sujet, pas de *-s* au 1er groupe)."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "tc-modes-temps-valeurs-ex-1",
+          "titre": "QCM : Valeurs des modes verbaux",
+          "consigne": "Identifiez le mode ou la valeur modale qui convient à chaque phrase.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "« Selon les premiers témoignages, le navire aurait coulé à l'aube. » Quelle est la valeur du conditionnel passé ?",
+              "options": [
+                "Un ordre poli",
+                "Une information incertaine (non confirmée)",
+                "Une vérité générale",
+                "Un futur dans le passé"
+              ],
+              "reponse": 1,
+              "explication": "Dans le discours journalistique, le conditionnel signale que l'information n'est pas encore vérifiée."
+            },
+            {
+              "enonce": "Quelle phrase est correctement construite avec le mode attendu ?",
+              "options": [
+                "Je doute qu'il vient demain.",
+                "Je suis sûr qu'il soit là.",
+                "Bien qu'il fasse froid, nous sortons.",
+                "Il faut que tu fais attention."
+              ],
+              "reponse": 2,
+              "explication": "« Bien que » exige le subjonctif (« fasse »). « Douter que » et « il faut que » exigent aussi le subjonctif, tandis que « être sûr que » appelle l'indicatif."
+            },
+            {
+              "enonce": "« Il m'a promis qu'il me rendrait ce livre vendredi. » Quelle valeur a le conditionnel « rendrait » ?",
+              "options": [
+                "Politesse",
+                "Futur dans le passé (discours indirect)",
+                "Regret",
+                "Indignation"
+              ],
+              "reponse": 1,
+              "explication": "Au discours indirect avec un verbe introducteur au passé, le futur simple devient conditionnel présent (futur dans le passé)."
+            },
+            {
+              "enonce": "Quelle forme d'impératif présent est orthographiée correctement ?",
+              "options": [
+                "Manges ta soupe !",
+                "Vas-y tout de suite !",
+                "Ouvres la fenêtre !",
+                "Parles plus doucement !"
+              ],
+              "reponse": 1,
+              "explication": "« Va » prend un -s euphonique devant « y » (« Vas-y ! »). Les autres verbes ne prennent pas de -s à la 2e pers. sing."
+            },
+            {
+              "enonce": "Dans « Qu'il sorte immédiatement ! », quel mode est employé pour exprimer l'ordre à la 3e personne ?",
+              "options": [
+                "L'impératif",
+                "Le subjonctif présent",
+                "L'indicatif présent",
+                "Le conditionnel présent"
+              ],
+              "reponse": 1,
+              "explication": "L'impératif n'existant pas à la 3e personne, c'est le subjonctif précédé de « que » qui exprime l'ordre."
+            }
+          ]
+        },
+        {
+          "id": "tc-modes-temps-valeurs-ex-2",
+          "titre": "Transformation : Changer de mode selon la nuance",
+          "consigne": "Réécrivez chaque phrase en utilisant le mode demandé.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Passez à la forme négative (attention au changement de mode) : « Je crois qu'il vient. »",
+              "reponse": "Je ne crois pas qu'il vienne.",
+              "acceptees": [
+                "Je ne crois pas qu'il vienne.",
+                "Je ne crois pas qu'il vienne"
+              ],
+              "explication": "À la forme négative, le verbe d'opinion « croire » introduit le doute et appelle le subjonctif (« vienne »)."
+            },
+            {
+              "enonce": "Reformulez cette demande avec politesse au conditionnel présent : « Pouvez-vous répéter la question ? »",
+              "reponse": "Pourriez-vous répéter la question ?",
+              "acceptees": [
+                "Pourriez-vous répéter la question ?",
+                "Pourriez-vous répéter la question"
+              ],
+              "explication": "Le conditionnel présent (« pourriez ») atténue la demande pour la rendre polie."
+            },
+            {
+              "enonce": "Mettez le verbe entre parenthèses au subjonctif présent : « Il faut que nous (faire) preuve de courage. »",
+              "reponse": "Il faut que nous fassions preuve de courage.",
+              "acceptees": [
+                "Il faut que nous fassions preuve de courage.",
+                "Il faut que nous fassions preuve de courage"
+              ],
+              "explication": "« Faire » au subjonctif présent (1re pers. pl.) : que nous fassions."
+            },
+            {
+              "enonce": "Transformez en ordre direct à l'impératif présent (2e pers. sing.) : « Tu dois écouter tes parents. »",
+              "reponse": "Écoute tes parents !",
+              "acceptees": [
+                "Écoute tes parents !",
+                "Écoute tes parents.",
+                "Écoute tes parents",
+                "Ecoute tes parents !",
+                "Ecoute tes parents."
+              ],
+              "explication": "Verbe du 1er groupe à l'impératif présent (2e pers. sing.) : « Écoute » (sans -s)."
+            }
+          ]
+        },
+        {
+          "id": "tc-modes-temps-valeurs-ex-3",
+          "titre": "Association : Phrases et valeurs modales",
+          "consigne": "Associez chaque phrase à la valeur précise du mode verbal employé.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Associez chaque emploi du conditionnel à sa valeur.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "Je voudrais un renseignement.",
+                  "droite": "Politesse / atténuation"
+                },
+                {
+                  "gauche": "Tu aurais dû nous prévenir !",
+                  "droite": "Reproche / regret"
+                },
+                {
+                  "gauche": "L'incendie serait d'origine accidentelle.",
+                  "droite": "Information non confirmée"
+                },
+                {
+                  "gauche": "Il a dit qu'il arriverait à huit heures.",
+                  "droite": "Futur dans le passé"
+                }
+              ],
+              "explication": "Le conditionnel cumule des valeurs modales (politesse, regret, doute) et une valeur temporelle."
+            },
+            {
+              "enonce": "Associez chaque emploi du subjonctif à sa valeur.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "Pourvu qu'il réussisse !",
+                  "droite": "Souhait"
+                },
+                {
+                  "gauche": "Qu'elle entre sans attendre !",
+                  "droite": "Ordre à la 3e personne"
+                },
+                {
+                  "gauche": "Je crains qu'il ne soit trop tard.",
+                  "droite": "Sentiment (crainte)"
+                },
+                {
+                  "gauche": "Bien qu'il pleuve, nous irons.",
+                  "droite": "Concession"
+                }
+              ],
+              "explication": "Le subjonctif exprime toutes les nuances de la subjectivité et de la concession."
+            },
+            {
+              "enonce": "Associez chaque locution conjonctive au mode qu'elle impose.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "avant que",
+                  "droite": "Subjonctif"
+                },
+                {
+                  "gauche": "après que",
+                  "droite": "Indicatif"
+                },
+                {
+                  "gauche": "afin que",
+                  "droite": "Subjonctif"
+                },
+                {
+                  "gauche": "parce que",
+                  "droite": "Indicatif"
+                }
+              ],
+              "explication": "« Avant que » et « afin que » portent sur un fait non encore réalisé (subjonctif), contrairement à « après que » et « parce que »."
+            },
+            {
+              "enonce": "Associez chaque mode à sa définition essentielle.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "Indicatif",
+                  "droite": "Mode du fait réel et ancré dans le temps"
+                },
+                {
+                  "gauche": "Subjonctif",
+                  "droite": "Mode de la subjectivité, du doute et du souhait"
+                },
+                {
+                  "gauche": "Conditionnel",
+                  "droite": "Mode de l'hypothèse et de l'éventualité"
+                },
+                {
+                  "gauche": "Impératif",
+                  "droite": "Mode de l'ordre et du conseil sans sujet exprimé"
+                }
+              ],
+              "explication": "Les quatre modes personnels structurent l'attitude du locuteur face à l'action."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tc-hypothese-condition",
+      "categorie": "gram",
+      "titre": "L’expression de l’hypothèse et de la condition (si + temps, subjonctif, gérondif)",
+      "niveau": "Tronc Commun",
+      "aValider": false,
+      "competence": "grammaire",
+      "tags": [
+        "hypothese",
+        "condition",
+        "subordonnee",
+        "si",
+        "gerondif"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Exprimer une **hypothèse** ou une **condition** consiste à soumettre la réalisation d'un fait principal à une circonstance supposée, éventuelle ou indispensable. En français, ce rapport logique — essentiel dans le raisonnement argumentatif comme dans le récit — peut se construire de multiples façons : par la conjonction **si** (système hypothétique), par des locutions suivies du **subjonctif** ou du **conditionnel**, ou encore par des tournures plus économiques comme le **gérondif** ou un groupe prépositionnel."
+        },
+        {
+          "type": "schema",
+          "id": "roue_circonstancielles"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les trois systèmes hypothétiques avec « si »"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La conjonction **si** introduit la proposition subordonnée circonstancielle de condition. Selon le degré de probabilité que le locuteur accorde à l'hypothèse, le couple de temps entre la subordonnée et la principale obéit à **trois règles strictes** : le **réel / éventuel**, le **potentiel ou irréel du présent**, et l'**irréel du passé**."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Valeur de l'hypothèse",
+            "Subordonnée (Si + ...)",
+            "Principale",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "**Condition réalisable (éventuel)**",
+              "Si + **présent**",
+              "**Présent**, **futur simple** ou **impératif**",
+              "« Si tu **révises** régulièrement, tu **réussiras**. »"
+            ],
+            [
+              "**Potentiel ou irréel du présent**",
+              "Si + **imparfait**",
+              "**Conditionnel présent**",
+              "« Si j'**avais** des ailes, je **volerais** jusqu'au sommet. »"
+            ],
+            [
+              "**Irréel du passé** (regret, reproche)",
+              "Si + **plus-que-parfait**",
+              "**Conditionnel passé** (ou présent si conséquence actuelle)",
+              "« Si nous **avions su**, nous **serions venus** plus tôt. »"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "On peut aussi combiner **si + plus-que-parfait** avec un **conditionnel présent** lorsque l'hypothèse porte sur le passé mais que sa conséquence se fait sentir dans le présent : *« Si tu avais pris ton manteau ce matin, tu n'aurais pas froid maintenant. »* Cette nuance est particulièrement utile en argumentation pour montrer les conséquences durables d'une décision."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les autres conjonctions de condition (subjonctif et conditionnel)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour varier son expression et préciser la nuance (condition indispensable, restriction négative, simple supposition), on remplace *si* par des locutions conjonctives qui imposent un mode précis : le **subjonctif** après *à condition que, pourvu que, à moins que (ne), pour peu que, en supposant que*, et le **conditionnel** après *au cas où, dans l'hypothèse où, quand bien même*."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Outil grammatical",
+            "Mode / Construction",
+            "Nuance précise",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "**à condition que, pourvu que**",
+              "+ **Subjonctif**",
+              "Condition indispensable ou souhaitée.",
+              "« Je t'accompagne **à condition que** tu **sois** ponctuel. »"
+            ],
+            [
+              "**à moins que (+ ne explétif)**",
+              "+ **Subjonctif**",
+              "Condition négative (= sauf si).",
+              "« Nous sortirons, **à moins qu'**il ne **pleuve**. »"
+            ],
+            [
+              "**au cas où, dans l'hypothèse où**",
+              "+ **Conditionnel**",
+              "Éventualité envisagée par prudence.",
+              "« Prends un parapluie **au cas où** le temps **changerait**. »"
+            ],
+            [
+              "**Gérondif (en + participe présent)**",
+              "Même sujet que la principale",
+              "Condition concise et élégante.",
+              "« **En lisant** chaque soir, tu enrichiras ton style. »"
+            ],
+            [
+              "**avec / sans / en cas de + GN**",
+              "Groupe nominal prépositionnel",
+              "Phrase simple (nominalisation).",
+              "« **Sans** ton aide, je n'y serais jamais arrivé. »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les tournures implicites et littéraires de l'hypothèse"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans la langue soutenue ou l'argumentation, la condition peut s'exprimer sans aucune conjonction, par simple **juxtaposition** avec inversion ou conditionnel (*« Un témoin parlerait-il, toute l'affaire basculerait »*), par un **impératif** suivi de *et* (*« Aide-toi, et le ciel t'aidera »*), ou par la locution **à condition de + infinitif** lorsque les deux verbes ont le **même sujet** (*« Tu réussiras à condition de persévérer »*)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Réécriture d'une même idée selon 5 constructions grammaticales :**\n1. *Si + présent :* « Si vous pratiquez un sport, vous garderez une bonne santé. »\n2. *À condition de + infinitif :* « Vous garderez une bonne santé à condition de pratiquer un sport. »\n3. *Gérondif :* « En pratiquant un sport, vous garderez une bonne santé. »\n4. *Locution + subjonctif :* « Pourvu que vous pratiquiez un sport, vous garderez une bonne santé. »\n5. *Groupe nominal :* « Avec une pratique sportive régulière, vous garderez une bonne santé. »"
+        },
+        {
+          "type": "exemple",
+          "texte": "**Rôle de l'hypothèse dans un texte argumentatif :**\n« **Si** l'on néglige la lecture dès le lycée, l'esprit critique s'affaiblit ; **en revanche**, **en** multipliant les lectures variées, l'élève apprend à nuancer sa pensée. **À moins que** l'école ne valorise le plaisir de lire, la maîtrise de la langue reculera. »\n→ L'hypothèse permet de projeter les **conséquences** d'une thèse ou de son contraire pour convaincre le lecteur."
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège capital à bannir définitivement :** On ne met **JAMAIS de conditionnel ni de futur juste après un « si » de condition** ! On n'écrit jamais *« Si j'aurais su »* ni *« Si tu viendras »*, mais **« Si j'avais su »** (plus-que-parfait) et **« Si tu viens »** (présent). En revanche, après un *si* **interrogatif indirect**, le futur et le conditionnel sont corrects (*« Je me demande s'il viendra »*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **3 systèmes avec *si*** : *si* + présent → futur/présent/impératif ; *si* + imparfait → conditionnel présent ; *si* + plus-que-parfait → conditionnel passé.\n• Jamais de **conditionnel** ni de **futur** immédiatement après un *si* hypothétique.\n• **Subjonctif** après *à condition que, pourvu que, à moins que* ; **conditionnel** après *au cas où*.\n• Alternatives concises : **gérondif** (*en + -ant*), **à condition de + infinitif**, ou **avec / sans / en cas de + nom**."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "tc-hypothese-condition-ex-1",
+          "titre": "QCM : Choisir le bon temps et le bon mode",
+          "consigne": "Sélectionnez la phrase grammaticalement correcte ou la valeur correspondante.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quelle phrase exprime correctement un irréel du passé ?",
+              "options": [
+                "Si j'aurais révisé, j'aurais réussi.",
+                "Si j'avais révisé, j'aurais réussi.",
+                "Si je révisais, j'aurais réussi.",
+                "Si j'ai révisé, je réussirais."
+              ],
+              "reponse": 1,
+              "explication": "L'irréel du passé se construit avec « si + plus-que-parfait » dans la subordonnée et le « conditionnel passé » dans la principale."
+            },
+            {
+              "enonce": "Complétez : « Prenez un manteau au cas où il ___ froid ce soir. »",
+              "options": [
+                "ferait",
+                "fasse",
+                "fait",
+                "fera"
+              ],
+              "reponse": 0,
+              "explication": "La locution « au cas où » est toujours suivie du conditionnel (« ferait »)."
+            },
+            {
+              "enonce": "Complétez : « Je te prête ce roman à condition que tu me le ___ lundi. »",
+              "options": [
+                "rendras",
+                "rendrais",
+                "rendes",
+                "rendais"
+              ],
+              "reponse": 2,
+              "explication": "« À condition que » exige le subjonctif présent (« rendes »)."
+            },
+            {
+              "enonce": "Dans la phrase « En travaillant ensemble, nous finirons avant midi », quel outil exprime la condition ?",
+              "options": [
+                "Une subordonnée au subjonctif",
+                "Un gérondif",
+                "Un participe passé",
+                "Une conjonction de coordination"
+              ],
+              "reponse": 1,
+              "explication": "« En travaillant » (en + participe présent) est un gérondif à valeur de condition (= si nous travaillons ensemble)."
+            },
+            {
+              "enonce": "Quelle locution signifie « sauf si » et exige le subjonctif ?",
+              "options": [
+                "Au cas où",
+                "Pourvu que",
+                "À moins que",
+                "Dès que"
+              ],
+              "reponse": 2,
+              "explication": "« À moins que (ne) » exprime une restriction conditionnelle négative (= sauf si) suivie du subjonctif."
+            }
+          ]
+        },
+        {
+          "id": "tc-hypothese-condition-ex-2",
+          "titre": "Transformation : Varier l'expression de la condition",
+          "consigne": "Réécrivez chaque phrase selon la consigne donnée.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Mettez à l'irréel du présent (si + imparfait → conditionnel présent) : « Si tu pars tôt, tu éviteras les embouteillages. »",
+              "reponse": "Si tu partais tôt, tu éviterais les embouteillages.",
+              "acceptees": [
+                "Si tu partais tôt, tu éviterais les embouteillages.",
+                "Si tu partais tôt, tu éviterais les embouteillages"
+              ],
+              "explication": "« Pars » (présent) → « partais » (imparfait) ; « éviteras » (futur) → « éviterais » (conditionnel présent)."
+            },
+            {
+              "enonce": "Remplacez la subordonnée par un gérondif : « Si tu écoutes attentivement, tu comprendras la leçon. »",
+              "reponse": "En écoutant attentivement, tu comprendras la leçon.",
+              "acceptees": [
+                "En écoutant attentivement, tu comprendras la leçon.",
+                "En écoutant attentivement, tu comprendras la leçon"
+              ],
+              "explication": "Les deux propositions ayant le même sujet (« tu »), on peut employer le gérondif « En écoutant »."
+            },
+            {
+              "enonce": "Mettez à l'irréel du passé : « S'il pleut, nous annulons la sortie. »",
+              "reponse": "S'il avait plu, nous aurions annulé la sortie.",
+              "acceptees": [
+                "S'il avait plu, nous aurions annulé la sortie.",
+                "S'il avait plu, nous aurions annulé la sortie"
+              ],
+              "explication": "Irréel du passé : plus-que-parfait (« avait plu ») + conditionnel passé (« aurions annulé »)."
+            },
+            {
+              "enonce": "Remplacez « si » par « à condition que » (attention au mode) : « Nous irons au cinéma si tu finis tes devoirs. »",
+              "reponse": "Nous irons au cinéma à condition que tu finisses tes devoirs.",
+              "acceptees": [
+                "Nous irons au cinéma à condition que tu finisses tes devoirs.",
+                "Nous irons au cinéma à condition que tu finisses tes devoirs"
+              ],
+              "explication": "« À condition que » impose le subjonctif présent : « que tu finisses »."
+            }
+          ]
+        },
+        {
+          "id": "tc-hypothese-condition-ex-3",
+          "titre": "Texte à trous : Conjonctions et modes de la condition",
+          "consigne": "Complétez chaque phrase avec le mot ou le verbe conjugué qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Si j'avais su ton adresse, je t'[aurais] écrit une lettre.",
+              "reponse": "aurais",
+              "acceptees": [
+                "aurais"
+              ],
+              "explication": "Après « si + plus-que-parfait », la principale se met au conditionnel passé (« aurais écrit »)."
+            },
+            {
+              "enonce": "Nous maintiendrons la randonnée, à [moins] que l'orage n'éclate.",
+              "reponse": "moins",
+              "acceptees": [
+                "moins"
+              ],
+              "explication": "La locution « à moins que » exprime la restriction conditionnelle (= sauf si)."
+            },
+            {
+              "enonce": "Prends mon numéro au cas [où] tu aurais besoin d'aide.",
+              "reponse": "où",
+              "acceptees": [
+                "où",
+                "ou"
+              ],
+              "explication": "« Au cas où » (avec accent grave sur « où ») est suivi du conditionnel."
+            },
+            {
+              "enonce": "Pourvu qu'il [soit] à l'heure pour le départ du train !",
+              "reponse": "soit",
+              "acceptees": [
+                "soit"
+              ],
+              "explication": "« Pourvu que » exige le subjonctif présent : « qu'il soit »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tc-concession-opposition",
+      "categorie": "gram",
+      "titre": "L’expression de l’opposition et de la concession dans l’argumentation",
+      "niveau": "Tronc Commun",
+      "aValider": false,
+      "competence": "grammaire",
+      "tags": [
+        "opposition",
+        "concession",
+        "argumentation",
+        "connecteurs",
+        "subjonctif"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans un débat d'idées ou un texte argumentatif, il ne suffit pas d'aligner des arguments : il faut savoir **confronter deux points de vue** et **nuancer sa pensée**. C'est le rôle de l'**opposition** et de la **concession**. Bien que ces deux notions soient proches et partagent certains connecteurs, elles répondent à des logiques distinctes qu'il est indispensable de maîtriser dès le Tronc Commun."
+        },
+        {
+          "type": "schema",
+          "id": "roue_circonstancielles"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Distinguer l'opposition simple de la concession"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'**opposition** consiste à mettre en contraste **deux faits ou deux idées différents** qui coexistent indépendamment l'un de l'autre : *« Karim préfère les romans réalistes, alors que sa sœur adore les nouvelles fantastiques. »* Il n'y a pas de contradiction logique entre les deux faits, seulement une mise en parallèle contrastée."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **concession** (ou opposition restrictive) est beaucoup plus forte : elle met en relation **une cause qui aurait dû produire un certain effet** et **un résultat inattendu qui contredit cette attente**. Exemple : *« Bien qu'il soit épuisé, il a terminé son marathon. »* L'épuisement aurait dû l'empêcher de finir, mais le fait opposé se réalise malgré tout. En argumentation, la concession consiste à **admettre partiellement un argument adverse** (*Certes...*) avant de le **réfuter ou le dépasser** (*mais / cependant...*)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Rapport logique",
+            "Mécanisme",
+            "Outils caractéristiques",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "**Opposition simple**",
+              "Contraste entre deux réalités indépendantes.",
+              "*alors que, tandis que, au contraire, en revanche, par contre* (+ indicatif).",
+              "« L'été est sec, **tandis que** l'hiver est pluvieux. »"
+            ],
+            [
+              "**Concession**",
+              "Fait qui se réalise en dépit d'un obstacle logique.",
+              "*bien que, quoique, même si, malgré, en dépit de, pourtant, néanmoins, certes... mais*.",
+              "« **Bien qu'**il pleuve fort, le match continue. »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les moyens grammaticaux : modes et constructions"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'expression de la concession et de l'opposition mobilise des outils très variés qui n'appellent pas tous le même mode ni la même structure syntaxique. Maîtriser ces correspondances évite les fautes de construction très fréquentes en production écrite."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Catégorie grammaticale",
+            "Connecteurs / Locutions",
+            "Mode / Construction obligatoire",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "Subordonnants de **concession**",
+              "*bien que, quoique, encore que, sans que, quel que, quoi que*",
+              "+ **Subjonctif**",
+              "« **Quoiqu'**il **ait** raison, personne ne l'écoute. »"
+            ],
+            [
+              "Subordonnants d'**opposition / hypothèse concessive**",
+              "*alors que, tandis que, même si*",
+              "+ **Indicatif**",
+              "« **Même s'**il **est** jeune, il est très mûr. »"
+            ],
+            [
+              "Subordonnant concessif d'intensité",
+              "*quand bien même*",
+              "+ **Conditionnel**",
+              "« **Quand bien même** il **insisterait**, je refuserais. »"
+            ],
+            [
+              "Prépositions (phrase simple)",
+              "*malgré, en dépit de, au lieu de*",
+              "+ **Groupe nominal** (ou infinitif pour *au lieu de*)",
+              "« **Malgré** la fatigue, elle poursuit ses études. »"
+            ],
+            [
+              "Coordination / Adverbes",
+              "*mais, pourtant, cependant, néanmoins, toutefois, or, en revanche*",
+              "Relient deux indépendantes",
+              "« Ce livre est long ; **néanmoins**, il reste captivant. »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. La stratégie argumentative de la concession (« Certes... mais »)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans un texte argumentatif, la **concession suivie d'une réfutation** est l'une des armes les plus efficaces pour paraître objectif, nuancé et crédible. Elle fonctionne en deux temps : d'abord on reconnaît une part de vérité dans la thèse adverse (*Certes, il est vrai que, on ne peut nier que, bien que...*), puis on introduit un argument plus décisif qui maintient sa propre thèse (*mais, cependant, pourtant, il n'en demeure pas moins que...*)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Concession argumentative réussie (sujet : les écrans à l'école) :**\n« **Certes**, les outils numériques facilitent l'accès rapide à l'information et rendent certains cours plus interactifs ; **toutefois**, ils ne sauraient remplacer la lecture approfondie sur papier ni le dialogue vivant avec l'enseignant. »\n→ L'auteur ne rejette pas brutalement l'avis adverse : il l'intègre par *Certes*, ce qui donne encore plus de force à son *toutefois*."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Transformations équivalentes d'une même phrase concessive :**\n• *Subordonnée au subjonctif :* « **Bien que** ce roman **soit** ancien, il reste d'une grande actualité. »\n• *Groupe nominal prépositionnel :* « **Malgré** son ancienneté, ce roman reste d'une grande actualité. »\n• *Coordination :* « Ce roman est ancien, **pourtant** il reste d'une grande actualité. »\n• *Même si + indicatif :* « **Même si** ce roman **est** ancien, il reste d'une grande actualité. »"
+        },
+        {
+          "type": "piege",
+          "texte": "**Trois pièges classiques à éviter absolument :**\n1. On n'écrit **JAMAIS « malgré que »** suivi d'un verbe conjugué ! Remplacez-le par **« bien que »** + subjonctif ou **« malgré »** + nom (*Malgré son retard* / *Bien qu'il soit en retard*).\n2. Ne confondez pas **quoique** (en un mot = *bien que* : *Quoiqu'il soit tard*) et **quoi que** (en deux mots = *quelle que soit la chose que* : *Quoi que tu fasses*).\n3. Ne cumulez pas deux connecteurs redondants dans la même phrase : on n'écrit pas *« Bien qu'il pleuve, mais nous sortons »* !"
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Opposition** = contraste entre deux faits indépendants (*tandis que, alors que, en revanche*).\n• **Concession** = obstacle surmonté / résultat inattendu (*bien que, quoique, malgré, pourtant, même si*).\n• **Subjonctif** après *bien que / quoique* ; **indicatif** après *alors que / tandis que / même si* ; **nom** après *malgré / en dépit de*.\n• En argumentation, la structure **« Certes..., mais / cependant... »** rend la réflexion nuancée et persuasive."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "tc-concession-opposition-ex-1",
+          "titre": "QCM : Maîtriser l'opposition et la concession",
+          "consigne": "Choisissez la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quelle phrase est grammaticalement correcte ?",
+              "options": [
+                "Malgré qu'il soit fatigué, il travaille.",
+                "Bien qu'il soit fatigué, mais il travaille.",
+                "Bien qu'il soit fatigué, il travaille.",
+                "Bien qu'il est fatigué, il travaille."
+              ],
+              "reponse": 2,
+              "explication": "« Bien que » s'emploie avec le subjonctif (« soit ») et sans « mais » redondant ; « malgré que » est incorrect."
+            },
+            {
+              "enonce": "Dans quelle phrase exprime-t-on une simple opposition (et non une concession) ?",
+              "options": [
+                "Bien qu'il soit malade, il est venu en classe.",
+                "Malgré le vent glacial, les pêcheurs ont pris la mer.",
+                "Le nord du pays est montagneux, tandis que le sud est désertique.",
+                "Il a beaucoup révisé, pourtant il a échoué."
+              ],
+              "reponse": 2,
+              "explication": "Il s'agit d'un simple contraste géographique entre deux réalités indépendantes (« tandis que »)."
+            },
+            {
+              "enonce": "Complétez : « ___ tu dises, je maintiendrai ma décision. »",
+              "options": [
+                "Quoique",
+                "Quoi que",
+                "Malgré que",
+                "Tandis que"
+              ],
+              "reponse": 1,
+              "explication": "« Quoi que » en deux mots signifie « quelle que soit la chose que »."
+            },
+            {
+              "enonce": "Quel mode emploie-t-on après « même si » ?",
+              "options": [
+                "Le subjonctif",
+                "L'indicatif",
+                "L'impératif",
+                "L'infinitif"
+              ],
+              "reponse": 1,
+              "explication": "Contrairement à « bien que », « même si » est toujours suivi de l'indicatif (« Même s'il est tard... »)."
+            },
+            {
+              "enonce": "Quelle structure réalise une concession argumentative nuancée ?",
+              "options": [
+                "Parce que... donc...",
+                "Certes..., mais / cependant...",
+                "Afin que... pour...",
+                "Soit... soit..."
+              ],
+              "reponse": 1,
+              "explication": "« Certes » admet partiellement l'argument adverse avant que « mais / cependant » n'introduise la réfutation."
+            }
+          ]
+        },
+        {
+          "id": "tc-concession-opposition-ex-2",
+          "titre": "Transformation : Reformuler une concession",
+          "consigne": "Transformez chaque phrase en utilisant l'outil imposé.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Remplacez « malgré + GN » par « bien que + subjonctif » : « Malgré son jeune âge, il fait preuve de sagesse. »",
+              "reponse": "Bien qu'il soit jeune, il fait preuve de sagesse.",
+              "acceptees": [
+                "Bien qu'il soit jeune, il fait preuve de sagesse.",
+                "Bien qu'il soit jeune, il fait preuve de sagesse"
+              ],
+              "explication": "« Malgré son jeune âge » se transforme en subordonnée concessive au subjonctif : « Bien qu'il soit jeune »."
+            },
+            {
+              "enonce": "Remplacez « bien que » par « malgré + GN » : « Bien que la pluie soit violente, le train circule. »",
+              "reponse": "Malgré la violence de la pluie, le train circule.",
+              "acceptees": [
+                "Malgré la violence de la pluie, le train circule.",
+                "Malgré la pluie violente, le train circule.",
+                "Malgré la pluie violente, le train circule",
+                "Malgré la violence de la pluie, le train circule"
+              ],
+              "explication": "« Malgré » est suivi d'un groupe nominal (« la pluie violente » ou « la violence de la pluie »)."
+            },
+            {
+              "enonce": "Reliez ces deux phrases par « bien que » (attention au mode) : « Il a beaucoup de talent. Il reste très modeste. »",
+              "reponse": "Bien qu'il ait beaucoup de talent, il reste très modeste.",
+              "acceptees": [
+                "Bien qu'il ait beaucoup de talent, il reste très modeste.",
+                "Bien qu'il ait beaucoup de talent, il reste très modeste"
+              ],
+              "explication": "« Avoir » au subjonctif présent (3e pers. sing.) : « qu'il ait »."
+            },
+            {
+              "enonce": "Remplacez « bien que » par « même si » (attention au mode) : « Bien qu'il fasse froid, nous marcherons. »",
+              "reponse": "Même s'il fait froid, nous marcherons.",
+              "acceptees": [
+                "Même s'il fait froid, nous marcherons.",
+                "Même s'il fait froid, nous marcherons"
+              ],
+              "explication": "« Même si » impose l'indicatif (« fait ») au lieu du subjonctif (« fasse »)."
+            }
+          ]
+        },
+        {
+          "id": "tc-concession-opposition-ex-3",
+          "titre": "Texte à trous : Connecteurs d'opposition et de concession",
+          "consigne": "Complétez chaque phrase avec le connecteur ou la forme verbale qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "En [dépit] de ses efforts, l'équipe n'a pas remporté la finale.",
+              "reponse": "dépit",
+              "acceptees": [
+                "dépit",
+                "depit"
+              ],
+              "explication": "La locution prépositive « en dépit de » est synonyme soutenu de « malgré »."
+            },
+            {
+              "enonce": "Bien qu'il [sache] la réponse, il n'a pas levé la main.",
+              "reponse": "sache",
+              "acceptees": [
+                "sache"
+              ],
+              "explication": "« Savoir » au subjonctif présent (3e pers. sing.) après « bien que » : « qu'il sache »."
+            },
+            {
+              "enonce": "[Certes], cette solution coûte cher, mais elle est durable.",
+              "reponse": "Certes",
+              "acceptees": [
+                "Certes",
+                "certes"
+              ],
+              "explication": "« Certes » ouvre la concession argumentative avant le « mais »."
+            },
+            {
+              "enonce": "Sa sœur aime les sciences, [tandis] que lui préfère la littérature.",
+              "reponse": "tandis",
+              "acceptees": [
+                "tandis",
+                "alors"
+              ],
+              "explication": "« Tandis que » (ou « alors que ») marque l'opposition simple entre deux faits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tc-biographie-autobiographie",
+      "categorie": "lecture",
+      "titre": "Récits de vie : biographie, autobiographie et pacte autobiographique",
+      "niveau": "Tronc Commun",
+      "aValider": false,
+      "competence": "litterature",
+      "tags": [
+        "autobiographie",
+        "biographie",
+        "pacte autobiographique",
+        "recit de vie"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Parmi les grands genres narratifs, les **récits de vie** occupent une place singulière parce qu'ils se fondent sur une **existence réelle** et non sur une pure fiction. Distinguer la **biographie**, l'**autobiographie**, les **mémoires**, le **journal intime** et le **roman autobiographique** — et comprendre la notion clé de **pacte autobiographique** — prépare directement à l'étude des œuvres du lycée (notamment *La Boîte à Merveilles* en 1re année du Baccalauréat)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Biographie et autobiographie : une différence d'identité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Étymologiquement, la **biographie** (*bios* = vie, *graphein* = écrire) est le récit de la vie d'une personne réelle écrit par **une autre personne** (un biographe, un historien, un écrivain). Elle est rédigée à la **3e personne** (`Auteur ≠ Personnage`) et s'appuie sur des documents, archives et témoignages dans un souci d'objectivité historique."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'**autobiographie** (*autos* = soi-même) est définie par le critique **Philippe Lejeune** comme un *« récit rétrospectif en prose qu'une personne réelle fait de sa propre existence, lorsqu'elle met l'accent sur sa vie individuelle, en particulier sur l'histoire de sa personnalité »*. Elle repose sur une triple identité fondamentale : **Auteur = Narrateur = Personnage principal**."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Critère",
+            "Biographie",
+            "Autobiographie"
+          ],
+          "lignes": [
+            [
+              "**Identité**",
+              "Auteur = Narrateur ≠ Personnage",
+              "**Auteur = Narrateur = Personnage**"
+            ],
+            [
+              "**Pronom dominant**",
+              "3e personne (*il / elle*)",
+              "1re personne (*je*)"
+            ],
+            [
+              "**Sources**",
+              "Archives, témoignages, enquêtes historiques.",
+              "Souvenirs personnels, mémoire, introspection."
+            ],
+            [
+              "**Visée principale**",
+              "Informer, rendre hommage ou analyser un destin.",
+              "Se comprendre, témoigner, se justifier, lutter contre l'oubli."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Le pacte autobiographique et la double temporalité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour qu'un texte soit reconnu comme une véritable autobiographie, l'auteur conclut avec son lecteur un **pacte autobiographique** (le plus souvent dans la préface ou les premières pages) : il s'engage solennellement à **dire la vérité** sur lui-même, avec sincérité, sans embellir ses fautes ni cacher ses faiblesses (comme Jean-Jacques Rousseau ouvrant ses *Confessions* en 1782)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'écriture autobiographique se caractérise par une **double temporalité** (un double *je*) : le **« je » narrateur** (l'adulte qui écrit au présent de l'énonciation, avec le recul de l'âge, de l'ironie ou de la nostalgie) et le **« je » personnage** (l'enfant ou le jeune homme qui vit les événements dans le passé du récit). Ce décalage explique l'alternance constante entre les **temps du récit** (imparfait, passé simple) et le **présent d'énonciation** (commentaires de l'auteur)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Le pacte autobiographique chez Jean-Jacques Rousseau (*Les Confessions*, Livre I) :**\n« Je forme une entreprise qui n'eut jamais d'exemple et dont l'exécution n'aura point d'imitateur. Je veux montrer à mes semblables un homme dans toute la vérité de la nature ; et cet homme, ce sera moi. »\n→ Rousseau signe explicitement le pacte : 1re personne (*je, moi*), promesse de vérité absolue (*toute la vérité*), adresse directe au lecteur (*mes semblables*)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les genres voisins du récit de vie"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Autour de l'autobiographie gravitent plusieurs genres proches qu'il convient de ne pas confondre : le **journal intime** (écrit au jour le jour, sans recul rétrospectif), les **mémoires** (où l'auteur privilégie les grands événements historiques dont il a été témoin plutôt que sa vie intime), et le **roman autobiographique** (où l'auteur s'inspire fortement de sa vie réelle mais change les noms et mêle fiction et réalité, rompant le pacte d'identité stricte)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Genre",
+            "Rapport au temps",
+            "Pacte / Statut",
+            "Exemple célèbre"
+          ],
+          "lignes": [
+            [
+              "**Autobiographie**",
+              "Rétrospectif (du présent vers le passé)",
+              "Auteur = Narrateur = Personnage (pacte de vérité).",
+              "Rousseau, *Les Confessions* ; Sartre, *Les Mots*."
+            ],
+            [
+              "**Journal intime**",
+              "Au jour le jour (entrées datées)",
+              "Pas de recul global ; écriture immédiate.",
+              "*Le Journal d'Anne Frank*."
+            ],
+            [
+              "**Mémoires**",
+              "Rétrospectif",
+              "Accent mis sur l'Histoire collective vécue par l'auteur.",
+              "Chateaubriand, *Mémoires d'outre-tombe*."
+            ],
+            [
+              "**Roman autobiographique**",
+              "Rétrospectif",
+              "Inspiration réelle + part de fiction (noms changés).",
+              "Ahmed Sefrioui, *La Boîte à Merveilles*."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Repérer la double temporalité dans un extrait autobiographique :**\n« Lorsque j'avais sept ans, la cour de notre maison me *paraissait* immense *(imparfait : perception du « je » enfant)*. Aujourd'hui encore, quand je *ferme* les yeux, je *retrouve* l'odeur du jasmin *(présent d'énonciation : recul du « je » adulte)*. »\n→ Le passage du passé au présent matérialise la distance entre le temps vécu et le temps de l'écriture."
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège fréquent :** Tout récit écrit à la **1re personne (« je »)** n'est PAS une autobiographie ! Dans un roman à la 1re personne (comme *Le Horla* de Maupassant ou *Le Dernier Jour d'un condamné* de Victor Hugo), le « je » est un personnage fictif distinct de l'auteur (`Auteur ≠ Narrateur`). Pour qu'il y ait autobiographie, il faut que l'auteur, le narrateur et le personnage portent la même identité réelle."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Biographie** : récit de la vie d'autrui à la 3e personne (`Auteur ≠ Personnage`).\n• **Autobiographie** : récit rétrospectif de sa propre vie en prose (`Auteur = Narrateur = Personnage`).\n• **Pacte autobiographique** : promesse de sincérité et de vérité faite au lecteur.\n• **Double temporalité** : coexistence du *« je » passé* (vécu) et du *« je » présent* (écriture et commentaire).\n• Ne pas confondre autobiographie, **journal intime** (au jour le jour), **mémoires** (Histoire) et **roman autobiographique** (part de fiction)."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "tc-biographie-autobiographie-ex-1",
+          "titre": "QCM : Comprendre les récits de vie",
+          "consigne": "Choisissez la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quelle équation définit rigoureusement l'autobiographie selon Philippe Lejeune ?",
+              "options": [
+                "Auteur ≠ Narrateur = Personnage",
+                "Auteur = Narrateur = Personnage",
+                "Auteur = Lecteur = Personnage",
+                "Auteur = Narrateur ≠ Personnage"
+              ],
+              "reponse": 1,
+              "explication": "Dans une autobiographie, l'auteur réel raconte lui-même sa propre vie : il est à la fois auteur, narrateur et personnage."
+            },
+            {
+              "enonce": "Qu'est-ce que le « pacte autobiographique » ?",
+              "options": [
+                "Un contrat financier entre l'auteur et son éditeur",
+                "L'engagement de l'auteur envers le lecteur à dire la vérité sur sa vie",
+                "Une promesse de ne jamais utiliser la 1re personne",
+                "Le résumé placé sur la quatrième de couverture"
+              ],
+              "reponse": 1,
+              "explication": "Le pacte autobiographique scelle l'engagement de sincérité et d'authenticité de l'auteur face au lecteur."
+            },
+            {
+              "enonce": "Quelle est la principale différence entre une autobiographie et un journal intime ?",
+              "options": [
+                "Le journal intime est écrit à la 3e personne",
+                "L'autobiographie est rétrospective alors que le journal intime s'écrit au jour le jour",
+                "Le journal intime est toujours en vers",
+                "L'autobiographie ne parle jamais d'enfance"
+              ],
+              "reponse": 1,
+              "explication": "L'autobiographie porte un regard rétrospectif sur le passé, tandis que le journal intime consigne le présent au fil des jours."
+            },
+            {
+              "enonce": "Dans quel genre l'auteur s'inspire-t-il de sa propre vie tout en modifiant les noms et en y mêlant une part de fiction ?",
+              "options": [
+                "La biographie historique",
+                "Le roman autobiographique",
+                "L'article encyclopédique",
+                "Le fait divers"
+              ],
+              "reponse": 1,
+              "explication": "Le roman autobiographique combine souvenirs personnels et liberté romanesque (comme *La Boîte à Merveilles*)."
+            },
+            {
+              "enonce": "Dans un récit autobiographique, pourquoi trouve-t-on souvent du présent d'énonciation au milieu des temps du passé ?",
+              "options": [
+                "Par erreur de concordance des temps",
+                "Pour marquer le recul et les commentaires du narrateur adulte au moment où il écrit",
+                "Parce que le passé simple est interdit",
+                "Pour imiter une recette de cuisine"
+              ],
+              "reponse": 1,
+              "explication": "C'est la double temporalité : le « je » adulte commente au présent les souvenirs du « je » enfant."
+            }
+          ]
+        },
+        {
+          "id": "tc-biographie-autobiographie-ex-2",
+          "titre": "Vrai ou Faux : Biographie et autobiographie",
+          "consigne": "Indiquez si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Tout roman écrit à la 1re personne (« je ») est une autobiographie.",
+              "reponse": false,
+              "explication": "Faux. Un auteur peut inventer un narrateur fictif qui dit « je » (roman à la 1re personne)."
+            },
+            {
+              "enonce": "Dans une biographie, l'auteur raconte la vie d'une autre personne réelle à la 3e personne.",
+              "reponse": true,
+              "explication": "Vrai. Le biographe est distinct du personnage dont il retrace l'existence."
+            },
+            {
+              "enonce": "Les mémoires accordent une place importante aux événements historiques et collectifs vécus par l'auteur.",
+              "reponse": true,
+              "explication": "Vrai. Contrairement à l'autobiographie centrée sur la vie intime, les mémoires témoignent de l'Histoire."
+            },
+            {
+              "enonce": "Dans une autobiographie, la mémoire de l'auteur est toujours infaillible et totalement objective.",
+              "reponse": false,
+              "explication": "Faux. Même sincère, la mémoire sélectionne, oublie ou réinterprète les souvenirs avec le recul."
+            },
+            {
+              "enonce": "Jean-Jacques Rousseau est l'un des fondateurs de l'autobiographie moderne avec *Les Confessions*.",
+              "reponse": true,
+              "explication": "Vrai. *Les Confessions* (1782) inaugurent l'autobiographie moderne fondée sur la sincérité absolue."
+            }
+          ]
+        },
+        {
+          "id": "tc-biographie-autobiographie-ex-3",
+          "titre": "Association : Genres et notions du récit de vie",
+          "consigne": "Associez chaque notion ou genre à sa caractéristique exacte.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Reliez chaque genre de récit de vie à sa définition.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "Biographie",
+                  "droite": "Vie d'une personne réelle écrite par autrui (3e pers.)"
+                },
+                {
+                  "gauche": "Autobiographie",
+                  "droite": "Récit rétrospectif de sa propre vie (Auteur = Narrateur = Personnage)"
+                },
+                {
+                  "gauche": "Journal intime",
+                  "droite": "Notes datées écrites au jour le jour sans recul final"
+                },
+                {
+                  "gauche": "Mémoires",
+                  "droite": "Témoignage personnel centré sur les événements historiques"
+                }
+              ],
+              "explication": "Ces quatre genres appartiennent aux écrits de soi ou de vie mais diffèrent par leur auteur, leur temps et leur objet."
+            },
+            {
+              "enonce": "Reliez chaque notion autobiographique à son rôle dans le texte.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "Pacte autobiographique",
+                  "droite": "Engagement de sincérité et de vérité envers le lecteur"
+                },
+                {
+                  "gauche": "« Je » narrateur",
+                  "droite": "L'adulte qui écrit au présent avec recul et recul critique"
+                },
+                {
+                  "gauche": "« Je » personnage",
+                  "droite": "Le moi passé qui vit les événements racontés"
+                },
+                {
+                  "gauche": "Roman autobiographique",
+                  "droite": "Récit mêlant souvenirs personnels et fiction (noms changés)"
+                }
+              ],
+              "explication": "Le pacte et la double instance du « je » structurent toute analyse d'un extrait autobiographique."
+            },
+            {
+              "enonce": "Reliez chaque motivation d'écriture autobiographique à son sens.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "Fonction mémorielle",
+                  "droite": "Lutter contre l'oubli et conserver les souvenirs d'enfance"
+                },
+                {
+                  "gauche": "Fonction apologétique",
+                  "droite": "Se justifier, s'expliquer face aux accusations d'autrui"
+                },
+                {
+                  "gauche": "Fonction introspective",
+                  "droite": "Mieux se connaître et comprendre la formation de sa personnalité"
+                },
+                {
+                  "gauche": "Fonction testimoniale",
+                  "droite": "Transmettre un témoignage sur une époque ou une culture"
+                }
+              ],
+              "explication": "Un autobiographe poursuit souvent plusieurs de ces finalités à la fois."
+            },
+            {
+              "enonce": "Associez chaque indice textuel à l'instance correspondante.",
+              "reponse": "",
+              "paires": [
+                {
+                  "gauche": "« Aujourd'hui encore, je souris en y repensant. »",
+                  "droite": "Présent d'énonciation du « je » adulte"
+                },
+                {
+                  "gauche": "« Ce matin-là, je courus me cacher dans le grenier. »",
+                  "droite": "Temps du récit du « je » enfant"
+                },
+                {
+                  "gauche": "« Né à Fès en 1915, l'écrivain publia... »",
+                  "droite": "Écriture biographique à la 3e personne"
+                },
+                {
+                  "gauche": "« Lundi 14 mars : il pleut depuis l'aube. »",
+                  "droite": "Entrée datée d'un journal intime"
+                }
+              ],
+              "explication": "Les temps verbaux, les pronoms et les dates permettent d'identifier immédiatement le genre du texte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tc-dialogue-argumentatif-debat",
+      "categorie": "methode",
+      "titre": "Le dialogue argumentatif et le débat d’idées : réfuter et nuancer",
+      "niveau": "Tronc Commun",
+      "aValider": false,
+      "competence": "production_ecrite",
+      "tags": [
+        "dialogue argumentatif",
+        "debat",
+        "refutation",
+        "nuance",
+        "production ecrite"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le **dialogue argumentatif** met en scène deux ou plusieurs interlocuteurs qui défendent des **thèses opposées ou nuancées** sur une question de société, de morale ou de culture. Présent aussi bien dans le théâtre classique (*Le Bourgeois gentilhomme*), dans la nouvelle réaliste que dans les sujets de **production écrite** au Tronc Commun, il exige à la fois la maîtrise des **codes du dialogue** et celle des **stratégies de réfutation et de nuance**."
+        },
+        {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les règles formelles et énonciatives du dialogue argumentatif"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un dialogue argumentatif réussi respecte d'abord une **mise en page claire** : un court chapeau narratif pose la situation et le sujet du débat, puis chaque prise de parole va à la ligne, introduite par un **tiret** (et encadrée de guillemets au début et à la fin de l'échange si le dialogue est inséré dans un récit). Les **verbes introducteurs** doivent être variés et précis (*objecter, répliquer, concéder, soutenir, rétorquer, nuancer*) plutôt que de répéter *dire*."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Sur le plan de l'**énonciation**, le dialogue argumentatif est ancré dans la situation de communication : emploi des pronoms *je / tu / vous*, du présent d'énonciation, de phrases **interrogatives** (questions rhétoriques ou demandes de preuve) et **exclamatives**, ainsi que de formules d'adresse respectueuses montrant que chaque interlocuteur **écoute réellement** l'autre avant de lui répondre."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Acte argumentatif",
+            "Verbes introducteurs précis",
+            "Formules d'enchaînement dans la réplique"
+          ],
+          "lignes": [
+            [
+              "**Poser / défendre une thèse**",
+              "*affirmer, soutenir, avancer, défendre, estimer*",
+              "« À mon avis... », « Je suis convaincu que... », « Il est indéniable que... »"
+            ],
+            [
+              "**Concéder partiellement**",
+              "*reconnaître, admettre, concéder, accorder*",
+              "« Tu as raison sur ce point, mais... », « Certes..., cependant... »"
+            ],
+            [
+              "**Réfuter un argument**",
+              "*objecter, rétorquer, contester, réfuter, démentir*",
+              "« Cet argument ne tient pas car... », « C'est oublier que... », « Au contraire... »"
+            ],
+            [
+              "**Nuancer / conclure**",
+              "*nuancer, tempérer, proposer, conclure*",
+              "« Tout dépend de... », « Ne pourrait-on pas trouver un équilibre entre... ? »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les stratégies pour réfuter et nuancer efficacement"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans un vrai débat d'idées, on ne se contente pas d'opposer *« Je suis pour »* à *« Je suis contre »* : chaque réplique doit **rebondir** sur l'argument précédent. On distingue trois techniques majeures de réfutation : **1) le contre-exemple** (citer un cas précis qui contredit la règle générale adverse), **2) la concession suivie d'une réfutation** (*« J'admets que..., mais... »*), et **3) le raisonnement par l'absurde ou par les conséquences** (montrer qu'appliquer la thèse adverse mènerait à un résultat inacceptable)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Technique de réfutation",
+            "Principe",
+            "Exemple de réplique"
+          ],
+          "lignes": [
+            [
+              "**Contre-exemple**",
+              "Opposer un fait concret qui invalide une généralisation.",
+              "« Tu dis que les jeunes ne lisent plus ; pourtant les clubs de lecture et les salons du livre n'ont jamais accueilli autant de lycéens ! »"
+            ],
+            [
+              "**Concession + réfutation**",
+              "Valider une partie de l'idée adverse pour mieux la dépasser.",
+              "« Certes, l'intelligence artificielle fait gagner du temps, mais elle ne peut remplacer l'effort personnel de réflexion. »"
+            ],
+            [
+              "**Conséquence absurde**",
+              "Montrer l'excès ou le danger logique de la thèse adverse.",
+              "« Si l'on supprimait toute règle en classe sous prétexte de liberté, plus personne ne pourrait écouter ni apprendre. »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Construire la progression d'un dialogue argumentatif en production écrite"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour éviter un dialogue décousu ou répétitif, il faut organiser l'échange en **quatre temps progressifs** : 1) une brève **situation d'ouverture** qui introduit le thème ; 2) l'**exposé des deux positions** avec un premier argument chacun ; 3) le **cœur du débat** où chaque interlocuteur répond directement à l'autre (concession, contre-exemple, nuance) ; 4) une **clôture** (accord partiel, compromis ou désaccord respectueux qui laisse la réflexion ouverte)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Extrait modèle de dialogue argumentatif (le téléphone portable au lycée) :**\nÀ la sortie du lycée, Youssef et Amina débattent de l'interdiction du téléphone portable en classe.\n— Je trouve cette interdiction excessive, *affirma Youssef*. Le téléphone est un outil moderne qui permet de vérifier une date ou une définition en quelques secondes.\n— Je reconnais qu'il peut dépanner pour une recherche rapide, *concéda Amina*, mais reconnais aussi que les notifications détournent sans cesse notre attention du cours !\n— On pourrait simplement le mettre en mode silencieux, *rétorqua-t-il*.\n— En théorie, oui, *répondit-elle avec un sourire*. En pratique, l'expérience montre que la tentation de consulter les réseaux sociaux reste trop forte. Pourquoi ne pas réserver son usage à des ateliers encadrés par le professeur ?\n→ Chaque réplique rebondit sur la précédente, varie les verbes introducteurs et progresse vers une solution nuancée."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Bannir le dialogue de sourds (erreur vs correction) :**\n• *Dialogue de sourds (à éviter) :* « — Moi j'aime les voyages. — Moi je préfère rester chez moi. — Les voyages c'est bien. — Non, c'est fatigant. » → Aucune écoute, aucun argument développé.\n• *Vrai échange argumentatif :* « — Voyager ouvre l'esprit en nous confrontant à d'autres cultures. — C'est vrai, mais on peut aussi découvrir le monde par la lecture sans subir les coûts ni l'impact écologique des trajets. » → Reprise + concession + nouvel argument."
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges fréquents :**\n1. Évitez de transformer le débat en **querelle agressive** ou en insultes : l'argumentation repose sur des raisons, pas sur l'attaque personnelle (*argumentum ad hominem*).\n2. N'oubliez pas d'attribuer des **arguments solides aux deux camps** : si l'un des interlocuteurs est ridiculement faible, le débat perd tout intérêt.\n3. Soignez la **ponctuation du dialogue** (retour à la ligne, tiret cadratin, incise sans majuscule après virgule : *« ..., objecta-t-elle. »*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Un **dialogue argumentatif** confronte des thèses à travers des répliques qui s'écoutent et **rebondissent** l'une sur l'autre.\n• Respectez les codes : mise en situation brève, tirets à la ligne, **verbes introducteurs variés** (*objecter, concéder, rétorquer*).\n• Mobilisez la **concession** (*Certes..., mais...*), le **contre-exemple** et la **nuance** plutôt que le rejet brutal.\n• Terminez par un **compromis**, une nuance ou une ouverture qui montre que le débat a fait progresser la pensée."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "tc-dialogue-argumentatif-debat-ex-1",
+          "titre": "QCM : Les techniques du dialogue argumentatif",
+          "consigne": "Choisissez la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quel verbe introducteur convient le mieux lorsqu'un interlocuteur admet partiellement l'argument de l'autre ?",
+              "options": [
+                "Hurler",
+                "Concéder",
+                "Nier",
+                "Chuchoter"
+              ],
+              "reponse": 1,
+              "explication": "« Concéder » signifie reconnaître la validité partielle d'un argument adverse."
+            },
+            {
+              "enonce": "Quelle technique consiste à citer un fait précis qui contredit une affirmation trop générale de l'adversaire ?",
+              "options": [
+                "Le contre-exemple",
+                "La tautologie",
+                "L'ellipse narrative",
+                "La comparaison lyrique"
+              ],
+              "reponse": 0,
+              "explication": "Un seul contre-exemple pertinent suffit à remettre en cause une généralisation abusive."
+            },
+            {
+              "enonce": "Qu'appelle-t-on un « dialogue de sourds » en production écrite ?",
+              "options": [
+                "Un dialogue où les personnages chuchotent",
+                "Un échange où chaque interlocuteur répète sa position sans tenir compte des arguments de l'autre",
+                "Un débat conclu par un compromis",
+                "Un dialogue sans verbes introducteurs"
+              ],
+              "reponse": 1,
+              "explication": "Dans un vrai dialogue argumentatif, chaque réplique doit répondre et rebondir sur la précédente."
+            },
+            {
+              "enonce": "Quelle ponctuation d'incise est correcte dans un dialogue ?",
+              "options": [
+                "— Tu exagères. Objecta Salma.",
+                "— Tu exagères, objecta Salma.",
+                "— Tu exagères : Objecta Salma.",
+                "— Tu exagères ; Objecta Salma !"
+              ],
+              "reponse": 1,
+              "explication": "L'incise est précédée d'une virgule et commence par une minuscule, avec inversion du sujet (« objecta Salma »)."
+            },
+            {
+              "enonce": "Pourquoi est-il déconseillé d'attaquer la personne de son interlocuteur au lieu de ses idées ?",
+              "options": [
+                "Parce que cela rend le texte trop court",
+                "Parce que l'attaque personnelle ne prouve rien sur le fond et affaiblit la crédibilité du débat",
+                "Parce que le pronom « tu » est interdit",
+                "Parce que la réfutation est interdite au lycée"
+              ],
+              "reponse": 1,
+              "explication": "L'attaque personnelle (ad hominem) relève de la querelle et non de l'argumentation rationnelle."
+            }
+          ]
+        },
+        {
+          "id": "tc-dialogue-argumentatif-debat-ex-2",
+          "titre": "Texte à trous : Verbes introducteurs et formules de débat",
+          "consigne": "Complétez chaque phrase avec le mot précis qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "— Tu as raison sur le coût du projet, [concéda] Karim, mais ses bénéfices à long terme sont majeurs.",
+              "reponse": "concéda",
+              "acceptees": [
+                "concéda",
+                "conceda",
+                "reconnut",
+                "admit"
+              ],
+              "explication": "Le verbe « concéder » (ou « reconnaître / admettre ») introduit une concession partielle."
+            },
+            {
+              "enonce": "— Cet argument ne tient pas, [objecta] Nadia, car les chiffres officiels prouvent le contraire.",
+              "reponse": "objecta",
+              "acceptees": [
+                "objecta",
+                "rétorqua",
+                "retorqua",
+                "répliqua",
+                "repliqua"
+              ],
+              "explication": "« Objecter » (ou « rétorquer / répliquer ») introduit une réfutation directe."
+            },
+            {
+              "enonce": "Pour invalider l'idée que « tous les jeux vidéo isolent », on peut citer un [contre-exemple] comme les jeux coopératifs en équipe.",
+              "reponse": "contre-exemple",
+              "acceptees": [
+                "contre-exemple",
+                "contre exemple"
+              ],
+              "explication": "Le contre-exemple oppose un cas concret à une affirmation trop générale."
+            },
+            {
+              "enonce": "À la fin d'un débat constructif, les interlocuteurs peuvent parvenir à un [compromis] équilibré.",
+              "reponse": "compromis",
+              "acceptees": [
+                "compromis",
+                "accord"
+              ],
+              "explication": "Le compromis montre que l'échange d'arguments a permis de dépasser l'opposition initiale."
+            }
+          ]
+        },
+        {
+          "id": "tc-dialogue-argumentatif-debat-ex-3",
+          "titre": "Remise en ordre : Structurer un débat cohérent",
+          "consigne": "Replacez les répliques ou étapes dans l'ordre logique d'un dialogue argumentatif.",
+          "type": "remise_en_ordre",
+          "questions": [
+            {
+              "enonce": "Remettez dans l'ordre les quatre grandes étapes d'un dialogue argumentatif.",
+              "elements": [
+                "Clôture par une nuance, un compromis ou une ouverture",
+                "Mise en situation présentant les interlocuteurs et le thème du débat",
+                "Cœur du débat : concessions, contre-exemples et réfutations croisées",
+                "Exposé initial des deux thèses opposées avec un premier argument"
+              ],
+              "reponse": [
+                "Mise en situation présentant les interlocuteurs et le thème du débat",
+                "Exposé initial des deux thèses opposées avec un premier argument",
+                "Cœur du débat : concessions, contre-exemples et réfutations croisées",
+                "Clôture par une nuance, un compromis ou une ouverture"
+              ],
+              "explication": "Un débat progresse du cadre initial vers la confrontation approfondie, puis vers une sortie nuancée."
+            },
+            {
+              "enonce": "Reconstituez l'ordre logique de cet échange sur la lecture numérique.",
+              "elements": [
+                "— Tu n'as pas tort pour le côté pratique, concéda Lina, mais l'écran fatigue vite les yeux et favorise les distractions.",
+                "— Je trouve la liseuse bien plus pratique que le livre papier : on peut transporter cent romans dans son sac !",
+                "— Finalement, le livre papier reste idéal pour lire au calme chez soi, et la liseuse utile en voyage, conclut Omar.",
+                "— C'est vrai, mais une liseuse à encre électronique n'éblouit pas et ne reçoit pas de notifications, objecta Omar."
+              ],
+              "reponse": [
+                "— Je trouve la liseuse bien plus pratique que le livre papier : on peut transporter cent romans dans son sac !",
+                "— Tu n'as pas tort pour le côté pratique, concéda Lina, mais l'écran fatigue vite les yeux et favorise les distractions.",
+                "— C'est vrai, mais une liseuse à encre électronique n'éblouit pas et ne reçoit pas de notifications, objecta Omar.",
+                "— Finalement, le livre papier reste idéal pour lire au calme chez soi, et la liseuse utile en voyage, conclut Omar."
+              ],
+              "explication": "Chaque réplique répond directement à la précédente avant d'aboutir à un compromis final."
+            },
+            {
+              "enonce": "Ordonnez les étapes d'une réplique qui utilise la concession puis la réfutation.",
+              "elements": [
+                "Illustrer sa propre position par un exemple précis",
+                "Introduire l'objection par un connecteur (« mais », « cependant »)",
+                "Reconnaître une part de vérité dans l'argument adverse (« Certes... »)",
+                "Présenter un argument plus décisif en faveur de sa thèse"
+              ],
+              "reponse": [
+                "Reconnaître une part de vérité dans l'argument adverse (« Certes... »)",
+                "Introduire l'objection par un connecteur (« mais », « cependant »)",
+                "Présenter un argument plus décisif en faveur de sa thèse",
+                "Illustrer sa propre position par un exemple précis"
+              ],
+              "explication": "La concession ouvre l'écoute, le connecteur opère la bascule, puis l'argument et l'exemple emportent l'adhésion."
+            },
+            {
+              "enonce": "Ordonnez cet échange sur le sport obligatoire au lycée.",
+              "elements": [
+                "— Justement, en variant les disciplines (natation, gymnastique, sports collectifs), chacun trouve sa place, répondit-il.",
+                "— Le sport obligatoire est essentiel : il préserve la santé et apprend l'esprit d'équipe.",
+                "— Je suis d'accord sur ses bienfaits, mais certains élèves sont découragés par la compétition et les notes.",
+                "— Si l'évaluation valorise surtout les progrès personnels plutôt que la performance pure, j'y adhère pleinement !"
+              ],
+              "reponse": [
+                "— Le sport obligatoire est essentiel : il préserve la santé et apprend l'esprit d'équipe.",
+                "— Je suis d'accord sur ses bienfaits, mais certains élèves sont découragés par la compétition et les notes.",
+                "— Justement, en variant les disciplines (natation, gymnastique, sports collectifs), chacun trouve sa place, répondit-il.",
+                "— Si l'évaluation valorise surtout les progrès personnels plutôt que la performance pure, j'y adhère pleinement !"
+              ],
+              "explication": "Thèse initiale → concession + réserve → réponse ciblée → accord nuancé."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tc-compte-rendu-synthese",
+      "categorie": "methode",
+      "titre": "Le compte rendu de lecture et la fiche d’œuvre littéraire",
+      "niveau": "Tronc Commun",
+      "aValider": false,
+      "competence": "production_ecrite",
+      "tags": [
+        "compte rendu",
+        "fiche de lecture",
+        "synthese",
+        "oeuvre integrale",
+        "methode"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Tout au long du Tronc Commun, l'élève étudie des **œuvres intégrales** (nouvelles réalistes de Maupassant, nouvelle fantastique de Gautier ou Mérimée, comédie classique de Molière). Savoir rédiger une **fiche de lecture** structurée et un **compte rendu de lecture** synthétique permet non seulement de retenir l'essentiel d'une œuvre, mais aussi de mobiliser des **exemples littéraires précis** dans les devoirs d'argumentation et les examens futurs."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Distinguer le résumé, la fiche de lecture et le compte rendu"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ces trois exercices méthodologiques répondent à des objectifs différents. Le **résumé** se limite à condenser fidèlement le fil du texte sans commentaire personnel. La **fiche de lecture** est un outil synthétique et organisé en rubriques (identité de l'œuvre, personnages, structure, thèmes, citations) destiné à la révision. Le **compte rendu de lecture**, quant à lui, est un **texte rédigé** qui présente l'œuvre objectivement avant de formuler un **avis critique argumenté**."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Exercice",
+            "Forme attendue",
+            "Présence d'un avis personnel ?",
+            "Usage principal"
+          ],
+          "lignes": [
+            [
+              "**Résumé**",
+              "Texte continu, fidèle à l'ordre du texte source.",
+              "**Non** (objectivité stricte, pas de jugement).",
+              "Contracter un texte ou une intrigue."
+            ],
+            [
+              "**Fiche de lecture**",
+              "Rubriques structurées (listes, tableaux, citations).",
+              "Courte appréciation finale facultative.",
+              "Mémoriser une œuvre intégrale pour les contrôles."
+            ],
+            [
+              "**Compte rendu de lecture**",
+              "Texte entièrement rédigé (introduction, synthèse, critique).",
+              "**Oui** dans la partie finale (jugement nuancé et justifié).",
+              "Présenter et évaluer une œuvre à un lecteur."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les rubriques indispensables d'une fiche d'œuvre littéraire"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une bonne **fiche de lecture** tient sur une à deux pages claires et couvre cinq axes : 1) la **carte d'identité de l'œuvre** (titre souligné ou en italique, auteur, dates de vie, année de publication, genre, courant littéraire) ; 2) le **cadre spatio-temporel** ; 3) le **système des personnages** (statut, portrait moral, relations) ; 4) le **résumé structuré** (selon le schéma narratif ou par actes au théâtre) ; 5) les **thèmes majeurs, registres et 3 à 5 citations clés**."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Rubrique de la fiche",
+            "Éléments précis à renseigner",
+            "Application : *Le Bourgeois gentilhomme* (Molière)"
+          ],
+          "lignes": [
+            [
+              "**Identité**",
+              "Auteur, date, genre, mouvement littéraire.",
+              "Molière (1622-1673), 1670, comédie-ballet, classicisme."
+            ],
+            [
+              "**Personnages clés**",
+              "Protagoniste, adjuvants, opposants, liens.",
+              "M. Jourdain (bourgeois vaniteux), Mme Jourdain (bon sens), Lucile et Cléonte (amoureux), Covielle (valet rusé), Dorante (noble profiteur)."
+            ],
+            [
+              "**Intrigue / Structure**",
+              "5 actes (théâtre) ou schéma narratif (récit).",
+              "Obsession de noblesse → refus du mariage de Lucile → ruse de la turquerie (Mamamouchi) → mariage final."
+            ],
+            [
+              "**Thèmes & Registres**",
+              "Enjeux moraux/sociaux et tonalités.",
+              "Critique de la vanité sociale, tromperie, pouvoir de l'argent ; registre comique et satirique."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour élaborer une fiche fiable, il est recommandé de **lire crayon en main** : relevez au fil des chapitres les noms exacts des personnages, les lieux importants, les tournants de l'action et quelques phrases marquantes (avec le numéro de page). Ce travail progressif évite de tout relire à la veille du contrôle."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Rédiger un compte rendu de lecture objectif puis critique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **compte rendu de lecture** suit une progression rigoureuse en trois parties. L'**introduction** présente l'auteur, le titre, la date, le genre et le thème central. Le **développement objectif** synthétise l'intrigue (au **présent de narration**, sans tout dévoiler s'il s'agit d'inciter à lire, ou de manière complète en contexte scolaire) puis analyse les thèmes et l'écriture de l'auteur. Enfin, la **conclusion critique** expose un **point de vue personnel argumenté** (*ce qui a plu, surpris ou interpellé, en s'appuyant sur des aspects précis du texte*)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans la partie critique, l'élève montre sa maturité de lecteur en mobilisant un **vocabulaire appréciatif précis** (*captivant, poignant, ironique, vraisemblable, rythmé, original*) et en justifiant chaque jugement par un élément concret de l'œuvre (la construction du suspense, la psychologie d'un personnage, la portée morale ou sociale, l'efficacité de la chute)."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Modèle d'introduction et de bilan critique (*La Parure*, Guy de Maupassant) :**\n• *Introduction :* « Publiée en 1884, *La Parure* est une célèbre nouvelle réaliste de Guy de Maupassant qui met en scène les conséquences tragiques de la vanité sociale à travers le destin de Mathilde Loisel, jeune femme modeste rêvant de luxe. »\n• *Appréciation critique argumentée :* « Cette nouvelle séduit par son rythme resserré et la cruauté ironique de sa **chute finale** : en une seule réplique, Maupassant révèle que le collier était faux, condamnant implicitement les illusions superficielles de la société bourgeoise du XIXe siècle. »"
+        },
+        {
+          "type": "exemple",
+          "texte": "**Formuler un avis nuancé (à éviter vs à privilégier) :**\n• *À éviter (vague et familier) :* « J'ai trop aimé ce livre parce que c'est super bien et pas ennuyeux. »\n• *À privilégier (précis et argumenté) :* « L'œuvre retient l'attention par la vivacité des dialogues comiques et la justesse psychologique des personnages, même si la scène de la turquerie peut paraître longue à la lecture sans la mise en scène. »"
+        },
+        {
+          "type": "piege",
+          "texte": "**Pièges fréquents :**\n1. Rédigez toujours le résumé de l'intrigue au **présent de narration** (et non en mélangeant présent, imparfait et passé composé).\n2. N'écrivez jamais un simple « j'ai aimé / je n'ai pas aimé » sans justification : appuyez toujours votre jugement sur des **critères littéraires** (style, rythme, personnages, suspense, portée morale).\n3. Pensez à **souligner** le titre de l'œuvre à la main (ou à le mettre en *italique* à l'ordinateur) : *La Ficelle*, *Le Chevalier double*."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Fiche de lecture** = outil structuré de révision (identité, personnages, structure, thèmes, citations).\n• **Compte rendu de lecture** = texte rédigé combinant **présentation objective** (au présent de narration) et **avis critique argumenté**.\n• Un bon avis personnel s'appuie toujours sur des **éléments précis** de l'œuvre (personnages, chute, registre, style, thèmes).\n• N'oubliez pas les conventions : titre souligné/en italique, orthographe exacte des noms d'auteurs et de personnages."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "tc-compte-rendu-synthese-ex-1",
+          "titre": "QCM : Maîtriser la fiche et le compte rendu de lecture",
+          "consigne": "Choisissez la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quel temps verbal privilégie-t-on pour résumer l'intrigue d'une œuvre dans un compte rendu de lecture ?",
+              "options": [
+                "Le futur antérieur",
+                "Le présent de narration",
+                "Le passé antérieur",
+                "Le conditionnel passé"
+              ],
+              "reponse": 1,
+              "explication": "Par convention méthodologique, le résumé d'une œuvre littéraire se rédige au présent de narration."
+            },
+            {
+              "enonce": "Quelle différence majeure distingue le compte rendu de lecture du simple résumé ?",
+              "options": [
+                "Le compte rendu ne mentionne pas l'auteur",
+                "Le compte rendu comporte une présentation structurée et un avis critique argumenté",
+                "Le compte rendu doit être plus long que le livre original",
+                "Le compte rendu est toujours écrit sous forme de poème"
+              ],
+              "reponse": 1,
+              "explication": "Contrairement au résumé strictement neutre, le compte rendu présente l'œuvre puis exprime un jugement personnel justifié."
+            },
+            {
+              "enonce": "Dans une copie manuscrite, comment doit-on présenter le titre d'une œuvre intégrale (ex. : Le Bourgeois gentilhomme) ?",
+              "options": [
+                "En le soulignant",
+                "En l'écrivant entièrement en majuscules sans ponctuation",
+                "Entre parenthèses",
+                "Sans aucune marque particulière"
+              ],
+              "reponse": 0,
+              "explication": "Le titre d'une œuvre se souligne à la main et se met en italique sur ordinateur."
+            },
+            {
+              "enonce": "Parmi ces appréciations finales, laquelle est la plus pertinente dans un compte rendu ?",
+              "options": [
+                "Ce livre est nul parce qu'il est vieux.",
+                "J'ai beaucoup aimé, c'est génial.",
+                "La nouvelle frappe par la progression de l'angoisse et la fin ouverte qui maintient le doute fantastique.",
+                "Je recommande ce livre car il a 120 pages."
+              ],
+              "reponse": 2,
+              "explication": "Cette formulation justifie l'appréciation par des critères littéraires précis (progression, chute ouverte, registre)."
+            },
+            {
+              "enonce": "Quel élément appartient à la « carte d'identité » d'une œuvre dans une fiche de lecture ?",
+              "options": [
+                "La liste des devoirs de la semaine",
+                "Le titre, l'auteur, la date de publication, le genre et le courant littéraire",
+                "Le nombre exact de virgules dans le chapitre 1",
+                "La note personnelle de l'élève uniquement"
+              ],
+              "reponse": 1,
+              "explication": "La carte d'identité rassemble les repères bibliographiques et littéraires essentiels de l'œuvre."
+            }
+          ]
+        },
+        {
+          "id": "tc-compte-rendu-synthese-ex-2",
+          "titre": "Vrai ou Faux : Conventions du compte rendu et de la fiche",
+          "consigne": "Indiquez si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Dans une fiche de lecture, il est utile de relever 3 à 5 citations courtes et significatives de l'œuvre.",
+              "reponse": true,
+              "explication": "Vrai. Quelques citations bien choisies enrichissent considérablement les analyses et dissertations futures."
+            },
+            {
+              "enonce": "Un compte rendu de lecture doit recopier mot pour mot la quatrième de couverture du livre.",
+              "reponse": false,
+              "explication": "Faux. Le compte rendu doit être rédigé avec les propres mots de l'élève à partir de sa lecture effective."
+            },
+            {
+              "enonce": "Dans la partie objective du compte rendu, on situe l'œuvre (auteur, date, genre) avant d'en synthétiser le contenu.",
+              "reponse": true,
+              "explication": "Vrai. La présentation bibliographique ouvre toujours le compte rendu."
+            },
+            {
+              "enonce": "Il est interdit d'exprimer la moindre réserve ou nuance dans l'avis critique d'un compte rendu.",
+              "reponse": false,
+              "explication": "Faux. Un avis critique nuancé (qualités + limites éventuelles justifiées) est au contraire très valorisé."
+            },
+            {
+              "enonce": "Dans un résumé d'œuvre, on doit éviter de raconter chaque petit détail secondaire pour dégager les étapes essentielles.",
+              "reponse": true,
+              "explication": "Vrai. L'esprit de synthèse consiste à sélectionner les actions structurantes (schéma narratif)."
+            }
+          ]
+        },
+        {
+          "id": "tc-compte-rendu-synthese-ex-3",
+          "titre": "Remise en ordre : Organiser un compte rendu de lecture",
+          "consigne": "Replacez chaque série d'éléments dans l'ordre méthodologique logique.",
+          "type": "remise_en_ordre",
+          "questions": [
+            {
+              "enonce": "Remettez dans l'ordre les quatre parties d'un compte rendu de lecture rédigé.",
+              "elements": [
+                "Avis critique personnel argumenté et ouverture",
+                "Introduction : présentation de l'auteur, du titre, de la date et du genre",
+                "Analyse des thèmes majeurs, des personnages et des procédés d'écriture",
+                "Synthèse objective de l'intrigue au présent de narration"
+              ],
+              "reponse": [
+                "Introduction : présentation de l'auteur, du titre, de la date et du genre",
+                "Synthèse objective de l'intrigue au présent de narration",
+                "Analyse des thèmes majeurs, des personnages et des procédés d'écriture",
+                "Avis critique personnel argumenté et ouverture"
+              ],
+              "explication": "On part toujours du général et de l'objectif (présentation, intrigue, thèmes) avant de livrer son jugement critique."
+            },
+            {
+              "enonce": "Ordonnez les rubriques d'une fiche d'œuvre littéraire efficace.",
+              "elements": [
+                "Citations clés et appréciation synthétique",
+                "Carte d'identité de l'œuvre (titre, auteur, date, genre, courant)",
+                "Résumé structuré (schéma narratif ou actes)",
+                "Cadre spatio-temporel et système des personnages"
+              ],
+              "reponse": [
+                "Carte d'identité de l'œuvre (titre, auteur, date, genre, courant)",
+                "Cadre spatio-temporel et système des personnages",
+                "Résumé structuré (schéma narratif ou actes)",
+                "Citations clés et appréciation synthétique"
+              ],
+              "explication": "Cette progression facilite la mémorisation rapide avant un contrôle ou un examen."
+            },
+            {
+              "enonce": "Remettez dans l'ordre le résumé de *La Parure* (Maupassant) au présent de narration.",
+              "elements": [
+                "Dix ans plus tard, Mathilde apprend avec stupeur que le bijou emprunté était faux.",
+                "Mathilde Loisel, épouse d'un modeste employé, rêve d'une vie luxueuse.",
+                "Après la soirée, elle constate la perte de la parure et s'endette pour la remplacer.",
+                "Invitée à un bal ministériel, elle emprunte un superbe collier de diamants à son amie Mme Forestier."
+              ],
+              "reponse": [
+                "Mathilde Loisel, épouse d'un modeste employé, rêve d'une vie luxueuse.",
+                "Invitée à un bal ministériel, elle emprunte un superbe collier de diamants à son amie Mme Forestier.",
+                "Après la soirée, elle constate la perte de la parure et s'endette pour la remplacer.",
+                "Dix ans plus tard, Mathilde apprend avec stupeur que le bijou emprunté était faux."
+              ],
+              "explication": "Situation initiale → élément déclencheur → péripéties → chute finale."
+            },
+            {
+              "enonce": "Ordonnez les étapes de préparation avant de rédiger son compte rendu.",
+              "elements": [
+                "Rédiger au propre au présent de narration puis relire l'orthographe",
+                "Lire l'œuvre intégrale crayon en main en notant les passages marquants",
+                "Dégager les thèmes principaux et préparer deux arguments pour son avis personnel",
+                "Classer ses notes (personnages, étapes de l'intrigue, citations)"
+              ],
+              "reponse": [
+                "Lire l'œuvre intégrale crayon en main en notant les passages marquants",
+                "Classer ses notes (personnages, étapes de l'intrigue, citations)",
+                "Dégager les thèmes principaux et préparer deux arguments pour son avis personnel",
+                "Rédiger au propre au présent de narration puis relire l'orthographe"
+              ],
+              "explication": "La lecture active, le tri des notes et la préparation des arguments précèdent la rédaction."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

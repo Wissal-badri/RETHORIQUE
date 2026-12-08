@@ -2,12 +2,17 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../models/niveau.dart';
 import '../services/data_service.dart';
+import '../services/error_notebook_service.dart';
 import '../services/storage_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/circular_progress_gold.dart';
 import '../widgets/ornament_divider.dart';
+import '../widgets/theme_picker_sheet.dart';
 import 'a_propos_screen.dart';
+import 'carnet_erreurs_screen.dart';
+import 'global_search_screen.dart';
 import 'guide_screen.dart';
+import 'mes_revisions_screen.dart';
 import 'niveau_screen.dart';
 import 'schemas_gallery_screen.dart';
 
@@ -69,15 +74,22 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
 
   @override
   Widget build(BuildContext context) {
+    final rc = context.rc;
     final storage = Provider.of<StorageService>(context);
+    final notebook = Provider.of<ErrorNotebookService>(context);
 
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: rc.background,
       appBar: AppBar(
         title: const Text('Rhétorique'),
         actions: [
           IconButton(
-            icon: const Icon(Icons.auto_stories_outlined, color: AppColors.goldLight),
+            icon: Icon(Icons.palette_outlined, color: rc.goldLight),
+            tooltip: 'Thème de lecture',
+            onPressed: () => ThemePickerSheet.show(context),
+          ),
+          IconButton(
+            icon: Icon(Icons.auto_stories_outlined, color: rc.goldLight),
             tooltip: 'Guide d’utilisation',
             onPressed: () {
               Navigator.push(
@@ -87,7 +99,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
             },
           ),
           IconButton(
-            icon: const Icon(Icons.info_outline, color: AppColors.goldLight),
+            icon: Icon(Icons.info_outline, color: rc.goldLight),
             tooltip: 'À propos',
             onPressed: () {
               Navigator.push(
@@ -122,13 +134,13 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                                 child: Align(
                                   alignment: Alignment.centerLeft,
                                   widthFactor: _revealAnim.value,
-                                  child: const Text(
+                                  child: Text(
                                     'Rhétorique',
                                     style: TextStyle(
                                       fontFamily: AppTheme.fontPinyon,
                                       fontSize: 64,
                                       fontWeight: FontWeight.bold,
-                                      color: AppColors.navy,
+                                      color: rc.primaryText,
                                       height: 1.1,
                                     ),
                                   ),
@@ -139,25 +151,25 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                           FadeTransition(
                             opacity: _fadeSubtitleAnim,
                             child: Column(
-                              children: const [
-                                SizedBox(height: 4),
+                              children: [
+                                const SizedBox(height: 4),
                                 Text(
                                   '« L’art de Molière »',
                                   style: TextStyle(
                                     fontFamily: AppTheme.fontTinos,
                                     fontSize: 20,
                                     fontStyle: FontStyle.italic,
-                                    color: AppColors.gold,
+                                    color: rc.gold,
                                     letterSpacing: 0.8,
                                   ),
                                 ),
-                                SizedBox(height: 8),
+                                const SizedBox(height: 8),
                                 Text(
                                   'Par BADRI Chakib, professeur de français',
                                   style: TextStyle(
                                     fontFamily: AppTheme.fontTinos,
                                     fontSize: 13,
-                                    color: AppColors.ink,
+                                    color: rc.ink,
                                     fontWeight: FontWeight.w500,
                                   ),
                                 ),
@@ -170,11 +182,88 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                     const OrnamentDivider(symbol: '❦', width: 220),
                     const SizedBox(height: 8),
 
+                    // Barre de recherche globale multi-niveaux (Phase 1.4)
+                    GestureDetector(
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(builder: (_) => const GlobalSearchScreen()),
+                        );
+                      },
+                      child: Container(
+                        margin: const EdgeInsets.only(bottom: 14),
+                        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+                        decoration: BoxDecoration(
+                          color: rc.surfaceElevated,
+                          borderRadius: BorderRadius.circular(12),
+                          border: Border.all(color: rc.border, width: 1.2),
+                        ),
+                        child: Row(
+                          children: [
+                            Icon(Icons.search, color: rc.gold, size: 20),
+                            const SizedBox(width: 10),
+                            Expanded(
+                              child: Text(
+                                'Rechercher dans tous les niveaux…',
+                                style: TextStyle(
+                                  fontFamily: AppTheme.fontTinos,
+                                  fontSize: 14,
+                                  fontStyle: FontStyle.italic,
+                                  color: rc.ink.withValues(alpha: 0.6),
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+
+                    // Accès rapides : Mes révisions & Carnet d'erreurs (Phase 1.2 & 1.3)
+                    Row(
+                      children: [
+                        Expanded(
+                          child: _buildQuickToolCard(
+                            context,
+                            icon: Icons.bookmark_rounded,
+                            title: 'Mes révisions',
+                            subtitle: '${storage.favorites.length} fav. • ${storage.notes.length} notes',
+                            rc: rc,
+                            onTap: () {
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(builder: (_) => const MesRevisionsScreen()),
+                              );
+                            },
+                          ),
+                        ),
+                        const SizedBox(width: 10),
+                        Expanded(
+                          child: _buildQuickToolCard(
+                            context,
+                            icon: Icons.fact_check_outlined,
+                            title: 'Carnet d’erreurs',
+                            subtitle: notebook.count == 0
+                                ? 'Aucune erreur'
+                                : '${notebook.count} à retravailler',
+                            rc: rc,
+                            badgeCount: notebook.count,
+                            onTap: () {
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(builder: (_) => const CarnetErreursScreen()),
+                              );
+                            },
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 12),
+
                     // Carte d'accès au Guide du Lecteur (style livre)
                     Container(
                       margin: const EdgeInsets.only(bottom: 10),
                       child: Material(
-                        color: AppColors.navy,
+                        color: rc.navy,
                         borderRadius: BorderRadius.circular(14),
                         child: InkWell(
                           borderRadius: BorderRadius.circular(14),
@@ -188,7 +277,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
                             decoration: BoxDecoration(
                               borderRadius: BorderRadius.circular(14),
-                              border: Border.all(color: AppColors.gold, width: 1.2),
+                              border: Border.all(color: rc.gold, width: 1.2),
                             ),
                             child: Row(
                               children: [
@@ -196,11 +285,11 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                                   width: 42,
                                   height: 42,
                                   decoration: BoxDecoration(
-                                    color: AppColors.gold.withValues(alpha: 0.18),
+                                    color: rc.gold.withValues(alpha: 0.18),
                                     borderRadius: BorderRadius.circular(10),
-                                    border: Border.all(color: AppColors.goldLight.withValues(alpha: 0.7)),
+                                    border: Border.all(color: rc.goldLight.withValues(alpha: 0.7)),
                                   ),
-                                  child: const Icon(Icons.auto_stories_outlined, color: AppColors.goldLight, size: 22),
+                                  child: Icon(Icons.auto_stories_outlined, color: rc.goldLight, size: 22),
                                 ),
                                 const SizedBox(width: 14),
                                 Expanded(
@@ -229,7 +318,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                                     ],
                                   ),
                                 ),
-                                const Icon(Icons.chevron_right_rounded, color: AppColors.goldLight, size: 24),
+                                Icon(Icons.chevron_right_rounded, color: rc.goldLight, size: 24),
                               ],
                             ),
                           ),
@@ -241,7 +330,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                     Container(
                       margin: const EdgeInsets.only(bottom: 18),
                       child: Material(
-                        color: AppColors.card,
+                        color: rc.card,
                         borderRadius: BorderRadius.circular(14),
                         child: InkWell(
                           borderRadius: BorderRadius.circular(14),
@@ -255,7 +344,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
                             decoration: BoxDecoration(
                               borderRadius: BorderRadius.circular(14),
-                              border: Border.all(color: AppColors.gold, width: 1.2),
+                              border: Border.all(color: rc.gold, width: 1.2),
                             ),
                             child: Row(
                               children: [
@@ -263,24 +352,24 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                                   width: 42,
                                   height: 42,
                                   decoration: BoxDecoration(
-                                    color: AppColors.navy.withValues(alpha: 0.08),
+                                    color: rc.primaryText.withValues(alpha: 0.08),
                                     borderRadius: BorderRadius.circular(10),
-                                    border: Border.all(color: AppColors.gold.withValues(alpha: 0.7)),
+                                    border: Border.all(color: rc.gold.withValues(alpha: 0.7)),
                                   ),
-                                  child: const Icon(Icons.account_tree_outlined, color: AppColors.navy, size: 22),
+                                  child: Icon(Icons.account_tree_outlined, color: rc.primaryText, size: 22),
                                 ),
                                 const SizedBox(width: 14),
                                 Expanded(
                                   child: Column(
                                     crossAxisAlignment: CrossAxisAlignment.start,
                                     children: [
-                                      const Text(
+                                      Text(
                                         'Schémas & Diagrammes interactifs',
                                         style: TextStyle(
                                           fontFamily: AppTheme.fontTinos,
                                           fontSize: 16,
                                           fontWeight: FontWeight.bold,
-                                          color: AppColors.navy,
+                                          color: rc.primaryText,
                                         ),
                                       ),
                                       const SizedBox(height: 2),
@@ -290,13 +379,13 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                                           fontFamily: AppTheme.fontTinos,
                                           fontSize: 12.5,
                                           fontStyle: FontStyle.italic,
-                                          color: AppColors.ink.withValues(alpha: 0.78),
+                                          color: rc.ink.withValues(alpha: 0.78),
                                         ),
                                       ),
                                     ],
                                   ),
                                 ),
-                                const Icon(Icons.chevron_right_rounded, color: AppColors.gold, size: 24),
+                                Icon(Icons.chevron_right_rounded, color: rc.gold, size: 24),
                               ],
                             ),
                           ),
@@ -304,7 +393,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                       ),
                     ),
 
-                    const Text(
+                    Text(
                       'CHOISISSEZ VOTRE NIVEAU D’ÉTUDE',
                       textAlign: TextAlign.center,
                       style: TextStyle(
@@ -312,13 +401,13 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                         fontSize: 12,
                         fontWeight: FontWeight.bold,
                         letterSpacing: 1.5,
-                        color: AppColors.navy,
+                        color: rc.primaryText,
                       ),
                     ),
                     const SizedBox(height: 14),
 
                     // Section Collège
-                    _buildSectionHeader('CYCLE COLLÉGIAL'),
+                    _buildSectionHeader(rc, 'CYCLE COLLÉGIAL'),
                     ..._niveaux
                         .where((n) => ['1ac', '2ac', '3ac'].contains(n.code))
                         .map((niveau) {
@@ -327,13 +416,13 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                           .toList();
                       final progress = storage.getLeconProgress(niveau.code, allExIds);
                       final double pct = (progress['pct'] as double?) ?? 0.0;
-                      return _buildNiveauCard(context, niveau, pct);
+                      return _buildNiveauCard(context, rc, niveau, pct);
                     }),
 
                     const SizedBox(height: 8),
 
                     // Section Lycée
-                    _buildSectionHeader('CYCLE SECONDAIRE QUALIFIANT (LYCÉE)'),
+                    _buildSectionHeader(rc, 'CYCLE SECONDAIRE QUALIFIANT (LYCÉE)'),
                     ..._niveaux
                         .where((n) => ['tc', '1bac'].contains(n.code))
                         .map((niveau) {
@@ -342,7 +431,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                           .toList();
                       final progress = storage.getLeconProgress(niveau.code, allExIds);
                       final double pct = (progress['pct'] as double?) ?? 0.0;
-                      return _buildNiveauCard(context, niveau, pct);
+                      return _buildNiveauCard(context, rc, niveau, pct);
                     }),
 
                     const SizedBox(height: 16),
@@ -350,12 +439,12 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                     Container(
                       padding: const EdgeInsets.all(16),
                       decoration: BoxDecoration(
-                        color: AppColors.card,
+                        color: rc.card,
                         borderRadius: BorderRadius.circular(10),
-                        border: Border.all(color: AppColors.border),
+                        border: Border.all(color: rc.border),
                       ),
                       child: Column(
-                        children: const [
+                        children: [
                           Text(
                             '« La parole a été donnée à l’homme pour exprimer ses pensées. »',
                             textAlign: TextAlign.center,
@@ -363,16 +452,16 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                               fontFamily: AppTheme.fontTinos,
                               fontSize: 14,
                               fontStyle: FontStyle.italic,
-                              color: AppColors.navy,
+                              color: rc.primaryText,
                             ),
                           ),
-                          SizedBox(height: 4),
+                          const SizedBox(height: 4),
                           Text(
                             '— Molière',
                             style: TextStyle(
                               fontSize: 12,
                               fontWeight: FontWeight.bold,
-                              color: AppColors.gold,
+                              color: rc.gold,
                             ),
                           ),
                         ],
@@ -385,7 +474,68 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
     );
   }
 
-  Widget _buildSectionHeader(String titre) {
+  Widget _buildQuickToolCard(
+    BuildContext context, {
+    required IconData icon,
+    required String title,
+    required String subtitle,
+    required RhetoriqueColors rc,
+    required VoidCallback onTap,
+    int badgeCount = 0,
+  }) {
+    return Material(
+      color: rc.card,
+      borderRadius: BorderRadius.circular(12),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(12),
+        onTap: onTap,
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(12),
+            border: Border.all(color: rc.border, width: 1.1),
+          ),
+          child: Row(
+            children: [
+              Icon(icon, color: rc.gold, size: 22),
+              const SizedBox(width: 9),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      title,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        fontFamily: AppTheme.fontTinos,
+                        fontSize: 14,
+                        fontWeight: FontWeight.bold,
+                        color: rc.primaryText,
+                      ),
+                    ),
+                    Text(
+                      subtitle,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        fontFamily: AppTheme.fontTinos,
+                        fontSize: 11.5,
+                        color: badgeCount > 0 ? rc.error : rc.ink.withValues(alpha: 0.72),
+                        fontWeight: badgeCount > 0 ? FontWeight.bold : FontWeight.normal,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildSectionHeader(RhetoriqueColors rc, String titre) {
     return Padding(
       padding: const EdgeInsets.only(top: 8.0, bottom: 12.0),
       child: Row(
@@ -394,37 +544,37 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
             width: 4,
             height: 16,
             decoration: BoxDecoration(
-              color: AppColors.gold,
+              color: rc.gold,
               borderRadius: BorderRadius.circular(2),
             ),
           ),
           const SizedBox(width: 8),
           Text(
             titre,
-            style: const TextStyle(
+            style: TextStyle(
               fontFamily: AppTheme.fontTinos,
               fontSize: 12,
               fontWeight: FontWeight.bold,
               letterSpacing: 1.2,
-              color: AppColors.navy,
+              color: rc.primaryText,
             ),
           ),
           const SizedBox(width: 8),
-          const Expanded(
-            child: Divider(color: AppColors.border, thickness: 1.0),
+          Expanded(
+            child: Divider(color: rc.border, thickness: 1.0),
           ),
         ],
       ),
     );
   }
 
-  Widget _buildNiveauCard(BuildContext context, Niveau niveau, double progressionPct) {
+  Widget _buildNiveauCard(BuildContext context, RhetoriqueColors rc, Niveau niveau, double progressionPct) {
     final bool estDisponible = niveau.lecons.isNotEmpty;
 
     return Container(
       margin: const EdgeInsets.only(bottom: 14.0),
       child: Material(
-        color: AppColors.card,
+        color: rc.card,
         borderRadius: BorderRadius.circular(14),
         child: InkWell(
           borderRadius: BorderRadius.circular(14),
@@ -441,7 +591,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                   ScaffoldMessenger.of(context).showSnackBar(
                     SnackBar(
                       content: Text('Le niveau ${niveau.nom} sera bientôt disponible.'),
-                      backgroundColor: AppColors.navy,
+                      backgroundColor: rc.navy,
                     ),
                   );
                 },
@@ -449,10 +599,10 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
             padding: const EdgeInsets.all(18),
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(14),
-              border: Border.all(color: AppColors.border, width: 1.2),
+              border: Border.all(color: rc.border, width: 1.2),
               boxShadow: [
                 BoxShadow(
-                  color: AppColors.gold.withValues(alpha: 0.06),
+                  color: rc.gold.withValues(alpha: 0.06),
                   blurRadius: 10,
                   offset: const Offset(0, 4),
                 ),
@@ -471,11 +621,11 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                     children: [
                       Text(
                         niveau.nom,
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontFamily: AppTheme.fontTinos,
                           fontSize: 18,
                           fontWeight: FontWeight.bold,
-                          color: AppColors.navy,
+                          color: rc.primaryText,
                         ),
                       ),
                       const SizedBox(height: 4),
@@ -485,7 +635,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                             : 'Bientôt disponible',
                         style: TextStyle(
                           fontSize: 13,
-                          color: estDisponible ? AppColors.gold : AppColors.ink.withValues(alpha: 0.6),
+                          color: estDisponible ? rc.gold : rc.ink.withValues(alpha: 0.6),
                           fontWeight: FontWeight.w600,
                         ),
                       ),
@@ -496,17 +646,17 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
                           fontSize: 12,
-                          color: AppColors.ink.withValues(alpha: 0.75),
+                          color: rc.ink.withValues(alpha: 0.75),
                           height: 1.3,
                         ),
                       ),
                     ],
                   ),
                 ),
-                const Icon(
+                Icon(
                   Icons.arrow_forward_ios,
                   size: 16,
-                  color: AppColors.gold,
+                  color: rc.gold,
                 ),
               ],
             ),

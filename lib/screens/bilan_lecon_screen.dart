@@ -13,6 +13,7 @@ class BilanLeconScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final rc = context.rc;
     final storage = Provider.of<StorageService>(context);
 
     int totalScore = 0;
@@ -36,7 +37,7 @@ class BilanLeconScreen extends StatelessWidget {
     final bool reussi = pctGlobal >= 80.0;
 
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: rc.background,
       appBar: AppBar(
         title: const Text('Bilan de la leçon'),
         automaticallyImplyLeading: false,
@@ -58,11 +59,11 @@ class BilanLeconScreen extends StatelessWidget {
                   Text(
                     lecon.titre,
                     textAlign: TextAlign.center,
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 22,
                       fontWeight: FontWeight.bold,
-                      color: AppColors.navy,
+                      color: rc.primaryText,
                     ),
                   ),
                   const SizedBox(height: 6),
@@ -74,7 +75,7 @@ class BilanLeconScreen extends StatelessWidget {
                     style: TextStyle(
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 14,
-                      color: reussi ? AppColors.success : AppColors.ink,
+                      color: reussi ? rc.success : rc.ink,
                       fontWeight: FontWeight.w600,
                     ),
                   ),
@@ -84,14 +85,14 @@ class BilanLeconScreen extends StatelessWidget {
             const OrnamentDivider(symbol: '✦', width: 200),
             const SizedBox(height: 10),
 
-            const Text(
+            Text(
               'RÉCAPITULATIF PAR EXERCICE',
               style: TextStyle(
                 fontFamily: AppTheme.fontTinos,
                 fontSize: 13,
                 fontWeight: FontWeight.bold,
                 letterSpacing: 1.0,
-                color: AppColors.gold,
+                color: rc.gold,
               ),
             ),
             const SizedBox(height: 12),
@@ -99,16 +100,16 @@ class BilanLeconScreen extends StatelessWidget {
             ...exScores.map((item) {
               final pct = item['pct'] as double;
               final Color col = pct >= 80.0
-                  ? AppColors.success
-                  : (pct >= 50.0 ? AppColors.warning : AppColors.error);
+                  ? rc.success
+                  : (pct >= 50.0 ? rc.warning : rc.error);
 
               return Container(
                 margin: const EdgeInsets.only(bottom: 10.0),
                 padding: const EdgeInsets.all(14.0),
                 decoration: BoxDecoration(
-                  color: AppColors.card,
+                  color: rc.card,
                   borderRadius: BorderRadius.circular(10),
-                  border: Border.all(color: AppColors.border),
+                  border: Border.all(color: rc.border),
                 ),
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -116,18 +117,18 @@ class BilanLeconScreen extends StatelessWidget {
                     Expanded(
                       child: Text(
                         item['titre'] as String,
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontFamily: AppTheme.fontTinos,
                           fontSize: 15,
                           fontWeight: FontWeight.bold,
-                          color: AppColors.navy,
+                          color: rc.primaryText,
                         ),
                       ),
                     ),
                     Container(
                       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
                       decoration: BoxDecoration(
-                        color: Colors.white,
+                        color: rc.surfaceElevated,
                         borderRadius: BorderRadius.circular(20),
                         border: Border.all(color: col, width: 1.5),
                       ),
@@ -152,7 +153,8 @@ class BilanLeconScreen extends StatelessWidget {
                 Navigator.pop(context);
               },
               style: ElevatedButton.styleFrom(
-                backgroundColor: AppColors.navy,
+                backgroundColor: rc.navy,
+                foregroundColor: Colors.white,
                 padding: const EdgeInsets.symmetric(vertical: 16),
               ),
               child: const Text('RETOUR À LA LISTE DES LEÇONS'),

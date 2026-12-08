@@ -1,18 +1,129 @@
+import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import '../theme/theme_palette.dart';
 
 class StorageService extends ChangeNotifier {
   late SharedPreferences _prefs;
   bool _isInitialized = false;
   double _fontScale = 1.0;
+  AppReadingTheme _readingTheme = AppReadingTheme.parchemin;
+
+  Set<String> _favorites = {};
+  Map<String, String> _notes = {};
+  Map<String, double> _bookmarks = {};
+  Map<String, List<int>> _highlights = {};
+  String? _lastLeconId;
 
   bool get isInitialized => _isInitialized;
   double get fontScale => _fontScale;
+  AppReadingTheme get readingTheme => _readingTheme;
+  Set<String> get favorites => Set.unmodifiable(_favorites);
+  Map<String, String> get notes => Map.unmodifiable(_notes);
+  String? get lastLeconId => _lastLeconId;
 
   Future<void> init() async {
     _prefs = await SharedPreferences.getInstance();
     _fontScale = _prefs.getDouble('font_scale') ?? 1.0;
+    _readingTheme = AppReadingTheme.fromKey(_prefs.getString('v2_theme_mode'));
+    _lastLeconId = _prefs.getString('v2_last_lecon_id');
+
+    final favList = _prefs.getStringList('v2_favorites') ?? [];
+    _favorites = favList.toSet();
+
+    _notes = _decodeStringMap(_prefs.getString('v2_notes'));
+    _bookmarks = _decodeDoubleMap(_prefs.getString('v2_bookmarks'));
+    _highlights = _decodeIntListMap(_prefs.getString('v2_highlights'));
+
     _isInitialized = true;
+    notifyListeners();
+  }
+
+  // --- Accès bas niveau pour services v2 (carnet d'erreurs, flashcards, etc.) ---
+  String? getRawJson(String key) => _isInitialized ? _prefs.getString(key) : null;
+
+  Future<void> setRawJson(String key, String value) async {
+    if (!_isInitialized) await init();
+    await _prefs.setString(key, value);
+    notifyListeners();
+  }
+
+  // --- Thème de lecture ---
+  Future<void> setReadingTheme(AppReadingTheme theme) async {
+    if (!_isInitialized) await init();
+    _readingTheme = theme;
+    await _prefs.setString('v2_theme_mode', theme.storageKey);
+    notifyListeners();
+  }
+
+  // --- Favoris ---
+  bool isFavorite(String leconId) => _favorites.contains(leconId);
+
+  Future<void> toggleFavorite(String leconId) async {
+    if (!_isInitialized) await init();
+    if (_favorites.contains(leconId)) {
+      _favorites.remove(leconId);
+    } else {
+      _favorites.add(leconId);
+    }
+    await _prefs.setStringList('v2_favorites', _favorites.toList());
+    notifyListeners();
+  }
+
+  // --- Notes personnelles ---
+  String getNote(String leconId) => _notes[leconId] ?? '';
+
+  bool hasNote(String leconId) => (_notes[leconId] ?? '').trim().isNotEmpty;
+
+  Future<void> saveNote(String leconId, String text) async {
+    if (!_isInitialized) await init();
+    final trimmed = text.trim();
+    if (trimmed.isEmpty) {
+      _notes.remove(leconId);
+    } else {
+      _notes[leconId] = text;
+    }
+    await _prefs.setString('v2_notes', json.encode(_notes));
+    notifyListeners();
+  }
+
+  // --- Marque-page de position (scroll offset) ---
+  double? getBookmarkOffset(String leconId) => _bookmarks[leconId];
+
+  Future<void> saveBookmarkOffset(String leconId, double offset) async {
+    if (!_isInitialized) await init();
+    if (offset < 80) {
+      _bookmarks.remove(leconId);
+    } else {
+      _bookmarks[leconId] = offset;
+    }
+    await _prefs.setString('v2_bookmarks', json.encode(_bookmarks));
+  }
+
+  Future<void> setLastLeconId(String leconId) async {
+    if (!_isInitialized) await init();
+    _lastLeconId = leconId;
+    await _prefs.setString('v2_last_lecon_id', leconId);
+    notifyListeners();
+  }
+
+  // --- Surlignage de paragraphes ---
+  Set<int> getHighlights(String leconId) => (_highlights[leconId] ?? const []).toSet();
+
+  Future<void> toggleHighlight(String leconId, int blockIndex) async {
+    if (!_isInitialized) await init();
+    final set = getHighlights(leconId);
+    if (set.contains(blockIndex)) {
+      set.remove(blockIndex);
+    } else {
+      set.add(blockIndex);
+    }
+    if (set.isEmpty) {
+      _highlights.remove(leconId);
+    } else {
+      _highlights[leconId] = set.toList()..sort();
+    }
+    await _prefs.setString('v2_highlights', json.encode(_highlights));
     notifyListeners();
   }
 
@@ -98,14 +209,51 @@ class StorageService extends ChangeNotifier {
   // --- Réinitialisation de la progression ---
   Future<void> resetAllProgress() async {
     if (!_isInitialized) await init();
-    final keys = _prefs.getKeys();
+    final keys = _prefs.getKeys().toList();
     for (final k in keys) {
       if (k.startsWith('best_score_') ||
           k.startsWith('total_') ||
-          k.startsWith('last_date_')) {
+          k.startsWith('last_date_') ||
+          k == 'v2_errors' ||
+          k == 'v2_bookmarks' ||
+          k == 'v2_last_lecon_id') {
         await _prefs.remove(k);
       }
     }
+    _bookmarks.clear();
+    _lastLeconId = null;
     notifyListeners();
+  }
+
+  Map<String, String> _decodeStringMap(String? raw) {
+    if (raw == null || raw.isEmpty) return {};
+    try {
+      final decoded = json.decode(raw) as Map<String, dynamic>;
+      return decoded.map((k, v) => MapEntry(k, v.toString()));
+    } catch (_) {
+      return {};
+    }
+  }
+
+  Map<String, double> _decodeDoubleMap(String? raw) {
+    if (raw == null || raw.isEmpty) return {};
+    try {
+      final decoded = json.decode(raw) as Map<String, dynamic>;
+      return decoded.map((k, v) => MapEntry(k, (v as num).toDouble()));
+    } catch (_) {
+      return {};
+    }
+  }
+
+  Map<String, List<int>> _decodeIntListMap(String? raw) {
+    if (raw == null || raw.isEmpty) return {};
+    try {
+      final decoded = json.decode(raw) as Map<String, dynamic>;
+      return decoded.map(
+        (k, v) => MapEntry(k, (v as List<dynamic>).map((e) => (e as num).toInt()).toList()),
+      );
+    } catch (_) {
+      return {};
+    }
   }
 }

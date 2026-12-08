@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
+import '../services/error_notebook_service.dart';
 import '../services/storage_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/ornament_divider.dart';
+import '../widgets/theme_picker_sheet.dart';
 import 'guide_screen.dart';
 
 class AProposScreen extends StatelessWidget {
@@ -127,7 +129,9 @@ class AProposScreen extends StatelessWidget {
                               child: ElevatedButton(
                                 onPressed: () async {
                                   final storage = Provider.of<StorageService>(context, listen: false);
+                                  final notebook = Provider.of<ErrorNotebookService>(context, listen: false);
                                   await storage.resetAllProgress();
+                                  await notebook.clearAll();
                                   if (ctx.mounted) Navigator.pop(ctx);
                                   if (context.mounted) {
                                     ScaffoldMessenger.of(context).showSnackBar(
@@ -291,8 +295,11 @@ class AProposScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final rc = context.rc;
+    final storage = Provider.of<StorageService>(context);
+
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: rc.background,
       appBar: AppBar(
         title: const Text('À propos'),
       ),
@@ -305,30 +312,30 @@ class AProposScreen extends StatelessWidget {
             GestureDetector(
               onLongPress: () => _ouvrirConnexionProfesseur(context),
               child: Column(
-                children: const [
+                children: [
                   Text(
                     'Rhétorique',
                     style: TextStyle(
                       fontFamily: AppTheme.fontPinyon,
                       fontSize: 56,
                       fontWeight: FontWeight.bold,
-                      color: AppColors.navy,
+                      color: rc.primaryText,
                     ),
                   ),
-                  SizedBox(height: 4),
+                  const SizedBox(height: 4),
                   Text(
                     '« L’art de Molière »',
                     style: TextStyle(
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 18,
                       fontStyle: FontStyle.italic,
-                      color: AppColors.gold,
+                      color: rc.gold,
                     ),
                   ),
-                  SizedBox(height: 6),
+                  const SizedBox(height: 6),
                   Text(
-                    'Version 1.0.0 — Édition Classique',
-                    style: TextStyle(fontSize: 12, color: AppColors.ink, fontWeight: FontWeight.w500),
+                    'Version 2.0 — Édition Classique',
+                    style: TextStyle(fontSize: 12, color: rc.ink, fontWeight: FontWeight.w500),
                   ),
                 ],
               ),
@@ -336,17 +343,67 @@ class AProposScreen extends StatelessWidget {
 
             const OrnamentDivider(symbol: '❦', width: 200),
 
+            // Sélecteur de thème de lecture
+            Container(
+              margin: const EdgeInsets.only(bottom: 16),
+              padding: const EdgeInsets.all(14),
+              decoration: BoxDecoration(
+                color: rc.card,
+                borderRadius: BorderRadius.circular(10),
+                border: Border.all(color: rc.border),
+              ),
+              child: Row(
+                children: [
+                  Icon(Icons.palette_outlined, color: rc.gold, size: 22),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          'Thème de lecture',
+                          style: TextStyle(
+                            fontFamily: AppTheme.fontTinos,
+                            fontSize: 15,
+                            fontWeight: FontWeight.bold,
+                            color: rc.primaryText,
+                          ),
+                        ),
+                        Text(
+                          'Actuel : ${storage.readingTheme.label}',
+                          style: TextStyle(
+                            fontFamily: AppTheme.fontTinos,
+                            fontSize: 12.5,
+                            color: rc.ink.withValues(alpha: 0.78),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  OutlinedButton(
+                    onPressed: () => ThemePickerSheet.show(context),
+                    style: OutlinedButton.styleFrom(
+                      foregroundColor: rc.primaryText,
+                      side: BorderSide(color: rc.gold),
+                      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+                    ),
+                    child: const Text('Changer'),
+                  ),
+                ],
+              ),
+            ),
+
             // Origine du mot
             Container(
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
-                color: AppColors.card,
+                color: rc.card,
                 borderRadius: BorderRadius.circular(10),
-                border: Border.all(color: AppColors.border),
+                border: Border.all(color: rc.border),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
-                children: const [
+                children: [
                   Text(
                     'L’ORIGINE DU MOT',
                     style: TextStyle(
@@ -354,10 +411,10 @@ class AProposScreen extends StatelessWidget {
                       fontSize: 12,
                       fontWeight: FontWeight.bold,
                       letterSpacing: 1.2,
-                      color: AppColors.gold,
+                      color: rc.gold,
                     ),
                   ),
-                  SizedBox(height: 8),
+                  const SizedBox(height: 8),
                   Text(
                     'Le nom vient du grec rhêtorikê : l’art de bien parler, bien écrire et convaincre avec élégance et rigueur.\n\n'
                     'Autrefois, la « classe de rhétorique » couronnait le parcours des humanités classiques. Elle était la dernière et la plus prestigieuse année d’études, celle où l’élève devenait véritablement maître de la langue et de l’éloquence.\n\n'
@@ -365,7 +422,7 @@ class AProposScreen extends StatelessWidget {
                     style: TextStyle(
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 14.5,
-                      color: AppColors.ink,
+                      color: rc.ink,
                       height: 1.5,
                     ),
                   ),
@@ -375,31 +432,31 @@ class AProposScreen extends StatelessWidget {
 
             const SizedBox(height: 16),
 
-            // Auteur & Établissement
+            // Auteur
             Container(
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
-                color: Colors.white,
+                color: rc.surfaceElevated,
                 borderRadius: BorderRadius.circular(10),
-                border: Border.all(color: AppColors.gold, width: 1.2),
+                border: Border.all(color: rc.gold, width: 1.2),
               ),
               child: Column(
-                children: const [
-                  Icon(Icons.menu_book, color: AppColors.gold, size: 28),
-                  SizedBox(height: 8),
+                children: [
+                  Icon(Icons.menu_book, color: rc.gold, size: 28),
+                  const SizedBox(height: 8),
                   Text(
                     'BADRI Chakib',
                     style: TextStyle(
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 18,
                       fontWeight: FontWeight.bold,
-                      color: AppColors.navy,
+                      color: rc.primaryText,
                     ),
                   ),
-                  SizedBox(height: 4),
+                  const SizedBox(height: 4),
                   Text(
                     'Professeur de français',
-                    style: TextStyle(fontSize: 14, fontStyle: FontStyle.italic, color: AppColors.gold, fontWeight: FontWeight.w600),
+                    style: TextStyle(fontSize: 14, fontStyle: FontStyle.italic, color: rc.gold, fontWeight: FontWeight.w600),
                   ),
                 ],
               ),
@@ -415,10 +472,10 @@ class AProposScreen extends StatelessWidget {
                   MaterialPageRoute(builder: (_) => const GuideScreen()),
                 );
               },
-              icon: const Icon(Icons.auto_stories_outlined, color: AppColors.goldLight, size: 20),
+              icon: Icon(Icons.auto_stories_outlined, color: rc.goldLight, size: 20),
               label: const Text('Ouvrir le Guide d’utilisation'),
               style: ElevatedButton.styleFrom(
-                backgroundColor: AppColors.navy,
+                backgroundColor: rc.navy,
                 foregroundColor: Colors.white,
                 padding: const EdgeInsets.symmetric(vertical: 14),
               ),
@@ -429,13 +486,13 @@ class AProposScreen extends StatelessWidget {
             // Bouton de réinitialisation de la progression
             OutlinedButton.icon(
               onPressed: () => _confirmerReinitialisation(context),
-              icon: const Icon(Icons.delete_sweep_outlined, color: AppColors.error, size: 20),
-              label: const Text(
+              icon: Icon(Icons.delete_sweep_outlined, color: rc.error, size: 20),
+              label: Text(
                 'Réinitialiser ma progression',
-                style: TextStyle(color: AppColors.error, fontWeight: FontWeight.bold),
+                style: TextStyle(color: rc.error, fontWeight: FontWeight.bold),
               ),
               style: OutlinedButton.styleFrom(
-                side: const BorderSide(color: AppColors.error),
+                side: BorderSide(color: rc.error),
                 padding: const EdgeInsets.symmetric(vertical: 14),
               ),
             ),
@@ -443,13 +500,13 @@ class AProposScreen extends StatelessWidget {
             const SizedBox(height: 32),
 
             // Pied de page
-            const Text(
+            Text(
               '© BADRI Chakib — Professeur de français',
               textAlign: TextAlign.center,
               style: TextStyle(
                 fontFamily: AppTheme.fontTinos,
                 fontSize: 12,
-                color: AppColors.ink,
+                color: rc.ink,
                 height: 1.4,
               ),
             ),

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../theme/app_theme.dart';
 import 'arbre_participe_passe_widget.dart';
 import 'carte_classes_mots_widget.dart';
 import 'cartes_figures_style_widget.dart';
@@ -19,8 +20,7 @@ class SchemaDispatcher extends StatelessWidget {
 
   const SchemaDispatcher({super.key, required this.schemaId});
 
-  @override
-  Widget build(BuildContext context) {
+  Widget _buildSchema() {
     switch (schemaId) {
       case 'frise_temps':
         return const FriseTempsWidget();
@@ -53,5 +53,22 @@ class SchemaDispatcher extends StatelessWidget {
       default:
         return const SizedBox.shrink();
     }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final child = _buildSchema();
+    if (child is SizedBox) return child;
+    final rc = context.rc;
+    if (!rc.isDark) return child;
+    // En mode Nuit, la planche de schéma reste lumineuse et parfaitement lisible
+    // (avec son thème parchemin localisé et une légère atténuation douce).
+    return Theme(
+      data: AppTheme.lightTheme,
+      child: Opacity(
+        opacity: 0.94,
+        child: child,
+      ),
+    );
   }
 }

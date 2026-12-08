@@ -8195,6 +8195,589 @@
         "citations",
         "vocabulaire_oeuvres"
       ]
+    },
+    {
+      "id": "1bac-discours-indirect-libre",
+      "categorie": "gram",
+      "competence": "grammaire",
+      "titre": "Le discours indirect libre et le monologue intérieur dans les 3 œuvres au programme",
+      "niveau": "1ère Bac",
+      "aValider": false,
+      "tags": [
+        "discours_indirect_libre",
+        "monologue_interieur",
+        "discours_rapporte",
+        "enonciation",
+        "regional_1bac"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À l'Examen Régional de la 1ère Bac, les questions de langue et de lecture portent fréquemment sur la manière dont les paroles et les pensées des personnages sont insérées dans le texte. Au-delà de l'opposition classique entre discours direct (DD) et discours indirect (DI), la maîtrise du **discours indirect libre (DIL)**, du **discours narrativisé (DN)** et du **monologue intérieur** permet d'analyser avec finesse la psychologie des personnages dans *La Boîte à Merveilles*, *Le Dernier Jour d'un Condamné* et *Antigone*."
+        },
+        {
+          "type": "schema",
+          "id": "discours_direct_indirect"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les quatre formes du discours rapporté : DD, DI, DIL et discours narrativisé"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour rapporter les paroles ou les pensées d'un personnage, un auteur dispose de quatre procédés gradués selon leur degré d'intégration au récit. Le **discours direct (DD)** reproduit fidèlement les propos avec guillemets, tirets et verbe introducteur, créant un effet de réel et de vivacité. Le **discours indirect (DI)** subordonne les paroles à un verbe introducteur (*dire que, demander si*) et impose la concordance des temps et le changement de pronoms. Le **discours indirect libre (DIL)** mêle la voix du narrateur et celle du personnage : il adopte les temps et les pronoms du DI tout en supprimant le verbe introducteur et en conservant la ponctuation expressive du DD. Enfin, le **discours narrativisé (DN)** résume l'acte de parole en un simple verbe ou groupe nominal (*elle lui fit de longs reproches*), sans détailler les mots prononcés."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Forme",
+            "Marques grammaticales",
+            "Exemple sur une même phrase",
+            "Effet stylistique"
+          ],
+          "lignes": [
+            [
+              "Discours direct (DD)",
+              "Verbe introducteur + deux-points + guillemets/tirets ; pronoms et temps d'origine conservés.",
+              "Lalla Zoubida s'écria : « Mon Dieu ! Pourquoi ce malheur s'abat-il sur ma maison aujourd'hui ? »",
+              "Vivacité, authenticité, mise en scène théâtrale de la parole."
+            ],
+            [
+              "Discours indirect (DI)",
+              "Verbe introducteur + subordonnant (*que, si, ce que*) ; concordance des temps et transposition des repères.",
+              "Lalla Zoubida se demanda pourquoi ce malheur s'abattait sur sa maison ce jour-là.",
+              "Fluidité narrative, mise à distance et contrôle par le narrateur."
+            ],
+            [
+              "Discours indirect libre (DIL)",
+              "Aucun verbe introducteur ni *que* ; pronoms de 3e pers. et temps du récit (imparfait/conditionnel) + ponctuation expressive (`! ? ...`) et oralité.",
+              "Mon Dieu ! Pourquoi ce malheur s'abattait-il sur sa maison ce jour-là ?",
+              "Fusion des voix (empathie ou ironie), accès direct à l'émotion intérieure."
+            ],
+            [
+              "Discours narrativisé (DN)",
+              "Intégré comme un simple événement du récit (verbe d'action verbale ou nominalisation).",
+              "Lalla Zoubida se lamenta longuement sur le malheur qui frappait sa maison.",
+              "Accélération du rythme, résumé synthétique d'une scène verbale."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les indices grammaticaux et stylistiques du discours indirect libre (DIL)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Parce qu'il ne comporte ni guillemets ni conjonction de subordination, le discours indirect libre se repère grâce à un faisceau d'indices précis. Sur le plan verbal, il emploie les temps de la narration au passé : l'**imparfait** (qui correspond au présent du DD), le **plus-que-parfait** (pour le passé composé) et le **conditionnel présent** (pour le futur simple). Sur le plan énonciatif, les pronoms personnels et possessifs passent à la **3e personne** (*il, elle, son, sa*) et les indicateurs spatio-temporels sont transposés (*ce jour-là, le lendemain*). En revanche, le DIL conserve toute l'**expressivité du discours oral** : points d'exclamation et d'interrogation, points de suspension, phrases nominales, interjections (*ah ! hélas ! mon Dieu !*), tournures familières ou propres au personnage."
+        },
+        {
+          "type": "exemple",
+          "texte": "Dans *La Boîte à Merveilles*, lorsque Sidi Mohammed évoque les inquiétudes ou les colères de sa mère Lalla Zoubida et des voisines de Dar Chouafa, le récit glisse aisément vers le DIL : « Elle n'avait plus de force, la pauvre femme ! Comment allait-elle affronter le lendemain sans le secours de son mari ? Tout le quartier finirait par se moquer d'elle ! » On reconnaît le DIL à l'absence de verbe introducteur, aux pronoms de 3e personne (*elle, son*), à l'imparfait et au conditionnel (*avait, allait, finirait*), combinés aux exclamations et à l'interrogation directe qui traduisent la voix propre de la mère."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Le monologue intérieur : définition, procédés et différence avec le DIL"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **monologue intérieur** consiste à transcrire directement, à la **première personne (*je*)** et le plus souvent au **présent**, le flux intime des pensées, des doutes et des angoisses d'un personnage qui ne s'adresse à personne d'autre qu'à lui-même. Contrairement au DIL qui reste ancré dans une narration à la 3e personne (ou à distance temporelle au passé), le monologue intérieur supprime tout intermédiaire narratif : la syntaxe devient heurtée, faite de phrases inachevées, d'interrogations obsédantes, d'exclamations et d'associations d'idées. Il ne doit pas être confondu avec le **monologue théâtral**, qui est prononcé à voix haute sur scène par un personnage seul face au public."
+        },
+        {
+          "type": "exemple",
+          "texte": "Dans *Le Dernier Jour d'un Condamné*, Victor Hugo fait du monologue intérieur le moteur même du roman : « Condamné à mort ! Voilà cinq semaines que j'habite avec cette pensée, toujours seul avec elle, toujours glacé de sa présence, toujours courbé sous son poids ! » Plus loin, les questions angoissées au présent (« Quoi ! mourir tout à l'heure ? Quoi ! dans quelques heures ? ») plongent le lecteur dans la conscience torturée du prisonnier, sans aucun filtre extérieur, afin de susciter une compassion immédiate contre la peine de mort."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Paroles rapportées et monologues dans les trois œuvres au programme"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque œuvre du programme de 1ère Bac exploite ces procédés selon son genre et sa visée. Dans *La Boîte à Merveilles* (roman autobiographique), Ahmed Sefrioui alterne des dialogues vifs au DD (disputes de Dar Chouafa, récits de Lalla Aïcha), des passages de DIL qui restituent avec une ironie affectueuse la mentalité des voisines, et du discours narrativisé pour résumer les séances du Msid. Dans *Le Dernier Jour d'un Condamné* (journal intime fictif), le texte entier s'apparente à un long monologue intérieur entrecoupé de paroles rapportées au DD (le geôlier, l'huissier, la petite Marie) ou reprises sur un mode ironique et douloureux. Dans *Antigone* (tragédie moderne), le genre théâtral exclut le narrateur : les personnages recourent au **monologue théâtral** (ou au faux dialogue avec le Garde qui ne l'écoute pas) et intègrent du **discours rapporté** à l'intérieur de leurs répliques pour citer, contester ou caricaturer l'adversaire."
+        },
+        {
+          "type": "exemple",
+          "texte": "Dans *Antigone* de Jean Anouilh, lorsque l'héroïne reste seule avec le Garde avant sa mort, sa parole bascule dans un quasi-monologue intérieur prononcé à voix haute : tandis que le Garde parle de son avancement, Antigone dicte sa lettre à Hémon puis s'interroge sur le sens de son sacrifice (« Je ne sais plus pourquoi je meurs »). Ailleurs, dans son face-à-face avec Créon, elle reprend ironiquement les paroles de celui-ci (« Vous me dégoûtez tous avec votre bonheur ! »), transformant le discours rapporté en arme tragique."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Œuvre",
+            "Formes dominantes",
+            "Rôle dans l'œuvre",
+            "Indice clé à repérer à l'examen"
+          ],
+          "lignes": [
+            [
+              "*La Boîte à Merveilles*",
+              "DD, DIL et discours narrativisé",
+              "Restituer la vie bruyante de Fès, les superstitions et la voix intérieure de l'enfant.",
+              "Imparfait + exclamations/questions sans guillemets au milieu du récit."
+            ],
+            [
+              "*Le Dernier Jour d'un Condamné*",
+              "Monologue intérieur + DD (voix extérieures)",
+              "Faire ressentir l'angoisse du condamné et dénoncer l'indifférence de la société.",
+              "Emploi du *je*, présent d'immédiateté, phrases nominales, interrogations pressantes."
+            ],
+            [
+              "*Antigone*",
+              "Dialogue, monologue théâtral et discours rapporté dans les répliques",
+              "Révéler les doutes intimes d'Antigone et opposer sa logique à celle de Créon.",
+              "Tirade d'un personnage isolé (ou ignoré par son interlocuteur) ; citations ironiques."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Méthode pour l'Examen Régional : identifier et transformer sans erreur"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Face à une question d'examen demandant d'identifier la forme du discours rapporté, appliquez un test en trois étapes : 1) Cherchez d'abord les **guillemets ou tirets** (s'ils sont présents avec un verbe introducteur, c'est du DD). 2) Vérifiez s'il existe une **proposition subordonnée** introduite par *que, si, ce que* après un verbe de parole ou de pensée (c'est du DI). 3) S'il n'y a ni guillemets ni subordonnant, mais que la phrase à l'imparfait ou au conditionnel comporte des marques d'oralité ou de subjectivité (`!`, `?`, interjections, vocabulaire familier), il s'agit du **discours indirect libre (DIL)**. Pour transformer un passage en DIL, supprimez le verbe introducteur et le subordonnant, appliquez les règles de concordance des temps et de pronoms du DI, puis rétablissez la ponctuation expressive."
+        },
+        {
+          "type": "retenir",
+          "texte": "Formule mémo du DIL : **DIL = temps et pronoms du discours indirect + ponctuation expressive et oralité du discours direct − verbe introducteur et subordonnant**. Retenez également la différence essentielle : le **monologue intérieur** s'énonce à la 1re personne (*je*) au présent, au plus près de la conscience (comme chez le Condamné de Hugo), alors que le **DIL** fond la pensée d'un personnage dans un récit au passé à la 3e personne."
+        },
+        {
+          "type": "piege",
+          "texte": "Quatre pièges fréquents à l'Examen Régional : 1) **Confondre le DIL avec une simple phrase narrative à l'imparfait** — vérifiez toujours si le vocabulaire ou la ponctuation appartient au personnage et non au narrateur neutre. 2) **Laisser « que » ou « si »** dans une transformation au DIL — le DIL refuse toute subordination. 3) **Oublier la concordance des temps** (garder le présent ou le futur au lieu de l'imparfait ou du conditionnel). 4) **Confondre monologue intérieur et monologue théâtral** : dans *Antigone*, il n'y a pas de narrateur ; les pensées d'un personnage sont dites à haute voix devant le spectateur."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1bac-discours-indirect-libre-ex1",
+          "titre": "Identifier les formes du discours rapporté et le monologue intérieur",
+          "consigne": "Choisissez la bonne réponse pour chaque extrait ou question inspiré des trois œuvres au programme.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quelle forme de discours rapporté reconnaît-on dans : *« Maâlem Abdeslam gardait le silence. À quoi bon se plaindre devant les voisins ? Dieu pourvoirait à leurs besoins le lendemain ! »*",
+              "options": [
+                "Discours direct",
+                "Discours indirect",
+                "Discours indirect libre",
+                "Discours narrativisé"
+              ],
+              "reponse": 2,
+              "explication": "Il n'y a ni guillemets ni verbe introducteur suivi de « que » ; pourtant, les pronoms sont à la 3e personne (« leurs »), les temps sont transposés (conditionnel « pourvoirait ») avec un indicateur transposé (« le lendemain »), et la ponctuation expressive (« ? », « ! ») traduit directement les pensées du personnage : c'est du discours indirect libre."
+            },
+            {
+              "enonce": "Identifiez la forme employée dans : *« Lalla Aïcha raconta longuement ses malheurs conjugaux à son amie. »*",
+              "options": [
+                "Discours direct",
+                "Discours indirect libre",
+                "Discours narrativisé",
+                "Monologue intérieur"
+              ],
+              "reponse": 2,
+              "explication": "L'acte de parole est entièrement résumé en un seul verbe (« raconta ») suivi d'un complément d'objet (« ses malheurs conjugaux »), sans reproduire aucune phrase ni syntaxe des propos : il s'agit de discours narrativisé."
+            },
+            {
+              "enonce": "Dans *Le Dernier Jour d'un Condamné*, quel procédé domine dans : *« Oh ! cette horrible pensée ! Elle revient toujours. Dans six heures, je serai mort ! Moi, vivant, pensant, respirant ! »* ?",
+              "options": [
+                "Le discours indirect libre",
+                "Le monologue intérieur",
+                "Le discours indirect",
+                "Le discours narrativisé"
+              ],
+              "reponse": 1,
+              "explication": "Le texte exprime directement le flux de pensées du condamné à la 1re personne (« je », « moi »), au présent d'immédiateté, avec des phrases nominales et exclamatives : c'est un monologue intérieur."
+            },
+            {
+              "enonce": "Lequel de ces indices N'APPARTIENT PAS au discours indirect libre ?",
+              "options": [
+                "L'emploi de l'imparfait ou du conditionnel présent",
+                "La présence d'une conjonction de subordination (« que », « si »)",
+                "La conservation des points d'interrogation et d'exclamation",
+                "La transposition des pronoms à la 3e personne"
+              ],
+              "reponse": 1,
+              "explication": "La conjonction de subordination (« que », « si ») introduite par un verbe de parole caractérise le discours indirect lié, jamais le discours indirect libre."
+            },
+            {
+              "enonce": "Pourquoi un auteur utilise-t-il le discours indirect libre plutôt que le discours indirect classique ?",
+              "options": [
+                "Pour supprimer toute trace d'émotion du personnage",
+                "Pour faire entendre la voix et les émotions du personnage à l'intérieur même du récit, avec empathie ou ironie",
+                "Pour remplacer entièrement les dialogues dans une pièce de théâtre",
+                "Pour éviter d'utiliser l'imparfait dans un récit au passé"
+              ],
+              "reponse": 1,
+              "explication": "Le DIL fusionne la voix du narrateur et celle du personnage : il garde la fluidité du récit tout en laissant entendre le ton, les émotions ou les ridicules du personnage."
+            }
+          ]
+        },
+        {
+          "id": "1bac-discours-indirect-libre-ex2",
+          "titre": "Passer au discours indirect libre",
+          "consigne": "Transformez chaque phrase au discours indirect libre en supprimant le verbe introducteur et le subordonnant, tout en conservant l'expressivité.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Transformez au discours indirect libre : *Lalla Zoubida cria à sa voisine : « Tu ne respectes personne dans cette maison ! »*",
+              "reponse": "Elle ne respectait personne dans cette maison !",
+              "acceptees": [
+                "Elle ne respectait personne dans cette maison !",
+                "Elle ne respectait personne dans cette maison!"
+              ],
+              "explication": "On supprime le verbe introducteur et les guillemets ; « tu » devient « elle », le présent « respectes » passe à l'imparfait « respectait », et le point d'exclamation est conservé."
+            },
+            {
+              "enonce": "Transformez au discours indirect libre : *Le Fqih se demanda s'il pourrait punir tous les élèves turbulents le lendemain.*",
+              "reponse": "Pourrait-il punir tous les élèves turbulents le lendemain ?",
+              "acceptees": [
+                "Pourrait-il punir tous les élèves turbulents le lendemain ?",
+                "Pourrait-il punir tous les élèves turbulents le lendemain?",
+                "Il pourrait punir tous les élèves turbulents le lendemain ?"
+              ],
+              "explication": "On supprime « Le Fqih se demanda si », on conserve le pronom « il », le conditionnel « pourrait » et l'adverbe « le lendemain », et on rétablit l'interrogation directe avec le point d'interrogation."
+            },
+            {
+              "enonce": "Transformez au discours indirect libre : *Antigone pensait : « Je ne céderai jamais devant les lois de Créon ! »*",
+              "reponse": "Elle ne céderait jamais devant les lois de Créon !",
+              "acceptees": [
+                "Elle ne céderait jamais devant les lois de Créon !",
+                "Elle ne céderait jamais devant les lois de Créon!"
+              ],
+              "explication": "On supprime « Antigone pensait : » et les guillemets ; « je » devient « elle », le futur simple « céderai » devient conditionnel présent « céderait », et le point d'exclamation demeure."
+            },
+            {
+              "enonce": "Transformez au discours indirect libre : *Rahma s'exclamait : « Hélas ! Ma fille Zineb a disparu aujourd'hui ! »*",
+              "reponse": "Hélas ! Sa fille Zineb avait disparu ce jour-là !",
+              "acceptees": [
+                "Hélas ! Sa fille Zineb avait disparu ce jour-là !",
+                "Hélas! Sa fille Zineb avait disparu ce jour-là!",
+                "Hélas ! Sa fille Zineb avait disparu ce jour-là."
+              ],
+              "explication": "L'interjection « Hélas ! » et les points d'exclamation sont conservés ; « ma » devient « sa », le passé composé « a disparu » devient plus-que-parfait « avait disparu », et « aujourd'hui » devient « ce jour-là »."
+            }
+          ]
+        },
+        {
+          "id": "1bac-discours-indirect-libre-ex3",
+          "titre": "Vrai ou Faux : maîtriser les nuances et éviter les pièges",
+          "consigne": "Indiquez si chacune des affirmations suivantes est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Le discours indirect libre emploie toujours des guillemets pour isoler les pensées du personnage.",
+              "reponse": false,
+              "explication": "Faux : l'absence de guillemets (et de tirets) est précisément l'une des caractéristiques essentielles du discours indirect libre, qui se fond dans la narration."
+            },
+            {
+              "enonce": "Dans un passage au discours indirect libre situé dans un récit au passé, le futur simple du discours direct devient un conditionnel présent.",
+              "reponse": true,
+              "explication": "Vrai : le DIL respecte la concordance des temps du discours indirect (présent → imparfait, futur simple → conditionnel présent, passé composé → plus-que-parfait)."
+            },
+            {
+              "enonce": "Dans *Le Dernier Jour d'un Condamné*, l'ensemble du journal intime repose largement sur le monologue intérieur du narrateur.",
+              "reponse": true,
+              "explication": "Vrai : isolé dans son cachot, le condamné consigne à la 1re personne et au présent ses pensées, ses souvenirs et ses terreurs intimes."
+            },
+            {
+              "enonce": "Dans *Antigone*, le discours indirect libre est le procédé principal utilisé par le narrateur pour raconter la pièce.",
+              "reponse": false,
+              "explication": "Faux : *Antigone* est une pièce de théâtre, il n'y a donc pas de narrateur au sens romanesque ; le texte progresse par dialogues, tirades, monologues théâtraux et interventions du Prologue et du Chœur."
+            },
+            {
+              "enonce": "Le discours narrativisé permet de résumer une longue discussion en une seule phrase sans reproduire les mots exacts des personnages.",
+              "reponse": true,
+              "explication": "Vrai : le discours narrativisé condense l'acte de parole comme un simple événement du récit (ex. : « Ils se disputèrent pendant une heure »)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1bac-focalisations-oeuvres",
+      "categorie": "lecture",
+      "competence": "lecture_comprehension",
+      "titre": "Les points de vue narratifs (focalisations) et l’énonciation dans les 3 œuvres au programme",
+      "niveau": "1ère Bac",
+      "aValider": false,
+      "tags": [
+        "focalisation",
+        "point_de_vue",
+        "enonciation",
+        "narrateur",
+        "regional_1bac"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Comprendre **qui parle** (l'énonciation) et **qui voit** (la focalisation ou point de vue narratif) est indispensable pour réussir les questions de compréhension et d'analyse à l'Examen Régional de la 1ère Bac. Les trois œuvres au programme illustrent trois dispositifs narratifs et énonciatifs radicalement différents : la double instance narrative autobiographique dans *La Boîte à Merveilles*, le journal intime en focalisation interne absolue dans *Le Dernier Jour d'un Condamné*, et la double énonciation théâtrale encadrée par un Prologue omniscient dans *Antigone*."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les trois points de vue narratifs (focalisations)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **focalisation** désigne l'angle de perception choisi par le narrateur pour présenter l'histoire. On distingue trois types : la **focalisation zéro (ou point de vue omniscient)**, où le narrateur sait tout sur tous les personnages (leur passé, leur avenir, leurs pensées secrètes) et domine la scène ; la **focalisation interne**, où le récit est filtré par la conscience, les perceptions et les émotions d'un personnage précis (le lecteur ne sait que ce que ce personnage voit ou ressent) ; et la **focalisation externe**, où le narrateur observe les faits de l'extérieur comme une caméra neutre, sans jamais accéder aux pensées intérieures des personnages."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Type de focalisation",
+            "Savoir du narrateur",
+            "Indices textuels",
+            "Effet sur le lecteur"
+          ],
+          "lignes": [
+            [
+              "Focalisation zéro (omnisciente)",
+              "Narrateur > Personnage (sait tout : pensées, passé, futur).",
+              "Verbes de pensée variés pour plusieurs personnages, prolepses (annonces du futur), jugements globaux.",
+              "Impression de maîtrise, de fatalité ou de vision panoramique."
+            ],
+            [
+              "Focalisation interne",
+              "Narrateur = Personnage (limité à une conscience).",
+              "Verbes de perception (*voir, entendre, sentir*), modalisateurs subjectifs, lexique des émotions, pronoms *je* (ou *il/elle* focalisé).",
+              "Identification forte, partage de l'émotion, de l'angoisse ou de la naïveté."
+            ],
+            [
+              "Focalisation externe",
+              "Narrateur < Personnage (ignore les pensées).",
+              "Descriptions objectives des gestes, visages et paroles audibles ; absence d'analyse psychologique.",
+              "Effet de mystère, de suspense, de neutralité documentaire."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "L’énonciation : qui parle, à qui, quand et d’où ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Analyser l'**énonciation**, c'est identifier la situation dans laquelle un énoncé est produit : l'**émetteur** (qui parle ?), le **récepteur** (à qui ?), le **moment** et le **lieu**. On repère les **indices d'énonciation** grâce aux pronoms personnels (*je, tu, nous, vous*), aux déictiques spatio-temporels (*ici, maintenant, aujourd'hui, demain*), aux temps verbaux (présent, passé composé, futur pour un énoncé **ancré** dans la situation d'énonciation ; passé simple et imparfait pour un énoncé **coupé**), ainsi qu'aux **modalisateurs** (adverbes, lexique mélioratif ou péjoratif, ponctuation expressive) qui révèlent le jugement et la subjectivité du locuteur."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "La double instance narrative dans *La Boîte à Merveilles*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans *La Boîte à Merveilles*, Ahmed Sefrioui met en place une **double instance narrative** caractéristique du roman autobiographique. D'un côté, le **narrateur-personnage enfant** (Sidi Mohammed, âgé de six ans) vit les événements en **focalisation interne** : il perçoit le bain maure comme un enfer peuplé de démons, sa boîte comme un trésor magique et le monde des adultes comme un mystère. De l'autre, le **narrateur adulte** se penche rétrospectivement sur son passé : il intervient au **présent d'énonciation** pour commenter ses souvenirs avec recul, tendresse et parfois une légère ironie."
+        },
+        {
+          "type": "exemple",
+          "texte": "Dès le chapitre I de *La Boîte à Merveilles*, le narrateur adulte écrit au présent : « Je songe à ma solitude et j'en sens tout le poids. Ma solitude ne date pas d'hier. Je vois, au fond d'une impasse que le soleil ne visite jamais, un petit garçon de six ans... » Puis le récit bascule au passé (imparfait / passé simple) en focalisation interne sur l'enfant : « Je n'étais ni heureux ni malheureux. J'étais un enfant seul. » Ce va-et-vient entre le présent du narrateur adulte et le passé vécu par l'enfant crée toute la poésie et la profondeur du roman."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Le journal intime et la focalisation interne dans *Le Dernier Jour d’un Condamné*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans *Le Dernier Jour d'un Condamné*, Victor Hugo choisit la forme du **journal intime fictif** rédigé à la première personne par un narrateur-personnage anonyme. La **focalisation interne** y est totale et étouffante : nous ne savons rien de son crime ni de son nom, et nous sommes enfermés avec lui dans sa cellule de Bicêtre, puis à la Conciergerie et à l'Hôtel de Ville. Contrairement à *La Boîte à Merveilles*, il n'existe **aucun recul temporel** : l'énonciation est ancrée dans le **présent immédiat** de l'écriture, au fur et à mesure que les heures s'égrènent vers la guillotine. Cette subjectivité radicale sert directement la thèse abolitionniste de Hugo."
+        },
+        {
+          "type": "exemple",
+          "texte": "Au chapitre I du *Dernier Jour d'un Condamné*, l'énonciation au présent et les verbes de sensation traduisent l'enfermement psychologique : « Autrefois, car il me semble qu'il y a plutôt des années que des semaines, j'étais un homme comme un autre homme. [...] Maintenant je suis captif. Mon corps est aux fers dans un cachot, mon esprit est en prison dans une idée. » L'opposition entre « autrefois » (imparfait) et « maintenant » (présent) montre comment la focalisation interne fait partager au lecteur la souffrance morale du condamné."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Théâtre, double énonciation et Prologue omniscient dans *Antigone*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au théâtre, il n'y a **pas de narrateur** : l'histoire est directement montrée par les dialogues et les didascalies. La parole théâtrale obéit au principe de la **double énonciation** : lorsqu'Antigone parle à Créon, elle s'adresse à un personnage sur scène (1er niveau), mais simultanément le dramaturge Jean Anouilh s'adresse au spectateur dans la salle (2e niveau). Toutefois, *Antigone* présente une originalité majeure héritée de la tragédie antique : l'intervention du **Prologue** au début de la pièce. Personnage extérieur à l'action, le Prologue adopte une **focalisation zéro (omnisciente)** : il connaît déjà le caractère, le rôle et le destin funeste de chaque personnage, créant une **ironie tragique** dès les premières minutes."
+        },
+        {
+          "type": "exemple",
+          "texte": "Dans la scène d'exposition d'*Antigone*, le Prologue présente ainsi l'héroïne aux spectateurs : « Antigone, c'est la petite maigre qui est assise là-bas, et qui ne dit rien. Elle regarde droit devant elle. Elle pense. Elle pense qu'elle va être Antigone tout à l'heure, qu'elle va surgir soudain de la maigre jeune fille noiraude et renfermée que personne ne prenait au sérieux dans la famille et se dresser seule en face du monde, seule en face de Créon, son oncle, qui est le roi. Elle pense qu'elle va mourir... » En lisant dans les pensées d'Antigone et en annonçant sa mort future, le Prologue exerce une focalisation zéro absolue."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Œuvre",
+            "Instance d'énonciation",
+            "Focalisation dominante",
+            "Question type à l'Examen Régional"
+          ],
+          "lignes": [
+            [
+              "*La Boîte à Merveilles*",
+              "Double narrateur : adulte (présent) + enfant de 6 ans (passé).",
+              "Focalisation interne (regard de l'enfant commenté par l'adulte).",
+              "« Relevez deux indices montrant que le narrateur adulte intervient dans ce passage. »"
+            ],
+            [
+              "*Le Dernier Jour d'un Condamné*",
+              "Narrateur-personnage anonyme (journal intime au présent).",
+              "Focalisation interne absolue (subjectivité et angoisse).",
+              "« Quel est le point de vue adopté dans cet extrait ? Justifiez par deux indices textuels. »"
+            ],
+            [
+              "*Antigone*",
+              "Absence de narrateur ; double énonciation théâtrale (+ Prologue et Chœur).",
+              "Focalisation zéro dans le Prologue ; pas de focalisation narrative dans les dialogues.",
+              "« Montrez que le Prologue possède un savoir omniscient sur le destin des personnages. »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Répondre efficacement aux questions d'examen sur la focalisation"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour obtenir la note maximale à une question sur le point de vue ou l'énonciation à l'Examen Régional, structurez votre réponse en trois temps : 1) **Nommez avec précision** le point de vue ou l'instance (*focalisation interne*, *focalisation zéro*, *double instance narrative*, *double énonciation*). 2) **Justifiez par deux indices précis relevés dans l'extrait** (pronom *je*, verbes de perception *je voyais / il me semblait*, temps du présent d'énonciation, annonce du futur par le Prologue). 3) **Expliquez l'effet produit** sur le lecteur ou le spectateur (empathie, suspense, ironie tragique, authenticité autobiographique)."
+        },
+        {
+          "type": "retenir",
+          "texte": "À retenir absolument pour l'Examen Régional : 1) **Ne confondez jamais auteur et narrateur** (Ahmed Sefrioui est l'auteur, Sidi Mohammed est le narrateur ; Victor Hugo est l'auteur, le condamné anonyme est le narrateur). 2) ***La Boîte à Merveilles*** = double instance (enfant / adulte) + focalisation interne. 3) ***Le Dernier Jour d'un Condamné*** = journal intime au présent + focalisation interne sans recul. 4) ***Antigone*** = théâtre (double énonciation, pas de narrateur) + Prologue en focalisation zéro."
+        },
+        {
+          "type": "piege",
+          "texte": "Quatre pièges classiques à éviter : 1) **Écrire « l'auteur raconte sa vie »** pour *Le Dernier Jour d'un Condamné* (Victor Hugo n'a jamais été condamné à mort : c'est un roman à thèse fictif). 2) **Parler de « narrateur » dans une scène dialoguée d'*Antigone*** (au théâtre, les personnages parlent directement ; seul le Prologue joue un rôle proche d'un présentateur omniscient). 3) **Confondre focalisation externe et focalisation interne** dans une description : si la description exprime un ressenti ou passe par le regard d'un personnage (*je voyais, il me parut effrayant*), c'est de la focalisation interne. 4) **Oublier la présence du narrateur adulte** dans *La Boîte à Merveilles* lorsque le texte bascule soudain au présent."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1bac-focalisations-oeuvres-ex1",
+          "titre": "Identifier focalisations et instances narratives dans les 3 œuvres",
+          "consigne": "Choisissez la bonne réponse pour chaque question portant sur la focalisation et l'énonciation.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Dans le Prologue d'*Antigone* (« Elle pense qu'elle va mourir, qu'elle est jeune et qu'elle aussi, elle aurait bien aimé vivre »), quelle focalisation est adoptée ?",
+              "options": [
+                "Focalisation externe",
+                "Focalisation interne",
+                "Focalisation zéro (omnisciente)",
+                "Aucune focalisation n'est repérable"
+              ],
+              "reponse": 2,
+              "explication": "Le Prologue connaît à la fois les pensées intimes d'Antigone (« Elle pense qu'elle va mourir ») et son avenir funeste : il possède un savoir total, caractéristique de la focalisation zéro."
+            },
+            {
+              "enonce": "Quelle particularité narrative distingue *La Boîte à Merveilles* du *Dernier Jour d'un Condamné* ?",
+              "options": [
+                "*La Boîte à Merveilles* est écrite à la 3e personne",
+                "*La Boîte à Merveilles* repose sur une double instance narrative (narrateur adulte rétrospectif / enfant de 6 ans), alors que le condamné écrit dans l'immédiateté sans recul",
+                "*Le Dernier Jour d'un Condamné* utilise la focalisation externe",
+                "*La Boîte à Merveilles* est une pièce de théâtre"
+              ],
+              "reponse": 1,
+              "explication": "Dans *La Boîte à Merveilles*, le narrateur adulte revisite son enfance à distance ; dans *Le Dernier Jour d'un Condamné*, le narrateur écrit au présent, au fil de ses dernières heures, sans recul rétrospectif."
+            },
+            {
+              "enonce": "Que signifie l'expression « double énonciation » au théâtre (comme dans *Antigone*) ?",
+              "options": [
+                "Deux personnages parlent exactement en même temps sur scène",
+                "Chaque réplique est adressée à la fois à un personnage sur scène et au spectateur dans la salle",
+                "La pièce comporte deux narrateurs différents",
+                "Le texte est écrit en deux langues différentes"
+              ],
+              "reponse": 1,
+              "explication": "Au théâtre, la double énonciation désigne le fait que toute réplique fonctionne simultanément dans l'échange entre personnages (niveau interne) et dans la communication entre le dramaturge et le public (niveau externe)."
+            },
+            {
+              "enonce": "Quels indices prouvent qu'un extrait du *Dernier Jour d'un Condamné* relève de la focalisation interne ?",
+              "options": [
+                "L'emploi exclusif du passé simple et de la 3e personne neutre",
+                "L'emploi du pronom « je », des verbes de perception et de sentiment, et d'un lexique fortement subjectif",
+                "L'annonce précise de ce que pensent les juges et le roi en même temps",
+                "La présence de didascalies indiquant les déplacements sur scène"
+              ],
+              "reponse": 1,
+              "explication": "En focalisation interne, le lecteur perçoit tout à travers la conscience du personnage : pronom « je », sensations physiques, émotions et modalisateurs subjectifs."
+            },
+            {
+              "enonce": "Dans *La Boîte à Merveilles*, lorsque le texte passe soudain de l'imparfait au présent (« Je vois encore ce petit garçon... »), quelle voix s'exprime ?",
+              "options": [
+                "La voix de Maâlem Abdeslam",
+                "La voix du narrateur adulte au moment où il écrit ses souvenirs",
+                "La voix d'un narrateur extérieur omniscient",
+                "La voix de Lalla Zoubida"
+              ],
+              "reponse": 1,
+              "explication": "Le basculement au présent d'énonciation signale l'intervention du narrateur adulte qui contemple et commente son propre passé."
+            }
+          ]
+        },
+        {
+          "id": "1bac-focalisations-oeuvres-ex2",
+          "titre": "Compléter des analyses littéraires type Examen Régional",
+          "consigne": "Complétez chaque phrase d'analyse avec le terme exact attendu à l'Examen Régional.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Dans *Le Dernier Jour d'un Condamné*, le récit est entièrement filtré par la conscience du prisonnier : il s'agit d'une focalisation ____.",
+              "reponse": "interne",
+              "acceptees": [
+                "interne",
+                "Interne"
+              ],
+              "explication": "Lorsque le lecteur ne connaît que les perceptions, les pensées et les émotions d'un personnage précis, la focalisation est interne."
+            },
+            {
+              "enonce": "Dans *Antigone*, le Prologue connaît le passé, les pensées et la mort future de tous les personnages : il adopte une focalisation ____.",
+              "reponse": "zéro",
+              "acceptees": [
+                "zéro",
+                "zero",
+                "omnisciente"
+              ],
+              "explication": "Un regard qui sait tout sur tous les personnages, y compris leur avenir, correspond à la focalisation zéro (ou omnisciente)."
+            },
+            {
+              "enonce": "Au théâtre, chaque réplique s'adresse à la fois à un personnage sur scène et au spectateur : c'est le principe de la ____.",
+              "reponse": "double énonciation",
+              "acceptees": [
+                "double énonciation",
+                "double enonciation"
+              ],
+              "explication": "La double énonciation est le fonctionnement spécifique du dialogue théâtral (personnage → personnage et dramaturge → spectateur)."
+            },
+            {
+              "enonce": "Dans *La Boîte à Merveilles*, le présent d'énonciation révèle la voix du ____ qui commente son enfance avec recul.",
+              "reponse": "narrateur adulte",
+              "acceptees": [
+                "narrateur adulte",
+                "narrateur-adulte"
+              ],
+              "explication": "Le roman combine le regard de Sidi Mohammed enfant (au passé) et les commentaires du narrateur adulte (au présent)."
+            }
+          ]
+        },
+        {
+          "id": "1bac-focalisations-oeuvres-ex3",
+          "titre": "Vrai ou Faux : déjouer les pièges sur la focalisation et l'énonciation",
+          "consigne": "Indiquez si chacune des affirmations suivantes est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Dans *Le Dernier Jour d'un Condamné*, l'auteur Victor Hugo et le narrateur condamné à mort sont une seule et même personne.",
+              "reponse": false,
+              "explication": "Faux : il ne faut jamais confondre l'auteur réel (Victor Hugo) et le narrateur fictif (un condamné anonyme inventé pour défendre l'abolition de la peine de mort)."
+            },
+            {
+              "enonce": "En focalisation externe, le narrateur connaît les pensées les plus secrètes de tous les personnages.",
+              "reponse": false,
+              "explication": "Faux : en focalisation externe, le narrateur est comme une caméra neutre qui observe uniquement l'extérieur (gestes, paroles, apparence) sans accéder aux pensées."
+            },
+            {
+              "enonce": "Dans *La Boîte à Merveilles*, la focalisation interne permet de faire ressentir la naïveté et l'imagination débordante d'un enfant de six ans.",
+              "reponse": true,
+              "explication": "Vrai : en adoptant le point de vue de Sidi Mohammed enfant, le récit transforme des scènes quotidiennes (comme le bain maure ou la boîte) en univers merveilleux ou inquiétant."
+            },
+            {
+              "enonce": "Dans une scène dialoguée d'*Antigone* entre Créon et Antigone, il n'y a pas de narrateur.",
+              "reponse": true,
+              "explication": "Vrai : le théâtre est un genre fondé sur l'échange direct de répliques (et de didascalies), sans narrateur pour raconter l'action."
+            },
+            {
+              "enonce": "L'intervention omnisciente du Prologue au début d'*Antigone* renforce le sentiment de fatalité tragique chez le spectateur.",
+              "reponse": true,
+              "explication": "Vrai : parce que le Prologue annonce dès le départ qu'Antigone va mourir, le spectateur sait que son destin est scellé, ce qui crée l'ironie et la tension tragiques."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

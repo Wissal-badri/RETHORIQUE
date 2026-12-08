@@ -67,6 +67,7 @@ class _NiveauScreenState extends State<NiveauScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final rc = context.rc;
     final dataService = Provider.of<DataService>(context);
     final storage = Provider.of<StorageService>(context);
 
@@ -77,7 +78,7 @@ class _NiveauScreenState extends State<NiveauScreen> {
     );
 
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: rc.background,
       appBar: AppBar(
         title: Text(widget.niveau.nom),
       ),
@@ -86,15 +87,16 @@ class _NiveauScreenState extends State<NiveauScreen> {
           // Barre de recherche et filtres de catégorie
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 12.0),
-            decoration: const BoxDecoration(
-              color: AppColors.background,
-              border: Border(bottom: BorderSide(color: AppColors.border, width: 1.0)),
+            decoration: BoxDecoration(
+              color: rc.background,
+              border: Border(bottom: BorderSide(color: rc.border, width: 1.0)),
             ),
             child: Column(
               children: [
                 // Champ de recherche
                 TextField(
                   controller: _searchController,
+                  style: TextStyle(fontFamily: AppTheme.fontTinos, color: rc.ink),
                   onChanged: (val) {
                     setState(() => _searchQuery = val);
                   },
@@ -103,12 +105,12 @@ class _NiveauScreenState extends State<NiveauScreen> {
                     hintStyle: TextStyle(
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 14,
-                      color: AppColors.ink.withValues(alpha: 0.5),
+                      color: rc.ink.withValues(alpha: 0.5),
                     ),
-                    prefixIcon: const Icon(Icons.search, color: AppColors.gold, size: 22),
+                    prefixIcon: Icon(Icons.search, color: rc.gold, size: 22),
                     suffixIcon: _searchQuery.isNotEmpty
                         ? IconButton(
-                            icon: const Icon(Icons.clear, size: 18),
+                            icon: Icon(Icons.clear, size: 18, color: rc.ink),
                             onPressed: () {
                               _searchController.clear();
                               setState(() => _searchQuery = '');
@@ -116,15 +118,19 @@ class _NiveauScreenState extends State<NiveauScreen> {
                           )
                         : null,
                     filled: true,
-                    fillColor: Colors.white,
+                    fillColor: rc.surfaceElevated,
                     contentPadding: const EdgeInsets.symmetric(vertical: 10, horizontal: 16),
                     border: OutlineInputBorder(
                       borderRadius: BorderRadius.circular(10),
-                      borderSide: const BorderSide(color: AppColors.border),
+                      borderSide: BorderSide(color: rc.border),
+                    ),
+                    enabledBorder: OutlineInputBorder(
+                      borderRadius: BorderRadius.circular(10),
+                      borderSide: BorderSide(color: rc.border),
                     ),
                     focusedBorder: OutlineInputBorder(
                       borderRadius: BorderRadius.circular(10),
-                      borderSide: const BorderSide(color: AppColors.gold, width: 1.5),
+                      borderSide: BorderSide(color: rc.gold, width: 1.5),
                     ),
                   ),
                 ),
@@ -145,16 +151,16 @@ class _NiveauScreenState extends State<NiveauScreen> {
                               setState(() => _selectedCat = c.$1);
                             }
                           },
-                          selectedColor: AppColors.navy,
-                          backgroundColor: AppColors.card,
+                          selectedColor: rc.navy,
+                          backgroundColor: rc.card,
                           labelStyle: TextStyle(
                             fontFamily: AppTheme.fontTinos,
                             fontSize: 13,
                             fontWeight: isSelected ? FontWeight.bold : FontWeight.w500,
-                            color: isSelected ? Colors.white : AppColors.navy,
+                            color: isSelected ? Colors.white : rc.primaryText,
                           ),
                           side: BorderSide(
-                            color: isSelected ? AppColors.gold : AppColors.border,
+                            color: isSelected ? rc.gold : rc.border,
                           ),
                         ),
                       );
@@ -178,7 +184,7 @@ class _NiveauScreenState extends State<NiveauScreen> {
                           fontFamily: AppTheme.fontTinos,
                           fontSize: 16,
                           fontStyle: FontStyle.italic,
-                          color: AppColors.ink.withValues(alpha: 0.6),
+                          color: rc.ink.withValues(alpha: 0.6),
                         ),
                       ),
                     ),
@@ -193,7 +199,7 @@ class _NiveauScreenState extends State<NiveauScreen> {
                       final double pct = (progress['pct'] as double?) ?? 0.0;
                       final bool completed = (progress['completed'] as bool?) ?? false;
 
-                      return _buildLeconTile(context, lecon, pct, completed);
+                      return _buildLeconTile(context, rc, lecon, pct, completed, storage.isFavorite(lecon.id));
                     },
                   ),
           ),
@@ -204,14 +210,16 @@ class _NiveauScreenState extends State<NiveauScreen> {
 
   Widget _buildLeconTile(
     BuildContext context,
+    RhetoriqueColors rc,
     Lecon lecon,
     double pct,
     bool isCompleted,
+    bool isFav,
   ) {
     return Container(
       margin: const EdgeInsets.only(bottom: 10.0),
       child: Material(
-        color: AppColors.card,
+        color: rc.card,
         borderRadius: BorderRadius.circular(10),
         child: InkWell(
           borderRadius: BorderRadius.circular(10),
@@ -228,7 +236,7 @@ class _NiveauScreenState extends State<NiveauScreen> {
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(10),
               border: Border.all(
-                color: isCompleted ? AppColors.success.withValues(alpha: 0.6) : AppColors.border,
+                color: isCompleted ? rc.success.withValues(alpha: 0.6) : rc.border,
                 width: isCompleted ? 1.4 : 1.0,
               ),
             ),
@@ -241,12 +249,12 @@ class _NiveauScreenState extends State<NiveauScreen> {
                     height: 44,
                     decoration: BoxDecoration(
                       shape: BoxShape.circle,
-                      color: AppColors.success.withValues(alpha: 0.15),
-                      border: Border.all(color: AppColors.success, width: 1.5),
+                      color: rc.success.withValues(alpha: 0.15),
+                      border: Border.all(color: rc.success, width: 1.5),
                     ),
-                    child: const Icon(
+                    child: Icon(
                       Icons.check,
-                      color: AppColors.success,
+                      color: rc.success,
                       size: 24,
                     ),
                   )
@@ -269,7 +277,7 @@ class _NiveauScreenState extends State<NiveauScreen> {
                           Container(
                             padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                             decoration: BoxDecoration(
-                              color: AppColors.navy,
+                              color: rc.navy,
                               borderRadius: BorderRadius.circular(4),
                             ),
                             child: Text(
@@ -282,37 +290,41 @@ class _NiveauScreenState extends State<NiveauScreen> {
                             ),
                           ),
                           const SizedBox(width: 6),
-                          // Badge niveau
+                          // Badge compétence
                           Container(
                             padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                             decoration: BoxDecoration(
-                              color: AppColors.border,
+                              color: rc.border,
                               borderRadius: BorderRadius.circular(4),
                             ),
                             child: Text(
-                              lecon.niveau,
-                              style: const TextStyle(
+                              lecon.competenceLibelle,
+                              style: TextStyle(
                                 fontSize: 10,
                                 fontWeight: FontWeight.w600,
-                                color: AppColors.navy,
+                                color: rc.primaryText,
                               ),
                             ),
                           ),
+                          if (isFav) ...[
+                            const SizedBox(width: 6),
+                            Icon(Icons.bookmark_rounded, size: 15, color: rc.gold),
+                          ],
                           if (lecon.aValider) ...[
                             const SizedBox(width: 6),
                             Container(
                               padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                               decoration: BoxDecoration(
-                                color: AppColors.warning.withValues(alpha: 0.15),
+                                color: rc.warning.withValues(alpha: 0.15),
                                 borderRadius: BorderRadius.circular(4),
-                                border: Border.all(color: AppColors.warning, width: 0.8),
+                                border: Border.all(color: rc.warning, width: 0.8),
                               ),
-                              child: const Text(
+                              child: Text(
                                 'À valider',
                                 style: TextStyle(
                                   fontSize: 9,
                                   fontWeight: FontWeight.bold,
-                                  color: AppColors.warning,
+                                  color: rc.warning,
                                 ),
                               ),
                             ),
@@ -322,11 +334,11 @@ class _NiveauScreenState extends State<NiveauScreen> {
                       const SizedBox(height: 6),
                       Text(
                         lecon.titre,
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontFamily: AppTheme.fontTinos,
                           fontSize: 16,
                           fontWeight: FontWeight.bold,
-                          color: AppColors.ink,
+                          color: rc.ink,
                         ),
                       ),
                       const SizedBox(height: 2),
@@ -334,16 +346,16 @@ class _NiveauScreenState extends State<NiveauScreen> {
                         '${lecon.exercices.length} exercices d’application',
                         style: TextStyle(
                           fontSize: 12,
-                          color: AppColors.ink.withValues(alpha: 0.6),
+                          color: rc.ink.withValues(alpha: 0.65),
                         ),
                       ),
                     ],
                   ),
                 ),
 
-                const Icon(
+                Icon(
                   Icons.chevron_right,
-                  color: AppColors.gold,
+                  color: rc.gold,
                   size: 22,
                 ),
               ],

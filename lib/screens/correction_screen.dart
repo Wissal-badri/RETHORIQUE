@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import '../models/lecon.dart';
 import '../services/correction_engine.dart';
+import '../services/error_notebook_service.dart';
 import '../services/storage_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/ornament_divider.dart';
@@ -36,18 +37,37 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
 
   Future<void> _saveProgress() async {
     final storage = Provider.of<StorageService>(context, listen: false);
-    await storage.saveScore(
-      exerciceId: widget.result.exercice.id,
-      leconId: widget.lecon.id,
-      score: widget.result.score,
-      total: widget.result.total,
+    final notebook = Provider.of<ErrorNotebookService>(context, listen: false);
+    if (!widget.result.exercice.id.startsWith('carnet_')) {
+      await storage.saveScore(
+        exerciceId: widget.result.exercice.id,
+        leconId: widget.lecon.id,
+        score: widget.result.score,
+        total: widget.result.total,
+      );
+    }
+    final niveauCode = _niveauCodeFromLibelle(widget.lecon.niveau);
+    await notebook.recordExerciceResult(
+      lecon: widget.lecon,
+      niveauCode: niveauCode,
+      result: widget.result,
     );
   }
 
-  Color get _scoreColor {
-    if (widget.result.pourcentage >= 80.0) return AppColors.success;
-    if (widget.result.pourcentage >= 50.0) return AppColors.warning;
-    return AppColors.error;
+  String _niveauCodeFromLibelle(String libelle) {
+    final l = libelle.toLowerCase();
+    if (l.contains('1') && l.contains('ac')) return '1ac';
+    if (l.contains('2') && l.contains('ac')) return '2ac';
+    if (l.contains('3') && l.contains('ac')) return '3ac';
+    if (l.contains('tronc')) return 'tc';
+    if (l.contains('bac')) return '1bac';
+    return '3ac';
+  }
+
+  Color _scoreColor(RhetoriqueColors rc) {
+    if (widget.result.pourcentage >= 80.0) return rc.success;
+    if (widget.result.pourcentage >= 50.0) return rc.warning;
+    return rc.error;
   }
 
   String get _appreciationMessage {
@@ -59,11 +79,13 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final rc = context.rc;
+    final scoreColor = _scoreColor(rc);
     final fautes = widget.result.details.where((d) => !d.estCorrect).toList();
     final bool hasNextExercise = widget.exerciceIndex + 1 < widget.lecon.exercices.length;
 
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: rc.background,
       appBar: AppBar(
         title: const Text('Résultats & Correction'),
         automaticallyImplyLeading: false,
@@ -77,12 +99,12 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
             Container(
               padding: const EdgeInsets.symmetric(vertical: 24, horizontal: 16),
               decoration: BoxDecoration(
-                color: Colors.white,
+                color: rc.surfaceElevated,
                 borderRadius: BorderRadius.circular(14),
-                border: Border.all(color: _scoreColor, width: 2.0),
+                border: Border.all(color: scoreColor, width: 2.0),
                 boxShadow: [
                   BoxShadow(
-                    color: _scoreColor.withValues(alpha: 0.12),
+                    color: scoreColor.withValues(alpha: 0.12),
                     blurRadius: 10,
                     offset: const Offset(0, 4),
                   ),
@@ -91,7 +113,7 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
               child: Column(
                 children: [
                   if (widget.result.estParfait) ...[
-                    const Icon(Icons.workspace_premium, color: AppColors.gold, size: 48),
+                    Icon(Icons.workspace_premium, color: rc.gold, size: 48),
                     const SizedBox(height: 6),
                   ],
                   Text(
@@ -100,7 +122,7 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 44,
                       fontWeight: FontWeight.bold,
-                      color: _scoreColor,
+                      color: scoreColor,
                     ),
                   ),
                   Text(
@@ -109,19 +131,19 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 22,
                       fontWeight: FontWeight.bold,
-                      color: _scoreColor.withValues(alpha: 0.85),
+                      color: scoreColor.withValues(alpha: 0.85),
                     ),
                   ),
                   const SizedBox(height: 10),
                   Text(
                     _appreciationMessage,
                     textAlign: TextAlign.center,
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 16,
                       fontStyle: FontStyle.italic,
                       fontWeight: FontWeight.bold,
-                      color: AppColors.navy,
+                      color: rc.primaryText,
                     ),
                   ),
                 ],
@@ -133,36 +155,36 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
             if (fautes.isNotEmpty) ...[
               Row(
                 children: [
-                  const Icon(Icons.error_outline, color: AppColors.error, size: 22),
+                  Icon(Icons.error_outline, color: rc.error, size: 22),
                   const SizedBox(width: 8),
                   Text(
                     'TES ERREURS (${fautes.length})',
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 15,
                       fontWeight: FontWeight.bold,
                       letterSpacing: 1.0,
-                      color: AppColors.error,
+                      color: rc.error,
                     ),
                   ),
                 ],
               ),
               const SizedBox(height: 10),
-              ...fautes.map((item) => _buildDetailCard(item, false)),
+              ...fautes.map((item) => _buildDetailCard(rc, item, false)),
               const SizedBox(height: 16),
             ] else ...[
               // Si tout est juste : félicitations et révision complète
               Container(
                 padding: const EdgeInsets.all(16),
                 decoration: BoxDecoration(
-                  color: const Color(0xFFF0F6F0),
+                  color: rc.success.withValues(alpha: 0.1),
                   borderRadius: BorderRadius.circular(10),
-                  border: Border.all(color: AppColors.success, width: 1.2),
+                  border: Border.all(color: rc.success, width: 1.2),
                 ),
                 child: Row(
-                  children: const [
-                    Icon(Icons.check_circle_outline, color: AppColors.success, size: 28),
-                    SizedBox(width: 12),
+                  children: [
+                    Icon(Icons.check_circle_outline, color: rc.success, size: 28),
+                    const SizedBox(width: 12),
                     Expanded(
                       child: Text(
                         'Toutes vos réponses sont exactes ! Retrouvez ci-dessous le rappel des règles pour parfaire votre révision.',
@@ -170,7 +192,7 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
                           fontFamily: AppTheme.fontTinos,
                           fontSize: 14,
                           fontWeight: FontWeight.bold,
-                          color: AppColors.success,
+                          color: rc.success,
                         ),
                       ),
                     ),
@@ -189,23 +211,23 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
               },
               icon: Icon(
                 _voirToutesReponses ? Icons.expand_less : Icons.expand_more,
-                color: AppColors.navy,
+                color: rc.primaryText,
               ),
               label: Text(
                 _voirToutesReponses
                     ? 'Masquer la correction complète'
                     : 'Voir toutes les réponses et explications',
-                style: const TextStyle(
+                style: TextStyle(
                   fontFamily: AppTheme.fontTinos,
                   fontWeight: FontWeight.bold,
-                  color: AppColors.navy,
+                  color: rc.primaryText,
                 ),
               ),
             ),
             const SizedBox(height: 14),
 
             if (_voirToutesReponses) ...[
-              ...widget.result.details.map((item) => _buildDetailCard(item, true)),
+              ...widget.result.details.map((item) => _buildDetailCard(rc, item, true)),
               const SizedBox(height: 16),
             ],
 
@@ -261,7 +283,8 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
                     icon: Icon(hasNextExercise ? Icons.arrow_forward : Icons.assignment_turned_in),
                     label: Text(hasNextExercise ? 'Exercice suivant' : 'Bilan de la leçon'),
                     style: ElevatedButton.styleFrom(
-                      backgroundColor: AppColors.navy,
+                      backgroundColor: rc.navy,
+                      foregroundColor: Colors.white,
                     ),
                   ),
                 ),
@@ -273,10 +296,10 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
                 onPressed: () {
                   Navigator.pop(context); // Retour à la leçon
                 },
-                icon: const Icon(Icons.arrow_back, size: 16, color: AppColors.gold),
-                label: const Text(
+                icon: Icon(Icons.arrow_back, size: 16, color: rc.gold),
+                label: Text(
                   'Retour au cours de la leçon',
-                  style: TextStyle(color: AppColors.gold, fontWeight: FontWeight.bold),
+                  style: TextStyle(color: rc.gold, fontWeight: FontWeight.bold),
                 ),
               ),
             ),
@@ -287,17 +310,17 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
     );
   }
 
-  Widget _buildDetailCard(QuestionResult item, bool showAllMode) {
+  Widget _buildDetailCard(RhetoriqueColors rc, QuestionResult item, bool showAllMode) {
     final bool correct = item.estCorrect;
 
     return Container(
       margin: const EdgeInsets.only(bottom: 12.0),
       padding: const EdgeInsets.all(14.0),
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: rc.surfaceElevated,
         borderRadius: BorderRadius.circular(10),
         border: Border.all(
-          color: correct ? AppColors.success.withValues(alpha: 0.5) : AppColors.error.withValues(alpha: 0.5),
+          color: correct ? rc.success.withValues(alpha: 0.5) : rc.error.withValues(alpha: 0.5),
           width: 1.3,
         ),
       ),
@@ -309,18 +332,18 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
             children: [
               Icon(
                 correct ? Icons.check_circle : Icons.cancel,
-                color: correct ? AppColors.success : AppColors.error,
+                color: correct ? rc.success : rc.error,
                 size: 20,
               ),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
                   item.question.enonce,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontFamily: AppTheme.fontTinos,
                     fontSize: 15,
                     fontWeight: FontWeight.bold,
-                    color: AppColors.ink,
+                    color: rc.ink,
                   ),
                 ),
               ),
@@ -335,15 +358,15 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
               child: Text.rich(
                 TextSpan(
                   children: [
-                    const TextSpan(
+                    TextSpan(
                       text: '❌ Votre réponse : ',
-                      style: TextStyle(fontWeight: FontWeight.bold, color: AppColors.error, fontSize: 13),
+                      style: TextStyle(fontWeight: FontWeight.bold, color: rc.error, fontSize: 13),
                     ),
                     TextSpan(
                       text: item.reponseEleveAffichee,
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontStyle: FontStyle.italic,
-                        color: AppColors.error,
+                        color: rc.error,
                         fontSize: 13,
                       ),
                     ),
@@ -356,15 +379,15 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
           Text.rich(
             TextSpan(
               children: [
-                const TextSpan(
+                TextSpan(
                   text: '✅ Bonne réponse : ',
-                  style: TextStyle(fontWeight: FontWeight.bold, color: AppColors.success, fontSize: 13),
+                  style: TextStyle(fontWeight: FontWeight.bold, color: rc.success, fontSize: 13),
                 ),
                 TextSpan(
                   text: item.bonneReponseAffichee,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontWeight: FontWeight.bold,
-                    color: AppColors.navy,
+                    color: rc.primaryText,
                     fontSize: 13,
                   ),
                 ),
@@ -377,9 +400,9 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
-              color: AppColors.card,
+              color: rc.card,
               borderRadius: BorderRadius.circular(6),
-              border: Border.all(color: AppColors.border),
+              border: Border.all(color: rc.border),
             ),
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -388,10 +411,10 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
                 Expanded(
                   child: Text(
                     item.question.explication,
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 13,
-                      color: AppColors.ink,
+                      color: rc.ink,
                       height: 1.4,
                     ),
                   ),

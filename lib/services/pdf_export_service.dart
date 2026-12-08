@@ -43,10 +43,17 @@ class PdfExportService {
   }
 
   /// Génère le PDF stylisé d'une leçon et déclenche le téléchargement / partage.
-  static Future<void> exportLeconToPdf(Lecon lecon) async {
+  /// Le PDF reste toujours en style Parchemin, quel que soit le thème actif.
+  static Future<void> exportLeconToPdf(
+    Lecon lecon, {
+    String? notesPersonnelles,
+  }) async {
     await _ensureFontsLoaded();
 
-    final bytes = await _buildLeconPdfBytes(lecon);
+    final bytes = await _buildLeconPdfBytes(
+      lecon,
+      notesPersonnelles: notesPersonnelles,
+    );
     final filename = '${_slugify(lecon.titre)}.pdf';
 
     await Printing.sharePdf(
@@ -55,7 +62,10 @@ class PdfExportService {
     );
   }
 
-  static Future<Uint8List> _buildLeconPdfBytes(Lecon lecon) async {
+  static Future<Uint8List> _buildLeconPdfBytes(
+    Lecon lecon, {
+    String? notesPersonnelles,
+  }) async {
     final doc = pw.Document(
       title: lecon.titre,
       author: 'BADRI Chakib — Professeur de français',
@@ -159,6 +169,19 @@ class PdfExportService {
             } else if (bloc is BlocSchema) {
               widgets.add(_buildSchemaNote(bloc.id));
             }
+          }
+
+          if (notesPersonnelles != null && notesPersonnelles.trim().isNotEmpty) {
+            widgets.add(pw.SizedBox(height: 10));
+            widgets.add(
+              _buildCallout(
+                label: 'MES NOTES PERSONNELLES',
+                texte: notesPersonnelles.trim(),
+                accentColor: _gold,
+                bgColor: _tintGold,
+                textStyle: baseBodyStyle.copyWith(fontSize: 10.6),
+              ),
+            );
           }
 
           return widgets;

@@ -3,8 +3,18 @@ import '../theme/app_theme.dart';
 
 class RichTextParser {
   /// Transforme un texte balisé avec **gras** et *italique* en liste de TextSpan
-  static List<InlineSpan> parseToSpans(String text, TextStyle baseStyle) {
+  static List<InlineSpan> parseToSpans(
+    String text,
+    TextStyle baseStyle, {
+    Color? boldColor,
+  }) {
     final List<InlineSpan> spans = [];
+
+    // Si baseStyle est déjà clair (mode nuit), on garde sa couleur ou boldColor
+    final Color effectiveBoldColor = boldColor ??
+        ((baseStyle.color != null && baseStyle.color!.computeLuminance() > 0.5)
+            ? const Color(0xFFF5ECD7)
+            : AppColors.navy);
 
     // Regex pour capturer **gras** ou *italique*
     final regex = RegExp(r'(\*\*[^*]+\*\*|\*[^*]+\*)');
@@ -24,7 +34,7 @@ class RichTextParser {
           text: matchedText.substring(2, matchedText.length - 2),
           style: baseStyle.copyWith(
             fontWeight: FontWeight.bold,
-            color: AppColors.navy,
+            color: effectiveBoldColor,
           ),
         ));
       } else if (matchedText.startsWith('*') && matchedText.endsWith('*')) {
@@ -54,9 +64,10 @@ class RichTextParser {
     String text, {
     required TextStyle baseStyle,
     TextAlign textAlign = TextAlign.start,
+    Color? boldColor,
   }) {
     return Text.rich(
-      TextSpan(children: parseToSpans(text, baseStyle)),
+      TextSpan(children: parseToSpans(text, baseStyle, boldColor: boldColor)),
       textAlign: textAlign,
     );
   }

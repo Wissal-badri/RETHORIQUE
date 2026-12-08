@@ -257,8 +257,9 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final rc = context.rc;
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: rc.background,
       appBar: AppBar(
         title: Text(
           _exercice.titre,
@@ -277,9 +278,9 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
           // Bandeau du haut : progression des réponses
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 12.0),
-            decoration: const BoxDecoration(
-              color: AppColors.card,
-              border: Border(bottom: BorderSide(color: AppColors.border)),
+            decoration: BoxDecoration(
+              color: rc.card,
+              border: Border(bottom: BorderSide(color: rc.border)),
             ),
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -290,11 +291,11 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                     children: [
                       Text(
                         _exercice.consigne,
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontFamily: AppTheme.fontTinos,
                           fontSize: 13,
                           fontStyle: FontStyle.italic,
-                          color: AppColors.navy,
+                          color: rc.primaryText,
                         ),
                       ),
                       const SizedBox(height: 6),
@@ -302,8 +303,8 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                         borderRadius: BorderRadius.circular(4),
                         child: LinearProgressIndicator(
                           value: _totalQuestions > 0 ? _answeredCount / _totalQuestions : 0.0,
-                          backgroundColor: AppColors.border.withValues(alpha: 0.4),
-                          valueColor: const AlwaysStoppedAnimation<Color>(AppColors.gold),
+                          backgroundColor: rc.border.withValues(alpha: 0.4),
+                          valueColor: AlwaysStoppedAnimation<Color>(rc.gold),
                           minHeight: 6,
                         ),
                       ),
@@ -314,17 +315,17 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                 Container(
                   padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
                   decoration: BoxDecoration(
-                    color: Colors.white,
+                    color: rc.surfaceElevated,
                     borderRadius: BorderRadius.circular(20),
-                    border: Border.all(color: AppColors.gold),
+                    border: Border.all(color: rc.gold),
                   ),
                   child: Text(
                     '$_answeredCount / $_totalQuestions répondues',
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 12,
                       fontWeight: FontWeight.bold,
-                      color: AppColors.navy,
+                      color: rc.primaryText,
                     ),
                   ),
                 ),
@@ -341,7 +342,7 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                 final q = _exercice.questions[index];
                 final rep = _reponses[index];
 
-                return _buildQuestionCard(index, q, rep);
+                return _buildQuestionCard(rc, index, q, rep);
               },
             ),
           ),
@@ -350,26 +351,26 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
           SafeArea(
             child: Container(
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
-              decoration: const BoxDecoration(
-                color: AppColors.card,
-                border: Border(top: BorderSide(color: AppColors.border)),
+              decoration: BoxDecoration(
+                color: rc.card,
+                border: Border(top: BorderSide(color: rc.border)),
               ),
               child: ElevatedButton(
                 onPressed: _demanderCorrection,
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: AppColors.navy,
+                  backgroundColor: rc.navy,
                   padding: const EdgeInsets.symmetric(vertical: 16),
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(8),
-                    side: const BorderSide(color: AppColors.gold, width: 1.5),
+                    side: BorderSide(color: rc.gold, width: 1.5),
                   ),
                 ),
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.center,
-                  children: const [
-                    Icon(Icons.done_all, color: AppColors.gold, size: 22),
-                    SizedBox(width: 10),
-                    Text(
+                  children: [
+                    Icon(Icons.done_all, color: rc.gold, size: 22),
+                    const SizedBox(width: 10),
+                    const Text(
                       'CORRIGER L’EXERCICE',
                       style: TextStyle(
                         fontFamily: AppTheme.fontTinos,
@@ -389,15 +390,15 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
     );
   }
 
-  Widget _buildQuestionCard(int index, Question q, dynamic rep) {
+  Widget _buildQuestionCard(RhetoriqueColors rc, int index, Question q, dynamic rep) {
     return Container(
       margin: const EdgeInsets.only(bottom: 16.0),
       padding: const EdgeInsets.all(16.0),
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: rc.surfaceElevated,
         borderRadius: BorderRadius.circular(12),
         border: Border.all(
-          color: rep != null ? AppColors.gold : AppColors.border,
+          color: rep != null ? rc.gold : rc.border,
           width: rep != null ? 1.5 : 1.0,
         ),
         boxShadow: [
@@ -421,14 +422,14 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: rep != null ? AppColors.navy : AppColors.border,
+                  color: rep != null ? rc.navy : rc.border,
                 ),
                 child: Text(
                   '${index + 1}',
                   style: TextStyle(
                     fontWeight: FontWeight.bold,
                     fontSize: 13,
-                    color: rep != null ? Colors.white : AppColors.navy,
+                    color: rep != null ? Colors.white : rc.primaryText,
                   ),
                 ),
               ),
@@ -436,11 +437,11 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
               Expanded(
                 child: Text(
                   q.enonce,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontFamily: AppTheme.fontTinos,
                     fontSize: 16,
                     fontWeight: FontWeight.w600,
-                    color: AppColors.ink,
+                    color: rc.ink,
                     height: 1.4,
                   ),
                 ),
@@ -451,21 +452,21 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
 
           // Options de réponse selon le type
           if (_exercice.type == 'qcm' || _exercice.type == 'choix_dans_phrase')
-            _buildQcmOptions(index, q, rep),
+            _buildQcmOptions(rc, index, q, rep),
           if (_exercice.type == 'vrai_faux')
-            _buildVraiFauxOptions(index, rep),
+            _buildVraiFauxOptions(rc, index, rep),
           if (_exercice.type == 'trous' || _exercice.type == 'transformation')
-            _buildTextInput(index),
+            _buildTextInput(rc, index),
           if (_exercice.type == 'association')
-            _buildAssociation(index, q),
+            _buildAssociation(rc, index, q),
           if (_exercice.type == 'remise_en_ordre')
-            _buildRemiseEnOrdre(index),
+            _buildRemiseEnOrdre(rc, index),
         ],
       ),
     );
   }
 
-  Widget _buildQcmOptions(int index, Question q, dynamic rep) {
+  Widget _buildQcmOptions(RhetoriqueColors rc, int index, Question q, dynamic rep) {
     final options = q.options ?? [];
 
     return Column(
@@ -482,11 +483,10 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
             child: Container(
               padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
               decoration: BoxDecoration(
-                // Couleur sobre sans vert ni rouge pendant l'exercice
-                color: isSelected ? AppColors.card : Colors.white,
+                color: isSelected ? rc.card : rc.surfaceElevated,
                 borderRadius: BorderRadius.circular(8),
                 border: Border.all(
-                  color: isSelected ? AppColors.navy : AppColors.border,
+                  color: isSelected ? rc.gold : rc.border,
                   width: isSelected ? 1.6 : 1.0,
                 ),
               ),
@@ -498,10 +498,10 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                     decoration: BoxDecoration(
                       shape: BoxShape.circle,
                       border: Border.all(
-                        color: isSelected ? AppColors.navy : AppColors.border,
+                        color: isSelected ? rc.gold : rc.border,
                         width: 2,
                       ),
-                      color: isSelected ? AppColors.navy : Colors.transparent,
+                      color: isSelected ? rc.navy : Colors.transparent,
                     ),
                     child: isSelected
                         ? const Icon(Icons.check, size: 14, color: Colors.white)
@@ -515,7 +515,7 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                         fontFamily: AppTheme.fontTinos,
                         fontSize: 15,
                         fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
-                        color: isSelected ? AppColors.navy : AppColors.ink,
+                        color: isSelected ? rc.primaryText : rc.ink,
                       ),
                     ),
                   ),
@@ -528,11 +528,12 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
     );
   }
 
-  Widget _buildVraiFauxOptions(int index, dynamic rep) {
+  Widget _buildVraiFauxOptions(RhetoriqueColors rc, int index, dynamic rep) {
     return Row(
       children: [
         Expanded(
           child: _buildSimpleButton(
+            rc: rc,
             label: 'Vrai',
             isSelected: rep == true,
             onTap: () => _onSelectOption(index, true),
@@ -541,6 +542,7 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
         const SizedBox(width: 12),
         Expanded(
           child: _buildSimpleButton(
+            rc: rc,
             label: 'Faux',
             isSelected: rep == false,
             onTap: () => _onSelectOption(index, false),
@@ -550,17 +552,22 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
     );
   }
 
-  Widget _buildSimpleButton({required String label, required bool isSelected, required VoidCallback onTap}) {
+  Widget _buildSimpleButton({
+    required RhetoriqueColors rc,
+    required String label,
+    required bool isSelected,
+    required VoidCallback onTap,
+  }) {
     return InkWell(
       onTap: onTap,
       borderRadius: BorderRadius.circular(8),
       child: Container(
         padding: const EdgeInsets.symmetric(vertical: 12),
         decoration: BoxDecoration(
-          color: isSelected ? AppColors.card : Colors.white,
+          color: isSelected ? rc.card : rc.surfaceElevated,
           borderRadius: BorderRadius.circular(8),
           border: Border.all(
-            color: isSelected ? AppColors.navy : AppColors.border,
+            color: isSelected ? rc.gold : rc.border,
             width: isSelected ? 1.6 : 1.0,
           ),
         ),
@@ -571,14 +578,14 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
             fontFamily: AppTheme.fontTinos,
             fontSize: 15,
             fontWeight: isSelected ? FontWeight.bold : FontWeight.w500,
-            color: isSelected ? AppColors.navy : AppColors.ink,
+            color: isSelected ? rc.primaryText : rc.ink,
           ),
         ),
       ),
     );
   }
 
-  Widget _buildTextInput(int index) {
+  Widget _buildTextInput(RhetoriqueColors rc, int index) {
     final ctrl = _textControllers[index];
 
     return TextField(
@@ -588,33 +595,36 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
         hintStyle: TextStyle(
           fontFamily: AppTheme.fontTinos,
           fontSize: 14,
-          color: AppColors.ink.withValues(alpha: 0.4),
+          color: rc.ink.withValues(alpha: 0.45),
         ),
         filled: true,
-        fillColor: AppColors.card.withValues(alpha: 0.5),
+        fillColor: rc.card.withValues(alpha: 0.6),
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(8),
-          borderSide: const BorderSide(color: AppColors.border),
+          borderSide: BorderSide(color: rc.border),
+        ),
+        enabledBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(8),
+          borderSide: BorderSide(color: rc.border),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(8),
-          borderSide: const BorderSide(color: AppColors.navy, width: 1.5),
+          borderSide: BorderSide(color: rc.gold, width: 1.5),
         ),
         contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
       ),
-      style: const TextStyle(
+      style: TextStyle(
         fontFamily: AppTheme.fontTinos,
         fontSize: 15,
-        color: AppColors.ink,
+        color: rc.ink,
         fontWeight: FontWeight.w600,
       ),
     );
   }
 
-  Widget _buildAssociation(int index, Question q) {
+  Widget _buildAssociation(RhetoriqueColors rc, int index, Question q) {
     final paires = q.paires ?? [];
     final assocMap = _associations[index] ?? {};
-    // Dédupliquer et mélanger de manière déterministe les choix de droite
     final droites = paires.map((p) => p.droite).toSet().toList()
       ..shuffle(math.Random(q.enonce.hashCode ^ index));
 
@@ -626,9 +636,9 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
           margin: const EdgeInsets.only(bottom: 8.0),
           padding: const EdgeInsets.all(8.0),
           decoration: BoxDecoration(
-            color: AppColors.card,
+            color: rc.card,
             borderRadius: BorderRadius.circular(8),
-            border: Border.all(color: AppColors.border),
+            border: Border.all(color: rc.border),
           ),
           child: Row(
             children: [
@@ -636,26 +646,27 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                 flex: 4,
                 child: Text(
                   p.gauche,
-                  style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13, color: AppColors.navy),
+                  style: TextStyle(fontWeight: FontWeight.bold, fontSize: 13, color: rc.primaryText),
                 ),
               ),
-              const Icon(Icons.arrow_right_alt, color: AppColors.gold, size: 20),
+              Icon(Icons.arrow_right_alt, color: rc.gold, size: 20),
               const SizedBox(width: 6),
               Expanded(
                 flex: 5,
                 child: DropdownButtonFormField<String>(
                   initialValue: selectedRight,
-                  hint: const Text('Choisir...', style: TextStyle(fontSize: 12)),
+                  dropdownColor: rc.surfaceElevated,
+                  hint: Text('Choisir...', style: TextStyle(fontSize: 12, color: rc.ink.withValues(alpha: 0.6))),
                   isExpanded: true,
                   decoration: InputDecoration(
                     isDense: true,
                     contentPadding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
                     border: OutlineInputBorder(
                       borderRadius: BorderRadius.circular(6),
-                      borderSide: const BorderSide(color: AppColors.border),
+                      borderSide: BorderSide(color: rc.border),
                     ),
                     filled: true,
-                    fillColor: Colors.white,
+                    fillColor: rc.surfaceElevated,
                   ),
                   selectedItemBuilder: (context) {
                     return droites.map((d) {
@@ -663,7 +674,7 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                         d,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(fontSize: 12, color: AppColors.ink),
+                        style: TextStyle(fontSize: 12, color: rc.ink),
                       );
                     }).toList();
                   },
@@ -674,7 +685,7 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                         d,
                         maxLines: 3,
                         overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(fontSize: 12, color: AppColors.ink, height: 1.25),
+                        style: TextStyle(fontSize: 12, color: rc.ink, height: 1.25),
                       ),
                     );
                   }).toList(),
@@ -692,21 +703,21 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
     );
   }
 
-  Widget _buildRemiseEnOrdre(int questionIndex) {
+  Widget _buildRemiseEnOrdre(RhetoriqueColors rc, int questionIndex) {
     final items = _ordres[questionIndex] ?? [];
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        const Padding(
-          padding: EdgeInsets.only(bottom: 8.0),
+        Padding(
+          padding: const EdgeInsets.only(bottom: 8.0),
           child: Text(
             'Utilisez les flèches ↑ / ↓ pour placer les éléments dans le bon ordre :',
             style: TextStyle(
               fontFamily: AppTheme.fontTinos,
               fontSize: 12.5,
               fontStyle: FontStyle.italic,
-              color: AppColors.gold,
+              color: rc.gold,
             ),
           ),
         ),
@@ -716,9 +727,9 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
             margin: const EdgeInsets.only(bottom: 8.0),
             padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
             decoration: BoxDecoration(
-              color: AppColors.card.withValues(alpha: 0.65),
+              color: rc.card.withValues(alpha: 0.75),
               borderRadius: BorderRadius.circular(8),
-              border: Border.all(color: AppColors.border),
+              border: Border.all(color: rc.border),
             ),
             child: Row(
               children: [
@@ -727,7 +738,7 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                   height: 24,
                   alignment: Alignment.center,
                   decoration: BoxDecoration(
-                    color: AppColors.navy,
+                    color: rc.navy,
                     borderRadius: BorderRadius.circular(6),
                   ),
                   child: Text(
@@ -743,10 +754,10 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                 Expanded(
                   child: Text(
                     text,
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontFamily: AppTheme.fontTinos,
                       fontSize: 14,
-                      color: AppColors.ink,
+                      color: rc.ink,
                       height: 1.35,
                     ),
                   ),
@@ -771,7 +782,7 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                         child: Icon(
                           Icons.keyboard_arrow_up_rounded,
                           size: 22,
-                          color: pos > 0 ? AppColors.navy : AppColors.border,
+                          color: pos > 0 ? rc.primaryText : rc.border,
                         ),
                       ),
                     ),
@@ -792,7 +803,7 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                         child: Icon(
                           Icons.keyboard_arrow_down_rounded,
                           size: 22,
-                          color: pos < items.length - 1 ? AppColors.navy : AppColors.border,
+                          color: pos < items.length - 1 ? rc.primaryText : rc.border,
                         ),
                       ),
                     ),
