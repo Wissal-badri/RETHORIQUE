@@ -6515,6 +6515,1329 @@
           ]
         }
       ]
+    },
+    {
+      "id": "3ac-modes",
+      "categorie": "conj",
+      "titre": "Les modes",
+      "niveau": "3ème AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le mode indique la manière dont celui qui parle présente l'action : comme réelle, souhaitée, possible ou ordonnée."
+        },
+        {
+          "type": "schema",
+          "id": "frise_temps"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Connaître les modes personnels et impersonnels**\n• **Identifier la valeur de chaque mode**\n• **Conjuguer au subjonctif, au conditionnel et à l'impératif**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Modes personnels et impersonnels"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les modes personnels se conjuguent avec des personnes (je, tu, il…) : indicatif, subjonctif, conditionnel, impératif. Les modes impersonnels ne varient pas en personne : infinitif, participe, gérondif."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Mode",
+            "Valeur",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "Indicatif",
+              "fait réel, certain",
+              "Il pleut."
+            ],
+            [
+              "Subjonctif",
+              "souhait, doute, obligation, sentiment",
+              "Il faut que tu viennes."
+            ],
+            [
+              "Conditionnel",
+              "hypothèse, souhait, politesse",
+              "Je voudrais un café."
+            ],
+            [
+              "Impératif",
+              "ordre, conseil, défense",
+              "Ferme la porte !"
+            ],
+            [
+              "Infinitif",
+              "nom de l'action",
+              "manger"
+            ],
+            [
+              "Participe",
+              "présent ou passé",
+              "mangeant, mangé"
+            ],
+            [
+              "Gérondif",
+              "en + participe présent",
+              "en mangeant"
+            ]
+          ]
+        },
+        {
+          "type": "retenir",
+          "texte": "Certaines grammaires rangent le conditionnel dans l'indicatif ; dans tous les cas, sa valeur reste la même."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. L'indicatif"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est le mode du réel. Il compte le plus de temps : présent, imparfait, passé simple, futur, passé composé, plus-que-parfait…"
+        },
+        {
+          "type": "exemple",
+          "texte": "• Il sait que tu viens. (certitude → indicatif)"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Le subjonctif"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il exprime ce qui est envisagé : souhait, doute, obligation, sentiment. Il est souvent introduit par « que ». Formation du présent : radical de la 3e personne du pluriel du présent + -e, -es, -e, -ions, -iez, -ent."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Verbe",
+            "Subjonctif présent"
+          ],
+          "lignes": [
+            [
+              "être",
+              "que je sois, que nous soyons"
+            ],
+            [
+              "avoir",
+              "que j'aie, que nous ayons"
+            ],
+            [
+              "faire",
+              "que je fasse, que nous fassions"
+            ],
+            [
+              "aller",
+              "que j'aille, que nous allions"
+            ],
+            [
+              "pouvoir",
+              "que je puisse"
+            ],
+            [
+              "savoir",
+              "que je sache"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "• Il faut que tu partes.\n• Je veux qu'il réussisse.\n• Bien qu'il pleuve, nous sortons."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Le conditionnel"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il exprime une action soumise à une condition, un souhait, une demande polie. Formation : radical du futur + terminaisons de l'imparfait (-ais, -ais, -ait, -ions, -iez, -aient)."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Si j'avais le temps, je voyagerais.\n• Je voudrais un verre d'eau."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "5. L'impératif"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il exprime un ordre, un conseil ou une défense. Il n'a que trois personnes et pas de sujet exprimé."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Viens ! Venons ! Venez !\n• Mange ta soupe ! (pas de s pour les verbes en -er)"
+        },
+        {
+          "type": "retenir",
+          "texte": "Les verbes du 1er groupe ne prennent pas de s à la 2e personne du singulier, sauf devant en et y : Manges-en !"
+        },
+        {
+          "type": "piege",
+          "texte": "• Employer l'indicatif après « il faut que ».\n• Écrire « mange-s » ou « manges ta soupe » à l'impératif.\n• Confondre futur (je voudrai) et conditionnel (je voudrais)."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Modes personnels : indicatif, subjonctif, conditionnel, impératif.\n• Modes impersonnels : infinitif, participe, gérondif.\n• Subjonctif après « il faut que », « vouloir que », « bien que »."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "3ac-modes-ex-1",
+          "titre": "Exercice 1 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quel est le mode du verbe dans « Il faut que tu partes » ?",
+              "options": [
+                "indicatif",
+                "subjonctif",
+                "conditionnel"
+              ],
+              "reponse": 1,
+              "explication": "« il faut que » exprime une obligation : subjonctif."
+            },
+            {
+              "enonce": "Quel est le mode de « achèterais » dans « Si j'étais riche, j'achèterais une maison » ?",
+              "options": [
+                "indicatif",
+                "subjonctif",
+                "conditionnel"
+              ],
+              "reponse": 2,
+              "explication": "Action soumise à une condition."
+            },
+            {
+              "enonce": "Quel est le mode de « Ferme la porte ! » ?",
+              "options": [
+                "indicatif",
+                "impératif",
+                "subjonctif"
+              ],
+              "reponse": 1,
+              "explication": "Ordre sans sujet exprimé."
+            },
+            {
+              "enonce": "Dans « En marchant, il chantait », « en marchant » est au :",
+              "options": [
+                "participe présent",
+                "gérondif",
+                "infinitif"
+              ],
+              "reponse": 1,
+              "explication": "en + participe présent = gérondif."
+            },
+            {
+              "enonce": "Quel est le mode de « viens » dans « Il sait que tu viens » ?",
+              "options": [
+                "indicatif",
+                "subjonctif"
+              ],
+              "reponse": 0,
+              "explication": "« savoir que » exprime une certitude : indicatif."
+            }
+          ]
+        },
+        {
+          "id": "3ac-modes-ex-2",
+          "titre": "Exercice 2 — Textes à trous",
+          "consigne": "Complète chaque phrase avec le mot ou la forme qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Je veux que tu ___ (être) à l'heure.",
+              "reponse": "sois",
+              "explication": "« vouloir que » est suivi du subjonctif."
+            },
+            {
+              "enonce": "Il faut que nous ___ (faire) attention.",
+              "reponse": "fassions",
+              "explication": "Subjonctif présent de « faire »."
+            },
+            {
+              "enonce": "Si tu travaillais, tu ___ (réussir).",
+              "reponse": "réussirais",
+              "explication": "Si + imparfait → conditionnel présent."
+            },
+            {
+              "enonce": "Je ___ (vouloir) un verre d'eau, s'il vous plaît.",
+              "reponse": "voudrais",
+              "explication": "Conditionnel de politesse."
+            },
+            {
+              "enonce": "Bien qu'il ___ (pleuvoir), nous sortons.",
+              "reponse": "pleuve",
+              "explication": "« bien que » est suivi du subjonctif."
+            }
+          ]
+        },
+        {
+          "id": "3ac-modes-ex-3",
+          "titre": "Exercice 3 — Transformations",
+          "consigne": "Transforme ou réponds selon la consigne donnée.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Mets à l'impératif (2e personne du singulier). — Tu manges ta soupe.",
+              "reponse": "Mange ta soupe !",
+              "explication": "Pas de s à l'impératif pour les verbes en -er.",
+              "acceptees": [
+                "Mange ta soupe !",
+                "Mange ta soupe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3ac-modes-ex-4",
+          "titre": "Exercice 4 — Vrai ou Faux",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Le gérondif est un mode personnel.",
+              "reponse": false,
+              "explication": "C'est un mode impersonnel : il ne varie pas selon la personne."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ac-voix-active-passive",
+      "categorie": "gram",
+      "titre": "La voix active et la voix passive (Synthèse & Exercices)",
+      "niveau": "3ème AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Une même action peut être présentée de deux façons : du point de vue de celui qui agit (voix active) ou de celui qui subit l'action (voix passive)."
+        },
+        {
+          "type": "schema",
+          "id": "schema_voix_passive"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Reconnaître une phrase à la voix active ou passive**\n• **Transformer une phrase active en phrase passive et inversement**\n• **Conserver le temps du verbe lors de la transformation**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Voix active et voix passive"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À la voix active, le sujet fait l'action. À la voix passive, le sujet subit l'action ; celui qui fait l'action devient le complément d'agent, introduit par « par » (parfois « de »)."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Active : Le chat mange la souris.\n• Passive : La souris est mangée par le chat.\n• Il est aimé de tous."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. La transformation"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1) Le COD de la phrase active devient sujet. 2) Le sujet devient complément d'agent. 3) Le verbe devient : être (au même temps que le verbe actif) + participe passé accordé avec le nouveau sujet."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Temps",
+            "Voix active",
+            "Voix passive"
+          ],
+          "lignes": [
+            [
+              "Présent",
+              "Le chat mange la souris.",
+              "La souris est mangée par le chat."
+            ],
+            [
+              "Imparfait",
+              "Le chat mangeait la souris.",
+              "La souris était mangée par le chat."
+            ],
+            [
+              "Passé simple",
+              "Le chat mangea la souris.",
+              "La souris fut mangée par le chat."
+            ],
+            [
+              "Futur",
+              "Le chat mangera la souris.",
+              "La souris sera mangée par le chat."
+            ],
+            [
+              "Passé composé",
+              "Le chat a mangé la souris.",
+              "La souris a été mangée par le chat."
+            ],
+            [
+              "Plus-que-parfait",
+              "Le chat avait mangé la souris.",
+              "La souris avait été mangée par le chat."
+            ]
+          ]
+        },
+        {
+          "type": "retenir",
+          "texte": "Le temps se lit sur l'auxiliaire être : « a été mangée » est au passé composé."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Conditions et cas particuliers"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Seul un verbe transitif direct (avec COD) peut passer à la voix passive. Si le sujet actif est « on », il n'y a pas de complément d'agent."
+        },
+        {
+          "type": "exemple",
+          "texte": "• On a volé ma voiture. → Ma voiture a été volée.\n• Le bébé dort. → impossible (pas de COD)"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Ne pas confondre"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "« Il est parti » est un passé composé actif (verbe partir conjugué avec être). « Il est puni » est un présent passif."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Elle est arrivée hier. (voix active)\n• Elle est félicitée par le directeur. (voix passive)"
+        },
+        {
+          "type": "piege",
+          "texte": "• Changer le temps du verbe pendant la transformation.\n• Oublier d'accorder le participe passé avec le nouveau sujet.\n• Prendre un passé composé avec être pour une voix passive."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Active : le sujet agit ; passive : le sujet subit.\n• Passive = être au même temps + participe passé accordé.\n• Seuls les verbes transitifs directs se mettent au passif."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "3ac-voix-active-passive-ex-1",
+          "titre": "Exercice 1 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "À quelle voix est la phrase « Le match est gagné par notre équipe » ?",
+              "options": [
+                "active",
+                "passive"
+              ],
+              "reponse": 1,
+              "explication": "Le sujet subit l'action et il y a un complément d'agent."
+            },
+            {
+              "enonce": "À quelle voix est la phrase « Elle est arrivée hier » ?",
+              "options": [
+                "active",
+                "passive"
+              ],
+              "reponse": 0,
+              "explication": "C'est le passé composé du verbe « arriver », qui se conjugue avec être."
+            },
+            {
+              "enonce": "Quel est le complément d'agent dans « Cette lettre a été écrite par ma grand-mère » ?",
+              "options": [
+                "Cette lettre",
+                "a été écrite",
+                "par ma grand-mère"
+              ],
+              "reponse": 2,
+              "explication": "Il est introduit par « par » et désigne celui qui agit."
+            },
+            {
+              "enonce": "À quel temps est « La porte a été fermée » ?",
+              "options": [
+                "présent",
+                "passé composé",
+                "plus-que-parfait"
+              ],
+              "reponse": 1,
+              "explication": "L'auxiliaire être est au passé composé : « a été »."
+            }
+          ]
+        },
+        {
+          "id": "3ac-voix-active-passive-ex-2",
+          "titre": "Exercice 2 — Transformations",
+          "consigne": "Transforme ou réponds selon la consigne donnée.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Mets la phrase à la voix passive. — Le jardinier arrose les fleurs.",
+              "reponse": "Les fleurs sont arrosées par le jardinier.",
+              "explication": "Présent → « sont arrosées »."
+            },
+            {
+              "enonce": "Mets la phrase à la voix passive. — Le facteur a apporté le courrier.",
+              "reponse": "Le courrier a été apporté par le facteur.",
+              "explication": "Passé composé → « a été apporté »."
+            },
+            {
+              "enonce": "Mets la phrase à la voix passive. — Le maire inaugurera la bibliothèque.",
+              "reponse": "La bibliothèque sera inaugurée par le maire.",
+              "explication": "Futur → « sera inaugurée »."
+            },
+            {
+              "enonce": "Mets la phrase à la voix passive. — On a réparé la route.",
+              "reponse": "La route a été réparée.",
+              "explication": "Avec « on », pas de complément d'agent."
+            },
+            {
+              "enonce": "Mets la phrase à la voix active. — Le voleur est arrêté par la police.",
+              "reponse": "La police arrête le voleur.",
+              "explication": "Le complément d'agent devient sujet ; présent."
+            },
+            {
+              "enonce": "Mets la phrase à la voix active. — Ces tableaux ont été peints par un grand artiste.",
+              "reponse": "Un grand artiste a peint ces tableaux.",
+              "explication": "Passé composé passif → passé composé actif."
+            },
+            {
+              "enonce": "Mets la phrase à la voix passive. — L'orage détruisait les récoltes.",
+              "reponse": "Les récoltes étaient détruites par l'orage.",
+              "explication": "Imparfait → « étaient détruites »."
+            }
+          ]
+        },
+        {
+          "id": "3ac-voix-active-passive-ex-3",
+          "titre": "Exercice 3 — Vrai ou Faux",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "La phrase « Le bébé dort » peut être mise à la voix passive.",
+              "reponse": false,
+              "explication": "« dormir » est intransitif : pas de COD, donc pas de passif."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ac-accord-participe-passe",
+      "categorie": "orth",
+      "titre": "L'accord du participe passé (Complet : seul, être, avoir, pronominaux)",
+      "niveau": "3ème AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "L'accord du participe passé dépend de son emploi : seul, avec l'auxiliaire être ou avec l'auxiliaire avoir."
+        },
+        {
+          "type": "schema",
+          "id": "arbre_participe_passe"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Accorder le participe passé employé seul ou avec être**\n• **Appliquer la règle de l'accord avec avoir**\n• **Découvrir l'accord des verbes pronominaux**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Le participe passé employé seul"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il s'accorde comme un adjectif avec le nom auquel il se rapporte."
+        },
+        {
+          "type": "exemple",
+          "texte": "• des fenêtres fermées\n• un travail terminé\n• Arrivées en retard, elles s'excusèrent."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Avec l'auxiliaire être"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le participe passé s'accorde en genre et en nombre avec le sujet."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Elles sont parties.\n• La lettre est écrite.\n• Mes cousins sont arrivés."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Avec l'auxiliaire avoir"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le participe passé ne s'accorde jamais avec le sujet. Il s'accorde avec le COD seulement si celui-ci est placé avant le verbe."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Situation",
+            "Accord",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "COD après le verbe",
+              "non",
+              "Elle a acheté une robe."
+            ],
+            [
+              "COD avant le verbe",
+              "oui, avec le COD",
+              "La robe qu'elle a achetée."
+            ],
+            [
+              "Pas de COD",
+              "non",
+              "Elles ont dormi."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "• J'ai mangé les pommes. (COD après → pas d'accord)\n• Les pommes que j'ai mangées sont bonnes. (que = les pommes, avant)\n• Ces pommes, je les ai mangées."
+        },
+        {
+          "type": "retenir",
+          "texte": "Astuce : pose la question « quoi ? » ou « qui ? » après le verbe, puis regarde où se trouve la réponse."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Les verbes pronominaux (approfondissement)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En général, le participe s'accorde avec le sujet quand le pronom réfléchi est COD. Il ne s'accorde pas si le COD est placé après, ou si le pronom est COI."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Elle s'est lavée. (elle a lavé elle-même)\n• Elle s'est lavé les mains. (COD « les mains » après)\n• Ils se sont parlé. (parler à quelqu'un : « se » est COI)"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "5. Cas particulier : « en »"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Avec le pronom « en » placé avant, le participe passé reste en général invariable."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Des pommes ? J'en ai mangé."
+        },
+        {
+          "type": "piege",
+          "texte": "• Accorder avec le sujet quand l'auxiliaire est avoir.\n• Oublier l'accord avec un COD placé avant (« que », « les », « la »).\n• Accorder « Ils se sont parlés »."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Seul ou avec être : accord avec le nom ou le sujet.\n• Avec avoir : accord avec le COD seulement s'il est avant.\n• Pronominaux : attention à la fonction du pronom."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "3ac-accord-participe-passe-ex-1",
+          "titre": "Exercice 1 — Textes à trous",
+          "consigne": "Complète chaque phrase avec le mot ou la forme qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Les filles sont ___ (arriver) en retard.",
+              "reponse": "arrivées",
+              "explication": "Avec être, accord avec le sujet (féminin pluriel)."
+            },
+            {
+              "enonce": "Nous avons ___ (finir) nos exercices.",
+              "reponse": "fini",
+              "explication": "Avec avoir, le COD est placé après : pas d'accord."
+            },
+            {
+              "enonce": "La chanson que tu as ___ (chanter) est belle.",
+              "reponse": "chantée",
+              "explication": "COD « que » (= la chanson) placé avant : accord."
+            },
+            {
+              "enonce": "Ces lettres, je les ai ___ (lire) hier.",
+              "reponse": "lues",
+              "explication": "COD « les » (= ces lettres) placé avant : accord."
+            },
+            {
+              "enonce": "Elle a ___ (acheter) une robe.",
+              "reponse": "acheté",
+              "explication": "Avec avoir, on n'accorde jamais avec le sujet."
+            },
+            {
+              "enonce": "Les livres que j'ai ___ (prendre) sont à toi.",
+              "reponse": "pris",
+              "explication": "COD « que » = les livres (masculin pluriel) : « pris » ne change pas."
+            },
+            {
+              "enonce": "Elle s'est ___ (laver).",
+              "reponse": "lavée",
+              "explication": "Le pronom « s' » est COD : accord avec le sujet."
+            },
+            {
+              "enonce": "Elle s'est ___ (laver) les mains.",
+              "reponse": "lavé",
+              "explication": "Le COD « les mains » est placé après : pas d'accord."
+            },
+            {
+              "enonce": "Ils se sont ___ (parler) au téléphone.",
+              "reponse": "parlé",
+              "explication": "On parle à quelqu'un : « se » est COI, pas d'accord."
+            },
+            {
+              "enonce": "Quelles villes avez-vous ___ (visiter) ?",
+              "reponse": "visitées",
+              "explication": "COD « quelles villes » placé avant : accord."
+            }
+          ]
+        },
+        {
+          "id": "3ac-accord-participe-passe-ex-2",
+          "titre": "Exercice 2 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Les voitures ___ dans la rue sont neuves.",
+              "options": [
+                "garé",
+                "garée",
+                "garées"
+              ],
+              "reponse": 2,
+              "explication": "Participe employé seul : accord avec « voitures »."
+            }
+          ]
+        },
+        {
+          "id": "3ac-accord-participe-passe-ex-3",
+          "titre": "Exercice 3 — Vrai ou Faux",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Avec l'auxiliaire avoir, le participe passé s'accorde toujours avec le sujet.",
+              "reponse": false,
+              "explication": "Il ne s'accorde jamais avec le sujet, seulement avec le COD placé avant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ac-remettre-texte-en-ordre",
+      "categorie": "methode",
+      "titre": "Remettre un texte en ordre",
+      "niveau": "3ème AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Remettre en ordre un texte dont les phrases ont été mélangées est un exercice fréquent à l'examen régional. Il demande de repérer des indices de cohérence."
+        },
+        {
+          "type": "schema",
+          "id": "schema_narratif"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Repérer les indices qui permettent de reconstituer un texte**\n• **Utiliser les connecteurs, les substituts et les temps**\n• **Appliquer une méthode efficace le jour de l'examen**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. La méthode en 5 étapes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1) Lire toutes les phrases pour comprendre le sujet. 2) Repérer la première phrase. 3) Repérer la dernière phrase. 4) Relier les phrases du milieu grâce aux indices. 5) Relire le texte reconstitué pour vérifier qu'il a un sens."
+        },
+        {
+          "type": "retenir",
+          "texte": "La première phrase ne commence presque jamais par un pronom ou un connecteur comme « ensuite » ou « mais »."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les indices à repérer"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Plusieurs indices montrent l'ordre des phrases."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Indice",
+            "Ce qu'il indique",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "Formule d'ouverture",
+              "début du texte",
+              "Il était une fois, Un matin, Ce jour-là"
+            ],
+            [
+              "Connecteurs chronologiques",
+              "ordre des actions",
+              "d'abord, ensuite, puis, après, enfin"
+            ],
+            [
+              "Connecteurs logiques",
+              "lien entre les idées",
+              "car, donc, mais, cependant, par conséquent"
+            ],
+            [
+              "Pronoms et substituts",
+              "renvoient à un nom déjà cité",
+              "il, elle, ce dernier, l'animal"
+            ],
+            [
+              "Articles",
+              "un = première mention ; le = déjà connu",
+              "un chiot… le chiot"
+            ],
+            [
+              "Formule de clôture",
+              "fin du texte",
+              "finalement, depuis ce jour, en conclusion"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les structures de texte"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Récit (schéma narratif) : situation initiale, élément perturbateur, péripéties, élément de résolution, situation finale. Texte argumentatif : thèse, arguments, exemples, conclusion."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Situation initiale : imparfait (« Ali partait chaque matin… »)\n• Élément perturbateur : « Soudain », « Un jour »"
+        },
+        {
+          "type": "piege",
+          "texte": "• Placer en premier une phrase qui commence par « il » ou « elle ».\n• Oublier de relire le texte final.\n• Ne pas tenir compte des articles un / le."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Repérer le début et la fin d'abord.\n• Utiliser connecteurs, pronoms et articles.\n• Relire pour vérifier la cohérence."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "3ac-remettre-texte-en-ordre-ex-1",
+          "titre": "Exercice 1 — Remise en ordre",
+          "consigne": "Replace les éléments dans le bon ordre à l’aide des flèches ↑ / ↓.",
+          "type": "remise_en_ordre",
+          "questions": [
+            {
+              "enonce": "Remets les phrases dans l'ordre.",
+              "elements": [
+                "Ensuite, il a pris son petit-déjeuner.",
+                "Ce matin, Karim s'est réveillé à sept heures.",
+                "Enfin, il est parti à l'école.",
+                "D'abord, il s'est lavé le visage."
+              ],
+              "reponse": [
+                "Ce matin, Karim s'est réveillé à sept heures.",
+                "D'abord, il s'est lavé le visage.",
+                "Ensuite, il a pris son petit-déjeuner.",
+                "Enfin, il est parti à l'école."
+              ],
+              "explication": "Indices : « Ce matin » + nom propre, puis d'abord → ensuite → enfin."
+            },
+            {
+              "enonce": "Remets les phrases dans l'ordre.",
+              "elements": [
+                "Un jour, un loup affamé s'approcha du troupeau.",
+                "Il était une fois un berger qui gardait ses moutons près d'un bois.",
+                "Depuis ce jour, le berger ne quitta plus jamais son troupeau.",
+                "Heureusement, le chien du berger aboya et fit fuir la bête."
+              ],
+              "reponse": [
+                "Il était une fois un berger qui gardait ses moutons près d'un bois.",
+                "Un jour, un loup affamé s'approcha du troupeau.",
+                "Heureusement, le chien du berger aboya et fit fuir la bête.",
+                "Depuis ce jour, le berger ne quitta plus jamais son troupeau."
+              ],
+              "explication": "Schéma narratif : situation initiale, élément perturbateur, résolution, situation finale."
+            },
+            {
+              "enonce": "Remets les phrases dans l'ordre.",
+              "elements": [
+                "Elle l'ouvrit avec impatience.",
+                "Salma reçut une lettre de sa cousine.",
+                "À l'intérieur, il y avait une invitation à un mariage.",
+                "Folle de joie, elle courut l'annoncer à sa mère."
+              ],
+              "reponse": [
+                "Salma reçut une lettre de sa cousine.",
+                "Elle l'ouvrit avec impatience.",
+                "À l'intérieur, il y avait une invitation à un mariage.",
+                "Folle de joie, elle courut l'annoncer à sa mère."
+              ],
+              "explication": "« Elle » et « l' » renvoient à Salma et à la lettre, déjà cités."
+            },
+            {
+              "enonce": "Remets les étapes de la recette dans l'ordre.",
+              "elements": [
+                "Versez la pâte dans un moule beurré.",
+                "Mélangez la farine, le sucre et les œufs dans un saladier.",
+                "Faites cuire trente minutes au four.",
+                "Laissez refroidir avant de servir."
+              ],
+              "reponse": [
+                "Mélangez la farine, le sucre et les œufs dans un saladier.",
+                "Versez la pâte dans un moule beurré.",
+                "Faites cuire trente minutes au four.",
+                "Laissez refroidir avant de servir."
+              ],
+              "explication": "On suit l'ordre logique des actions : préparer, verser, cuire, refroidir."
+            },
+            {
+              "enonce": "Remets les phrases de ce texte argumentatif dans l'ordre.",
+              "elements": [
+                "Tout d'abord, il permet de garder le corps en bonne santé.",
+                "Le sport est une activité essentielle pour les jeunes.",
+                "En conclusion, chaque élève devrait pratiquer une activité sportive.",
+                "De plus, il apprend l'esprit d'équipe et le respect des règles."
+              ],
+              "reponse": [
+                "Le sport est une activité essentielle pour les jeunes.",
+                "Tout d'abord, il permet de garder le corps en bonne santé.",
+                "De plus, il apprend l'esprit d'équipe et le respect des règles.",
+                "En conclusion, chaque élève devrait pratiquer une activité sportive."
+              ],
+              "explication": "Thèse, premier argument (tout d'abord), deuxième argument (de plus), conclusion."
+            },
+            {
+              "enonce": "Remets les phrases dans l'ordre.",
+              "elements": [
+                "Le chiot avait l'air perdu et tremblait de froid.",
+                "En rentrant de l'école, Youssef trouva un chiot sous un arbre.",
+                "Il le prit dans ses bras et l'emmena chez lui.",
+                "Aujourd'hui, ce petit chien est devenu son meilleur ami."
+              ],
+              "reponse": [
+                "En rentrant de l'école, Youssef trouva un chiot sous un arbre.",
+                "Le chiot avait l'air perdu et tremblait de froid.",
+                "Il le prit dans ses bras et l'emmena chez lui.",
+                "Aujourd'hui, ce petit chien est devenu son meilleur ami."
+              ],
+              "explication": "« un chiot » (première mention) vient avant « le chiot » (déjà connu)."
+            },
+            {
+              "enonce": "Remets les phrases dans l'ordre.",
+              "elements": [
+                "Par conséquent, il obtint une mauvaise note.",
+                "Ce soir-là, au lieu de réviser, Adam regarda un film jusqu'à minuit.",
+                "Il arriva à l'examen fatigué et stressé.",
+                "Le lendemain matin, il se réveilla en retard."
+              ],
+              "reponse": [
+                "Ce soir-là, au lieu de réviser, Adam regarda un film jusqu'à minuit.",
+                "Le lendemain matin, il se réveilla en retard.",
+                "Il arriva à l'examen fatigué et stressé.",
+                "Par conséquent, il obtint une mauvaise note."
+              ],
+              "explication": "Indices de temps (ce soir-là, le lendemain) et de conséquence (par conséquent)."
+            },
+            {
+              "enonce": "Remets les phrases dans l'ordre.",
+              "elements": [
+                "Soudain, une violente tempête se leva.",
+                "Le vieux pêcheur Ali partait chaque matin en mer sur sa petite barque.",
+                "Les vagues renversèrent la barque et Ali tomba à l'eau.",
+                "Heureusement, des pêcheurs voisins le repérèrent et le sauvèrent.",
+                "Depuis, Ali regarde toujours le ciel avant de prendre la mer."
+              ],
+              "reponse": [
+                "Le vieux pêcheur Ali partait chaque matin en mer sur sa petite barque.",
+                "Soudain, une violente tempête se leva.",
+                "Les vagues renversèrent la barque et Ali tomba à l'eau.",
+                "Heureusement, des pêcheurs voisins le repérèrent et le sauvèrent.",
+                "Depuis, Ali regarde toujours le ciel avant de prendre la mer."
+              ],
+              "explication": "Les cinq étapes du schéma narratif."
+            },
+            {
+              "enonce": "Remets les phrases de ce texte explicatif dans l'ordre.",
+              "elements": [
+                "Ensuite, l'eau évaporée se refroidit et forme des nuages.",
+                "Le cycle de l'eau commence lorsque le soleil chauffe l'eau des mers.",
+                "Enfin, l'eau retourne vers les mers par les rivières.",
+                "Puis cette eau retombe sous forme de pluie."
+              ],
+              "reponse": [
+                "Le cycle de l'eau commence lorsque le soleil chauffe l'eau des mers.",
+                "Ensuite, l'eau évaporée se refroidit et forme des nuages.",
+                "Puis cette eau retombe sous forme de pluie.",
+                "Enfin, l'eau retourne vers les mers par les rivières."
+              ],
+              "explication": "« commence » ouvre le texte ; la logique du phénomène (nuages avant pluie) départage ensuite et puis."
+            },
+            {
+              "enonce": "Remets les parties de la lettre dans l'ordre.",
+              "elements": [
+                "Je t'écris pour te raconter mes vacances à Chefchaouen.",
+                "Chère Imane,",
+                "Je t'embrasse très fort. Ta cousine, Nour.",
+                "La ville est magnifique : toutes les maisons sont peintes en bleu."
+              ],
+              "reponse": [
+                "Chère Imane,",
+                "Je t'écris pour te raconter mes vacances à Chefchaouen.",
+                "La ville est magnifique : toutes les maisons sont peintes en bleu.",
+                "Je t'embrasse très fort. Ta cousine, Nour."
+              ],
+              "explication": "Formule d'appel, objet de la lettre, développement, formule finale et signature."
+            }
+          ]
+        },
+        {
+          "id": "3ac-remettre-texte-en-ordre-ex-2",
+          "titre": "Exercice 2 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quel indice montre qu'une phrase n'est PAS la première du texte ?",
+              "options": [
+                "Elle commence par un pronom qui renvoie à un nom déjà cité.",
+                "Elle contient un nom propre.",
+                "Elle commence par « Il était une fois »."
+              ],
+              "reponse": 0,
+              "explication": "Un pronom suppose que le nom a déjà été mentionné."
+            },
+            {
+              "enonce": "Quel connecteur introduit généralement la dernière phrase ?",
+              "options": [
+                "D'abord",
+                "Ensuite",
+                "Finalement"
+              ],
+              "reponse": 2,
+              "explication": "« Finalement » marque la fin d'une suite d'actions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ac-production-ecrite",
+      "categorie": "methode",
+      "titre": "Conseils pour la production écrite",
+      "niveau": "3ème AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La production écrite se prépare. En suivant une méthode en quatre temps (comprendre, préparer, rédiger, relire), on écrit un texte clair, organisé et correct."
+        },
+        {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Analyser un sujet de rédaction**\n• **Construire un plan adapté au type de texte**\n• **Rédiger et relire efficacement**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Comprendre le sujet"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lis le sujet deux fois et souligne les mots-clés. Identifie : le type de texte (narratif, descriptif, argumentatif, lettre), la personne (je ou il), le temps à utiliser et la longueur demandée."
+        },
+        {
+          "type": "exemple",
+          "texte": "• « Racontez » → texte narratif\n• « Décrivez » → texte descriptif\n• « Pensez-vous que… ? Justifiez » → texte argumentatif"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Préparer au brouillon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Note tes idées en vrac, puis organise-les dans un plan."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Type de texte",
+            "Plan conseillé"
+          ],
+          "lignes": [
+            [
+              "Récit",
+              "situation initiale → élément perturbateur → péripéties → résolution → situation finale"
+            ],
+            [
+              "Texte argumentatif",
+              "introduction avec ton opinion → 2 ou 3 arguments illustrés d'exemples → conclusion"
+            ],
+            [
+              "Lettre",
+              "lieu et date → formule d'appel → corps → formule de politesse → signature"
+            ],
+            [
+              "Description",
+              "vue d'ensemble → détails (du proche au lointain, ou du haut vers le bas)"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Rédiger"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Fais des paragraphes (une idée par paragraphe, avec un retrait au début). Utilise des connecteurs, des phrases simples et correctes, un vocabulaire varié (synonymes) et des temps cohérents : dans un récit au passé, passé simple pour les actions et imparfait pour les descriptions."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Fonction",
+            "Connecteurs utiles"
+          ],
+          "lignes": [
+            [
+              "Temps",
+              "d'abord, ensuite, puis, soudain, enfin"
+            ],
+            [
+              "Ajout",
+              "de plus, en outre, aussi"
+            ],
+            [
+              "Opposition",
+              "mais, cependant, pourtant, en revanche"
+            ],
+            [
+              "Cause",
+              "car, parce que, puisque"
+            ],
+            [
+              "Conséquence",
+              "donc, c'est pourquoi, par conséquent"
+            ],
+            [
+              "Conclusion",
+              "en conclusion, pour conclure, finalement"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Relire"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Garde quelques minutes pour relire avec une grille : respect du sujet, accords sujet-verbe, accord du participe passé, pluriels, conjugaison, ponctuation, présentation propre."
+        },
+        {
+          "type": "retenir",
+          "texte": "Les correcteurs évaluent généralement le respect de la consigne, la cohérence du texte, la correction de la langue et la présentation."
+        },
+        {
+          "type": "piege",
+          "texte": "• Commencer à écrire sans plan.\n• Mélanger présent et passé dans un récit.\n• Répéter les mêmes mots.\n• Rendre sa copie sans la relire."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Comprendre → préparer → rédiger → relire.\n• Un plan adapté au type de texte.\n• Paragraphes, connecteurs, vocabulaire varié, temps cohérents."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Atelier de rédaction (Auto-correction guidée) :**\n\n**Sujet 1 (Rédige un paragraphe de 5 à 7 lignes.) :** Raconte le début d'une aventure : présente le lieu et le personnage (situation initiale), puis l'événement qui vient tout changer (élément perturbateur).\n*Réponse modèle :* C'était un samedi d'été. Comme chaque week-end, Rayan se promenait seul dans la forêt qui bordait son village. Les oiseaux chantaient et le soleil filtrait à travers les feuilles. Il marchait tranquillement en sifflant. Soudain, un bruit étrange retentit derrière un buisson. Rayan s'arrêta net : une petite lumière bleue clignotait entre les branches.\n*Critères de réussite :* Situation initiale à l'imparfait (lieu, moment, personnage) • Élément perturbateur introduit par un connecteur (soudain, tout à coup…) • Passé simple pour les actions soudaines • Ponctuation et orthographe correctes • 5 à 7 lignes\n\n**Sujet 2 (Rédige une introduction de 3 à 4 lignes.) :** Sujet : « Faut-il interdire les écrans aux enfants ? » Présente le thème, pose la question et annonce ton opinion.\n*Réponse modèle :* Aujourd'hui, les écrans sont partout : télévision, téléphone, tablette. Les enfants les utilisent de plus en plus tôt. Faut-il pour autant les leur interdire ? À mon avis, il ne faut pas les interdire, mais il faut en limiter l'usage.\n*Critères de réussite :* Présentation du thème • Question posée clairement • Opinion annoncée • 3 à 4 lignes, sans argument développé"
+        }
+      ],
+      "exercices": [
+        {
+          "id": "3ac-production-ecrite-ex-1",
+          "titre": "Exercice 1 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Sujet : « Racontez un souvenir de vacances qui vous a marqué. » Quel type de texte est attendu ?",
+              "options": [
+                "argumentatif",
+                "narratif",
+                "descriptif"
+              ],
+              "reponse": 1,
+              "explication": "« Racontez » demande un récit."
+            },
+            {
+              "enonce": "Sujet : « Pensez-vous que le téléphone portable est utile pour les élèves ? Justifiez. » Quel type de texte est attendu ?",
+              "options": [
+                "argumentatif",
+                "narratif",
+                "descriptif"
+              ],
+              "reponse": 0,
+              "explication": "On demande une opinion justifiée."
+            },
+            {
+              "enonce": "Dans un récit au passé, quel temps utilise-t-on pour les actions principales ?",
+              "options": [
+                "présent",
+                "passé simple",
+                "futur"
+              ],
+              "reponse": 1,
+              "explication": "Le passé simple pour les actions, l'imparfait pour les descriptions."
+            },
+            {
+              "enonce": "Quel connecteur exprime une opposition ?",
+              "options": [
+                "donc",
+                "cependant",
+                "ensuite"
+              ],
+              "reponse": 1,
+              "explication": "« cependant » oppose deux idées."
+            },
+            {
+              "enonce": "Quel connecteur exprime une conséquence ?",
+              "options": [
+                "car",
+                "mais",
+                "c'est pourquoi"
+              ],
+              "reponse": 2,
+              "explication": "« car » exprime la cause, « mais » l'opposition."
+            }
+          ]
+        },
+        {
+          "id": "3ac-production-ecrite-ex-2",
+          "titre": "Exercice 2 — Remise en ordre",
+          "consigne": "Replace les éléments dans le bon ordre à l’aide des flèches ↑ / ↓.",
+          "type": "remise_en_ordre",
+          "questions": [
+            {
+              "enonce": "Remets dans l'ordre les étapes de la production écrite.",
+              "elements": [
+                "Rédiger au propre",
+                "Lire et analyser le sujet",
+                "Relire et corriger",
+                "Chercher des idées et faire un plan au brouillon"
+              ],
+              "reponse": [
+                "Lire et analyser le sujet",
+                "Chercher des idées et faire un plan au brouillon",
+                "Rédiger au propre",
+                "Relire et corriger"
+              ],
+              "explication": "Comprendre, préparer, rédiger, relire."
+            },
+            {
+              "enonce": "Remets dans l'ordre le plan d'un texte argumentatif.",
+              "elements": [
+                "Deuxième argument avec un exemple",
+                "Conclusion",
+                "Introduction et annonce de l'opinion",
+                "Premier argument avec un exemple"
+              ],
+              "reponse": [
+                "Introduction et annonce de l'opinion",
+                "Premier argument avec un exemple",
+                "Deuxième argument avec un exemple",
+                "Conclusion"
+              ],
+              "explication": "Introduction, arguments, conclusion."
+            },
+            {
+              "enonce": "Remets dans l'ordre les parties d'une lettre.",
+              "elements": [
+                "Formule de politesse",
+                "Formule d'appel (Cher ami,)",
+                "Lieu et date",
+                "Corps de la lettre",
+                "Signature"
+              ],
+              "reponse": [
+                "Lieu et date",
+                "Formule d'appel (Cher ami,)",
+                "Corps de la lettre",
+                "Formule de politesse",
+                "Signature"
+              ],
+              "explication": "C'est la présentation habituelle d'une lettre."
+            }
+          ]
+        },
+        {
+          "id": "3ac-production-ecrite-ex-3",
+          "titre": "Exercice 3 — Transformations",
+          "consigne": "Transforme ou réponds selon la consigne donnée.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Réécris le passage en évitant les répétitions. — Mon frère est sportif. Mon frère joue au football. Mon frère s'entraîne chaque jour.",
+              "reponse": "Mon frère est sportif : il joue au football et s'entraîne chaque jour.",
+              "explication": "On remplace les répétitions par un pronom et on relie les phrases.",
+              "acceptees": [
+                "Mon frère est sportif : il joue au football et s'entraîne chaque jour.",
+                "Mon frère est sportif. Il joue au football et il s'entraîne chaque jour."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3ac-production-ecrite-ex-4",
+          "titre": "Exercice 4 — Vrai ou Faux",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Il est conseillé d'illustrer chaque argument par un exemple.",
+              "reponse": true,
+              "explication": "L'exemple rend l'argument plus convaincant."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

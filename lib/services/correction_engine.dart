@@ -79,9 +79,13 @@ class CorrectionEngine {
       case 'qcm':
       case 'choix_dans_phrase':
         final int? indexEleve = reponseEleve is int ? reponseEleve : null;
-        final int indexBonne = (q.reponse is int)
+        int indexBonne = (q.reponse is int)
             ? q.reponse as int
-            : int.tryParse(q.reponse.toString()) ?? -1;
+            : (int.tryParse(q.reponse.toString()) ?? -1);
+        if (indexBonne == -1 && q.options != null) {
+          final targetNorm = normaliserTexte(q.reponse?.toString());
+          indexBonne = q.options!.indexWhere((opt) => normaliserTexte(opt) == targetNorm);
+        }
 
         estCorrect = (indexEleve != null && indexEleve == indexBonne);
 
@@ -156,6 +160,37 @@ class CorrectionEngine {
         repEleveAffichee = mapEleve != null && mapEleve.isNotEmpty
             ? mapEleve.entries.map((e) => '${e.key} ➔ ${e.value}').join(' | ')
             : 'Aucune association';
+        break;
+
+      case 'remise_en_ordre':
+        final List<String> expectedList = (q.reponse is List)
+            ? (q.reponse as List).map((e) => e.toString()).toList()
+            : [];
+        final List<String> studentList = (reponseEleve is List)
+            ? reponseEleve.map((e) => e.toString()).toList()
+            : [];
+
+        if (studentList.length == expectedList.length && expectedList.isNotEmpty) {
+          estCorrect = true;
+          for (int i = 0; i < expectedList.length; i++) {
+            if (normaliserTexte(studentList[i]) != normaliserTexte(expectedList[i])) {
+              estCorrect = false;
+              break;
+            }
+          }
+        }
+        bonneRepAffichee = expectedList
+            .asMap()
+            .entries
+            .map((e) => '${e.key + 1}. ${e.value}')
+            .join('\n');
+        repEleveAffichee = studentList.isNotEmpty
+            ? studentList
+                .asMap()
+                .entries
+                .map((e) => '${e.key + 1}. ${e.value}')
+                .join('\n')
+            : 'Aucun ordre proposé';
         break;
 
       default:

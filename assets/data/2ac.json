@@ -2594,6 +2594,1187 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2ac-auxiliaires-etre-avoir",
+      "categorie": "conj",
+      "titre": "Les verbes conjugués avec être ou avoir",
+      "niveau": "2ème AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Aux temps composés (passé composé, plus-que-parfait, futur antérieur…), le verbe se conjugue avec un auxiliaire, être ou avoir, suivi du participe passé."
+        },
+        {
+          "type": "schema",
+          "id": "arbre_participe_passe"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Former les temps composés**\n• **Choisir le bon auxiliaire**\n• **Reconnaître les verbes qui changent d'auxiliaire**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. La formation des temps composés"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Temps composé = auxiliaire être ou avoir conjugué + participe passé du verbe."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Passé composé : j'ai mangé, je suis parti\n• Plus-que-parfait : j'avais mangé, j'étais parti\n• Futur antérieur : j'aurai mangé, je serai parti"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les verbes conjugués avec avoir"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La plupart des verbes se conjuguent avec avoir, y compris les verbes être et avoir eux-mêmes."
+        },
+        {
+          "type": "exemple",
+          "texte": "• J'ai chanté.\n• Nous avons fini.\n• Il a été malade.\n• Elle a eu peur."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les verbes conjugués avec être"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Se conjuguent avec être : certains verbes de mouvement ou de changement d'état, tous les verbes pronominaux, et les verbes à la voix passive."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Famille",
+            "Verbes conjugués avec être"
+          ],
+          "lignes": [
+            [
+              "Déplacement",
+              "aller / venir (devenir, revenir)"
+            ],
+            [
+              "Départ / Arrivée",
+              "arriver / partir"
+            ],
+            [
+              "Passage",
+              "entrer (rentrer) / sortir"
+            ],
+            [
+              "Verticalité",
+              "monter / descendre"
+            ],
+            [
+              "Cycle de vie",
+              "naître / mourir"
+            ],
+            [
+              "État / Chute",
+              "rester / tomber"
+            ],
+            [
+              "Mouvement",
+              "retourner / passer"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "• Elle est arrivée.\n• Je me suis levé.\n• Il est né en 2010."
+        },
+        {
+          "type": "retenir",
+          "texte": "Tous les verbes pronominaux (se laver, se lever…) se conjuguent avec être."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Les verbes qui changent d'auxiliaire"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "monter, descendre, sortir, rentrer, retourner et passer se conjuguent avec avoir lorsqu'ils ont un complément d'objet direct (COD)."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Elle est sortie. / Elle a sorti la poubelle.\n• Il est monté au grenier. / Il a monté les valises."
+        },
+        {
+          "type": "retenir",
+          "texte": "Avec un COD → avoir ; sans COD → être."
+        },
+        {
+          "type": "piege",
+          "texte": "• Écrire « il a tombé » au lieu de « il est tombé ».\n• Écrire « je suis été » au lieu de « j'ai été ».\n• Oublier que les verbes pronominaux prennent être."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Temps composé = auxiliaire + participe passé.\n• La majorité des verbes prennent avoir.\n• Verbes de mouvement, pronominaux et voix passive prennent être.\n• Avec un COD, sortir, monter, descendre… prennent avoir."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2ac-auxiliaires-etre-avoir-ex-1",
+          "titre": "Exercice 1 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Hier, nous ___ allés au cinéma.",
+              "options": [
+                "avons",
+                "sommes"
+              ],
+              "reponse": 1,
+              "explication": "« aller » se conjugue avec être."
+            },
+            {
+              "enonce": "Ils ___ mangé une pizza.",
+              "options": [
+                "ont",
+                "sont"
+              ],
+              "reponse": 0,
+              "explication": "« manger » se conjugue avec avoir."
+            },
+            {
+              "enonce": "Elle ___ monté les valises.",
+              "options": [
+                "a",
+                "est"
+              ],
+              "reponse": 0,
+              "explication": "« les valises » est un COD : on emploie avoir."
+            },
+            {
+              "enonce": "Elle ___ montée au grenier.",
+              "options": [
+                "a",
+                "est"
+              ],
+              "reponse": 1,
+              "explication": "Pas de COD : « monter » prend être."
+            },
+            {
+              "enonce": "Les feuilles ___ tombées.",
+              "options": [
+                "ont",
+                "sont"
+              ],
+              "reponse": 1,
+              "explication": "« tomber » se conjugue avec être."
+            }
+          ]
+        },
+        {
+          "id": "2ac-auxiliaires-etre-avoir-ex-2",
+          "titre": "Exercice 2 — Textes à trous",
+          "consigne": "Complète chaque phrase avec le mot ou la forme qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Elle ___ (naître) en 2012.",
+              "reponse": "est née",
+              "explication": "« naître » prend être ; le participe s'accorde avec « elle »."
+            },
+            {
+              "enonce": "Il ___ (se réveiller) tôt.",
+              "reponse": "s'est réveillé",
+              "explication": "Les verbes pronominaux prennent être."
+            },
+            {
+              "enonce": "Nous ___ (avoir) de la chance.",
+              "reponse": "avons eu",
+              "explication": "« avoir » se conjugue avec avoir : nous avons eu."
+            },
+            {
+              "enonce": "Vous ___ (finir) le travail.",
+              "reponse": "avez fini",
+              "explication": "« finir » se conjugue avec avoir."
+            }
+          ]
+        },
+        {
+          "id": "2ac-auxiliaires-etre-avoir-ex-3",
+          "titre": "Exercice 3 — Vrai ou Faux",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Le verbe « être » se conjugue avec l'auxiliaire avoir aux temps composés.",
+              "reponse": true,
+              "explication": "On dit « j'ai été »."
+            }
+          ]
+        },
+        {
+          "id": "2ac-auxiliaires-etre-avoir-ex-4",
+          "titre": "Exercice 4 — Transformations",
+          "consigne": "Transforme ou réponds selon la consigne donnée.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Mets au passé composé. — Les enfants sortent dans la cour.",
+              "reponse": "Les enfants sont sortis dans la cour.",
+              "explication": "Pas de COD : être ; accord avec « les enfants »."
+            },
+            {
+              "enonce": "Mets au passé composé. — Il sort son téléphone.",
+              "reponse": "Il a sorti son téléphone.",
+              "explication": "« son téléphone » est un COD : avoir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ac-negation",
+      "categorie": "gram",
+      "titre": "La négation",
+      "niveau": "2ème AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La forme négative permet de nier une action ou une idée. Elle se construit avec deux éléments qui encadrent le verbe."
+        },
+        {
+          "type": "schema",
+          "id": "schema_phrase_complexe"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Construire une phrase négative**\n• **Distinguer négation totale et négation partielle**\n• **Comprendre la restriction ne… que**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. La négation totale"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Elle nie toute la phrase : ne… pas (ou ne… point, plus littéraire). Les deux mots encadrent le verbe conjugué ou l'auxiliaire. Ne devient n' devant une voyelle."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Je ne mange pas.\n• Je n'ai pas mangé.\n• Il n'aime pas le froid."
+        },
+        {
+          "type": "retenir",
+          "texte": "Avec un infinitif, les deux mots se placent ensemble devant le verbe : Il préfère ne pas sortir."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. La négation partielle"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Elle nie seulement une partie de la phrase."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Négation",
+            "Contraire de",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "ne… jamais",
+              "toujours, souvent",
+              "Il ne ment jamais."
+            ],
+            [
+              "ne… plus",
+              "encore",
+              "Il ne pleut plus."
+            ],
+            [
+              "ne… rien",
+              "quelque chose, tout",
+              "Je ne vois rien."
+            ],
+            [
+              "ne… personne",
+              "quelqu'un, tout le monde",
+              "Je ne connais personne."
+            ],
+            [
+              "ne… aucun(e)",
+              "un, plusieurs",
+              "Il n'a aucun ami."
+            ],
+            [
+              "ne… nulle part",
+              "quelque part, partout",
+              "Je ne le trouve nulle part."
+            ],
+            [
+              "ne… ni… ni",
+              "et… et",
+              "Il n'aime ni le thé ni le café."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "• Il ne ment jamais.\n• Je ne vois plus rien.\n• Je n'ai vu personne.\n• Il n'est allé nulle part."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. La restriction : ne… que"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "ne… que n'est pas une vraie négation : elle signifie « seulement »."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Il ne mange que des fruits. = Il mange seulement des fruits."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Remarques importantes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À la forme négative, un, une, des deviennent de (ou d'). On ne met jamais pas avec jamais, rien, personne… Après « on », pense au n' : on remplace « on » par « il » pour vérifier."
+        },
+        {
+          "type": "exemple",
+          "texte": "• J'ai un chat. → Je n'ai pas de chat.\n• On n'a rien vu. (Il n'a rien vu.)"
+        },
+        {
+          "type": "piege",
+          "texte": "• Oublier « ne » à l'écrit : « j'ai pas faim ».\n• Mettre deux négations : « je n'ai pas jamais ».\n• Écrire « on a rien » au lieu de « on n'a rien »."
+        },
+        {
+          "type": "retenir",
+          "texte": "• La négation encadre le verbe ou l'auxiliaire.\n• Totale : ne… pas ; partielle : ne… jamais, plus, rien, personne…\n• ne… que = seulement."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2ac-negation-ex-1",
+          "titre": "Exercice 1 — Transformations",
+          "consigne": "Transforme ou réponds selon la consigne donnée.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Mets la phrase à la forme négative. — Je regarde la télévision.",
+              "reponse": "Je ne regarde pas la télévision.",
+              "explication": "« ne… pas » encadre le verbe."
+            },
+            {
+              "enonce": "Mets la phrase à la forme négative. — Elle a fini ses devoirs.",
+              "reponse": "Elle n'a pas fini ses devoirs.",
+              "explication": "Au passé composé, la négation encadre l'auxiliaire."
+            },
+            {
+              "enonce": "Mets la phrase à la forme négative. — Il a un vélo.",
+              "reponse": "Il n'a pas de vélo.",
+              "explication": "« un » devient « de » à la forme négative."
+            },
+            {
+              "enonce": "Mets à la forme négative avec « jamais ». — Nous allons toujours à la plage.",
+              "reponse": "Nous n'allons jamais à la plage.",
+              "explication": "« jamais » est le contraire de « toujours »."
+            },
+            {
+              "enonce": "Mets à la forme négative avec « rien ». — J'ai acheté quelque chose.",
+              "reponse": "Je n'ai rien acheté.",
+              "explication": "« rien » se place entre l'auxiliaire et le participe."
+            },
+            {
+              "enonce": "Mets à la forme négative avec « personne ». — J'ai vu quelqu'un.",
+              "reponse": "Je n'ai vu personne.",
+              "explication": "« personne » se place après le participe passé."
+            },
+            {
+              "enonce": "Mets à la forme négative avec « ni… ni ». — Il aime le thé et le café.",
+              "reponse": "Il n'aime ni le thé ni le café.",
+              "explication": "« ni… ni » remplace « et… et »."
+            },
+            {
+              "enonce": "Mets à la forme négative avec « plus ». — Il veut encore jouer.",
+              "reponse": "Il ne veut plus jouer.",
+              "explication": "« plus » est le contraire de « encore »."
+            },
+            {
+              "enonce": "Mets l'infinitif à la forme négative. — Il préfère sortir.",
+              "reponse": "Il préfère ne pas sortir.",
+              "explication": "Avec un infinitif, « ne pas » se place devant le verbe."
+            }
+          ]
+        },
+        {
+          "id": "2ac-negation-ex-2",
+          "titre": "Exercice 2 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "« Il ne mange que du pain » signifie :",
+              "options": [
+                "Il ne mange pas de pain.",
+                "Il mange seulement du pain."
+              ],
+              "reponse": 1,
+              "explication": "« ne… que » exprime une restriction."
+            },
+            {
+              "enonce": "On ___ rien compris.",
+              "options": [
+                "a",
+                "n'a"
+              ],
+              "reponse": 1,
+              "explication": "« On n'a rien compris » (Il n'a rien compris)."
+            },
+            {
+              "enonce": "Quelle phrase est correcte ?",
+              "options": [
+                "Je n'ai pas jamais menti.",
+                "Je n'ai jamais menti.",
+                "J'ai jamais menti."
+              ],
+              "reponse": 1,
+              "explication": "On ne cumule pas « pas » et « jamais », et on n'oublie pas « ne »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ac-tout",
+      "categorie": "orth",
+      "titre": "Tout, tous, toute, toutes",
+      "niveau": "2ème AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le mot « tout » peut être déterminant, pronom ou adverbe. Son orthographe dépend de sa nature."
+        },
+        {
+          "type": "schema",
+          "id": "carte_classes_mots"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Reconnaître la nature de « tout » (déterminant, pronom, adverbe)**\n• **Accorder correctement « tout »**\n• **Connaître la règle de « tout » adverbe**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. « Tout » déterminant"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il accompagne un nom (souvent avec un autre déterminant) et s'accorde avec lui."
+        },
+        {
+          "type": "exemple",
+          "texte": "• tout le temps\n• toute la journée\n• tous les jours\n• toutes les filles\n• Tout homme est mortel. (= chaque)"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. « Tout » pronom"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il remplace un nom. Il s'accorde avec le nom qu'il remplace. Au masculin pluriel, on prononce le s : tous [tus]."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Tout est prêt.\n• Les élèves sont tous venus.\n• Mes amies ? Toutes ont réussi."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. « Tout » adverbe"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Placé devant un adjectif ou un adverbe, il signifie « très » ou « entièrement ». Il est en principe invariable."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Ils sont tout contents.\n• Il parle tout doucement.\n• Elle est tout étonnée. Elle est tout heureuse."
+        },
+        {
+          "type": "retenir",
+          "texte": "Exception : devant un adjectif féminin qui commence par une consonne ou un h aspiré, « tout » s'accorde : elle est toute petite, elles sont toutes honteuses."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Tableau récapitulatif"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour reconnaître l'adverbe, on le remplace par « très » ou « entièrement »."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Nature",
+            "Place",
+            "Accord",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "Déterminant",
+              "devant un nom",
+              "oui",
+              "toutes les fenêtres"
+            ],
+            [
+              "Pronom",
+              "remplace un nom",
+              "oui",
+              "Ils sont tous là."
+            ],
+            [
+              "Adverbe",
+              "devant un adjectif ou un adverbe",
+              "non, sauf devant un féminin commençant par consonne ou h aspiré",
+              "tout doux, toute rouge"
+            ]
+          ]
+        },
+        {
+          "type": "piege",
+          "texte": "• Écrire « tout les jours ».\n• Écrire « elle est tout petite ».\n• Écrire « elle est toute étonnée »."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Déterminant et pronom : s'accordent.\n• Adverbe (= très) : invariable.\n• Sauf devant un adjectif féminin commençant par consonne ou h aspiré."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2ac-tout-ex-1",
+          "titre": "Exercice 1 — Textes à trous",
+          "consigne": "Complète chaque phrase avec le mot ou la forme qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Il pleut ___ la journée.",
+              "reponse": "toute",
+              "explication": "Déterminant devant « la journée » (féminin singulier)."
+            },
+            {
+              "enonce": "Je fais du sport ___ les jours.",
+              "reponse": "tous",
+              "explication": "Déterminant devant « les jours » (masculin pluriel)."
+            },
+            {
+              "enonce": "Les élèves sont ___ venus.",
+              "reponse": "tous",
+              "explication": "Pronom qui reprend « les élèves »."
+            },
+            {
+              "enonce": "___ les fenêtres sont ouvertes.",
+              "reponse": "Toutes",
+              "explication": "Déterminant devant « les fenêtres » (féminin pluriel)."
+            }
+          ]
+        },
+        {
+          "id": "2ac-tout-ex-2",
+          "titre": "Exercice 2 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Elles sont ___ contentes.",
+              "options": [
+                "tout",
+                "toutes"
+              ],
+              "reponse": 1,
+              "explication": "Adjectif féminin commençant par une consonne : « tout » s'accorde."
+            },
+            {
+              "enonce": "Ils marchent ___ doucement.",
+              "options": [
+                "tout",
+                "tous"
+              ],
+              "reponse": 0,
+              "explication": "Devant un adverbe, « tout » signifie « très » : invariable."
+            },
+            {
+              "enonce": "Elle est ___ étonnée.",
+              "options": [
+                "tout",
+                "toute"
+              ],
+              "reponse": 0,
+              "explication": "Adjectif féminin commençant par une voyelle : « tout » reste invariable."
+            },
+            {
+              "enonce": "Elle est ___ honteuse.",
+              "options": [
+                "tout",
+                "toute"
+              ],
+              "reponse": 1,
+              "explication": "Le h de « honteuse » est aspiré : « tout » s'accorde."
+            },
+            {
+              "enonce": "Quelle est la nature de « tout » dans « Tout est prêt » ?",
+              "options": [
+                "déterminant",
+                "pronom",
+                "adverbe"
+              ],
+              "reponse": 1,
+              "explication": "« Tout » est sujet du verbe : il remplace un nom."
+            },
+            {
+              "enonce": "Quelle est la nature de « tout » dans « Il a mangé tout le gâteau » ?",
+              "options": [
+                "déterminant",
+                "pronom",
+                "adverbe"
+              ],
+              "reponse": 0,
+              "explication": "Il accompagne le nom « gâteau »."
+            },
+            {
+              "enonce": "Les filles sont ___ petites.",
+              "options": [
+                "tout",
+                "toutes"
+              ],
+              "reponse": 1,
+              "explication": "Adjectif féminin commençant par une consonne : accord."
+            }
+          ]
+        },
+        {
+          "id": "2ac-tout-ex-3",
+          "titre": "Exercice 3 — Vrai ou Faux",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Dans « Elle est tout heureuse », « tout » est un adverbe invariable.",
+              "reponse": true,
+              "explication": "« heureuse » commence par un h muet : pas d'accord."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ac-ecriture-nombres",
+      "categorie": "orth",
+      "titre": "L'écriture des nombres",
+      "niveau": "2ème AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les nombres écrits en lettres suivent des règles précises : traits d'union, accord de vingt et cent, invariabilité de mille."
+        },
+        {
+          "type": "schema",
+          "id": "carte_classes_mots"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Écrire les nombres en lettres**\n• **Appliquer les règles d'accord de vingt, cent et mille**\n• **Placer correctement les traits d'union**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Le trait d'union"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Règle traditionnelle : on met un trait d'union entre les dizaines et les unités quand le nombre est inférieur à cent, sauf s'il y a « et ». Depuis la réforme de 1990, on peut mettre des traits d'union partout : les deux écritures sont acceptées."
+        },
+        {
+          "type": "exemple",
+          "texte": "• dix-sept, soixante-dix-huit\n• vingt et un, soixante et onze\n• Réforme 1990 : vingt-et-un, deux-cent-trois"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. L'invariabilité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les adjectifs numéraux cardinaux sont invariables, sauf vingt et cent."
+        },
+        {
+          "type": "exemple",
+          "texte": "• les quatre saisons\n• les sept jours"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Vingt et cent"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ils prennent un s quand ils sont multipliés et ne sont pas suivis d'un autre nombre."
+        },
+        {
+          "type": "exemple",
+          "texte": "• quatre-vingts / quatre-vingt-deux\n• deux cents / deux cent trois\n• trois cents élèves / trois cent dix élèves"
+        },
+        {
+          "type": "retenir",
+          "texte": "Multiplié + en fin de nombre → s. Suivi d'un autre nombre → pas de s."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Mille, million, milliard"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Mille est toujours invariable. Million et milliard sont des noms : ils prennent un s au pluriel."
+        },
+        {
+          "type": "exemple",
+          "texte": "• deux mille, trois mille cinq cents\n• deux millions d'habitants\n• trois milliards"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "5. « et un »"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "On écrit « et un » pour 21, 31, 41, 51, 61 et « et onze » pour 71. Mais on écrit quatre-vingt-un et quatre-vingt-onze, sans « et »."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Nombre",
+            "En lettres"
+          ],
+          "lignes": [
+            [
+              "21",
+              "vingt et un"
+            ],
+            [
+              "71",
+              "soixante et onze"
+            ],
+            [
+              "80",
+              "quatre-vingts"
+            ],
+            [
+              "81",
+              "quatre-vingt-un"
+            ],
+            [
+              "91",
+              "quatre-vingt-onze"
+            ],
+            [
+              "200",
+              "deux cents"
+            ],
+            [
+              "201",
+              "deux cent un"
+            ],
+            [
+              "2 000",
+              "deux mille"
+            ]
+          ]
+        },
+        {
+          "type": "piege",
+          "texte": "• Écrire « deux milles ».\n• Écrire « quatre-vingts-deux ».\n• Écrire « trois cent » sans s quand le nombre s'arrête là."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Les nombres sont invariables, sauf vingt et cent multipliés et en fin de nombre.\n• Mille est invariable ; million et milliard prennent un s.\n• Traits d'union : règle traditionnelle ou réforme 1990, les deux sont acceptées."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2ac-ecriture-nombres-ex-1",
+          "titre": "Exercice 1 — Transformations",
+          "consigne": "Transforme ou réponds selon la consigne donnée.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Écris le nombre en lettres. — 80",
+              "reponse": "quatre-vingts",
+              "explication": "« vingt » est multiplié et termine le nombre : s."
+            },
+            {
+              "enonce": "Écris le nombre en lettres. — 85",
+              "reponse": "quatre-vingt-cinq",
+              "explication": "« vingt » est suivi d'un autre nombre : pas de s."
+            },
+            {
+              "enonce": "Écris le nombre en lettres. — 200",
+              "reponse": "deux cents",
+              "explication": "« cent » est multiplié et termine le nombre : s.",
+              "acceptees": [
+                "deux cents",
+                "deux-cents"
+              ]
+            },
+            {
+              "enonce": "Écris le nombre en lettres. — 205",
+              "reponse": "deux cent cinq",
+              "explication": "« cent » est suivi d'un autre nombre : pas de s.",
+              "acceptees": [
+                "deux cent cinq",
+                "deux-cent-cinq"
+              ]
+            },
+            {
+              "enonce": "Écris le nombre en lettres. — 2000",
+              "reponse": "deux mille",
+              "explication": "« mille » est invariable.",
+              "acceptees": [
+                "deux mille",
+                "deux-mille"
+              ]
+            },
+            {
+              "enonce": "Écris le nombre en lettres. — 71",
+              "reponse": "soixante et onze",
+              "explication": "On écrit « et onze » pour 71.",
+              "acceptees": [
+                "soixante et onze",
+                "soixante-et-onze"
+              ]
+            },
+            {
+              "enonce": "Écris le nombre en lettres. — 91",
+              "reponse": "quatre-vingt-onze",
+              "explication": "Pas de « et » après quatre-vingt."
+            },
+            {
+              "enonce": "Écris le nombre en lettres. — 21",
+              "reponse": "vingt et un",
+              "explication": "On écrit « et un » pour 21.",
+              "acceptees": [
+                "vingt et un",
+                "vingt-et-un"
+              ]
+            },
+            {
+              "enonce": "Écris le nombre en lettres. — 1980",
+              "reponse": "mille neuf cent quatre-vingts",
+              "explication": "« cent » est suivi d'un nombre (pas de s), « vingt » termine le nombre (s).",
+              "acceptees": [
+                "mille neuf cent quatre-vingts",
+                "mil neuf cent quatre-vingts",
+                "mille-neuf-cent-quatre-vingts"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2ac-ecriture-nombres-ex-2",
+          "titre": "Exercice 2 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Trois ___ de personnes",
+              "options": [
+                "million",
+                "millions"
+              ],
+              "reponse": 1,
+              "explication": "« million » est un nom : il prend un s au pluriel."
+            },
+            {
+              "enonce": "Quelle écriture est correcte pour 300 ?",
+              "options": [
+                "trois cent",
+                "trois cents",
+                "trois-cent"
+              ],
+              "reponse": 1,
+              "explication": "« cent » multiplié en fin de nombre prend un s."
+            }
+          ]
+        },
+        {
+          "id": "2ac-ecriture-nombres-ex-3",
+          "titre": "Exercice 3 — Vrai ou Faux",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "« Mille » prend un s au pluriel : deux milles.",
+              "reponse": false,
+              "explication": "« mille » est toujours invariable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ac-transitifs-intransitifs",
+      "categorie": "gram",
+      "titre": "Les verbes transitifs et intransitifs",
+      "niveau": "2ème AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Certains verbes ont besoin d'un complément d'objet pour compléter leur sens, d'autres non. On parle de verbes transitifs et intransitifs."
+        },
+        {
+          "type": "schema",
+          "id": "schema_fonctions"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Distinguer verbe transitif direct, transitif indirect et intransitif**\n• **Identifier le COD et le COI**\n• **Ne pas confondre COI et complément circonstanciel**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Le verbe transitif direct"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il est suivi d'un complément d'objet direct (COD), sans préposition. On le trouve en posant la question « qui ? » ou « quoi ? » après le verbe."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Il mange une pomme. (mange quoi ? une pomme)\n• J'appelle mon frère."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Le verbe transitif indirect"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il est suivi d'un complément d'objet indirect (COI), introduit par une préposition (à, de…). Question : « à qui ? », « à quoi ? », « de qui ? », « de quoi ? »."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Il parle à son ami.\n• Elle se souvient de ce jour.\n• Les enfants obéissent à leurs parents."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Le verbe intransitif"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il n'a pas de complément d'objet. Il peut toutefois être suivi d'un complément circonstanciel (lieu, temps, manière…)."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Il dort.\n• Le bébé pleure.\n• Il dort dans sa chambre. (« dans sa chambre » est un CC de lieu, pas un COI)"
+        },
+        {
+          "type": "retenir",
+          "texte": "Un complément circonstanciel peut être déplacé ou supprimé ; un COD ou un COI ne peut pas être déplacé."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Un même verbe, plusieurs emplois"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un verbe peut être employé de manière transitive ou intransitive selon la phrase."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Type",
+            "Complément",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "Transitif direct",
+              "COD sans préposition",
+              "Sara lit un roman."
+            ],
+            [
+              "Transitif indirect",
+              "COI avec préposition",
+              "Je pense à toi."
+            ],
+            [
+              "Intransitif",
+              "aucun complément d'objet",
+              "Le chat dort."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "• Il mange. (intransitif) / Il mange une pomme. (transitif direct)\n• Elle descend. (intransitif) / Elle descend l'escalier. (transitif direct)"
+        },
+        {
+          "type": "retenir",
+          "texte": "Seuls les verbes transitifs directs peuvent être mis à la voix passive."
+        },
+        {
+          "type": "piege",
+          "texte": "• Prendre un complément circonstanciel pour un COI.\n• Croire qu'un verbe a toujours le même emploi."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Transitif direct → COD.\n• Transitif indirect → COI introduit par une préposition.\n• Intransitif → pas de complément d'objet."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2ac-transitifs-intransitifs-ex-1",
+          "titre": "Exercice 1 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Dans « Le chat dort », le verbe est :",
+              "options": [
+                "transitif direct",
+                "transitif indirect",
+                "intransitif"
+              ],
+              "reponse": 2,
+              "explication": "« dormir » n'a pas de complément d'objet."
+            },
+            {
+              "enonce": "Dans « Sara lit un roman », le verbe est :",
+              "options": [
+                "transitif direct",
+                "transitif indirect",
+                "intransitif"
+              ],
+              "reponse": 0,
+              "explication": "« un roman » est un COD."
+            },
+            {
+              "enonce": "Dans « Nous parlons de nos vacances », le verbe est :",
+              "options": [
+                "transitif direct",
+                "transitif indirect",
+                "intransitif"
+              ],
+              "reponse": 1,
+              "explication": "« de nos vacances » est un COI introduit par « de »."
+            },
+            {
+              "enonce": "Dans « Les oiseaux volent dans le ciel », le verbe est :",
+              "options": [
+                "transitif direct",
+                "transitif indirect",
+                "intransitif"
+              ],
+              "reponse": 2,
+              "explication": "« dans le ciel » est un complément circonstanciel de lieu."
+            },
+            {
+              "enonce": "Dans « Il ressemble à son père », le verbe est :",
+              "options": [
+                "transitif direct",
+                "transitif indirect",
+                "intransitif"
+              ],
+              "reponse": 1,
+              "explication": "« à son père » est un COI."
+            },
+            {
+              "enonce": "Dans « Le professeur explique la leçon », le verbe est :",
+              "options": [
+                "transitif direct",
+                "transitif indirect",
+                "intransitif"
+              ],
+              "reponse": 0,
+              "explication": "« la leçon » est un COD."
+            },
+            {
+              "enonce": "Quelle phrase contient un verbe intransitif ?",
+              "options": [
+                "Elle chante une chanson.",
+                "Elle pense à son examen.",
+                "Elle sourit."
+              ],
+              "reponse": 2,
+              "explication": "« sourire » n'a pas de complément d'objet ici."
+            },
+            {
+              "enonce": "Dans « Il arrive demain », le verbe est :",
+              "options": [
+                "transitif direct",
+                "transitif indirect",
+                "intransitif"
+              ],
+              "reponse": 2,
+              "explication": "« demain » est un complément circonstanciel de temps."
+            }
+          ]
+        },
+        {
+          "id": "2ac-transitifs-intransitifs-ex-2",
+          "titre": "Exercice 2 — Vrai ou Faux",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Un verbe intransitif peut avoir un complément circonstanciel.",
+              "reponse": true,
+              "explication": "Ex. : Il dort dans sa chambre."
+            },
+            {
+              "enonce": "Dans « Il descend la valise », « descendre » est transitif direct.",
+              "reponse": true,
+              "explication": "« la valise » est un COD."
+            }
+          ]
+        },
+        {
+          "id": "2ac-transitifs-intransitifs-ex-3",
+          "titre": "Exercice 3 — Transformations",
+          "consigne": "Transforme ou réponds selon la consigne donnée.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Relève le COD. — Mon frère répare la voiture.",
+              "reponse": "la voiture",
+              "explication": "Il répare quoi ? la voiture."
+            },
+            {
+              "enonce": "Relève le COI. — Les élèves obéissent au règlement.",
+              "reponse": "au règlement",
+              "explication": "Ils obéissent à quoi ? au règlement."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -20,6 +20,7 @@ class Question {
   final dynamic reponse;
   final List<String>? acceptees;
   final List<PaireAssociation>? paires;
+  final List<String>? elements;
   final String explication;
 
   Question({
@@ -28,6 +29,7 @@ class Question {
     required this.reponse,
     this.acceptees,
     this.paires,
+    this.elements,
     required this.explication,
   });
 
@@ -44,6 +46,9 @@ class Question {
       paires: (json['paires'] as List<dynamic>?)
           ?.map((p) => PaireAssociation.fromJson(p as Map<String, dynamic>))
           .toList(),
+      elements: (json['elements'] as List<dynamic>?)
+          ?.map((e) => e.toString())
+          .toList(),
       explication: json['explication'] as String? ?? '',
     );
   }
@@ -55,6 +60,7 @@ class Question {
       'reponse': reponse,
       if (acceptees != null) 'acceptees': acceptees,
       if (paires != null) 'paires': paires?.map((p) => p.toJson()).toList(),
+      if (elements != null) 'elements': elements,
       'explication': explication,
     };
   }

@@ -27,6 +27,8 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
   final Map<int, TextEditingController> _textControllers = {};
   // Pour association : Map<int, Map<String, String>> {questionIndex: {gauche: droite}}
   final Map<int, Map<String, String>> _associations = {};
+  // Pour remise_en_ordre : Map<int, List<String>>
+  final Map<int, List<String>> _ordres = {};
 
   @override
   void initState() {
@@ -46,6 +48,12 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
           });
         });
         _textControllers[i] = ctrl;
+      } else if (_exercice.type == 'remise_en_ordre') {
+        final elems = List<String>.from(_exercice.questions[i].elements ?? []);
+        _ordres[i] = elems;
+        if (elems.isNotEmpty) {
+          _reponses[i] = List<String>.from(elems);
+        }
       }
     }
   }
@@ -450,6 +458,8 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
             _buildTextInput(index),
           if (_exercice.type == 'association')
             _buildAssociation(index, q),
+          if (_exercice.type == 'remise_en_ordre')
+            _buildRemiseEnOrdre(index),
         ],
       ),
     );
@@ -679,6 +689,120 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
           ),
         );
       }).toList(),
+    );
+  }
+
+  Widget _buildRemiseEnOrdre(int questionIndex) {
+    final items = _ordres[questionIndex] ?? [];
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const Padding(
+          padding: EdgeInsets.only(bottom: 8.0),
+          child: Text(
+            'Utilisez les flèches ↑ / ↓ pour placer les éléments dans le bon ordre :',
+            style: TextStyle(
+              fontFamily: AppTheme.fontTinos,
+              fontSize: 12.5,
+              fontStyle: FontStyle.italic,
+              color: AppColors.gold,
+            ),
+          ),
+        ),
+        ...List.generate(items.length, (pos) {
+          final text = items[pos];
+          return Container(
+            margin: const EdgeInsets.only(bottom: 8.0),
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+            decoration: BoxDecoration(
+              color: AppColors.card.withValues(alpha: 0.65),
+              borderRadius: BorderRadius.circular(8),
+              border: Border.all(color: AppColors.border),
+            ),
+            child: Row(
+              children: [
+                Container(
+                  width: 24,
+                  height: 24,
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    color: AppColors.navy,
+                    borderRadius: BorderRadius.circular(6),
+                  ),
+                  child: Text(
+                    '${pos + 1}',
+                    style: const TextStyle(
+                      color: Colors.white,
+                      fontSize: 12,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Text(
+                    text,
+                    style: const TextStyle(
+                      fontFamily: AppTheme.fontTinos,
+                      fontSize: 14,
+                      color: AppColors.ink,
+                      height: 1.35,
+                    ),
+                  ),
+                ),
+                Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    InkWell(
+                      onTap: pos > 0
+                          ? () {
+                              HapticFeedback.selectionClick();
+                              setState(() {
+                                final tmp = items[pos - 1];
+                                items[pos - 1] = items[pos];
+                                items[pos] = tmp;
+                                _reponses[questionIndex] = List<String>.from(items);
+                              });
+                            }
+                          : null,
+                      child: Padding(
+                        padding: const EdgeInsets.all(2),
+                        child: Icon(
+                          Icons.keyboard_arrow_up_rounded,
+                          size: 22,
+                          color: pos > 0 ? AppColors.navy : AppColors.border,
+                        ),
+                      ),
+                    ),
+                    InkWell(
+                      onTap: pos < items.length - 1
+                          ? () {
+                              HapticFeedback.selectionClick();
+                              setState(() {
+                                final tmp = items[pos + 1];
+                                items[pos + 1] = items[pos];
+                                items[pos] = tmp;
+                                _reponses[questionIndex] = List<String>.from(items);
+                              });
+                            }
+                          : null,
+                      child: Padding(
+                        padding: const EdgeInsets.all(2),
+                        child: Icon(
+                          Icons.keyboard_arrow_down_rounded,
+                          size: 22,
+                          color: pos < items.length - 1 ? AppColors.navy : AppColors.border,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ],
+            ),
+          );
+        }),
+      ],
     );
   }
 }

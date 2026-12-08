@@ -2531,6 +2531,1585 @@
           ]
         }
       ]
+    },
+    {
+      "id": "1ac-possessifs",
+      "categorie": "gram",
+      "titre": "Les possessifs (déterminants et pronoms)",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les possessifs indiquent à qui appartient quelque chose. Il en existe deux sortes : le déterminant possessif, placé devant un nom, et le pronom possessif, qui remplace un nom."
+        },
+        {
+          "type": "schema",
+          "id": "carte_classes_mots"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Reconnaître les déterminants et les pronoms possessifs**\n• **Accorder le possessif avec le possesseur et l'objet possédé**\n• **Distinguer « leur » pronom personnel et « leur(s) » possessif**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Le déterminant possessif"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il se place devant le nom. Il change selon la personne du possesseur (je, tu, il…) et s'accorde en genre et en nombre avec le nom possédé."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Possesseur",
+            "Masculin singulier",
+            "Féminin singulier",
+            "Pluriel"
+          ],
+          "lignes": [
+            [
+              "je",
+              "mon",
+              "ma",
+              "mes"
+            ],
+            [
+              "tu",
+              "ton",
+              "ta",
+              "tes"
+            ],
+            [
+              "il / elle",
+              "son",
+              "sa",
+              "ses"
+            ],
+            [
+              "nous",
+              "notre",
+              "notre",
+              "nos"
+            ],
+            [
+              "vous",
+              "votre",
+              "votre",
+              "vos"
+            ],
+            [
+              "ils / elles",
+              "leur",
+              "leur",
+              "leurs"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "• mon livre, ma trousse, mes cahiers\n• notre classe, nos professeurs\n• leur maison, leurs enfants"
+        },
+        {
+          "type": "retenir",
+          "texte": "Devant un nom féminin qui commence par une voyelle ou un h muet, on emploie mon, ton, son : mon amie, son histoire."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Le pronom possessif"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il remplace un groupe nominal formé d'un déterminant possessif et d'un nom. Il est toujours précédé de le, la ou les."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Possesseur",
+            "Masc. sing.",
+            "Fém. sing.",
+            "Masc. plur.",
+            "Fém. plur."
+          ],
+          "lignes": [
+            [
+              "je",
+              "le mien",
+              "la mienne",
+              "les miens",
+              "les miennes"
+            ],
+            [
+              "tu",
+              "le tien",
+              "la tienne",
+              "les tiens",
+              "les tiennes"
+            ],
+            [
+              "il / elle",
+              "le sien",
+              "la sienne",
+              "les siens",
+              "les siennes"
+            ],
+            [
+              "nous",
+              "le nôtre",
+              "la nôtre",
+              "les nôtres",
+              "les nôtres"
+            ],
+            [
+              "vous",
+              "le vôtre",
+              "la vôtre",
+              "les vôtres",
+              "les vôtres"
+            ],
+            [
+              "ils / elles",
+              "le leur",
+              "la leur",
+              "les leurs",
+              "les leurs"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "• Ce n'est pas ton stylo, c'est le mien.\n• Ta voiture est rouge, la nôtre est grise."
+        },
+        {
+          "type": "retenir",
+          "texte": "notre / votre (déterminants) n'ont pas d'accent ; le nôtre / le vôtre (pronoms) ont un accent circonflexe."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Ne pas confondre « leur » et « leurs »"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Devant un nom, leur est un déterminant possessif : il prend un s si le nom est au pluriel. Devant un verbe, leur est un pronom personnel (= à eux, à elles) : il est toujours invariable."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Ils rangent leurs affaires. (déterminant)\n• Je leur parle. (pronom personnel, invariable)"
+        },
+        {
+          "type": "retenir",
+          "texte": "Devant un verbe, « leur » ne prend jamais de s."
+        },
+        {
+          "type": "piege",
+          "texte": "• Écrire « ma amie » au lieu de « mon amie ».\n• Oublier l'accent de « le nôtre » / « le vôtre ».\n• Écrire « je leurs donne » au lieu de « je leur donne »."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Le déterminant possessif accompagne un nom : mon, ta, ses, notre, leurs…\n• Le pronom possessif remplace un nom : le mien, la tienne, les leurs…\n• « leur » devant un verbe est un pronom personnel invariable."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-possessifs-ex-1",
+          "titre": "Exercice 1 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "___ amie s'appelle Salma.",
+              "options": [
+                "Ma",
+                "Mon",
+                "Mes"
+              ],
+              "reponse": 1,
+              "explication": "« amie » est féminin mais commence par une voyelle : on emploie « mon »."
+            },
+            {
+              "enonce": "Ce stylo est à moi, c'est ___.",
+              "options": [
+                "le mien",
+                "la mienne",
+                "les miens"
+              ],
+              "reponse": 0,
+              "explication": "« stylo » est masculin singulier."
+            },
+            {
+              "enonce": "Cette maison est à nous, c'est ___.",
+              "options": [
+                "la notre",
+                "la nôtre",
+                "notre"
+              ],
+              "reponse": 1,
+              "explication": "Le pronom possessif prend un accent circonflexe."
+            },
+            {
+              "enonce": "Ces cahiers sont à eux : ce sont ___.",
+              "options": [
+                "les leurs",
+                "les leur",
+                "leurs"
+              ],
+              "reponse": 0,
+              "explication": "Pronom possessif pluriel : « les leurs »."
+            },
+            {
+              "enonce": "Quelle est la nature de « la sienne » dans « Ma robe est rouge, la sienne est bleue » ?",
+              "options": [
+                "déterminant possessif",
+                "pronom possessif",
+                "pronom personnel"
+              ],
+              "reponse": 1,
+              "explication": "« la sienne » remplace « sa robe »."
+            }
+          ]
+        },
+        {
+          "id": "1ac-possessifs-ex-2",
+          "titre": "Exercice 2 — Textes à trous",
+          "consigne": "Complète chaque phrase avec le mot ou la forme qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Les élèves rangent ___ cartables.",
+              "reponse": "leurs",
+              "explication": "Plusieurs possesseurs (les élèves) et plusieurs cartables : « leurs »."
+            },
+            {
+              "enonce": "Nous aimons ___ quartier.",
+              "reponse": "notre",
+              "explication": "Possesseur « nous », un seul quartier : « notre », sans accent."
+            },
+            {
+              "enonce": "Amine a oublié ___ trousse.",
+              "reponse": "sa",
+              "explication": "Un seul possesseur (Amine), « trousse » est féminin singulier."
+            },
+            {
+              "enonce": "Vous avez fini ___ exercices ?",
+              "reponse": "vos",
+              "explication": "Possesseur « vous », plusieurs exercices : « vos »."
+            }
+          ]
+        },
+        {
+          "id": "1ac-possessifs-ex-3",
+          "titre": "Exercice 3 — Transformations",
+          "consigne": "Transforme ou réponds selon la consigne donnée.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Remplace le groupe souligné par un pronom possessif. — Ta voiture est plus rapide que [ma voiture].",
+              "reponse": "Ta voiture est plus rapide que la mienne.",
+              "explication": "« ma voiture » (féminin singulier) devient « la mienne »."
+            },
+            {
+              "enonce": "Remplace le groupe souligné par un pronom possessif. — Mes parents et [tes parents] se connaissent.",
+              "reponse": "Mes parents et les tiens se connaissent.",
+              "explication": "« tes parents » (masculin pluriel) devient « les tiens »."
+            }
+          ]
+        },
+        {
+          "id": "1ac-possessifs-ex-4",
+          "titre": "Exercice 4 — Vrai ou Faux",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Dans « Je leur donne un livre », « leur » est un déterminant possessif.",
+              "reponse": false,
+              "explication": "Il est placé devant un verbe : c'est un pronom personnel (= à eux)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ac-demonstratifs",
+      "categorie": "gram",
+      "titre": "Les démonstratifs (déterminants et pronoms)",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les démonstratifs servent à montrer ou à désigner un être ou une chose. Comme les possessifs, il en existe deux sortes : le déterminant et le pronom."
+        },
+        {
+          "type": "schema",
+          "id": "carte_classes_mots"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Employer correctement ce, cet, cette, ces**\n• **Utiliser les pronoms démonstratifs**\n• **Distinguer ces et ses**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Le déterminant démonstratif"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il se place devant le nom et s'accorde avec lui. On peut ajouter -ci (proche) ou -là (éloigné) après le nom."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Genre / Cas",
+            "Singulier",
+            "Pluriel"
+          ],
+          "lignes": [
+            [
+              "Masculin devant consonne ou h aspiré",
+              "ce",
+              "ces"
+            ],
+            [
+              "Masculin devant voyelle ou h muet",
+              "cet",
+              "ces"
+            ],
+            [
+              "Féminin",
+              "cette",
+              "ces"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "• ce garçon, cet arbre, cette fille, ces livres\n• ce livre-ci, cette maison-là"
+        },
+        {
+          "type": "retenir",
+          "texte": "cet s'emploie seulement devant un nom masculin commençant par une voyelle ou un h muet : cet homme, cet élève."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Le pronom démonstratif"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il remplace un nom. Les formes simples (celui, celle, ceux, celles) sont toujours suivies de -ci / -là, d'une proposition relative (qui, que, dont) ou d'un complément introduit par « de »."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Forme",
+            "Singulier (M / F)",
+            "Pluriel (M / F)",
+            "Neutre"
+          ],
+          "lignes": [
+            [
+              "simple",
+              "celui / celle",
+              "ceux / celles",
+              "ce (c')"
+            ],
+            [
+              "composée",
+              "celui-ci, -là / celle-ci, -là",
+              "ceux-ci, -là / celles-ci, -là",
+              "ceci, cela, ça"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "• Je préfère celui-ci.\n• Celle qui chante est ma sœur.\n• Ce sont ceux de Karim."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Ne pas confondre « ces » et « ses »"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "ces est un démonstratif : on peut ajouter -là après le nom. ses est un possessif : on peut le remplacer par « les siens / les siennes »."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Regarde ces nuages(-là) !\n• Elle range ses affaires (les siennes)."
+        },
+        {
+          "type": "retenir",
+          "texte": "ces = ceux-là / celles-là ; ses = les siens / les siennes."
+        },
+        {
+          "type": "piege",
+          "texte": "• Écrire « ce arbre » au lieu de « cet arbre ».\n• Confondre « ces » et « ses ».\n• Employer « celui » seul sans -ci, -là, qui, que ou de."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Déterminants démonstratifs : ce, cet, cette, ces.\n• Pronoms démonstratifs : celui, celle, ceux, celles, ce, ceci, cela, ça.\n• ces montre, ses indique la possession."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-demonstratifs-ex-1",
+          "titre": "Exercice 1 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "___ arbre est très vieux.",
+              "options": [
+                "Ce",
+                "Cet",
+                "Cette"
+              ],
+              "reponse": 1,
+              "explication": "Nom masculin commençant par une voyelle."
+            },
+            {
+              "enonce": "___ hibou chante la nuit.",
+              "options": [
+                "Ce",
+                "Cet"
+              ],
+              "reponse": 0,
+              "explication": "Le h de « hibou » est aspiré : on ne fait pas la liaison, donc « ce »."
+            },
+            {
+              "enonce": "Prends ce livre, pas ___.",
+              "options": [
+                "celui-là",
+                "celle-là",
+                "ceux-là"
+              ],
+              "reponse": 0,
+              "explication": "Le pronom remplace « livre », masculin singulier."
+            },
+            {
+              "enonce": "Elle range ___ affaires dans son sac.",
+              "options": [
+                "ces",
+                "ses"
+              ],
+              "reponse": 1,
+              "explication": "Ce sont ses affaires à elle (les siennes) : possessif."
+            },
+            {
+              "enonce": "Regarde ___ nuages là-haut !",
+              "options": [
+                "ces",
+                "ses"
+              ],
+              "reponse": 0,
+              "explication": "On montre les nuages : démonstratif."
+            },
+            {
+              "enonce": "___ homme est mon professeur.",
+              "options": [
+                "Ce",
+                "Cet",
+                "Cette"
+              ],
+              "reponse": 1,
+              "explication": "Le h de « homme » est muet : « cet »."
+            }
+          ]
+        },
+        {
+          "id": "1ac-demonstratifs-ex-2",
+          "titre": "Exercice 2 — Textes à trous",
+          "consigne": "Complète chaque phrase avec le mot ou la forme qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "J'adore ___ chanson.",
+              "reponse": "cette",
+              "explication": "« chanson » est féminin singulier."
+            },
+            {
+              "enonce": "___ fleurs sentent bon.",
+              "reponse": "Ces",
+              "explication": "Nom au pluriel : « ces »."
+            },
+            {
+              "enonce": "Parmi tous ces gâteaux, je prends ___ qui est au chocolat.",
+              "reponse": "celui",
+              "explication": "« gâteau » est masculin singulier."
+            },
+            {
+              "enonce": "Ces exercices sont faciles, mais ___ de la page 20 sont difficiles.",
+              "reponse": "ceux",
+              "explication": "Pronom masculin pluriel qui remplace « exercices »."
+            }
+          ]
+        },
+        {
+          "id": "1ac-demonstratifs-ex-3",
+          "titre": "Exercice 3 — Transformations",
+          "consigne": "Transforme ou réponds selon la consigne donnée.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Remplace le groupe nominal souligné par un pronom démonstratif. — Je préfère [la robe] de ma sœur.",
+              "reponse": "Je préfère celle de ma sœur.",
+              "explication": "« la robe » est féminin singulier : « celle »."
+            }
+          ]
+        },
+        {
+          "id": "1ac-demonstratifs-ex-4",
+          "titre": "Exercice 4 — Vrai ou Faux",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "« Cela » est un pronom démonstratif.",
+              "reponse": true,
+              "explication": "« cela » est une forme neutre du pronom démonstratif."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ac-synonymes",
+      "categorie": "voc",
+      "titre": "Les synonymes",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Pour bien écrire, il faut varier son vocabulaire. Les synonymes permettent d'éviter les répétitions et de préciser sa pensée."
+        },
+        {
+          "type": "schema",
+          "id": "cartes_figures_style"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Définir la synonymie**\n• **Choisir le synonyme adapté au contexte**\n• **Éviter les répétitions dans un texte**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Définition"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les synonymes sont des mots de même nature grammaticale (nom, verbe, adjectif…) qui ont un sens proche."
+        },
+        {
+          "type": "exemple",
+          "texte": "• beau / joli\n• peur / crainte\n• commencer / débuter"
+        },
+        {
+          "type": "retenir",
+          "texte": "Un nom a pour synonyme un nom, un verbe a pour synonyme un verbe."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les nuances de sens"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Deux synonymes ne sont jamais parfaitement identiques. Ils peuvent différer par l'intensité, par le niveau de langue ou par le contexte."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Niveau familier",
+            "Niveau courant",
+            "Niveau soutenu"
+          ],
+          "lignes": [
+            [
+              "bouffer",
+              "manger",
+              "se restaurer"
+            ],
+            [
+              "bagnole",
+              "voiture",
+              "automobile"
+            ],
+            [
+              "un gamin",
+              "un enfant",
+              "un bambin"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "• Intensité : tiède < chaud < brûlant\n• Niveau de langue : bagnole (familier) / voiture (courant) / automobile (soutenu)\n• Contexte : un vieil homme = un homme âgé, mais un vieux pull = un pull usé"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. À quoi servent les synonymes ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ils évitent les répétitions, enrichissent le texte et permettent de choisir le mot le plus précis. À l'inverse, les antonymes sont des mots de sens contraire (grand / petit)."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Le chien aboie. L'animal court vers moi."
+        },
+        {
+          "type": "piege",
+          "texte": "• Choisir un synonyme d'une autre nature grammaticale.\n• Utiliser un mot familier dans une rédaction.\n• Confondre synonyme et antonyme."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Synonymes : même nature, sens proche.\n• Attention aux nuances d'intensité, de niveau de langue et de contexte.\n• Antonymes : sens contraire."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-synonymes-ex-1",
+          "titre": "Exercice 1 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quel est le synonyme de « célèbre » ?",
+              "options": [
+                "connu",
+                "riche",
+                "inconnu"
+              ],
+              "reponse": 0,
+              "explication": "« célèbre » et « connu » ont un sens proche."
+            },
+            {
+              "enonce": "Quel est le synonyme de « commencer » ?",
+              "options": [
+                "finir",
+                "débuter",
+                "continuer"
+              ],
+              "reponse": 1,
+              "explication": "« finir » est un antonyme."
+            },
+            {
+              "enonce": "Quel est le synonyme de « peur » ?",
+              "options": [
+                "joie",
+                "frayeur",
+                "courage"
+              ],
+              "reponse": 1,
+              "explication": "« frayeur » désigne une peur soudaine."
+            },
+            {
+              "enonce": "Quel mot appartient au niveau de langue familier ?",
+              "options": [
+                "voiture",
+                "automobile",
+                "bagnole"
+              ],
+              "reponse": 2,
+              "explication": "« bagnole » est familier : à éviter à l'écrit."
+            },
+            {
+              "enonce": "Trouve l'intrus.",
+              "options": [
+                "maison",
+                "demeure",
+                "habitation",
+                "jardin"
+              ],
+              "reponse": 3,
+              "explication": "Les trois autres désignent un lieu où l'on habite."
+            },
+            {
+              "enonce": "Quel est le synonyme de « triste » dans « un visage triste » ?",
+              "options": [
+                "mélancolique",
+                "joyeux",
+                "pâle"
+              ],
+              "reponse": 0,
+              "explication": "« mélancolique » exprime une tristesse douce."
+            }
+          ]
+        },
+        {
+          "id": "1ac-synonymes-ex-2",
+          "titre": "Exercice 2 — Vrai ou Faux",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "« Grand » et « petit » sont des synonymes.",
+              "reponse": false,
+              "explication": "Ce sont des antonymes (sens contraire)."
+            },
+            {
+              "enonce": "Deux synonymes doivent avoir la même nature grammaticale.",
+              "reponse": true,
+              "explication": "Un adjectif a pour synonyme un adjectif, un verbe un verbe, etc."
+            }
+          ]
+        },
+        {
+          "id": "1ac-synonymes-ex-3",
+          "titre": "Exercice 3 — Textes à trous",
+          "consigne": "Complète chaque phrase avec le mot ou la forme qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Remplace « dit » par un verbe plus précis : Le témoin ___ à la police ce qu'il a vu.",
+              "reponse": "raconte",
+              "explication": "« raconter », « rapporter », « expliquer » ou « décrire » sont plus précis que « dire ».",
+              "acceptees": [
+                "raconte",
+                "rapporte",
+                "explique",
+                "décrit"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1ac-synonymes-ex-4",
+          "titre": "Exercice 4 — Remise en ordre",
+          "consigne": "Replace les éléments dans le bon ordre à l’aide des flèches ↑ / ↓.",
+          "type": "remise_en_ordre",
+          "questions": [
+            {
+              "enonce": "Range ces synonymes du plus faible au plus fort.",
+              "elements": [
+                "brûlant",
+                "tiède",
+                "chaud"
+              ],
+              "reponse": [
+                "tiède",
+                "chaud",
+                "brûlant"
+              ],
+              "explication": "L'intensité de la chaleur augmente de « tiède » à « brûlant »."
+            },
+            {
+              "enonce": "Range ces synonymes du plus faible au plus fort.",
+              "elements": [
+                "furieux",
+                "mécontent",
+                "fâché"
+              ],
+              "reponse": [
+                "mécontent",
+                "fâché",
+                "furieux"
+              ],
+              "explication": "« furieux » exprime la colère la plus forte."
+            }
+          ]
+        },
+        {
+          "id": "1ac-synonymes-ex-5",
+          "titre": "Exercice 5 — Transformations",
+          "consigne": "Transforme ou réponds selon la consigne donnée.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Évite la répétition en remplaçant le second « chien » par un synonyme. — Le chien aboie. Le chien court vers moi.",
+              "reponse": "Le chien aboie. L'animal court vers moi.",
+              "explication": "« l'animal » reprend « le chien » sans le répéter.",
+              "acceptees": [
+                "Le chien aboie. L'animal court vers moi.",
+                "Le chien aboie. La bête court vers moi.",
+                "Le chien aboie. Le toutou court vers moi."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ac-homonymes",
+      "categorie": "orth",
+      "titre": "Les homonymes",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Certains mots se prononcent de la même façon mais n'ont pas le même sens. Pour bien les écrire, il faut s'appuyer sur le sens de la phrase."
+        },
+        {
+          "type": "schema",
+          "id": "carte_classes_mots"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Définir les homonymes, homophones et homographes**\n• **Distinguer les homophones grammaticaux les plus fréquents**\n• **Utiliser le contexte pour choisir la bonne orthographe**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Définitions"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les homonymes sont des mots qui se prononcent de la même façon mais ont des sens différents. Les homophones ont le même son mais une orthographe différente. Les homographes ont la même orthographe."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Homophones : ver, verre, vert, vers\n• Homophones : la voix, la voie, il voit\n• Homographes : le livre (ouvrage) / la livre (poids)"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les homophones grammaticaux"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ce sont des petits mots très fréquents qui se prononcent pareil. Pour les distinguer, on les remplace par un autre mot."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Homophones",
+            "Nature",
+            "Astuce"
+          ],
+          "lignes": [
+            [
+              "a / à",
+              "verbe avoir / préposition",
+              "a → avait ; à ne se remplace pas"
+            ],
+            [
+              "et / est",
+              "conjonction / verbe être",
+              "et → et puis ; est → était"
+            ],
+            [
+              "son / sont",
+              "possessif / verbe être",
+              "son → mon ; sont → étaient"
+            ],
+            [
+              "on / ont",
+              "pronom / verbe avoir",
+              "on → il ; ont → avaient"
+            ],
+            [
+              "ou / où",
+              "conjonction / lieu ou temps",
+              "ou → ou bien ; où indique un lieu ou un moment"
+            ],
+            [
+              "ce / se",
+              "démonstratif / pronom réfléchi",
+              "ce → cela ou devant un nom ; se → me (je me lave)"
+            ]
+          ]
+        },
+        {
+          "type": "retenir",
+          "texte": "En cas de doute, essaie de remplacer le mot : si la phrase garde son sens, tu as trouvé."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Le rôle du contexte"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Seul le sens de la phrase permet de choisir la bonne orthographe d'un homophone."
+        },
+        {
+          "type": "exemple",
+          "texte": "• Il boit un verre d'eau.\n• Le ver de terre vit dans le sol.\n• Il marche vers la mer."
+        },
+        {
+          "type": "piege",
+          "texte": "• Écrire « il a l'école » au lieu de « il va à l'école ».\n• Confondre « on » et « ont ».\n• Oublier l'accent de « où »."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Homonymes : même prononciation, sens différent.\n• Pour les homophones grammaticaux, on remplace par un autre mot.\n• Le contexte décide de l'orthographe."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-homonymes-ex-1",
+          "titre": "Exercice 1 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Il boit un ___ d'eau.",
+              "options": [
+                "ver",
+                "verre",
+                "vert",
+                "vers"
+              ],
+              "reponse": 1,
+              "explication": "Le récipient pour boire s'écrit « verre »."
+            },
+            {
+              "enonce": "Le ciel ___ bleu.",
+              "options": [
+                "et",
+                "est"
+              ],
+              "reponse": 1,
+              "explication": "On peut dire « le ciel était bleu » : verbe être."
+            },
+            {
+              "enonce": "Mes amis ___ partis tôt.",
+              "options": [
+                "son",
+                "sont"
+              ],
+              "reponse": 1,
+              "explication": "On peut dire « étaient partis » : verbe être."
+            },
+            {
+              "enonce": "Ils ___ gagné le match.",
+              "options": [
+                "on",
+                "ont"
+              ],
+              "reponse": 1,
+              "explication": "On peut dire « avaient gagné » : verbe avoir."
+            },
+            {
+              "enonce": "___ habites-tu ?",
+              "options": [
+                "Ou",
+                "Où"
+              ],
+              "reponse": 1,
+              "explication": "La question porte sur un lieu."
+            },
+            {
+              "enonce": "Il ___ lave les mains.",
+              "options": [
+                "ce",
+                "se"
+              ],
+              "reponse": 1,
+              "explication": "On peut dire « je me lave » : pronom réfléchi."
+            },
+            {
+              "enonce": "Le ___ de terre vit dans le sol.",
+              "options": [
+                "ver",
+                "verre",
+                "vert",
+                "vers"
+              ],
+              "reponse": 0,
+              "explication": "L'animal s'écrit « ver »."
+            },
+            {
+              "enonce": "La ___ de l'enfant est douce.",
+              "options": [
+                "voie",
+                "voix",
+                "voit"
+              ],
+              "reponse": 1,
+              "explication": "Il s'agit du son produit en parlant."
+            }
+          ]
+        },
+        {
+          "id": "1ac-homonymes-ex-2",
+          "titre": "Exercice 2 — Textes à trous",
+          "consigne": "Complète chaque phrase avec le mot ou la forme qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Yasmine ___ un chat.",
+              "reponse": "a",
+              "explication": "On peut dire « Yasmine avait un chat » : verbe avoir."
+            },
+            {
+              "enonce": "Il va ___ l'école.",
+              "reponse": "à",
+              "explication": "On ne peut pas dire « avait l'école » : préposition."
+            },
+            {
+              "enonce": "Veux-tu du thé ___ du café ?",
+              "reponse": "ou",
+              "explication": "On peut dire « ou bien » : choix."
+            }
+          ]
+        },
+        {
+          "id": "1ac-homonymes-ex-3",
+          "titre": "Exercice 3 — Vrai ou Faux",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "« Le livre » et « la livre » sont des homonymes.",
+              "reponse": true,
+              "explication": "Même orthographe, même prononciation, sens différents."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ac-pluriel-noms",
+      "categorie": "orth",
+      "titre": "Le pluriel des noms en -ou, -eu, -au, -al, -ail",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En général, on forme le pluriel d'un nom en ajoutant un s. Mais certains noms, selon leur terminaison, suivent des règles particulières qu'il faut connaître par cœur."
+        },
+        {
+          "type": "schema",
+          "id": "carte_classes_mots"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Appliquer la règle générale du pluriel**\n• **Connaître les pluriels particuliers et leurs exceptions**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. La règle générale"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "On ajoute un s au nom singulier. Les noms terminés par -s, -x ou -z ne changent pas."
+        },
+        {
+          "type": "exemple",
+          "texte": "• un livre → des livres\n• un nez → des nez\n• une voix → des voix"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les noms en -ou"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ils prennent un s, sauf sept noms qui prennent un x : bijou, caillou, chou, genou, hibou, joujou, pou."
+        },
+        {
+          "type": "exemple",
+          "texte": "• un trou → des trous\n• un bijou → des bijoux"
+        },
+        {
+          "type": "retenir",
+          "texte": "Phrase pour retenir : « Viens mon chou, mon bijou, sur mes genoux, avec tes joujoux, et jette des cailloux à ce hibou plein de poux. »"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les noms en -eu, -au, -eau"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ils prennent un x. Exceptions qui prennent un s : bleu, pneu, émeu, landau, sarrau."
+        },
+        {
+          "type": "exemple",
+          "texte": "• un cheveu → des cheveux\n• un tuyau → des tuyaux\n• un bateau → des bateaux\n• un pneu → des pneus"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Les noms et adjectifs en -al"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ils font leur pluriel en -aux. Exceptions qui prennent un s : bal, carnaval, chacal, festival, récital, régal. Pour les adjectifs : banal, fatal, natal, naval prennent un s."
+        },
+        {
+          "type": "exemple",
+          "texte": "• un cheval → des chevaux\n• un journal local → des journaux locaux\n• un festival → des festivals\n• un combat naval → des combats navals"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "5. Les noms en -ail"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ils prennent un s, sauf : bail, corail, émail, soupirail, travail, vantail, vitrail, qui font leur pluriel en -aux."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Terminaison",
+            "Règle",
+            "Exceptions"
+          ],
+          "lignes": [
+            [
+              "-ou",
+              "+ s",
+              "bijou, caillou, chou, genou, hibou, joujou, pou → x"
+            ],
+            [
+              "-eu, -au, -eau",
+              "+ x",
+              "bleu, pneu, émeu, landau, sarrau → s"
+            ],
+            [
+              "-al",
+              "→ -aux",
+              "bal, carnaval, chacal, festival, récital, régal → s"
+            ],
+            [
+              "-ail",
+              "+ s",
+              "bail, corail, émail, soupirail, travail, vantail, vitrail → -aux"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "• un rail → des rails\n• un éventail → des éventails\n• un travail → des travaux"
+        },
+        {
+          "type": "piege",
+          "texte": "• Écrire « des trous » avec un x.\n• Écrire « des pneux ».\n• Écrire « des chevals »."
+        },
+        {
+          "type": "retenir",
+          "texte": "• Règle générale : + s.\n• -ou → s, sauf 7 noms en x.\n• -eu, -au, -eau → x.\n• -al → -aux ; -ail → s (avec exceptions)."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-pluriel-noms-ex-1",
+          "titre": "Exercice 1 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quel est le pluriel de « bijou » ?",
+              "options": [
+                "bijous",
+                "bijoux"
+              ],
+              "reponse": 1,
+              "explication": "« bijou » fait partie des 7 noms en -ou qui prennent un x."
+            },
+            {
+              "enonce": "Quel est le pluriel de « trou » ?",
+              "options": [
+                "trous",
+                "troux"
+              ],
+              "reponse": 0,
+              "explication": "Les noms en -ou prennent un s en général."
+            },
+            {
+              "enonce": "Quel est le pluriel de « pneu » ?",
+              "options": [
+                "pneus",
+                "pneux"
+              ],
+              "reponse": 0,
+              "explication": "« pneu » est une exception : il prend un s."
+            },
+            {
+              "enonce": "Quel est le pluriel de « cheval » ?",
+              "options": [
+                "chevals",
+                "chevaux"
+              ],
+              "reponse": 1,
+              "explication": "Les noms en -al font leur pluriel en -aux."
+            },
+            {
+              "enonce": "Quel est le pluriel de « festival » ?",
+              "options": [
+                "festivals",
+                "festivaux"
+              ],
+              "reponse": 0,
+              "explication": "« festival » est une exception : il prend un s."
+            },
+            {
+              "enonce": "Quel est le pluriel de « travail » ?",
+              "options": [
+                "travails",
+                "travaux"
+              ],
+              "reponse": 1,
+              "explication": "« travail » fait son pluriel en -aux."
+            },
+            {
+              "enonce": "Quel est le pluriel de « éventail » ?",
+              "options": [
+                "éventails",
+                "éventaux"
+              ],
+              "reponse": 0,
+              "explication": "Les noms en -ail prennent un s en général."
+            },
+            {
+              "enonce": "Des combats ___ (naval)",
+              "options": [
+                "navals",
+                "navaux"
+              ],
+              "reponse": 0,
+              "explication": "L'adjectif « naval » est une exception : il prend un s."
+            }
+          ]
+        },
+        {
+          "id": "1ac-pluriel-noms-ex-2",
+          "titre": "Exercice 2 — Textes à trous",
+          "consigne": "Complète chaque phrase avec le mot ou la forme qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "J'ai mal aux deux ___ (genou).",
+              "reponse": "genoux",
+              "explication": "« genou » fait partie des 7 exceptions en x."
+            },
+            {
+              "enonce": "Les ___ (bateau) quittent le port.",
+              "reponse": "bateaux",
+              "explication": "Les noms en -eau prennent un x."
+            }
+          ]
+        },
+        {
+          "id": "1ac-pluriel-noms-ex-3",
+          "titre": "Exercice 3 — Transformations",
+          "consigne": "Transforme ou réponds selon la consigne donnée.",
+          "type": "transformation",
+          "questions": [
+            {
+              "enonce": "Mets au pluriel. — un journal local",
+              "reponse": "des journaux locaux",
+              "explication": "Le nom et l'adjectif en -al font tous deux leur pluriel en -aux."
+            },
+            {
+              "enonce": "Mets au pluriel. — un hibou et un caillou",
+              "reponse": "des hiboux et des cailloux",
+              "explication": "Ce sont deux des 7 noms en -ou qui prennent un x."
+            }
+          ]
+        },
+        {
+          "id": "1ac-pluriel-noms-ex-4",
+          "titre": "Exercice 4 — Vrai ou Faux",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Le pluriel de « nez » est « nezs ».",
+              "reponse": false,
+              "explication": "Les noms terminés par -z ne changent pas : des nez."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ac-verbes-reguliers-irreguliers",
+      "categorie": "conj",
+      "titre": "Les verbes réguliers et irréguliers (les trois groupes)",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les verbes sont classés en trois groupes. Les verbes des deux premiers groupes sont réguliers : ils se conjuguent tous sur le même modèle. Ceux du 3e groupe sont irréguliers."
+        },
+        {
+          "type": "schema",
+          "id": "frise_temps"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Objectifs de la leçon"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "• **Classer un verbe dans son groupe**\n• **Distinguer verbes réguliers et irréguliers**\n• **Conjuguer au présent les verbes irréguliers les plus courants**"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les trois groupes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1er groupe : verbes en -er (sauf aller). 2e groupe : verbes en -ir dont le participe présent se termine par -issant. 3e groupe : tous les autres (aller, verbes en -ir sans -issant, en -oir, en -re)."
+        },
+        {
+          "type": "exemple",
+          "texte": "• 1er groupe : chanter, jouer, manger\n• 2e groupe : finir (finissant), grandir (grandissant)\n• 3e groupe : aller, partir (partant), voir, prendre"
+        },
+        {
+          "type": "retenir",
+          "texte": "Pour reconnaître le 2e groupe, on forme le participe présent : finir → finissant (2e groupe), partir → partant (3e groupe)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les verbes réguliers"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Leur radical ne change pas et leurs terminaisons sont prévisibles."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Pronom",
+            "chanter (1er gr.)",
+            "finir (2e gr.)"
+          ],
+          "lignes": [
+            [
+              "je",
+              "chante",
+              "finis"
+            ],
+            [
+              "tu",
+              "chantes",
+              "finis"
+            ],
+            [
+              "il / elle",
+              "chante",
+              "finit"
+            ],
+            [
+              "nous",
+              "chantons",
+              "finissons"
+            ],
+            [
+              "vous",
+              "chantez",
+              "finissez"
+            ],
+            [
+              "ils / elles",
+              "chantent",
+              "finissent"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les verbes irréguliers"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les verbes du 3e groupe changent souvent de radical. Il faut les apprendre par cœur."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Pronom",
+            "être",
+            "avoir",
+            "aller",
+            "faire"
+          ],
+          "lignes": [
+            [
+              "je / j'",
+              "suis",
+              "ai",
+              "vais",
+              "fais"
+            ],
+            [
+              "tu",
+              "es",
+              "as",
+              "vas",
+              "fais"
+            ],
+            [
+              "il / elle",
+              "est",
+              "a",
+              "va",
+              "fait"
+            ],
+            [
+              "nous",
+              "sommes",
+              "avons",
+              "allons",
+              "faisons"
+            ],
+            [
+              "vous",
+              "êtes",
+              "avez",
+              "allez",
+              "faites"
+            ],
+            [
+              "ils / elles",
+              "sont",
+              "ont",
+              "vont",
+              "font"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "• pouvoir : je peux, nous pouvons, ils peuvent\n• prendre : je prends, nous prenons, ils prennent"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Particularités du 1er groupe"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Certains verbes du 1er groupe changent légèrement d'orthographe mais restent réguliers."
+        },
+        {
+          "type": "exemple",
+          "texte": "• -cer : nous commençons\n• -ger : nous mangeons\n• appeler : j'appelle ; jeter : je jette\n• acheter : j'achète"
+        },
+        {
+          "type": "piege",
+          "texte": "• Classer « aller » dans le 1er groupe.\n• Classer « partir » dans le 2e groupe.\n• Écrire « vous faisez » au lieu de « vous faites »."
+        },
+        {
+          "type": "retenir",
+          "texte": "• 1er groupe : -er (sauf aller).\n• 2e groupe : -ir avec -issant.\n• 3e groupe : verbes irréguliers, à apprendre par cœur."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-verbes-reguliers-irreguliers-ex-1",
+          "titre": "Exercice 1 — Questions à choix multiple",
+          "consigne": "Choisis la bonne réponse pour chaque question.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "À quel groupe appartient « aller » ?",
+              "options": [
+                "1er groupe",
+                "2e groupe",
+                "3e groupe"
+              ],
+              "reponse": 2,
+              "explication": "« aller » est le seul verbe en -er du 3e groupe."
+            },
+            {
+              "enonce": "À quel groupe appartient « grandir » ?",
+              "options": [
+                "1er groupe",
+                "2e groupe",
+                "3e groupe"
+              ],
+              "reponse": 1,
+              "explication": "Participe présent : grandissant."
+            },
+            {
+              "enonce": "À quel groupe appartient « partir » ?",
+              "options": [
+                "1er groupe",
+                "2e groupe",
+                "3e groupe"
+              ],
+              "reponse": 2,
+              "explication": "Participe présent : partant (et non partissant)."
+            },
+            {
+              "enonce": "Trouve l'intrus.",
+              "options": [
+                "chanter",
+                "danser",
+                "aller",
+                "jouer"
+              ],
+              "reponse": 2,
+              "explication": "Les autres verbes sont du 1er groupe."
+            }
+          ]
+        },
+        {
+          "id": "1ac-verbes-reguliers-irreguliers-ex-2",
+          "titre": "Exercice 2 — Vrai ou Faux",
+          "consigne": "Indique si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Tous les verbes en -er sont du 1er groupe.",
+              "reponse": false,
+              "explication": "« aller » est une exception : il est du 3e groupe."
+            }
+          ]
+        },
+        {
+          "id": "1ac-verbes-reguliers-irreguliers-ex-3",
+          "titre": "Exercice 3 — Textes à trous",
+          "consigne": "Complète chaque phrase avec le mot ou la forme qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Nous ___ (finir) nos devoirs.",
+              "reponse": "finissons",
+              "explication": "2e groupe : nous finissons."
+            },
+            {
+              "enonce": "Ils ___ (aller) au stade.",
+              "reponse": "vont",
+              "explication": "aller : ils vont."
+            },
+            {
+              "enonce": "Vous ___ (faire) du sport.",
+              "reponse": "faites",
+              "explication": "faire : vous faites."
+            },
+            {
+              "enonce": "Nous ___ (manger) à midi.",
+              "reponse": "mangeons",
+              "explication": "On garde le e après le g pour garder le son [j]."
+            },
+            {
+              "enonce": "Je ___ (pouvoir) venir demain.",
+              "reponse": "peux",
+              "explication": "pouvoir : je peux."
+            },
+            {
+              "enonce": "Elles ___ (prendre) le bus.",
+              "reponse": "prennent",
+              "explication": "prendre : elles prennent (deux n)."
+            },
+            {
+              "enonce": "Nous ___ (commencer) la leçon.",
+              "reponse": "commençons",
+              "explication": "On met une cédille pour garder le son [s]."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
