@@ -2,6 +2,7 @@ import 'package:flutter/services.dart';
 import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
 import 'package:printing/printing.dart';
+import '../models/examen_blanc.dart';
 import '../models/lecon.dart';
 
 class PdfExportService {
@@ -617,6 +618,170 @@ class PdfExportService {
       spans.add(pw.TextSpan(text: text.substring(lastEnd), style: baseStyle));
     }
     return spans;
+  }
+
+  /// Exporte le sujet et le corrigé d'un Examen blanc en PDF (style Parchemin).
+  static Future<void> exportExamenToPdf(ExamenResult result) async {
+    await _ensureFontsLoaded();
+
+    final doc = pw.Document(
+      title: result.config.titre,
+      author: 'BADRI Chakib — Professeur de français',
+      creator: 'Rhétorique — L’art de Molière',
+    );
+
+    final baseStyle = pw.TextStyle(font: _tinosRegular, fontSize: 10.5, color: _ink, lineSpacing: 3);
+    final boldStyle = pw.TextStyle(font: _tinosBold, fontSize: 10.5, color: _navy);
+    final italicStyle = pw.TextStyle(font: _tinosItalic, fontSize: 10, color: _ink);
+
+    doc.addPage(
+      pw.MultiPage(
+        pageFormat: PdfPageFormat.a4,
+        margin: const pw.EdgeInsets.fromLTRB(40, 44, 40, 44),
+        pageTheme: pw.PageTheme(
+          pageFormat: PdfPageFormat.a4,
+          margin: const pw.EdgeInsets.fromLTRB(40, 44, 40, 44),
+          buildBackground: (_) => pw.FullPage(
+            ignoreMargins: true,
+            child: pw.Container(color: _bgParchment),
+          ),
+        ),
+        header: (ctx) => pw.Container(
+          padding: const pw.EdgeInsets.only(bottom: 8),
+          margin: const pw.EdgeInsets.only(bottom: 12),
+          decoration: const pw.BoxDecoration(
+            border: pw.Border(bottom: pw.BorderSide(color: _borderSand, width: 0.8)),
+          ),
+          child: pw.Row(
+            mainAxisAlignment: pw.MainAxisAlignment.spaceBetween,
+            children: [
+              pw.Text(
+                'Rhétorique — Examen blanc',
+                style: pw.TextStyle(font: _tinosBold, fontSize: 10, color: _gold),
+              ),
+              pw.Text(
+                result.config.niveauLibelle,
+                style: pw.TextStyle(font: _tinosItalic, fontSize: 9.5, color: _navy),
+              ),
+            ],
+          ),
+        ),
+        footer: (ctx) => pw.Container(
+          padding: const pw.EdgeInsets.only(top: 8),
+          decoration: const pw.BoxDecoration(
+            border: pw.Border(top: pw.BorderSide(color: _borderSand, width: 0.8)),
+          ),
+          child: pw.Row(
+            mainAxisAlignment: pw.MainAxisAlignment.spaceBetween,
+            children: [
+              pw.Text(
+                '© BADRI Chakib — Professeur de français',
+                style: pw.TextStyle(font: _tinosItalic, fontSize: 8.5, color: _navy),
+              ),
+              pw.Text(
+                'Page ${ctx.pageNumber} / ${ctx.pagesCount}',
+                style: pw.TextStyle(font: _tinosBold, fontSize: 8.5, color: _gold),
+              ),
+            ],
+          ),
+        ),
+        build: (ctx) => [
+          pw.Container(
+            padding: const pw.EdgeInsets.all(14),
+            decoration: pw.BoxDecoration(
+              color: _cardCream,
+              borderRadius: pw.BorderRadius.circular(8),
+              border: pw.Border.all(color: _gold, width: 1.2),
+            ),
+            child: pw.Column(
+              crossAxisAlignment: pw.CrossAxisAlignment.start,
+              children: [
+                pw.Text(
+                  _sanitize(result.config.titre),
+                  style: pw.TextStyle(font: _tinosBold, fontSize: 16, color: _navy),
+                ),
+                pw.SizedBox(height: 6),
+                pw.Text(
+                  'Note obtenue : ${result.noteSur20.toStringAsFixed(1)} / 20  (${result.mention})  —  ${result.scoreBrut} / ${result.totalQuestions} bonnes réponses',
+                  style: pw.TextStyle(font: _tinosBold, fontSize: 11.5, color: _gold),
+                ),
+              ],
+            ),
+          ),
+          pw.SizedBox(height: 14),
+          pw.Text(
+            'I. SUJET ET CORRIGÉ DÉTAILLÉ',
+            style: pw.TextStyle(font: _tinosBold, fontSize: 12.5, color: _navy),
+          ),
+          pw.SizedBox(height: 8),
+          ...result.details.asMap().entries.map((entry) {
+            final idx = entry.key + 1;
+            final d = entry.value;
+            return pw.Container(
+              margin: const pw.EdgeInsets.only(bottom: 9),
+              padding: const pw.EdgeInsets.all(10),
+              decoration: pw.BoxDecoration(
+                color: d.estCorrect ? _tintNavy : _tintBordeaux,
+                borderRadius: pw.BorderRadius.circular(6),
+                border: pw.Border.all(color: _borderSand, width: 0.7),
+              ),
+              child: pw.Column(
+                crossAxisAlignment: pw.CrossAxisAlignment.start,
+                children: [
+                  pw.Text(
+                    '$idx. ${_sanitize(d.item.question.enonce)}',
+                    style: boldStyle,
+                  ),
+                  pw.SizedBox(height: 4),
+                  if (!d.estCorrect)
+                    pw.Text(
+                      'Votre réponse : ${_sanitize(d.reponseEleveAffichee)}',
+                      style: pw.TextStyle(font: _tinosItalic, fontSize: 9.8, color: _errorBordeaux),
+                    ),
+                  pw.Text(
+                    'Bonne réponse : ${_sanitize(d.bonneReponseAffichee)}',
+                    style: pw.TextStyle(font: _tinosBold, fontSize: 9.8, color: _navy),
+                  ),
+                  if (d.item.question.explication.isNotEmpty) ...[
+                    pw.SizedBox(height: 2),
+                    pw.Text(
+                      'Explication : ${_sanitize(d.item.question.explication)}',
+                      style: baseStyle,
+                    ),
+                  ],
+                ],
+              ),
+            );
+          }),
+          if (result.config.includeProductionEcrite && result.config.sujetProductionEcrite != null) ...[
+            pw.SizedBox(height: 12),
+            pw.Text(
+              'II. SUJET DE PRODUCTION ÉCRITE',
+              style: pw.TextStyle(font: _tinosBold, fontSize: 12.5, color: _navy),
+            ),
+            pw.SizedBox(height: 6),
+            pw.Container(
+              padding: const pw.EdgeInsets.all(12),
+              decoration: pw.BoxDecoration(
+                color: _tintGold,
+                borderRadius: pw.BorderRadius.circular(6),
+                border: pw.Border.all(color: _gold, width: 0.9),
+              ),
+              child: pw.Text(
+                _sanitize(result.config.sujetProductionEcrite!),
+                style: italicStyle,
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
+
+    final bytes = await doc.save();
+    await Printing.sharePdf(
+      bytes: bytes,
+      filename: '${_slugify(result.config.titre)}.pdf',
+    );
   }
 
   /// Remplace les caractères décoratifs/emojis non présents dans Tinos

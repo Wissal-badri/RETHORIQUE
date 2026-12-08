@@ -2,6 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import '../services/error_notebook_service.dart';
+import '../services/exam_generator_service.dart';
+import '../services/flashcard_service.dart';
+import '../services/gamification_service.dart';
 import '../services/storage_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/ornament_divider.dart';
@@ -130,8 +133,14 @@ class AProposScreen extends StatelessWidget {
                                 onPressed: () async {
                                   final storage = Provider.of<StorageService>(context, listen: false);
                                   final notebook = Provider.of<ErrorNotebookService>(context, listen: false);
+                                  final exams = Provider.of<ExamGeneratorService>(context, listen: false);
+                                  final flashcards = Provider.of<FlashcardService>(context, listen: false);
+                                  final gamif = Provider.of<GamificationService>(context, listen: false);
                                   await storage.resetAllProgress();
                                   await notebook.clearAll();
+                                  await exams.clearHistory();
+                                  await flashcards.clearAll();
+                                  await gamif.clearAll();
                                   if (ctx.mounted) Navigator.pop(ctx);
                                   if (context.mounted) {
                                     ScaffoldMessenger.of(context).showSnackBar(

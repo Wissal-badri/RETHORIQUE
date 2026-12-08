@@ -6,6 +6,7 @@ import '../services/data_service.dart';
 import '../services/storage_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/circular_progress_gold.dart';
+import 'examen_config_screen.dart';
 import 'lecon_screen.dart';
 
 class NiveauScreen extends StatefulWidget {
@@ -81,6 +82,20 @@ class _NiveauScreenState extends State<NiveauScreen> {
       backgroundColor: rc.background,
       appBar: AppBar(
         title: Text(widget.niveau.nom),
+        actions: [
+          IconButton(
+            tooltip: 'Examen blanc (${widget.niveau.nom})',
+            icon: Icon(Icons.timer_outlined, color: rc.goldLight),
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => ExamenConfigScreen(initialNiveauCode: widget.niveau.code),
+                ),
+              );
+            },
+          ),
+        ],
       ),
       body: Column(
         children: [

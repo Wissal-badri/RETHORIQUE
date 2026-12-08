@@ -3,13 +3,18 @@ import 'package:provider/provider.dart';
 import '../models/niveau.dart';
 import '../services/data_service.dart';
 import '../services/error_notebook_service.dart';
+import '../services/gamification_service.dart';
 import '../services/storage_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/circular_progress_gold.dart';
 import '../widgets/ornament_divider.dart';
 import '../widgets/theme_picker_sheet.dart';
 import 'a_propos_screen.dart';
+import 'badges_screen.dart';
 import 'carnet_erreurs_screen.dart';
+import 'daily_challenge_screen.dart';
+import 'examen_config_screen.dart';
+import 'flashcards_hub_screen.dart';
 import 'global_search_screen.dart';
 import 'guide_screen.dart';
 import 'mes_revisions_screen.dart';
@@ -77,6 +82,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
     final rc = context.rc;
     final storage = Provider.of<StorageService>(context);
     final notebook = Provider.of<ErrorNotebookService>(context);
+    final gamif = Provider.of<GamificationService>(context);
 
     return Scaffold(
       backgroundColor: rc.background,
@@ -251,6 +257,84 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                               Navigator.push(
                                 context,
                                 MaterialPageRoute(builder: (_) => const CarnetErreursScreen()),
+                              );
+                            },
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 10),
+
+                    // Accès rapides Phase 2 : Examen blanc & Cartes mémoire
+                    Row(
+                      children: [
+                        Expanded(
+                          child: _buildQuickToolCard(
+                            context,
+                            icon: Icons.timer_outlined,
+                            title: 'Examen blanc',
+                            subtitle: '3AC • 1ère Bac • Chrono',
+                            rc: rc,
+                            onTap: () {
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(builder: (_) => const ExamenConfigScreen()),
+                              );
+                            },
+                          ),
+                        ),
+                        const SizedBox(width: 10),
+                        Expanded(
+                          child: _buildQuickToolCard(
+                            context,
+                            icon: Icons.style_outlined,
+                            title: 'Cartes mémoire',
+                            subtitle: 'Répétition Leitner 3D',
+                            rc: rc,
+                            onTap: () {
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(builder: (_) => const FlashcardsHubScreen()),
+                              );
+                            },
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 10),
+
+                    // Accès rapides Phase 2 : Défi du jour & Médaillons / Série
+                    Row(
+                      children: [
+                        Expanded(
+                          child: _buildQuickToolCard(
+                            context,
+                            icon: Icons.bolt_rounded,
+                            title: 'Défi du jour',
+                            subtitle: gamif.isDailyChallengeDone()
+                                ? 'Fait (${gamif.getDailyChallengeScore() ?? 0}/5)'
+                                : '5 questions rapides',
+                            rc: rc,
+                            onTap: () {
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(builder: (_) => const DailyChallengeScreen()),
+                              );
+                            },
+                          ),
+                        ),
+                        const SizedBox(width: 10),
+                        Expanded(
+                          child: _buildQuickToolCard(
+                            context,
+                            icon: Icons.workspace_premium_outlined,
+                            title: 'Série & Badges',
+                            subtitle: '🔥 ${gamif.streak.currentStreak} j • Médaillons',
+                            rc: rc,
+                            onTap: () {
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(builder: (_) => const BadgesScreen()),
                               );
                             },
                           ),

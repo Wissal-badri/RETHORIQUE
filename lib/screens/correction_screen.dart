@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../models/lecon.dart';
 import '../services/correction_engine.dart';
 import '../services/error_notebook_service.dart';
+import '../services/gamification_service.dart';
 import '../services/storage_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/ornament_divider.dart';
@@ -38,6 +39,7 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
   Future<void> _saveProgress() async {
     final storage = Provider.of<StorageService>(context, listen: false);
     final notebook = Provider.of<ErrorNotebookService>(context, listen: false);
+    final gamif = Provider.of<GamificationService>(context, listen: false);
     if (!widget.result.exercice.id.startsWith('carnet_')) {
       await storage.saveScore(
         exerciceId: widget.result.exercice.id,
@@ -52,6 +54,7 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
       niveauCode: niveauCode,
       result: widget.result,
     );
+    await gamif.recordActivity();
   }
 
   String _niveauCodeFromLibelle(String libelle) {
