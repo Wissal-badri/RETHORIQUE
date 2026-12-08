@@ -6,7 +6,13 @@ import 'discours_direct_indirect_widget.dart';
 import 'frise_temps_widget.dart';
 import 'phrase_complexe_widget.dart';
 import 'roue_circonstancielles_widget.dart';
+import 'schema_actanciel_widget.dart';
+import 'schema_argumentation_widget.dart';
 import 'schema_fonctions_widget.dart';
+import 'schema_narratif_widget.dart';
+import 'schema_theatre_widget.dart';
+import 'schema_une_journal_widget.dart';
+import 'schema_voix_passive_widget.dart';
 
 class SchemaDispatcher extends StatelessWidget {
   final String schemaId;
@@ -32,6 +38,18 @@ class SchemaDispatcher extends StatelessWidget {
         return const DiscoursDirectIndirectWidget();
       case 'cartes_figures_style':
         return const CartesFiguresStyleWidget();
+      case 'schema_narratif':
+        return const SchemaNarratifWidget();
+      case 'schema_actanciel':
+        return const SchemaActancielWidget();
+      case 'schema_une_journal':
+        return const SchemaUneJournalWidget();
+      case 'schema_theatre':
+        return const SchemaTheatreWidget();
+      case 'schema_voix_passive':
+        return const SchemaVoixPassiveWidget();
+      case 'schema_argumentation':
+        return const SchemaArgumentationWidget();
       default:
         return const SizedBox.shrink();
     }

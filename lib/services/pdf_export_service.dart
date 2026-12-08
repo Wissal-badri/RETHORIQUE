@@ -514,6 +514,12 @@ class PdfExportService {
       'schema_fonctions': 'Schéma d’analyse syntaxique des fonctions',
       'cartes_figures_style': 'Cartes interactives des figures de style',
       'discours_direct_indirect': 'Tableau interactif de transposition au discours indirect',
+      'schema_narratif': 'Courbe interactive du schéma narratif (5 étapes)',
+      'schema_actanciel': 'Diagramme du schéma actanciel (6 pôles)',
+      'schema_une_journal': 'Maquette interactive de la Une d’un journal',
+      'schema_theatre': 'Architecture dramatique d’une pièce de théâtre',
+      'schema_voix_passive': 'Mécanisme interactif Voix active / Voix passive',
+      'schema_argumentation': 'Architecture interactive du texte argumentatif et de la dissertation',
     };
     final titre = labels[schemaId] ?? 'Schéma interactif du cours';
 

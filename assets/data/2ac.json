@@ -100,6 +100,10 @@
           "texte": "**Erreurs fréquentes à éviter :**\n• Ne confondez pas la **manchette** (qui porte le nom officiel du journal) et le **bandeau** (bande étroite placée tout au-dessus pour annoncer un dossier).\n• Ne confondez pas la **tribune** (en haut, sous la manchette) avec le **rez-de-chaussée** (tout en bas de la page).\n• Ne confondez pas le **chapeau** (résumé en gras au-dessus de l'article) et la **légende** (phrase explicative sous une photo)."
         },
         {
+          "type": "schema",
+          "id": "schema_une_journal"
+        },
+        {
           "type": "retenir",
           "texte": "• La **Une** est la première page d'un journal : elle informe, hiérarchise et attire le lecteur.\n• De haut en bas : **bandeau → manchette (+ oreilles) → tribune → ventre → rez-de-chaussée**, avec le **sommaire** sur le côté.\n• Le **chapeau** résume l'article en gras ; la **légende** commente une photo ; les articles sont présentés en **colonnes**.\n• Périodicité : **quotidien** (jour), **hebdomadaire** (semaine), **mensuel** (mois)."
         }
@@ -364,6 +368,10 @@
           "texte": "**Pièges classiques de la nominalisation :**\n• Ne fabriquez pas un nom au hasard : *fermer* donne **fermeture** (et non *fermement* ou *fermage*), *développer* donne **développement** (et non *développation*), *partir* donne **départ**.\n• Attention à ne pas confondre une **phrase nominale** avec une phrase contenant un verbe conjugué (*« Les joueurs fêtent leur succès »* est verbale) ou un simple infinitif (*« Découvrir un vaccin »*)."
         },
         {
+          "type": "schema",
+          "id": "schema_une_journal"
+        },
+        {
           "type": "retenir",
           "texte": "• Une **phrase nominale** ne comporte aucun verbe conjugué : elle s'organise autour d'un **nom noyau**.\n• Elle est privilégiée dans les **titres de presse** pour sa brièveté, son dynamisme et sa force d'impact.\n• La **nominalisation** utilise surtout les suffixes **-tion/-ation/-ition**, **-ment**, **-age**, **-ure** ou la dérivation sans suffixe (*arrêt, visite, refus*).\n• En nominalisant, le sujet ou le COD devient généralement un **complément du nom** (*de, du, des*)."
         }
@@ -608,6 +616,14 @@
         {
           "type": "piege",
           "texte": "**Erreurs fréquentes à éviter :**\n• Ne confondez pas **l'éditorial** (article d'opinion qui argumente) et le **fait divers** (récit factuel d'un incident insolite ou dramatique).\n• Ne croyez pas que le pronom **« nous »** est interdit dans un éditorial : au contraire, il renforce la solidarité entre la rédaction et les lecteurs.\n• N'écrivez pas un texte purement neutre : un éditorial sans thèse claire ni connecteurs logiques manque son objectif."
+        },
+        {
+          "type": "schema",
+          "id": "schema_une_journal"
+        },
+        {
+          "type": "schema",
+          "id": "schema_argumentation"
         },
         {
           "type": "retenir",
@@ -861,6 +877,10 @@
         {
           "type": "piege",
           "texte": "**Erreurs fréquentes à éviter :**\n• Un fait divers n'est **jamais un conte imaginaire** : il rapporte des faits réels, ancrés dans un lieu et un temps vérifiables.\n• Ne confondez pas **Pourquoi ?** (la cause : *à cause d'une fuite de gaz*) et **Comment ?** (la manière : *en utilisant une échelle*).\n• N'employez pas le futur simple pour raconter des faits déjà accomplis : privilégiez le **passé composé**."
+        },
+        {
+          "type": "schema",
+          "id": "schema_une_journal"
         },
         {
           "type": "retenir",
@@ -1122,6 +1142,10 @@
           "texte": "**Pièges fréquents à éviter :**\n• On ne peut **jamais** répondre par *oui* ou *non* à une interrogation partielle (*« Où habitez-vous ? — Oui »* est absurde !).\n• Dans l'inversion sujet-verbe, n'oubliez jamais le **trait d'union** (*Avez-vous ?*, *Pensez-vous ?*).\n• Ne confondez pas **où** (mot interrogatif de lieu, avec accent grave) et **ou** (conjonction de choix, sans accent)."
         },
         {
+          "type": "schema",
+          "id": "discours_direct_indirect"
+        },
+        {
           "type": "retenir",
           "texte": "• Une **interview** comporte 3 étapes : **accueil/présentation → corps des questions → remerciements**.\n• **Interrogation totale** = réponse par *oui/non* ; **interrogation partielle** = réponse précise introduite par *qui, que, où, quand, comment, pourquoi, combien*.\n• **3 registres** : soutenu (inversion du sujet), courant (*est-ce que*), familier (intonation seule).\n• En interview écrite, on indique le nom ou les initiales de chaque interlocuteur devant ses répliques."
         }
@@ -1381,6 +1405,10 @@
           "texte": "**Erreurs fréquentes à éviter :**\n• Ne lisez **jamais** les didascalies à voix haute lors d'une mise en voix ou d'une représentation : elles indiquent ce que l'acteur doit *faire*, pas ce qu'il doit *dire*.\n• Ne confondez pas **monologue** (personnage *seul* en scène) et **tirade** (longue réplique *face à d'autres personnages*).\n• Ne confondez pas le **dramaturge** (qui écrit la pièce) et le **metteur en scène** (qui dirige les comédiens et le spectacle)."
         },
         {
+          "type": "schema",
+          "id": "schema_theatre"
+        },
+        {
           "type": "retenir",
           "texte": "• Une pièce est écrite par un **dramaturge**, découpée en **actes** et en **scènes** (changement à chaque entrée/sortie).\n• Les **didascalies** (en italique/parenthèses) guident le jeu et la mise en scène sans être prononcées.\n• Formes de paroles : **réplique** (échange), **tirade** (longue réplique devant autrui), **monologue** (seul en scène), **aparté** (*À part*, pour le public).\n• La **double énonciation** signifie que chaque réplique s'adresse à la fois au partenaire et aux spectateurs."
         }
@@ -1627,6 +1655,10 @@
         {
           "type": "piege",
           "texte": "**Erreurs fréquentes à éviter :**\n• Ne confondez pas la **scène d'exposition** (tout au début de la pièce) et le **dénouement** (tout à la fin).\n• Ne confondez pas une simple **péripétie** (un rebondissement parmi d'autres) et un **coup de théâtre** (un revirement brutal et totalement inattendu qui change tout).\n• L'**entracte** est une pause temporelle entre deux actes ; ce n'est pas une étape de l'intrigue."
+        },
+        {
+          "type": "schema",
+          "id": "schema_theatre"
         },
         {
           "type": "retenir",
@@ -1879,6 +1911,10 @@
         {
           "type": "piege",
           "texte": "**Pièges classiques à déjouer :**\n• Ne prenez pas un passé composé actif avec *être* pour une voix passive ! Dans *« Les enfants **sont allés** au cinéma »*, le sujet fait l'action : c'est la **voix active**.\n• Ne changez jamais le temps du verbe : *« Le maire **a inauguré** la salle »* (passé composé) devient *« **a été inaugurée** »* et non *« est inaugurée »* (présent).\n• Pensez toujours à accorder le participe passé avec le **sujet passif** (jamais avec le complément d'agent)."
+        },
+        {
+          "type": "schema",
+          "id": "schema_voix_passive"
         },
         {
           "type": "retenir",
@@ -2137,6 +2173,10 @@
           "texte": "**Erreurs fréquentes à éviter :**\n• Au discours indirect, ne laissez **jamais** les guillemets, les deux-points ou le point d'interrogation à la fin de la phrase.\n• Ne confondez pas *que* (pour une phrase déclarative) et **si** (obligatoire pour une question fermée oui/non : on ne dit pas *« il demande que tu viens »*).\n• N'oubliez pas de choisir un verbe introducteur adapté : *déclarer/affirmer* pour une affirmation, *demander* pour une question, *ordonner/conseiller* pour un ordre."
         },
         {
+          "type": "schema",
+          "id": "discours_direct_indirect"
+        },
+        {
           "type": "retenir",
           "texte": "• **Discours direct** = paroles exactes entre guillemets (`: « … »`) ; **discours indirect** = subordonnée intégrée terminée par un point simple.\n• Subordonnants : déclarative → **que**, question totale → **si**, *que/qu'est-ce que* → **ce que**, impérative → **de + infinitif**.\n• Les pronoms et possessifs passent généralement à la **3e personne** (*je → il*, *mon → son*).\n• Si le verbe introducteur est au passé, appliquez la **concordance des temps** (*présent → imparfait*, *futur → conditionnel*, *demain → le lendemain*)."
         }
@@ -2387,6 +2427,10 @@
         {
           "type": "piege",
           "texte": "**Pièges orthographiques classiques :**\n• N'ajoutez **jamais de -s** à *marron*, *orange* ou *chocolat* (*des yeux marrons* et *des tulipes oranges* sont des fautes très courantes).\n• Dans une couleur composée, n'accordez **ni le premier ni le second mot** : on écrit *des vestes **bleu marine*** (et jamais *bleues marine* ni *bleues marines*).\n• Mémorisez les 6 exceptions qui s'accordent grâce à une petite phrase : *« Des fleurs **roses** et **mauves**, des tissus **pourpres**, **écarlates**, **fauves** et **incarnats**. »*"
+        },
+        {
+          "type": "schema",
+          "id": "carte_classes_mots"
         },
         {
           "type": "retenir",

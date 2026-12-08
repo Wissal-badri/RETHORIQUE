@@ -90,6 +90,10 @@
           "texte": "**Piège fréquent au lycée :** Ne confondez pas le **texte explicatif** et le **texte argumentatif**. L'explicatif répond à la question *« Comment / pourquoi ce phénomène existe-t-il ? »* sur un ton neutre et objectif (ex. : la photosynthèse dans un manuel). L'argumentatif répond à une question controversée en prenant parti (*« Pour ou contre ? »*) avec une thèse défendue contre d'autres opinions. De même, ne confondez pas *genre* (nouvelle, fable) et *type* (narratif, argumentatif)."
         },
         {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
           "type": "retenir",
           "texte": "• Un texte possède une **dominante textuelle** mais peut imbriquer plusieurs types de séquences.\n• **Narratif** = raconter (passé simple, chronologie) ; **Descriptif** = donner à voir (imparfait, repères spatiaux, portrait).\n• **Argumentatif** = convaincre (thèse + arguments + exemples + connecteurs logiques).\n• **Explicatif** = faire comprendre objectivement (présent de vérité générale) ; **Prescriptif / injonctif** = ordonner ou conseiller (impératif, infinitif)."
         }
@@ -343,6 +347,10 @@
           "texte": "**Piège fréquent à l'examen :** Ne dites jamais que Maupassant « raconte une histoire vraie » au sens journalistique : une nouvelle réaliste reste une **fiction**, mais construite pour paraître *vraisemblable* grâce à l'effet de réel. Attention aussi à ne pas confondre les deux familles dans *Aux champs* : ce sont les **Vallin** qui vendent Jean, et les **Tuvache** qui refusent et subissent la colère de Charlot."
         },
         {
+          "type": "schema",
+          "id": "schema_narratif"
+        },
+        {
           "type": "retenir",
           "texte": "• Le **réalisme** (XIXe siècle) peint fidèlement la société, l'argent et les mœurs sans idéalisation romantique.\n• La **nouvelle réaliste** est un récit bref, centré sur un seul drame, clos par une **chute** amère ou ironique.\n• **Effet de réel** : lieux authentiques (Normandie, Goderville), détails matériels précis, dialogues en patois.\n• *Aux champs* dénonce la misère et le pouvoir de l'argent ; *La Ficelle* dénonce la calomnie et la cruauté collective."
         }
@@ -591,6 +599,14 @@
         {
           "type": "piege",
           "texte": "**Piège fréquent :** Ne confondez pas **fantastique** et **merveilleux** (ou *fantasy*). Si un dragon parle dans un conte de Perrault ou dans un univers magique sans étonner personne, c'est du **merveilleux**. Pour qu'il y ait **fantastique**, il faut que le surnaturel fasse *scandale* dans un monde réel et suscite l'**hésitation**."
+        },
+        {
+          "type": "schema",
+          "id": "schema_narratif"
+        },
+        {
+          "type": "schema",
+          "id": "schema_actanciel"
         },
         {
           "type": "retenir",
@@ -853,6 +869,10 @@
           "texte": "**Piège fréquent :** Ne confondez pas **didascalies** et **répliques** (les didascalies ne sont jamais prononcées par les comédiens), ni **monologue** (le personnage est seul sur scène) et **aparté** (d'autres personnages sont présents mais ne sont pas censés entendre)."
         },
         {
+          "type": "schema",
+          "id": "schema_theatre"
+        },
+        {
           "type": "retenir",
           "texte": "• *Le Bourgeois gentilhomme* (1670) est une **comédie-ballet** de Molière et Lully : *Castigat ridendo mores* (corriger les mœurs par le rire).\n• **Personnages** : M. Jourdain (vanité), Mme Jourdain & Nicole (bon sens), Dorante (noble escroc), Cléonte & Covielle (ruse du **Mamamouchi**).\n• **5 comiques** : gestes, mots, situation, caractère, mœurs.\n• **Lexique théâtral** : dramaturge, didascalies, exposition, dénouement, monologue, aparté, quiproquo, stichomythie."
         }
@@ -1082,6 +1102,10 @@
         {
           "type": "piege",
           "texte": "**Pièges orthographiques majeurs au passé simple :**\n1. **Jamais d'accent circonflexe à la 3e personne du singulier** de l'indicatif : on écrit *il prit, il fut, il voulut* (l'accent circonflexe *qu'il prît, qu'il fût* appartient au subjonctif imparfait !).\n2. À la 1re personne du singulier des verbes du 1er groupe, ne confondez pas le passé simple (**je parlai**, sans *-s*) avec l'imparfait (**je parlais**, avec *-s*)."
+        },
+        {
+          "type": "schema",
+          "id": "frise_temps"
         },
         {
           "type": "retenir",
@@ -1333,6 +1357,10 @@
         {
           "type": "piege",
           "texte": "**Piège fréquent :** Ne croyez pas que la présence du pronom *« je »* soit indispensable pour qu'un texte soit subjectif. Un article écrit à la 3e personne peut être violemment modalisé par ses adjectifs (*déplorable, remarquable*), ses guillemets de distance ou son conditionnel de doute."
+        },
+        {
+          "type": "schema",
+          "id": "schema_argumentation"
         },
         {
           "type": "retenir",
@@ -1587,6 +1615,10 @@
           "texte": "**Piège fréquent à l'examen :** Ne confondez pas présupposé et sous-entendu ! Appliquez toujours le **test de la négation** au brouillon : si l'information implicite disparaît ou peut être reniée, c'est un **sous-entendu** ; si elle reste immuablement vraie grâce à un mot précis (*encore, continuer, cesser*), c'est un **présupposé**."
         },
         {
+          "type": "schema",
+          "id": "cartes_figures_style"
+        },
+        {
           "type": "retenir",
           "texte": "• **Explicite** = dit clairement ; **Implicite** = suggéré sans être formulé littéralement.\n• **Présupposé** : lié à un mot déclencheur (*cesser, recommencer, continuer, encore, enfin, même*) ; il **résiste à la négation et à l'interrogation**.\n• **Sous-entendu** : dépend du **contexte** et de l'intonation ; le locuteur peut toujours le nier.\n• L'**ironie** (antiphrase) et la satire classique (Molière, Voltaire) exploitent l'implicite pour critiquer avec finesse."
         }
@@ -1839,6 +1871,14 @@
           "texte": "**Trois pièges classiques à éviter absolument :**\n1. N'utilisez jamais l'indicatif après **bien que** ou **pour que** : on ne dit pas *« bien qu'il pleut »* mais *« bien qu'il **pleuve** »*.\n2. N'utilisez pas *que* à la place de **dont** devant un verbe construit avec *de* : on dit *« le film **dont** je te parle »* (et non *que je te parle*).\n3. Ne confondez pas *ou* (conjonction de coordination = choix) et **où** (pronom relatif de lieu/temps, avec accent grave)."
         },
         {
+          "type": "schema",
+          "id": "schema_phrase_complexe"
+        },
+        {
+          "type": "schema",
+          "id": "roue_circonstancielles"
+        },
+        {
           "type": "retenir",
           "texte": "• Trois liaisons dans la phrase complexe : **juxtaposition** (ponctuation faible), **coordination** (*mais, ou, et, donc, or, ni, car*) et **subordination**.\n• **Relative** = complète un nom antécédent (*qui, que, dont, où*) ; **Complétive** = COD d'un verbe après *que*, sans antécédent.\n• **dont** remplace un complément introduit par *de* ; **où** marque le lieu ou le temps.\n• **Subjonctif obligatoire** après les verbes d'exigence (*exiger que*), la concession (*bien que, quoique*) et le but (*pour que, afin que*)."
         }
@@ -2088,6 +2128,10 @@
           "texte": "**Deux pièges à éviter en grammaire et en rédaction :**\n1. Ne confondez pas **l'anaphore grammaticale** (reprise d'un élément dans le texte, étudiée ici) et **l'anaphore figure de style** (répétition d'un même mot en début de vers ou de phrase).\n2. En rédaction, vérifiez toujours que vos pronoms (*il, elle, celui-ci*) ne créent aucune **ambiguïté** : si deux personnages masculins viennent d'être cités, préférez une reprise lexicale précise plutôt qu'un simple *« il »*."
         },
         {
+          "type": "schema",
+          "id": "schema_fonctions"
+        },
+        {
           "type": "retenir",
           "texte": "• La **cohésion textuelle** repose sur les **reprises anaphoriques** et les **connecteurs logiques**.\n• L'**anaphore** reprend un **antécédent** (vers l'arrière) ; la **cataphore** annonce un référent à venir (vers l'avant).\n• **Substituts pronominaux** (*il, la, lui, celle-ci, y, en*) vs **reprises lexicales** (fidèle, synonyme, **hyperonyme** générique, **périphrase**).\n• Les reprises lexicales enrichissent le sens et permettent d'introduire un jugement **mélioratif ou péjoratif**."
         }
@@ -2334,6 +2378,10 @@
         {
           "type": "piege",
           "texte": "**Deux confusions classiques à bannir :**\n1. **Antithèse vs Oxymore** : Dans *« Le jour fuit, la nuit tombe »*, les contraires sont séparés dans deux propositions → **antithèse**. Dans *« un soleil noir »* ou *« une douce violence »*, les deux mots opposés sont collés dans le même groupe nominal → **oxymore**.\n2. **Hyperbole vs Euphémisme** : L'hyperbole **amplifie** (*mourir de faim*), alors que l'euphémisme **atténue** une vérité dure (*il nous a quittés* pour *il est mort*)."
+        },
+        {
+          "type": "schema",
+          "id": "cartes_figures_style"
         },
         {
           "type": "retenir",
@@ -2589,6 +2637,10 @@
           "texte": "**Piège majeur du décompte syllabique :** À l'oral moderne, nous avalons souvent les *« e »* muets intérieurs (*« une perle »* prononcé en 2 syllabes). En poésie classique, **tout « e » muet devant une consonne se prononce et compte pour 1 syllabe** : *U/ne/ per/le* compte 3 syllabes en fin de vers (*u-ne-per*, le dernier *e* s'élidant) et 4 syllabes devant une consonne (*U/ne/ per/le/ blan/che* = 5 syllabes)."
         },
         {
+          "type": "schema",
+          "id": "cartes_figures_style"
+        },
+        {
           "type": "retenir",
           "texte": "• **Mètres clés** : **alexandrin** (12 syllabes, césure à l'**hémistiche** 6 // 6), **décasyllabe** (10), **octosyllabe** (8).\n• **Règle du « e » muet** : compte devant consonne ; s'élide devant voyelle, *h* muet et en fin de vers.\n• **Rimes** : plates (AABB), croisées (ABAB), embrassées (ABBA) ; pauvre (1 son), suffisante (2), riche (3+).\n• **Formes** : **sonnet** (2 quatrains + 2 tercets = 14 vers), **ode** (célébration lyrique), **vers libre** ; effets rythmiques : **enjambement** et **rejet**."
         }
@@ -2830,6 +2882,10 @@
         {
           "type": "piege",
           "texte": "**Pièges fréquents qui coûtent des points le jour du contrôle :**\n1. **Dans le résumé** : écrire *« L'auteur dit que... »* transforme le résumé en *compte rendu* et fait perdre des points. Parlez directement comme si vous étiez l'auteur en version condensée.\n2. **Dans le texte argumentatif** : rédiger un bloc unique sans alinéas, ou aligner des exemples sans formuler l'argument général qu'ils illustrent."
+        },
+        {
+          "type": "schema",
+          "id": "schema_argumentation"
         },
         {
           "type": "retenir",

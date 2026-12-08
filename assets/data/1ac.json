@@ -86,6 +86,10 @@
           "texte": "**Deux erreurs fréquentes à éviter :**\n1. **Confondre l'élément de résolution et la situation finale :** la résolution est l'*action ponctuelle* qui règle le problème (*le chevalier terrasse le dragon*), tandis que la situation finale est l'*état durable* qui suit (*le royaume retrouve la paix pour toujours*).\n2. **Croire que la situation finale est toujours heureuse :** dans certaines fables (comme *Le Corbeau et le Renard*) ou certains récits tragiques, le nouvel équilibre est défavorable au héros."
         },
         {
+          "type": "schema",
+          "id": "schema_narratif"
+        },
+        {
           "type": "retenir",
           "texte": "• Le schéma narratif comporte **5 étapes** : Situation initiale → Élément modificateur → Péripéties → Élément de résolution → Situation finale.\n• La **SI** est à l'imparfait (calme, décor, présentation) ; l'**EM** et les **péripéties** utilisent surtout le passé simple (rupture et actions).\n• L'**ER** met fin au conflit par une action décisive ; la **SF** installe un nouvel équilibre durable.\n• Ce schéma s'applique à tous les récits : contes, fables, nouvelles et romans."
         }
@@ -337,6 +341,10 @@
         {
           "type": "piege",
           "texte": "**Attention aux confusions fréquentes :**\n• Ne confondez pas **portrait physique** (ce qui se voit de l'extérieur : taille, yeux, rides) et **portrait moral** (ce qui relève du caractère : patience, ruse, courage).\n• Pensez toujours à **accorder les adjectifs qualificatifs** en genre et en nombre avec le nom qu'ils décrivent (*des yeux verts étincelants*, *une voix douce et chaleureuse*)."
+        },
+        {
+          "type": "schema",
+          "id": "cartes_figures_style"
         },
         {
           "type": "retenir",
@@ -592,6 +600,10 @@
           "texte": "**Pièges classiques en conjugaison :**\n• Ne confondez pas *je marchai* (passé simple, sans *-s*) et *je marchais* (imparfait, avec *-s*).\n• À la 3e personne du singulier du passé simple, les verbes du 1er groupe ne prennent **jamais de -t** (*il chanta, il sauta*), contrairement aux 2e et 3e groupes (*il finit, il voulut, il vint*).\n• Attention à l'accent grave sur **-èrent** (*ils trouvèrent*, jamais *-érent*)."
         },
         {
+          "type": "schema",
+          "id": "frise_temps"
+        },
+        {
           "type": "retenir",
           "texte": "• **Imparfait** = arrière-plan : description, portrait, décor, habitude (*chaque matin*) et action en cours.\n• **Passé simple** = premier plan : action soudaine (*soudain, tout à coup*) et succession d'actions achevées.\n• Terminaisons de l'imparfait : **-ais, -ais, -ait, -ions, -iez, -aient** (100 % régulières).\n• Terminaisons clés du passé simple à la 3e personne : **-a / -èrent** (1er groupe), **-it / -irent** (2e groupe), **-it/-ut/-int** (3e groupe)."
         }
@@ -842,6 +854,10 @@
           "texte": "**Deux pièges classiques à éviter :**\n1. **Confondre Destinateur et Destinataire :** le *destinateur* est au **début** (il donne l'ordre ou la motivation), le *destinataire* est à la **fin** (il reçoit le bénéfice de la réussite).\n2. **Croire que l'Objet est toujours un bien matériel :** l'objet d'une quête peut être abstrait (la justice, la vérité, la liberté, la survie, l'amour)."
         },
         {
+          "type": "schema",
+          "id": "schema_actanciel"
+        },
+        {
           "type": "retenir",
           "texte": "• Le schéma actanciel regroupe **6 rôles** : Sujet, Objet, Destinateur, Destinataire, Adjuvant et Opposant.\n• Ils s'articulent sur **3 axes** : désir (Sujet/Objet), communication (Destinateur/Destinataire) et pouvoir (Adjuvant/Opposant).\n• Un actant peut être un personnage, un animal, un objet magique ou une force abstraite.\n• Un même personnage peut cumuler plusieurs rôles (ex. Sujet = Destinataire)."
         }
@@ -1087,6 +1103,10 @@
         {
           "type": "piege",
           "texte": "**Erreurs fréquentes en rédaction de début de conte :**\n• Écrire une date historique ou un détail trop moderne (*« Le 12 mars 2024, le prince prit son téléphone »*) casse aussitôt l'univers du conte traditionnel.\n• Commencer directement par un combat ou une fuite sans avoir pris le temps de présenter le héros dans son état de calme initial.\n• Garder l'imparfait pour l'élément perturbateur au lieu de passer au **passé simple**."
+        },
+        {
+          "type": "schema",
+          "id": "schema_narratif"
         },
         {
           "type": "retenir",
@@ -1337,6 +1357,10 @@
           "texte": "**Trois erreurs fréquentes à éviter :**\n1. **Oublier l'inversion dans l'incise :** on n'écrit jamais *« Viens vite ! » il cria*, mais *« Viens vite ! » **cria-t-il***.\n2. **Oublier le trait d'union et le « -t- » euphonique :** lorsque le verbe se termine par une voyelle devant *il/elle/on*, on ajoute **-t-** (*demanda-t-il*, *murmura-t-elle*).\n3. **Fermer et rouvrir les guillemets à chaque réplique :** un seul couple de guillemets suffit pour tout le dialogue, avec un tiret à chaque changement de personnage."
         },
         {
+          "type": "schema",
+          "id": "discours_direct_indirect"
+        },
+        {
           "type": "retenir",
           "texte": "• Ponctuation du dialogue : **deux-points (`:`)** pour annoncer, **guillemets (`« ... »`)** pour encadrer tout le dialogue, **retour à la ligne + tiret (`—`)** à chaque changement d'interlocuteur.\n• Variez les **verbes de parole** (*chuchoter, hurler, supplier, rétorquer...*) pour préciser le ton et l'émotion.\n• Dans une **proposition incise** (au milieu ou à la fin d'une réplique), **le sujet est toujours inversé** (*dit le roi*, *répondit-elle*)."
         }
@@ -1582,6 +1606,10 @@
           "texte": "**Ne confondez pas épithète et attribut du sujet !**\n• Dans *« Un palais **immense** se dresse »*, *immense* est **épithète** (expansion du nom : on peut le supprimer).\n• Dans *« Ce palais est **immense** »*, *immense* est **attribut du sujet** car il est séparé du nom par le verbe d'état *être* (ou *sembler, devenir, paraître*) : ce n'est **pas** une expansion du nom et on ne peut pas le supprimer."
         },
         {
+          "type": "schema",
+          "id": "schema_fonctions"
+        },
+        {
           "type": "retenir",
           "texte": "• Les **expansions du nom** enrichissent le **nom noyau** et sont grammaticalement **supprimables**.\n• Les 3 expansions principales : **adjectif épithète** (s'accorde avec le nom), **complément du nom** (introduit par une préposition : *de, à, en...*) et **proposition subordonnée relative** (pronom relatif + verbe conjugué).\n• Attention : l'adjectif séparé du nom par un verbe d'état (*être, sembler, devenir*) est **attribut du sujet**, et non épithète."
         }
@@ -1823,6 +1851,10 @@
         {
           "type": "piege",
           "texte": "**Trois confusions classiques à éviter en contrôle :**\n1. **Ne dites jamais « type négatif » :** *négative*, *affirmative* et *emphatique* sont des **formes**, jamais des types !\n2. **Ne confondez pas exclamatif et injonctif :** *« Sortez vite ! »* finit par un `!`, mais son verbe est à l'impératif et donne un ordre : son type est donc **injonctif**.\n3. **N'oubliez jamais le « ne / n' »** de la négation à l'écrit, même si on ne l'entend pas toujours à l'oral (*Il n'a rien vu*)."
+        },
+        {
+          "type": "schema",
+          "id": "carte_classes_mots"
         },
         {
           "type": "retenir",
@@ -2080,6 +2112,10 @@
           "texte": "**Attention à deux pièges classiques :**\n1. **Le pronom placé avant le verbe :** dans *« Le chevalier **la** protège »*, *la* est bien un **COD** (protège qui ? → la).\n2. **La préposition « à » ne signifie pas toujours lieu :** *« Il parle à son ami »* = **COI** (*à qui ?*), mais *« Il habite à Fès »* = **CC de lieu** (*où ?*)."
         },
         {
+          "type": "schema",
+          "id": "schema_fonctions"
+        },
+        {
           "type": "retenir",
           "texte": "• **COD** (verbe + *qui/quoi ?*, sans préposition) et **COI** (verbe + *à qui/quoi, de qui/quoi ?*, avec préposition) sont des **compléments essentiels** (non supprimables, non déplaçables).\n• Quand un verbe a déjà un COD, le second objet indirect s'appelle **COS** (*offrir un cadeau **à sa mère***).\n• Les **compléments circonstanciels** (lieu *où ?*, temps *quand ?*, manière *comment ?*) sont **déplaçables et supprimables**.\n• Un pronom personnel (*le, la, les, lui, leur*) peut occuper la fonction de COD ou de COI."
         }
@@ -2327,6 +2363,10 @@
         {
           "type": "piege",
           "texte": "**Deux pièges subtils à surveiller :**\n1. **« Où » n'indique pas seulement le lieu :** il désigne aussi le **temps** ! On écrit bien un accent grave dans *« l'année **où** je suis né »* ou *« le moment **où** il entra »* (on ne peut pas dire *ou bien*).\n2. **« On » vs « on n' » :** devant un verbe commençant par une voyelle dans une phrase **négative**, n'oubliez pas le *n'* que la liaison cache à l'oral (*« On **n'**a pas peur »* ≠ *« On a peur »*)."
+        },
+        {
+          "type": "schema",
+          "id": "carte_classes_mots"
         },
         {
           "type": "retenir",
