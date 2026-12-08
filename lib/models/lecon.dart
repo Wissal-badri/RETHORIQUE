@@ -135,9 +135,56 @@ class BlocPiege extends BlocContenu {
   Map<String, dynamic> toJson() => {'type': type, 'texte': texte};
 }
 
+class Competences {
+  static const String grammaire = 'grammaire';
+  static const String conjugaison = 'conjugaison';
+  static const String orthographe = 'orthographe';
+  static const String lexique = 'lexique';
+  static const String productionEcrite = 'production_ecrite';
+  static const String lectureComprehension = 'lecture_comprehension';
+  static const String litterature = 'litterature';
+  static const String style = 'style';
+
+  static const List<String> all = [
+    grammaire,
+    conjugaison,
+    orthographe,
+    lexique,
+    productionEcrite,
+    lectureComprehension,
+    litterature,
+    style,
+  ];
+
+  static String libelle(String code) {
+    switch (code) {
+      case grammaire:
+        return 'Grammaire';
+      case conjugaison:
+        return 'Conjugaison';
+      case orthographe:
+        return 'Orthographe';
+      case lexique:
+        return 'Lexique';
+      case productionEcrite:
+        return 'Production écrite';
+      case lectureComprehension:
+        return 'Lecture & Compréhension';
+      case litterature:
+        return 'Littérature';
+      case style:
+        return 'Style & Figures';
+      default:
+        return 'Grammaire';
+    }
+  }
+}
+
 class Lecon {
   final String id;
   final String categorie;
+  final String competence;
+  final List<String> tags;
   final String titre;
   final String niveau;
   final bool aValider;
@@ -147,6 +194,8 @@ class Lecon {
   Lecon({
     required this.id,
     required this.categorie,
+    this.competence = Competences.grammaire,
+    this.tags = const [],
     required this.titre,
     required this.niveau,
     required this.aValider,
@@ -155,9 +204,18 @@ class Lecon {
   });
 
   factory Lecon.fromJson(Map<String, dynamic> json) {
+    final compRaw = json['competence'] as String?;
+    final comp = (compRaw != null && Competences.all.contains(compRaw))
+        ? compRaw
+        : Competences.grammaire;
     return Lecon(
       id: json['id'] as String? ?? '',
       categorie: json['categorie'] as String? ?? 'gram',
+      competence: comp,
+      tags: (json['tags'] as List<dynamic>?)
+              ?.map((e) => e.toString())
+              .toList() ??
+          const [],
       titre: json['titre'] as String? ?? '',
       niveau: json['niveau'] as String? ?? '',
       aValider: json['aValider'] as bool? ?? false,
@@ -176,6 +234,8 @@ class Lecon {
     return {
       'id': id,
       'categorie': categorie,
+      'competence': competence,
+      if (tags.isNotEmpty) 'tags': tags,
       'titre': titre,
       'niveau': niveau,
       'aValider': aValider,
@@ -183,6 +243,11 @@ class Lecon {
       'exercices': exercices.map((e) => e.toJson()).toList(),
     };
   }
+
+  String get competenceLibelle => Competences.libelle(competence);
+
+  /// Retourne la compétence effective d'un exercice (propre ou héritée de la leçon)
+  String competencePourExercice(Exercice ex) => ex.competence ?? competence;
 
   String get categorieLibelle {
     switch (categorie) {

@@ -270,6 +270,12 @@
             }
           ]
         }
+      ],
+      "competence": "lecture_comprehension",
+      "tags": [
+        "presse",
+        "une_journal",
+        "media"
       ]
     },
     {
@@ -534,6 +540,12 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "phrase_nominale",
+        "nominalisation",
+        "presse"
       ]
     },
     {
@@ -789,6 +801,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "editorial",
+        "presse",
+        "opinion"
       ]
     },
     {
@@ -1048,6 +1066,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "fait_divers",
+        "presse",
+        "5w"
       ]
     },
     {
@@ -1311,6 +1335,12 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "interrogation",
+        "interview",
+        "presse"
       ]
     },
     {
@@ -1572,6 +1602,12 @@
             }
           ]
         }
+      ],
+      "competence": "litterature",
+      "tags": [
+        "theatre",
+        "didascalies",
+        "repliques"
       ]
     },
     {
@@ -1824,6 +1860,11 @@
             }
           ]
         }
+      ],
+      "competence": "litterature",
+      "tags": [
+        "theatre",
+        "structure_dramatique"
       ]
     },
     {
@@ -2083,6 +2124,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "voix_passive",
+        "complement_agent"
       ]
     },
     {
@@ -2340,6 +2386,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "discours_rapporte",
+        "concordance_temps"
       ]
     },
     {
@@ -2593,6 +2644,12 @@
             }
           ]
         }
+      ],
+      "competence": "orthographe",
+      "tags": [
+        "adjectif",
+        "accord",
+        "couleurs"
       ]
     },
     {
@@ -2833,6 +2890,12 @@
             }
           ]
         }
+      ],
+      "competence": "conjugaison",
+      "tags": [
+        "auxiliaires",
+        "etre_avoir",
+        "temps_composes"
       ]
     },
     {
@@ -3054,6 +3117,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "negation",
+        "restriction"
       ]
     },
     {
@@ -3280,6 +3348,12 @@
             }
           ]
         }
+      ],
+      "competence": "orthographe",
+      "tags": [
+        "tout",
+        "accord",
+        "adverbe"
       ]
     },
     {
@@ -3534,6 +3608,12 @@
             }
           ]
         }
+      ],
+      "competence": "orthographe",
+      "tags": [
+        "nombres",
+        "accord",
+        "traits_union"
       ]
     },
     {
@@ -3774,6 +3854,12 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "transitivite",
+        "cod",
+        "coi"
       ]
     }
   ]

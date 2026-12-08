@@ -258,6 +258,11 @@
             }
           ]
         }
+      ],
+      "competence": "lecture_comprehension",
+      "tags": [
+        "typologie",
+        "genres_textes"
       ]
     },
     {
@@ -517,6 +522,11 @@
             }
           ]
         }
+      ],
+      "competence": "litterature",
+      "tags": [
+        "nouvelle_realiste",
+        "maupassant"
       ]
     },
     {
@@ -776,6 +786,12 @@
             }
           ]
         }
+      ],
+      "competence": "litterature",
+      "tags": [
+        "nouvelle_fantastique",
+        "merimee",
+        "gautier"
       ]
     },
     {
@@ -1034,6 +1050,12 @@
             }
           ]
         }
+      ],
+      "competence": "litterature",
+      "tags": [
+        "theatre",
+        "comedie",
+        "moliere"
       ]
     },
     {
@@ -1270,6 +1292,12 @@
             }
           ]
         }
+      ],
+      "competence": "conjugaison",
+      "tags": [
+        "imparfait",
+        "passe_simple",
+        "valeurs_temps"
       ]
     },
     {
@@ -1531,6 +1559,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "enonciation",
+        "modalisation"
       ]
     },
     {
@@ -1781,6 +1814,12 @@
             }
           ]
         }
+      ],
+      "competence": "style",
+      "tags": [
+        "implicite",
+        "presuppose",
+        "sous_entendu"
       ]
     },
     {
@@ -2043,6 +2082,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "phrase_complexe",
+        "subordonnees"
       ]
     },
     {
@@ -2298,6 +2342,12 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "cohesion",
+        "anaphores",
+        "substituts"
       ]
     },
     {
@@ -2547,6 +2597,12 @@
             }
           ]
         }
+      ],
+      "competence": "style",
+      "tags": [
+        "figures_de_style",
+        "analogie",
+        "opposition"
       ]
     },
     {
@@ -2803,6 +2859,12 @@
             }
           ]
         }
+      ],
+      "competence": "litterature",
+      "tags": [
+        "poesie",
+        "versification",
+        "sonnet"
       ]
     },
     {
@@ -3054,6 +3116,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "argumentation",
+        "resume",
+        "methode"
       ]
     }
   ]

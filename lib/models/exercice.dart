@@ -70,7 +70,8 @@ class Exercice {
   final String id;
   final String titre;
   final String consigne;
-  final String type; // qcm, vrai_faux, trous, choix_dans_phrase, association, transformation
+  final String type; // qcm, vrai_faux, trous, choix_dans_phrase, association, transformation, remise_en_ordre
+  final String? competence;
   final List<Question> questions;
 
   Exercice({
@@ -78,6 +79,7 @@ class Exercice {
     required this.titre,
     required this.consigne,
     required this.type,
+    this.competence,
     required this.questions,
   });
 
@@ -87,6 +89,7 @@ class Exercice {
       titre: json['titre'] as String? ?? '',
       consigne: json['consigne'] as String? ?? '',
       type: json['type'] as String? ?? 'qcm',
+      competence: json['competence'] as String?,
       questions: (json['questions'] as List<dynamic>?)
               ?.map((q) => Question.fromJson(q as Map<String, dynamic>))
               .toList() ??
@@ -100,6 +103,7 @@ class Exercice {
       'titre': titre,
       'consigne': consigne,
       'type': type,
+      if (competence != null) 'competence': competence,
       'questions': questions.map((q) => q.toJson()).toList(),
     };
   }

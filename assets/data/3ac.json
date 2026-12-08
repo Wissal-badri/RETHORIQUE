@@ -211,6 +211,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "discours_rapporte",
+        "types_phrases"
       ]
     },
     {
@@ -467,6 +472,12 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "coordination",
+        "propositions",
+        "phrase_complexe"
       ]
     },
     {
@@ -666,6 +677,13 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "subordonnees",
+        "cause",
+        "consequence",
+        "but"
       ]
     },
     {
@@ -871,6 +889,12 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "subordonnees",
+        "opposition",
+        "concession"
       ]
     },
     {
@@ -1081,6 +1105,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "relative",
+        "pronoms_relatifs"
       ]
     },
     {
@@ -1287,6 +1316,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "caracterisation",
+        "groupe_nominal"
       ]
     },
     {
@@ -1526,6 +1560,12 @@
             }
           ]
         }
+      ],
+      "competence": "orthographe",
+      "tags": [
+        "adjectif",
+        "accord",
+        "fonctions"
       ]
     },
     {
@@ -1768,6 +1808,12 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "pronoms_personnels",
+        "cod",
+        "coi"
       ]
     },
     {
@@ -1956,6 +2002,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "voix_passive",
+        "complement_agent"
       ]
     },
     {
@@ -2195,6 +2246,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "discours_rapporte",
+        "concordance_temps"
       ]
     },
     {
@@ -2429,6 +2485,12 @@
             }
           ]
         }
+      ],
+      "competence": "conjugaison",
+      "tags": [
+        "imparfait",
+        "passe_simple",
+        "temps_du_recit"
       ]
     },
     {
@@ -2603,6 +2665,11 @@
             }
           ]
         }
+      ],
+      "competence": "orthographe",
+      "tags": [
+        "participe_passe",
+        "auxiliaire_avoir"
       ]
     },
     {
@@ -3013,6 +3080,11 @@
             }
           ]
         }
+      ],
+      "competence": "conjugaison",
+      "tags": [
+        "subjonctif",
+        "modes"
       ]
     },
     {
@@ -3380,6 +3452,11 @@
             }
           ]
         }
+      ],
+      "competence": "conjugaison",
+      "tags": [
+        "subjonctif",
+        "temps_composes"
       ]
     },
     {
@@ -3774,6 +3851,11 @@
             }
           ]
         }
+      ],
+      "competence": "conjugaison",
+      "tags": [
+        "conditionnel",
+        "hypothese"
       ]
     },
     {
@@ -4138,6 +4220,12 @@
             }
           ]
         }
+      ],
+      "competence": "conjugaison",
+      "tags": [
+        "conditionnel",
+        "hypothese",
+        "temps_composes"
       ]
     },
     {
@@ -4490,6 +4578,12 @@
             }
           ]
         }
+      ],
+      "competence": "conjugaison",
+      "tags": [
+        "subjonctif",
+        "conditionnel",
+        "synthese"
       ]
     },
     {
@@ -5105,6 +5199,12 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "synthese",
+        "bilan",
+        "regional_3ac"
       ]
     },
     {
@@ -5363,6 +5463,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "sujets",
+        "regional_3ac",
+        "revision"
       ]
     },
     {
@@ -5639,6 +5745,11 @@
             }
           ]
         }
+      ],
+      "competence": "lexique",
+      "tags": [
+        "lexique_grammatical",
+        "methode"
       ]
     },
     {
@@ -6182,6 +6293,12 @@
             }
           ]
         }
+      ],
+      "competence": "conjugaison",
+      "tags": [
+        "imparfait",
+        "passe_simple",
+        "verbes_irreguliers"
       ]
     },
     {
@@ -6514,6 +6631,12 @@
             }
           ]
         }
+      ],
+      "competence": "orthographe",
+      "tags": [
+        "dictees",
+        "citations",
+        "auto_evaluation"
       ]
     },
     {
@@ -6811,6 +6934,13 @@
             }
           ]
         }
+      ],
+      "competence": "conjugaison",
+      "tags": [
+        "modes",
+        "subjonctif",
+        "conditionnel",
+        "imperatif"
       ]
     },
     {
@@ -7036,6 +7166,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "voix_passive",
+        "synthese"
       ]
     },
     {
@@ -7249,6 +7384,12 @@
             }
           ]
         }
+      ],
+      "competence": "orthographe",
+      "tags": [
+        "participe_passe",
+        "auxiliaire_avoir",
+        "pronominaux"
       ]
     },
     {
@@ -7554,6 +7695,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "remise_en_ordre",
+        "coherence",
+        "regional_3ac"
       ]
     },
     {
@@ -7837,6 +7984,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "methode",
+        "redaction",
+        "regional_3ac"
       ]
     }
   ]

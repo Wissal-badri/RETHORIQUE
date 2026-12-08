@@ -255,6 +255,12 @@
             }
           ]
         }
+      ],
+      "competence": "lecture_comprehension",
+      "tags": [
+        "recit",
+        "schema_narratif",
+        "conte"
       ]
     },
     {
@@ -515,6 +521,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "description",
+        "portrait",
+        "recit"
       ]
     },
     {
@@ -764,6 +776,12 @@
             }
           ]
         }
+      ],
+      "competence": "conjugaison",
+      "tags": [
+        "imparfait",
+        "passe_simple",
+        "temps_du_recit"
       ]
     },
     {
@@ -1020,6 +1038,12 @@
             }
           ]
         }
+      ],
+      "competence": "lecture_comprehension",
+      "tags": [
+        "recit",
+        "schema_actanciel",
+        "personnages"
       ]
     },
     {
@@ -1272,6 +1296,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "conte",
+        "situation_initiale",
+        "recit"
       ]
     },
     {
@@ -1526,6 +1556,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "dialogue",
+        "ponctuation",
+        "verbes_de_parole"
       ]
     },
     {
@@ -1773,6 +1809,12 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "groupe_nominal",
+        "expansions_du_nom",
+        "relative"
       ]
     },
     {
@@ -2022,6 +2064,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "types_phrases",
+        "formes_phrases"
       ]
     },
     {
@@ -2280,6 +2327,12 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "cod",
+        "coi",
+        "complements_circonstanciels"
       ]
     },
     {
@@ -2530,6 +2583,10 @@
             }
           ]
         }
+      ],
+      "competence": "orthographe",
+      "tags": [
+        "homophones"
       ]
     },
     {
@@ -2831,6 +2888,12 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "possessifs",
+        "determinants",
+        "pronoms"
       ]
     },
     {
@@ -3077,6 +3140,12 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "demonstratifs",
+        "determinants",
+        "pronoms"
       ]
     },
     {
@@ -3337,6 +3406,11 @@
             }
           ]
         }
+      ],
+      "competence": "lexique",
+      "tags": [
+        "synonymes",
+        "vocabulaire"
       ]
     },
     {
@@ -3569,6 +3643,11 @@
             }
           ]
         }
+      ],
+      "competence": "orthographe",
+      "tags": [
+        "homonymes",
+        "homophones"
       ]
     },
     {
@@ -3827,6 +3906,12 @@
             }
           ]
         }
+      ],
+      "competence": "orthographe",
+      "tags": [
+        "pluriel",
+        "noms",
+        "exceptions"
       ]
     },
     {
@@ -4109,6 +4194,12 @@
             }
           ]
         }
+      ],
+      "competence": "conjugaison",
+      "tags": [
+        "groupes_verbes",
+        "present",
+        "irreguliers"
       ]
     }
   ]

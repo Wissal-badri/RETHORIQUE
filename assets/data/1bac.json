@@ -565,6 +565,12 @@
             }
           ]
         }
+      ],
+      "competence": "litterature",
+      "tags": [
+        "boite_a_merveilles",
+        "sefrioui",
+        "oeuvre_integrale"
       ]
     },
     {
@@ -948,6 +954,12 @@
             }
           ]
         }
+      ],
+      "competence": "litterature",
+      "tags": [
+        "dernier_jour",
+        "hugo",
+        "oeuvre_integrale"
       ]
     },
     {
@@ -1436,6 +1448,13 @@
             }
           ]
         }
+      ],
+      "competence": "litterature",
+      "tags": [
+        "antigone",
+        "anouilh",
+        "theatre",
+        "oeuvre_integrale"
       ]
     },
     {
@@ -1677,6 +1696,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "discours_direct",
+        "verbes_introducteurs"
       ]
     },
     {
@@ -2019,6 +2043,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "discours_indirect",
+        "concordance_temps"
       ]
     },
     {
@@ -2246,6 +2275,12 @@
             }
           ]
         }
+      ],
+      "competence": "style",
+      "tags": [
+        "figures_de_style",
+        "analogie",
+        "metaphore"
       ]
     },
     {
@@ -2485,6 +2520,12 @@
             }
           ]
         }
+      ],
+      "competence": "style",
+      "tags": [
+        "figures_de_style",
+        "anaphore",
+        "hyperbole"
       ]
     },
     {
@@ -2723,6 +2764,13 @@
             }
           ]
         }
+      ],
+      "competence": "style",
+      "tags": [
+        "figures_de_style",
+        "antithese",
+        "oxymore",
+        "ironie"
       ]
     },
     {
@@ -2939,6 +2987,11 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "argumentation",
+        "these"
       ]
     },
     {
@@ -3171,6 +3224,11 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "argumentation",
+        "types_arguments"
       ]
     },
     {
@@ -3437,6 +3495,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "connecteurs_logiques",
+        "argumentation"
       ]
     },
     {
@@ -3676,6 +3739,12 @@
             }
           ]
         }
+      ],
+      "competence": "litterature",
+      "tags": [
+        "theatre",
+        "didascalies",
+        "antigone"
       ]
     },
     {
@@ -3916,6 +3985,12 @@
             }
           ]
         }
+      ],
+      "competence": "litterature",
+      "tags": [
+        "theatre",
+        "tragedie",
+        "comedie"
       ]
     },
     {
@@ -4190,6 +4265,12 @@
             }
           ]
         }
+      ],
+      "competence": "litterature",
+      "tags": [
+        "theatre",
+        "conflit_dramatique",
+        "antigone"
       ]
     },
     {
@@ -4467,6 +4548,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "methode",
+        "redaction",
+        "regional_1bac"
       ]
     },
     {
@@ -4776,6 +4863,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "style",
+        "connecteurs",
+        "vocabulaire_soutenu"
       ]
     },
     {
@@ -5066,6 +5159,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "modele",
+        "sujets",
+        "regional_1bac"
       ]
     },
     {
@@ -5333,6 +5432,10 @@
             }
           ]
         }
+      ],
+      "competence": "style",
+      "tags": [
+        "registres_langue"
       ]
     },
     {
@@ -5577,6 +5680,11 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "argumentation",
+        "convaincre_persuader"
       ]
     },
     {
@@ -5862,6 +5970,11 @@
             }
           ]
         }
+      ],
+      "competence": "grammaire",
+      "tags": [
+        "modalisateurs",
+        "enonciation"
       ]
     },
     {
@@ -6124,6 +6237,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "dissertation",
+        "plan",
+        "regional_1bac"
       ]
     },
     {
@@ -6390,6 +6509,11 @@
             }
           ]
         }
+      ],
+      "competence": "style",
+      "tags": [
+        "tonalites",
+        "registres_litteraires"
       ]
     },
     {
@@ -6660,6 +6784,12 @@
             }
           ]
         }
+      ],
+      "competence": "lexique",
+      "tags": [
+        "synonymes",
+        "paronymes",
+        "champ_lexical"
       ]
     },
     {
@@ -7105,6 +7235,12 @@
             }
           ]
         }
+      ],
+      "competence": "lecture_comprehension",
+      "tags": [
+        "synthese",
+        "bilan",
+        "regional_1bac"
       ]
     },
     {
@@ -7396,6 +7532,11 @@
             }
           ]
         }
+      ],
+      "competence": "lexique",
+      "tags": [
+        "lexique_argumentatif",
+        "formules"
       ]
     },
     {
@@ -7552,6 +7693,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "plans",
+        "modeles",
+        "regional_1bac"
       ]
     },
     {
@@ -7759,6 +7906,12 @@
             }
           ]
         }
+      ],
+      "competence": "production_ecrite",
+      "tags": [
+        "sujets",
+        "questions_cours",
+        "regional_1bac"
       ]
     },
     {
@@ -8036,6 +8189,11 @@
             }
           ]
         }
+      ],
+      "competence": "litterature",
+      "tags": [
+        "citations",
+        "vocabulaire_oeuvres"
       ]
     }
   ]
