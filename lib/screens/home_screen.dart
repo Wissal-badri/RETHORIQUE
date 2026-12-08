@@ -12,6 +12,9 @@ import '../widgets/theme_picker_sheet.dart';
 import 'a_propos_screen.dart';
 import 'badges_screen.dart';
 import 'carnet_erreurs_screen.dart';
+import 'conjugueur_screen.dart';
+import 'dictee_screen.dart';
+import 'dictionnaire_screen.dart';
 import 'daily_challenge_screen.dart';
 import 'examen_config_screen.dart';
 import 'flashcards_hub_screen.dart';
@@ -340,6 +343,52 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                           ),
                         ),
                       ],
+                    ),
+                    const SizedBox(height: 10),
+
+                    // Accès rapides Phase 3 : Outils de référence
+                    Row(
+                      children: [
+                        Expanded(
+                          child: _buildQuickToolCard(
+                            context,
+                            icon: Icons.menu_book_outlined,
+                            title: 'Conjugueur',
+                            subtitle: 'Tous les temps',
+                            rc: rc,
+                            onTap: () => Navigator.push(
+                              context,
+                              MaterialPageRoute(builder: (_) => const ConjugueurScreen()),
+                            ),
+                          ),
+                        ),
+                        const SizedBox(width: 10),
+                        Expanded(
+                          child: _buildQuickToolCard(
+                            context,
+                            icon: Icons.translate_outlined,
+                            title: 'Dictionnaire',
+                            subtitle: 'Figures & lexique',
+                            rc: rc,
+                            onTap: () => Navigator.push(
+                              context,
+                              MaterialPageRoute(builder: (_) => const DictionnaireScreen()),
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 10),
+                    _buildQuickToolCard(
+                      context,
+                      icon: Icons.record_voice_over_outlined,
+                      title: 'Dictée audio',
+                      subtitle: 'Écoute et correction mot par mot',
+                      rc: rc,
+                      onTap: () => Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (_) => const DicteeScreen()),
+                      ),
                     ),
                     const SizedBox(height: 12),
 
