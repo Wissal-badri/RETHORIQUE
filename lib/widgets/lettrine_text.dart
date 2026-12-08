@@ -31,47 +31,24 @@ class LettrineText extends StatelessWidget {
     final lettrineChar = text[firstLetterIdx].toUpperCase();
     final resteTexte = text.substring(firstLetterIdx + 1);
 
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Container(
-          margin: const EdgeInsets.only(right: 10, top: 2, bottom: 4),
-          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-          decoration: BoxDecoration(
-            color: AppColors.card,
-            borderRadius: BorderRadius.circular(8),
-            border: Border.all(color: AppColors.gold, width: 1.5),
-            boxShadow: [
-              BoxShadow(
-                color: AppColors.gold.withValues(alpha: 0.15),
-                blurRadius: 6,
-                offset: const Offset(2, 2),
-              ),
-            ],
-          ),
-          child: Text(
-            lettrineChar,
-            style: const TextStyle(
+    // Lettrine intégrée dans le flux du texte pour éviter toute marge vide à gauche
+    return Text.rich(
+      TextSpan(
+        children: [
+          if (prefix.isNotEmpty) TextSpan(text: prefix, style: baseStyle),
+          TextSpan(
+            text: lettrineChar,
+            style: TextStyle(
               fontFamily: AppTheme.fontPinyon,
-              fontSize: 48,
+              fontSize: (baseStyle.fontSize ?? 16.5) * 2.35,
               fontWeight: FontWeight.bold,
               color: AppColors.gold,
-              height: 1.0,
+              height: 0.9,
             ),
           ),
-        ),
-        Expanded(
-          child: Text.rich(
-            TextSpan(
-              children: [
-                if (prefix.isNotEmpty)
-                  TextSpan(text: prefix, style: baseStyle),
-                ...RichTextParser.parseToSpans(resteTexte, baseStyle),
-              ],
-            ),
-          ),
-        ),
-      ],
+          ...RichTextParser.parseToSpans(resteTexte, baseStyle),
+        ],
+      ),
     );
   }
 }

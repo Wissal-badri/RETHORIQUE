@@ -396,16 +396,10 @@ class AProposScreen extends StatelessWidget {
                       color: AppColors.navy,
                     ),
                   ),
-                  SizedBox(height: 2),
+                  SizedBox(height: 4),
                   Text(
                     'Professeur de français',
-                    style: TextStyle(fontSize: 13, fontStyle: FontStyle.italic, color: AppColors.ink),
-                  ),
-                  SizedBox(height: 6),
-                  Text(
-                    'Groupe Scolaire Jean-Henri Lambert\nCasablanca, Maroc',
-                    textAlign: TextAlign.center,
-                    style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: AppColors.gold),
+                    style: TextStyle(fontSize: 14, fontStyle: FontStyle.italic, color: AppColors.gold, fontWeight: FontWeight.w600),
                   ),
                 ],
               ),
@@ -448,9 +442,9 @@ class AProposScreen extends StatelessWidget {
 
             const SizedBox(height: 32),
 
-            // Pied de page obligatoire
+            // Pied de page
             const Text(
-              '© BADRI Chakib, professeur de français\nGroupe Scolaire Jean-Henri Lambert, Casablanca',
+              '© BADRI Chakib — Professeur de français',
               textAlign: TextAlign.center,
               style: TextStyle(
                 fontFamily: AppTheme.fontTinos,

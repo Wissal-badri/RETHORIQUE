@@ -466,95 +466,202 @@ class _LeconScreenState extends State<LeconScreen> {
 
     if (colCount == 0) return const SizedBox.shrink();
 
-    // Poids proportionnels équilibrés sans scroll horizontal
-    final Map<int, TableColumnWidth> columnWidths = {};
-    if (colCount == 2) {
-      columnWidths[0] = const FlexColumnWidth(1.05);
-      columnWidths[1] = const FlexColumnWidth(1.95);
-    } else if (colCount == 3) {
-      columnWidths[0] = const FlexColumnWidth(1.0);
-      columnWidths[1] = const FlexColumnWidth(1.55);
-      columnWidths[2] = const FlexColumnWidth(1.45);
-    } else {
-      for (int i = 0; i < colCount; i++) {
-        columnWidths[i] = const FlexColumnWidth(1.0);
+    // Calcul de la densité moyenne des cellules pour savoir s'il faut passer en fiches sur mobile
+    int totalChars = 0;
+    int cellCount = 0;
+    for (final row in bloc.lignes) {
+      for (final cell in row) {
+        totalChars += cell.length;
+        cellCount++;
       }
     }
+    final double avgCellLen = cellCount > 0 ? totalChars / cellCount : 0;
 
-    final double cellPaddingH = colCount >= 5 ? 4.5 : (colCount >= 4 ? 7.0 : 10.0);
-    final double cellPaddingV = colCount >= 5 ? 9.0 : 11.0;
-    final double headerFontSize = (colCount >= 5 ? 11.0 : (colCount >= 4 ? 11.5 : 12.0)) * fontScale;
-    final double bodyFontSize = (colCount >= 5 ? 11.5 : (colCount >= 4 ? 12.5 : 13.8)) * fontScale;
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final bool isNarrow = constraints.maxWidth < 540;
+        final bool useStackedCards = isNarrow && colCount >= 3 && avgCellLen > 18;
 
-    return Container(
-      margin: const EdgeInsets.symmetric(vertical: 16.0),
-      decoration: BoxDecoration(
-        border: Border(
-          top: BorderSide(color: AppColors.navy.withValues(alpha: 0.25), width: 1.2),
-          bottom: BorderSide(color: AppColors.navy.withValues(alpha: 0.25), width: 1.2),
-        ),
-      ),
-      child: Table(
-        columnWidths: columnWidths,
-        defaultVerticalAlignment: TableCellVerticalAlignment.top,
-        border: TableBorder(
-          horizontalInside: BorderSide(color: AppColors.border.withValues(alpha: 0.5), width: 0.7),
-        ),
-        children: [
-          if (bloc.entetes.isNotEmpty)
-            TableRow(
-              decoration: BoxDecoration(
-                color: AppColors.card.withValues(alpha: 0.45),
-                border: Border(
-                  bottom: BorderSide(color: AppColors.gold.withValues(alpha: 0.7), width: 1.1),
-                ),
-              ),
-              children: bloc.entetes.map((h) {
-                return Padding(
-                  padding: EdgeInsets.symmetric(horizontal: cellPaddingH, vertical: 10),
-                  child: Text(
-                    h.toUpperCase(),
-                    style: TextStyle(
-                      fontFamily: AppTheme.fontTinos,
-                      fontWeight: FontWeight.bold,
-                      color: AppColors.navy,
-                      fontSize: headerFontSize,
-                      letterSpacing: 0.5,
-                      height: 1.25,
-                    ),
-                  ),
-                );
-              }).toList(),
+        if (useStackedCards) {
+          return _buildTableauFiches(bloc, colCount, fontScale);
+        }
+
+        // Tableau épuré (2 colonnes, conjugaisons courtes, ou grand écran)
+        final Map<int, TableColumnWidth> columnWidths = {};
+        if (colCount == 2) {
+          columnWidths[0] = const FlexColumnWidth(1.05);
+          columnWidths[1] = const FlexColumnWidth(1.95);
+        } else if (colCount == 3) {
+          columnWidths[0] = const FlexColumnWidth(1.0);
+          columnWidths[1] = const FlexColumnWidth(1.5);
+          columnWidths[2] = const FlexColumnWidth(1.5);
+        } else {
+          for (int i = 0; i < colCount; i++) {
+            columnWidths[i] = const FlexColumnWidth(1.0);
+          }
+        }
+
+        final double cellPaddingH = colCount >= 5 ? 4.5 : (colCount >= 4 ? 7.0 : 10.0);
+        final double cellPaddingV = colCount >= 5 ? 9.0 : 11.0;
+        final double headerFontSize = (colCount >= 5 ? 11.0 : (colCount >= 4 ? 11.5 : 12.0)) * fontScale;
+        final double bodyFontSize = (colCount >= 5 ? 11.5 : (colCount >= 4 ? 12.5 : 13.8)) * fontScale;
+
+        return Container(
+          margin: const EdgeInsets.symmetric(vertical: 16.0),
+          decoration: BoxDecoration(
+            border: Border(
+              top: BorderSide(color: AppColors.navy.withValues(alpha: 0.25), width: 1.2),
+              bottom: BorderSide(color: AppColors.navy.withValues(alpha: 0.25), width: 1.2),
             ),
-          ...bloc.lignes.asMap().entries.map((entry) {
-            final int rowIndex = entry.key;
-            final List<String> row = entry.value;
-
-            return TableRow(
-              decoration: BoxDecoration(
-                color: rowIndex.isOdd ? AppColors.card.withValues(alpha: 0.22) : Colors.transparent,
-              ),
-              children: List.generate(colCount, (colIdx) {
-                final String cellText = colIdx < row.length ? row[colIdx] : '';
-                final bool isFirstCol = colIdx == 0;
-
-                return Padding(
-                  padding: EdgeInsets.symmetric(horizontal: cellPaddingH, vertical: cellPaddingV),
-                  child: RichTextParser.buildRichText(
-                    cellText,
-                    baseStyle: TextStyle(
-                      fontFamily: AppTheme.fontTinos,
-                      fontSize: bodyFontSize,
-                      fontWeight: isFirstCol ? FontWeight.bold : FontWeight.normal,
-                      color: isFirstCol ? AppColors.navy : AppColors.ink,
-                      height: 1.42,
+          ),
+          child: Table(
+            columnWidths: columnWidths,
+            defaultVerticalAlignment: TableCellVerticalAlignment.top,
+            border: TableBorder(
+              horizontalInside: BorderSide(color: AppColors.border.withValues(alpha: 0.5), width: 0.7),
+            ),
+            children: [
+              if (bloc.entetes.isNotEmpty)
+                TableRow(
+                  decoration: BoxDecoration(
+                    color: AppColors.card.withValues(alpha: 0.45),
+                    border: Border(
+                      bottom: BorderSide(color: AppColors.gold.withValues(alpha: 0.7), width: 1.1),
                     ),
                   ),
+                  children: bloc.entetes.map((h) {
+                    return Padding(
+                      padding: EdgeInsets.symmetric(horizontal: cellPaddingH, vertical: 10),
+                      child: Text(
+                        h.toUpperCase(),
+                        style: TextStyle(
+                          fontFamily: AppTheme.fontTinos,
+                          fontWeight: FontWeight.bold,
+                          color: AppColors.navy,
+                          fontSize: headerFontSize,
+                          letterSpacing: 0.4,
+                          height: 1.25,
+                        ),
+                      ),
+                    );
+                  }).toList(),
+                ),
+              ...bloc.lignes.asMap().entries.map((entry) {
+                final int rowIndex = entry.key;
+                final List<String> row = entry.value;
+
+                return TableRow(
+                  decoration: BoxDecoration(
+                    color: rowIndex.isOdd ? AppColors.card.withValues(alpha: 0.22) : Colors.transparent,
+                  ),
+                  children: List.generate(colCount, (colIdx) {
+                    final String cellText = colIdx < row.length ? row[colIdx] : '';
+                    final bool isFirstCol = colIdx == 0;
+
+                    return Padding(
+                      padding: EdgeInsets.symmetric(horizontal: cellPaddingH, vertical: cellPaddingV),
+                      child: RichTextParser.buildRichText(
+                        cellText,
+                        baseStyle: TextStyle(
+                          fontFamily: AppTheme.fontTinos,
+                          fontSize: bodyFontSize,
+                          fontWeight: isFirstCol ? FontWeight.bold : FontWeight.normal,
+                          color: isFirstCol ? AppColors.navy : AppColors.ink,
+                          height: 1.42,
+                        ),
+                      ),
+                    );
+                  }),
                 );
               }),
-            );
-          }),
-        ],
+            ],
+          ),
+        );
+      },
+    );
+  }
+
+  /// Affichage mobile en fiches empilées pour les tableaux riches (3+ colonnes avec phrases) :
+  /// aucune coupure de mot, aucun scroll horizontal, lecture fluide et aérée.
+  Widget _buildTableauFiches(BlocTableau bloc, int colCount, double fontScale) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 12.0),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: bloc.lignes.map((row) {
+          final String titreLigne = row.isNotEmpty ? row[0] : '';
+
+          return Container(
+            margin: const EdgeInsets.only(bottom: 10.0),
+            padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+            decoration: BoxDecoration(
+              color: AppColors.surfaceElevated,
+              borderRadius: BorderRadius.circular(10),
+              border: Border.all(color: AppColors.border.withValues(alpha: 0.75), width: 0.9),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                // Titre de la fiche (colonne 0)
+                RichTextParser.buildRichText(
+                  titreLigne,
+                  baseStyle: TextStyle(
+                    fontFamily: AppTheme.fontTinos,
+                    fontSize: 15.5 * fontScale,
+                    fontWeight: FontWeight.bold,
+                    color: AppColors.navy,
+                    height: 1.35,
+                  ),
+                ),
+                Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 7.0),
+                  child: Divider(
+                    height: 1,
+                    thickness: 0.8,
+                    color: AppColors.gold.withValues(alpha: 0.45),
+                  ),
+                ),
+                // Détails des colonnes suivantes
+                ...List.generate(colCount - 1, (idx) {
+                  final int colIdx = idx + 1;
+                  final String label = colIdx < bloc.entetes.length ? bloc.entetes[colIdx] : '';
+                  final String value = colIdx < row.length ? row[colIdx] : '';
+                  if (value.trim().isEmpty) return const SizedBox.shrink();
+
+                  return Padding(
+                    padding: EdgeInsets.only(bottom: colIdx == colCount - 1 ? 0 : 7.0),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        if (label.isNotEmpty)
+                          Text(
+                            label.toUpperCase(),
+                            style: TextStyle(
+                              fontFamily: AppTheme.fontTinos,
+                              fontSize: 10.5 * fontScale,
+                              fontWeight: FontWeight.bold,
+                              letterSpacing: 0.8,
+                              color: AppColors.gold,
+                            ),
+                          ),
+                        const SizedBox(height: 2),
+                        RichTextParser.buildRichText(
+                          value,
+                          baseStyle: TextStyle(
+                            fontFamily: AppTheme.fontTinos,
+                            fontSize: 14.5 * fontScale,
+                            color: AppColors.ink,
+                            height: 1.45,
+                          ),
+                        ),
+                      ],
+                    ),
+                  );
+                }),
+              ],
+            ),
+          );
+        }).toList(),
       ),
     );
   }

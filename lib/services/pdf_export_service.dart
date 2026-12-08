@@ -217,7 +217,7 @@ class PdfExportService {
         mainAxisAlignment: pw.MainAxisAlignment.spaceBetween,
         children: [
           pw.Text(
-            '© BADRI Chakib · Professeur de français · Groupe Scolaire Jean-Henri Lambert, Casablanca',
+            '© BADRI Chakib · Professeur de français',
             style: pw.TextStyle(
               font: _tinosItalic,
               fontSize: 8,

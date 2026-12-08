@@ -1110,7 +1110,7 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
             border: Border.all(color: AppColors.border),
           ),
           child: const Text(
-            'Conçue avec soin par BADRI Chakib, professeur de français au Groupe Scolaire Jean-Henri Lambert (Casablanca), l’application Rhétorique vous accompagne tout au long de votre parcours scolaire vers l’excellence en langue française.',
+            'Conçue avec soin par BADRI Chakib, professeur de français, l’application Rhétorique vous accompagne tout au long de votre parcours scolaire vers l’excellence en langue française.',
             textAlign: TextAlign.center,
             style: TextStyle(
               fontFamily: AppTheme.fontTinos,
