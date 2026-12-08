@@ -15,6 +15,10 @@
           "texte": "Le **schéma narratif** est la charpente logique et chronologique qui organise la majorité des récits (contes merveilleux, fables, nouvelles, romans d'aventure). Il montre comment une histoire passe d'un **état d'équilibre initial** à une **situation de déséquilibre** marquée par des épreuves, avant de retrouver un **nouvel équilibre** durable. Maîtriser cette structure permet à la fois de mieux analyser un texte en compréhension et de bâtir des récits cohérents en production écrite."
         },
         {
+          "type": "schema",
+          "id": "schema_narratif"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les cinq étapes fondamentales du récit"
         },
@@ -84,10 +88,6 @@
         {
           "type": "piege",
           "texte": "**Deux erreurs fréquentes à éviter :**\n1. **Confondre l'élément de résolution et la situation finale :** la résolution est l'*action ponctuelle* qui règle le problème (*le chevalier terrasse le dragon*), tandis que la situation finale est l'*état durable* qui suit (*le royaume retrouve la paix pour toujours*).\n2. **Croire que la situation finale est toujours heureuse :** dans certaines fables (comme *Le Corbeau et le Renard*) ou certains récits tragiques, le nouvel équilibre est défavorable au héros."
-        },
-        {
-          "type": "schema",
-          "id": "schema_narratif"
         },
         {
           "type": "retenir",
@@ -269,6 +269,10 @@
           "texte": "Faire le **portrait** d'un personnage consiste à le peindre avec des mots afin que le lecteur puisse imaginer son apparence extérieure et comprendre sa personnalité intérieure. Très présent dans les contes et les romans étudiés en 1ère AC, le portrait ne sert pas seulement à décorer le récit : il renseigne sur le rôle du personnage (héros courageux, allié bienveillant ou adversaire redoutable) et suscite chez le lecteur de la sympathie, de l'admiration ou de la crainte."
         },
         {
+          "type": "schema",
+          "id": "cartes_figures_style"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les grandes composantes du portrait"
         },
@@ -341,10 +345,6 @@
         {
           "type": "piege",
           "texte": "**Attention aux confusions fréquentes :**\n• Ne confondez pas **portrait physique** (ce qui se voit de l'extérieur : taille, yeux, rides) et **portrait moral** (ce qui relève du caractère : patience, ruse, courage).\n• Pensez toujours à **accorder les adjectifs qualificatifs** en genre et en nombre avec le nom qu'ils décrivent (*des yeux verts étincelants*, *une voix douce et chaleureuse*)."
-        },
-        {
-          "type": "schema",
-          "id": "cartes_figures_style"
         },
         {
           "type": "retenir",
@@ -529,6 +529,10 @@
           "texte": "Dans un récit rédigé au passé (conte, nouvelle, roman), deux temps de l'indicatif forment un duo inséparable : l'**imparfait** et le **passé simple**. Loin d'être interchangeables, ils se partagent des rôles narratifs très précis : l'imparfait peint l'**arrière-plan** (le décor, les portraits, les habitudes), tandis que le passé simple anime le **premier plan** (les événements soudains et les actions qui font avancer l'histoire)."
         },
         {
+          "type": "schema",
+          "id": "frise_temps"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les valeurs de l'imparfait et du passé simple"
         },
@@ -598,10 +602,6 @@
         {
           "type": "piege",
           "texte": "**Pièges classiques en conjugaison :**\n• Ne confondez pas *je marchai* (passé simple, sans *-s*) et *je marchais* (imparfait, avec *-s*).\n• À la 3e personne du singulier du passé simple, les verbes du 1er groupe ne prennent **jamais de -t** (*il chanta, il sauta*), contrairement aux 2e et 3e groupes (*il finit, il voulut, il vint*).\n• Attention à l'accent grave sur **-èrent** (*ils trouvèrent*, jamais *-érent*)."
-        },
-        {
-          "type": "schema",
-          "id": "frise_temps"
         },
         {
           "type": "retenir",
@@ -778,6 +778,10 @@
           "texte": "Élaboré par le sémioticien Algirdas Julien Greimas, le **schéma actanciel** (ou *actantiel*) est un outil d'analyse qui met en évidence les **forces en présence** dans un récit. Plutôt que d'étudier chaque personnage isolément, il classe tous les éléments qui agissent dans l'histoire — personnages, objets magiques, animaux ou même sentiments — selon **six rôles précis** appelés *actants*."
         },
         {
+          "type": "schema",
+          "id": "schema_actanciel"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les six rôles actanciels"
         },
@@ -852,10 +856,6 @@
         {
           "type": "piege",
           "texte": "**Deux pièges classiques à éviter :**\n1. **Confondre Destinateur et Destinataire :** le *destinateur* est au **début** (il donne l'ordre ou la motivation), le *destinataire* est à la **fin** (il reçoit le bénéfice de la réussite).\n2. **Croire que l'Objet est toujours un bien matériel :** l'objet d'une quête peut être abstrait (la justice, la vérité, la liberté, la survie, l'amour)."
-        },
-        {
-          "type": "schema",
-          "id": "schema_actanciel"
         },
         {
           "type": "retenir",
@@ -1034,6 +1034,10 @@
           "texte": "Le début d'un **conte merveilleux** (aussi appelé *incipit*) joue un rôle décisif : dès les premières lignes, il détache le lecteur de la réalité quotidienne pour le plonger dans un univers imaginaire où tout devient possible. Pour réussir l'ouverture d'un conte, l'auteur associe une **formule d'introduction** traditionnelle, un cadre spatio-temporel indéterminé et une **situation initiale** paisible rédigée à l'imparfait."
         },
         {
+          "type": "schema",
+          "id": "schema_narratif"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les éléments incontournables du début d'un conte"
         },
@@ -1103,10 +1107,6 @@
         {
           "type": "piege",
           "texte": "**Erreurs fréquentes en rédaction de début de conte :**\n• Écrire une date historique ou un détail trop moderne (*« Le 12 mars 2024, le prince prit son téléphone »*) casse aussitôt l'univers du conte traditionnel.\n• Commencer directement par un combat ou une fuite sans avoir pris le temps de présenter le héros dans son état de calme initial.\n• Garder l'imparfait pour l'élément perturbateur au lieu de passer au **passé simple**."
-        },
-        {
-          "type": "schema",
-          "id": "schema_narratif"
         },
         {
           "type": "retenir",
@@ -1286,6 +1286,10 @@
           "texte": "Dans un récit, le **dialogue** consiste à rapporter directement les paroles échangées par les personnages. Bien intégré dans la narration, il rend la scène plus **vivante, expressive et réaliste**, brise la monotonie du texte et révèle le caractère ainsi que les émotions des interlocuteurs. Pour rester clair et lisible, le dialogue obéit à des règles strictes de **ponctuation**, de **mise en page** et de choix des **verbes de parole**."
         },
         {
+          "type": "schema",
+          "id": "discours_direct_indirect"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. La ponctuation et la mise en page du dialogue"
         },
@@ -1355,10 +1359,6 @@
         {
           "type": "piege",
           "texte": "**Trois erreurs fréquentes à éviter :**\n1. **Oublier l'inversion dans l'incise :** on n'écrit jamais *« Viens vite ! » il cria*, mais *« Viens vite ! » **cria-t-il***.\n2. **Oublier le trait d'union et le « -t- » euphonique :** lorsque le verbe se termine par une voyelle devant *il/elle/on*, on ajoute **-t-** (*demanda-t-il*, *murmura-t-elle*).\n3. **Fermer et rouvrir les guillemets à chaque réplique :** un seul couple de guillemets suffit pour tout le dialogue, avec un tiret à chaque changement de personnage."
-        },
-        {
-          "type": "schema",
-          "id": "discours_direct_indirect"
         },
         {
           "type": "retenir",
@@ -1540,6 +1540,10 @@
           "texte": "Un groupe nominal minimal se compose simplement d'un déterminant et d'un **nom noyau** (*un palais*, *une épée*). Pour préciser la description d'un personnage, d'un lieu ou d'un objet, la langue française permet d'ajouter au nom noyau des **expansions du nom**. Facultatives sur le plan grammatical, elles sont indispensables en rédaction pour rendre un texte riche, imagé et expressif."
         },
         {
+          "type": "schema",
+          "id": "schema_fonctions"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les principales natures d'expansions du nom"
         },
@@ -1604,10 +1608,6 @@
         {
           "type": "piege",
           "texte": "**Ne confondez pas épithète et attribut du sujet !**\n• Dans *« Un palais **immense** se dresse »*, *immense* est **épithète** (expansion du nom : on peut le supprimer).\n• Dans *« Ce palais est **immense** »*, *immense* est **attribut du sujet** car il est séparé du nom par le verbe d'état *être* (ou *sembler, devenir, paraître*) : ce n'est **pas** une expansion du nom et on ne peut pas le supprimer."
-        },
-        {
-          "type": "schema",
-          "id": "schema_fonctions"
         },
         {
           "type": "retenir",
@@ -1787,6 +1787,10 @@
           "texte": "Pour exprimer avec justesse une information, une question, un ordre ou une émotion, toute phrase française appartient obligatoirement à **un seul des quatre types de phrases**. À ce type fondamental s'ajoutent une ou plusieurs **formes de phrases** (affirmative ou négative, neutre ou emphatique, active ou passive). Bien distinguer le *type* et la *forme* est une compétence essentielle de grammaire en 1ère AC."
         },
         {
+          "type": "schema",
+          "id": "carte_classes_mots"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les quatre types obligatoires de phrases"
         },
@@ -1851,10 +1855,6 @@
         {
           "type": "piege",
           "texte": "**Trois confusions classiques à éviter en contrôle :**\n1. **Ne dites jamais « type négatif » :** *négative*, *affirmative* et *emphatique* sont des **formes**, jamais des types !\n2. **Ne confondez pas exclamatif et injonctif :** *« Sortez vite ! »* finit par un `!`, mais son verbe est à l'impératif et donne un ordre : son type est donc **injonctif**.\n3. **N'oubliez jamais le « ne / n' »** de la négation à l'écrit, même si on ne l'entend pas toujours à l'oral (*Il n'a rien vu*)."
-        },
-        {
-          "type": "schema",
-          "id": "carte_classes_mots"
         },
         {
           "type": "retenir",
@@ -2036,6 +2036,10 @@
           "texte": "Autour du verbe, la phrase rassemble deux grandes familles de compléments aux comportements opposés : les **compléments d'objet (COD, COI, COS)**, qui sont **essentiels** au sens du verbe et ne peuvent ni être supprimés ni déplacés librement, et les **compléments circonstanciels (CC)**, qui précisent les circonstances de l'action (lieu, temps, manière, cause, moyen) et sont **déplaçables et supprimables**."
         },
         {
+          "type": "schema",
+          "id": "schema_fonctions"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Tableau comparatif des compléments du verbe et de phrase"
         },
@@ -2110,10 +2114,6 @@
         {
           "type": "piege",
           "texte": "**Attention à deux pièges classiques :**\n1. **Le pronom placé avant le verbe :** dans *« Le chevalier **la** protège »*, *la* est bien un **COD** (protège qui ? → la).\n2. **La préposition « à » ne signifie pas toujours lieu :** *« Il parle à son ami »* = **COI** (*à qui ?*), mais *« Il habite à Fès »* = **CC de lieu** (*où ?*)."
-        },
-        {
-          "type": "schema",
-          "id": "schema_fonctions"
         },
         {
           "type": "retenir",
@@ -2294,6 +2294,10 @@
           "texte": "Les **homophones grammaticaux** sont des mots qui se prononcent exactement de la même manière à l'oral, mais dont l'orthographe et la classe grammaticale diffèrent complètement. Les cinq paires **a/à, et/est, son/sont, on/ont, ou/où** reviennent dans presque toutes les phrases du français : maîtriser leurs **tests de substitution** permet d'éliminer immédiatement la majorité des fautes d'orthographe en dictée et en rédaction."
         },
         {
+          "type": "schema",
+          "id": "carte_classes_mots"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les cinq paires fondamentales et leurs astuces"
         },
@@ -2363,10 +2367,6 @@
         {
           "type": "piege",
           "texte": "**Deux pièges subtils à surveiller :**\n1. **« Où » n'indique pas seulement le lieu :** il désigne aussi le **temps** ! On écrit bien un accent grave dans *« l'année **où** je suis né »* ou *« le moment **où** il entra »* (on ne peut pas dire *ou bien*).\n2. **« On » vs « on n' » :** devant un verbe commençant par une voyelle dans une phrase **négative**, n'oubliez pas le *n'* que la liaison cache à l'oral (*« On **n'**a pas peur »* ≠ *« On a peur »*)."
-        },
-        {
-          "type": "schema",
-          "id": "carte_classes_mots"
         },
         {
           "type": "retenir",

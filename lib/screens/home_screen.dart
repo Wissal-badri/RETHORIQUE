@@ -9,6 +9,7 @@ import '../widgets/ornament_divider.dart';
 import 'a_propos_screen.dart';
 import 'guide_screen.dart';
 import 'niveau_screen.dart';
+import 'schemas_gallery_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -171,7 +172,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
 
                     // Carte d'accès au Guide du Lecteur (style livre)
                     Container(
-                      margin: const EdgeInsets.only(bottom: 18),
+                      margin: const EdgeInsets.only(bottom: 10),
                       child: Material(
                         color: AppColors.navy,
                         borderRadius: BorderRadius.circular(14),
@@ -229,6 +230,73 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                                   ),
                                 ),
                                 const Icon(Icons.chevron_right_rounded, color: AppColors.goldLight, size: 24),
+                              ],
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+
+                    // Carte d'accès à l'espace Schémas & Diagrammes interactifs
+                    Container(
+                      margin: const EdgeInsets.only(bottom: 18),
+                      child: Material(
+                        color: AppColors.card,
+                        borderRadius: BorderRadius.circular(14),
+                        child: InkWell(
+                          borderRadius: BorderRadius.circular(14),
+                          onTap: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(builder: (_) => const SchemasGalleryScreen()),
+                            );
+                          },
+                          child: Container(
+                            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+                            decoration: BoxDecoration(
+                              borderRadius: BorderRadius.circular(14),
+                              border: Border.all(color: AppColors.gold, width: 1.2),
+                            ),
+                            child: Row(
+                              children: [
+                                Container(
+                                  width: 42,
+                                  height: 42,
+                                  decoration: BoxDecoration(
+                                    color: AppColors.navy.withValues(alpha: 0.08),
+                                    borderRadius: BorderRadius.circular(10),
+                                    border: Border.all(color: AppColors.gold.withValues(alpha: 0.7)),
+                                  ),
+                                  child: const Icon(Icons.account_tree_outlined, color: AppColors.navy, size: 22),
+                                ),
+                                const SizedBox(width: 14),
+                                Expanded(
+                                  child: Column(
+                                    crossAxisAlignment: CrossAxisAlignment.start,
+                                    children: [
+                                      const Text(
+                                        'Schémas & Diagrammes interactifs',
+                                        style: TextStyle(
+                                          fontFamily: AppTheme.fontTinos,
+                                          fontSize: 16,
+                                          fontWeight: FontWeight.bold,
+                                          color: AppColors.navy,
+                                        ),
+                                      ),
+                                      const SizedBox(height: 2),
+                                      Text(
+                                        '14 diagrammes visuels cliquables pour tous les niveaux',
+                                        style: TextStyle(
+                                          fontFamily: AppTheme.fontTinos,
+                                          fontSize: 12.5,
+                                          fontStyle: FontStyle.italic,
+                                          color: AppColors.ink.withValues(alpha: 0.78),
+                                        ),
+                                      ),
+                                    ],
+                                  ),
+                                ),
+                                const Icon(Icons.chevron_right_rounded, color: AppColors.gold, size: 24),
                               ],
                             ),
                           ),

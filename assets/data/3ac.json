@@ -15,6 +15,10 @@
           "texte": "Rapporter les paroles ou les pensées d'une personne est une opération fondamentale en français, aussi bien dans la vie quotidienne que dans le récit littéraire ou l'article de presse. Au **discours direct**, le narrateur reproduit fidèlement les mots prononcés entre guillemets (« ... ») après deux-points ; au **discours indirect**, il intègre ces paroles dans une phrase complexe introduite par un **verbe de parole** (*dire, affirmer, demander, ordonner, conseiller, avouer...*). Maîtriser le passage d'un discours à l'autre est indispensable pour réussir l'examen régional de 3ème AC, car la transformation dépend directement du **type de la phrase** rapportée : déclarative, interrogative ou impérative."
         },
         {
+          "type": "schema",
+          "id": "discours_direct_indirect"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Identifier le type de phrase et choisir l'outil introducteur"
         },
@@ -56,10 +60,6 @@
               "Le père ordonne à son fils de rentrer vite. / Il lui interdit de sortir."
             ]
           ]
-        },
-        {
-          "type": "schema",
-          "id": "discours_direct_indirect"
         },
         {
           "type": "exemple",
@@ -225,6 +225,10 @@
           "texte": "Dans la langue française, comprendre l'architecture d'une phrase commence par un repère simple et infaillible : chaque **verbe conjugué** constitue le noyau d'une **proposition**. Une phrase qui ne contient qu'un seul verbe conjugué est une **phrase simple** (formée d'une unique proposition indépendante). Dès qu'une phrase réunit deux verbes conjugués ou plus, elle devient une **phrase complexe**, dont les propositions s'articulent selon trois mécanismes fondamentaux : la **juxtaposition**, la **coordination** et la **subordination**. Maîtriser ces relations est la clé pour analyser tout texte au collège et construire des phrases claires et nuancées."
         },
         {
+          "type": "schema",
+          "id": "schema_phrase_complexe"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Distinguer proposition indépendante, principale et subordonnée"
         },
@@ -261,10 +265,6 @@
               "[Je sais] (principale) [que tu réussiras] (subordonnée)."
             ]
           ]
-        },
-        {
-          "type": "schema",
-          "id": "schema_phrase_complexe"
         },
         {
           "type": "exemple",
@@ -481,6 +481,10 @@
           "texte": "Les propositions subordonnées circonstancielles de **cause**, de **conséquence** et de **but** constituent l'ossature du raisonnement logique en français. Elles permettent de relier deux faits selon un rapport précis : la **cause** explique l'origine ou la raison d'une action (*pourquoi ?*), la **conséquence** présente le résultat réel et effectif de cette action, et le **but** indique l'objectif visé ou le résultat que l'on cherche à éviter (*dans quelle intention ?*). Savoir distinguer ces trois nuances, choisir la bonne locution conjonctive et conjuguer le verbe au bon mode (indicatif ou subjonctif) est une compétence centrale de l'examen régional de 3ème AC."
         },
         {
+          "type": "schema",
+          "id": "roue_circonstancielles"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Panorama comparatif : Cause, Conséquence et But"
         },
@@ -516,10 +520,6 @@
               "Le professeur explique lentement **afin que** tous les élèves **comprennent**."
             ]
           ]
-        },
-        {
-          "type": "schema",
-          "id": "roue_circonstancielles"
         },
         {
           "type": "exemple",
@@ -680,6 +680,10 @@
           "texte": "L'**opposition** et la **concession** sont deux relations logiques très proches que les élèves confondent souvent, alors qu'elles jouent un rôle majeur dans l'argumentation et l'analyse littéraire. L'**opposition** met simplement en contraste deux faits, deux personnes ou deux idées différentes qui coexistent sans lien de cause entre eux (*Mon frère aime les sciences, alors que je préfère la littérature*). La **concession**, quant à elle, exprime une **cause contrariée** (un obstacle surmonté) : un fait aurait logiquement dû empêcher l'action principale, mais ne l'empêche finalement pas (*Bien qu'il soit fatigué, il termine son devoir*). Maîtriser ces deux nuances et leurs modes verbaux (indicatif ou subjonctif) est essentiel pour l'examen de 3ème AC."
         },
         {
+          "type": "schema",
+          "id": "roue_circonstancielles"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Distinguer clairement l'opposition et la concession"
         },
@@ -715,10 +719,6 @@
               "**Même s'**il **fait** froid, ils sortent courir."
             ]
           ]
-        },
-        {
-          "type": "schema",
-          "id": "roue_circonstancielles"
         },
         {
           "type": "exemple",
@@ -885,6 +885,10 @@
           "texte": "La **proposition subordonnée relative** est l'un des outils les plus élégants et les plus utiles de la grammaire française. Véritable **expansion du nom**, elle vient compléter un nom ou un pronom appelé **antécédent** pour le préciser, le décrire ou l'identifier, tout en évitant la répétition lourde de ce nom dans deux phrases séparées. Elle est toujours introduite par un **pronom relatif** qui joue un double rôle : il relie la subordonnée à son antécédent et il assume une **fonction grammaticale précise** (sujet, COD, COI, complément du nom, complément circonstanciel) à l'intérieur de la subordonnée relative."
         },
         {
+          "type": "schema",
+          "id": "schema_phrase_complexe"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les quatre pronoms relatifs simples et leurs fonctions"
         },
@@ -974,10 +978,6 @@
         {
           "type": "piege",
           "texte": "**Quatre erreurs classiques à éviter absolument :**\n1. **Redondance après « dont » (répéter « de », « en » ou un possessif)** :\n   • *Erreur* : *C'est le livre dont je t'en ai parlé.* / *L'ami dont son père est médecin.*\n   • *Forme correcte* : **C'est le livre dont je t'ai parlé.** / **L'ami dont le père est médecin.** (*dont* contient déjà *de*.)\n2. **Élider « qui » devant une voyelle** :\n   • *Erreur* : *L'élève qu'arrive en avance révise ses notes.*\n   • *Forme correcte* : **L'élève qui arrive en avance révise ses notes.** (*que* s'élide en *qu'*, mais *qui* ne s'élide jamais !)\n3. **Confondre « où » (pronom relatif) et « ou » (conjonction de coordination)** :\n   • *Erreur* : *La ville ou je vis est très animée.*\n   • *Forme correcte* : **La ville où je vis est très animée.** (On ne peut pas remplacer par *ou bien* → accent grave obligatoire.)\n4. **Confondre « que » pronom relatif et « que » conjonction de subordination** :\n   • *Repère* : *Le film **que** je regarde* (antécédent nom → **relative**) ≠ *Je pense **que** tu réussiras* (placé après un verbe, pas d'antécédent → **complétive**)."
-        },
-        {
-          "type": "schema",
-          "id": "schema_phrase_complexe"
         },
         {
           "type": "retenir",
@@ -1095,6 +1095,10 @@
           "texte": "Caractériser un nom consiste à lui ajouter des précisions sur son aspect physique, ses qualités, ses défauts, sa matière, son origine ou sa destination afin d'enrichir une description, un portrait ou un récit. Sans caractérisation, une phrase reste pauvre et abstraite (*Un homme regarde une maison*). En français, on dispose de **cinq principaux procédés grammaticaux** (appelés **expansions du nom**) pour caractériser un nom noyau : l'adjectif qualificatif épithète, le complément du nom, la subordonnée relative, l'apposition et le participe. Savoir les identifier et les combiner fait toute la différence en rédaction comme à l'examen."
         },
         {
+          "type": "schema",
+          "id": "schema_fonctions"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Vue d'ensemble des cinq procédés de caractérisation"
         },
@@ -1184,10 +1188,6 @@
         {
           "type": "piege",
           "texte": "**Quatre confusions fréquentes à éviter :**\n1. **Confondre épithète liée et apposition (épithète détachée)** :\n   • *Épithète liée* : *L'enfant **fatigué** s'endort.* (Collé au nom, **sans virgule**.)\n   • *Apposition* : *L'enfant, **fatigué**, s'endort.* / ***Fatigué**, l'enfant s'endort.* (**Détaché par une virgule**.)\n2. **Confondre épithète et attribut du sujet** :\n   • *Erreur* : Dire que *ancienne* est épithète dans *Cette maison est ancienne*.\n   • *Forme correcte* : *Ancienne* est **attribut du sujet** (séparé du nom par le verbe d'état *être* ; ce n'est pas une expansion du GN).\n3. **Confondre participe présent (invariable) et adjectif verbal (variable)** :\n   • *Participe présent* (action + complément) : *Des élèves **travaillant** avec ardeur* (invariable).\n   • *Adjectif verbal* (qualité) : *Des histoires **passionnantes*** (s'accorde en genre et en nombre).\n4. **Confondre complément du nom et COI du verbe** :\n   • *Repère* : Dans *Je parle **du roman***, *du roman* complète le verbe *parle* (**COI**). Dans *La couverture **du roman***, *du roman* complète le nom *couverture* (**CDN**)."
-        },
-        {
-          "type": "schema",
-          "id": "schema_fonctions"
         },
         {
           "type": "retenir",
@@ -1299,6 +1299,10 @@
         {
           "type": "paragraphe",
           "texte": "L'adjectif qualificatif est un mot variable indispensable à la précision de la langue française : il exprime une qualité, un défaut, un état, une couleur, une forme ou une manière d'être d'un nom ou d'un pronom. En grammaire, il faut toujours distinguer sa **nature** (sa classe grammaticale, qui reste toujours *adjectif qualificatif*) de sa **fonction** dans la phrase (épithète, attribut du sujet, attribut du COD ou apposé), qui dépend de la manière dont il est relié au mot qu'il qualifie. De plus, l'adjectif obéit à des **règles d'accord** précises en genre et en nombre, avec des cas particuliers (noms multiples, couleurs, formes irrégulières) incontournables en dictée et à l'examen régional."
+        },
+        {
+          "type": "schema",
+          "id": "carte_classes_mots"
         },
         {
           "type": "sous_titre",
@@ -1422,10 +1426,6 @@
           "texte": "**Quatre erreurs classiques à éviter absolument :**\n1. **Accorder les couleurs composées ou les noms-couleurs invariables** :\n   • *Erreur* : *Elle porte des chaussures marrons et une jupe bleue clair.*\n   • *Forme correcte* : **Elle porte des chaussures marron et une jupe bleu clair.** (*marron* = fruit ; *bleu clair* = 2 mots → invariables.)\n2. **Employer « bel / vieil / nouvel » au féminin** :\n   • *Erreur* : *Une vieil maison dans une bel allée.*\n   • *Forme correcte* : **Une vieille maison dans une belle allée.** (*bel, vieil, nouvel* ne s'emploient qu'au **masculin singulier** devant voyelle ou *h* muet.)\n3. **Écrire « plus bon » ou « plus meilleur »** :\n   • *Erreur* : *Ce résultat est plus bon / plus meilleur que le mien.*\n   • *Forme correcte* : **Ce résultat est meilleur que le mien.** (*meilleur* contient déjà le sens de *plus*.)\n4. **Confondre « demi » placé avant ou après le nom** :\n   • *Règle* : Placé **avant** le nom avec trait d'union, *demi* est **invariable** (*une demi-heure*) ; placé **après** le nom, il s'accorde en genre seulement (*une heure et **demie***)."
         },
         {
-          "type": "schema",
-          "id": "carte_classes_mots"
-        },
-        {
           "type": "retenir",
           "texte": "**Mémo d'examen — Checklist de vérification :**\n• **Nature** : Toujours *adjectif qualificatif*. **4 Fonctions** : **épithète** (collé au nom), **attribut du sujet** (après verbe d'état), **attribut du COD** (après *trouver, juger, rendre...*), **apposé** (détaché par virgule).\n• **Accords** : En genre et en nombre avec le nom ou le pronom qualifié ; **masculin pluriel** si les noms sont de genres différents.\n• **Couleurs** : Simples = variables (*verts*) ; composées (*bleu foncé*) et noms (*marron, orange, olive*) = invariables ; **6 exceptions variables** : *rose, mauve, pourpre, écarlate, fauve, incarnat*.\n• **Atelier de production écrite** : Rédigez un paragraphe descriptif de 8 lignes présentant un lieu que vous appréciez (ruelle de médina, plage, bibliothèque). Employez au moins **deux épithètes**, **deux attributs du sujet**, **un adjectif apposé** et **un adjectif de couleur invariable**."
         }
@@ -1538,6 +1538,10 @@
         {
           "type": "paragraphe",
           "texte": "Les pronoms personnels occupent une place centrale dans le fonctionnement du français. Ils remplissent deux grandes missions : aux 1ère et 2ème personnes (*je, tu, nous, vous*), ils désignent directement les **acteurs de la communication** (celui qui parle et celui à qui l'on s'adresse) ; à la 3ème personne (*il, elle, le, la, lui, eux, leur...*), ils jouent un rôle de **reprise anaphorique** en remplaçant un nom ou un groupe nominal déjà mentionné afin d'éviter les répétitions lourdes et d'assurer la cohésion du texte. Leur forme varie selon la personne, le genre, le nombre et surtout la **fonction grammaticale** qu'ils exercent dans la phrase."
+        },
+        {
+          "type": "schema",
+          "id": "schema_fonctions"
         },
         {
           "type": "sous_titre",
@@ -1664,10 +1668,6 @@
           "texte": "**Quatre erreurs classiques à éviter absolument :**\n1. **Mettre un « s » à « leur » pronom personnel COI** :\n   • *Erreur* : *Je leurs ai envoyé un message.*\n   • *Forme correcte* : **Je leur ai envoyé un message.** (Devant un verbe, *leur* est pronom personnel COI et reste **toujours invariable** ; devant un nom, c'est un déterminant possessif variable : *leurs livres*.)\n2. **Confondre « lui » et « la » pour un COI féminin** :\n   • *Erreur* : *Ma mère arrive, je vais la parler.*\n   • *Forme correcte* : **Ma mère arrive, je vais lui parler.** (On parle **à** quelqu'un → COI singulier = **lui**, au masculin comme au féminin.)\n3. **Confondre pronom personnel et pronom relatif** :\n   • *Erreur* : Dire que *que* est un pronom personnel dans *Les livres que j'ai lus*.\n   • *Forme correcte* : *que* est un **pronom relatif** (il introduit une relative), tandis que *les* dans *je **les** ai lus* est un **pronom personnel COD**.\n4. **Oublier l'accord du participe passé avec un pronom COD** :\n   • *Erreur* : *Ces chansons, nous les avons écouté hier.*\n   • *Forme correcte* : **Ces chansons, nous les avons écoutées hier.** (*les* = ces chansons, COD placé avant *avoir*.)"
         },
         {
-          "type": "schema",
-          "id": "schema_fonctions"
-        },
-        {
           "type": "retenir",
           "texte": "**Mémo d'examen — Checklist de vérification :**\n• **COD** (*me, te, le, la, l', nous, vous, les*) : remplace un GN sans préposition ; déclenche l'accord du participe passé avec *avoir*.\n• **COI** (*me, te, lui, nous, vous, leur*) : remplace une personne introduite par *à* ; **leur** devant un verbe ne prend **jamais de s**.\n• **Toniques** (*moi, toi, lui, elle, nous, vous, eux, elles*) : après préposition (*avec eux*), après *c'est* (*c'est toi*), ou pour insister.\n• **Doubles pronoms** : *me/te/nous/vous* avant *le/la/les* (*il me le donne*) ; *le/la/les* avant *lui/leur* (*il la lui donne*) ; *y* et *en* toujours en dernier.\n• **Atelier de production écrite** : Racontez en 8 lignes un service rendu à un ami ou à un proche en intégrant au moins **un pronom COD**, **un pronom COI**, **un pronom tonique**, **un pronom *en* ou *y*** et **un double pronom** (ex. *je le lui ai promis*)."
         }
@@ -1782,6 +1782,10 @@
           "texte": "En français, la **voix** d'un verbe indique le rôle que joue le sujet grammatical par rapport à l'action exprimée. À la **voix active**, le sujet est l'acteur qui **accomplit** l'action (*Le mécanicien répare la voiture*). À la **voix passive**, le sujet **subit** l'action (*La voiture est réparée par le mécanicien*) : le COD de la phrase active devient le nouveau sujet de la phrase passive, tandis que le sujet actif devient le **complément d'agent**, généralement introduit par la préposition **par** (ou parfois **de**). Savoir passer sans erreur d'une voix à l'autre en respectant le temps verbal et l'accord du participe passé est un classique incontournable de l'examen régional de 3ème AC."
         },
         {
+          "type": "schema",
+          "id": "schema_voix_passive"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Mécanisme de la transformation passive et conjugaison aux cinq temps"
         },
@@ -1871,10 +1875,6 @@
         {
           "type": "piege",
           "texte": "**Quatre erreurs classiques à éviter absolument :**\n1. **Changer le temps verbal lors de la transformation passive** :\n   • *Erreur* : *Le mécanicien a réparé la voiture* → *La voiture **est** réparée par le mécanicien.* (Passé composé changé en présent !)\n   • *Forme correcte* : **La voiture a été réparée par le mécanicien.** (*a réparé* = passé composé → *a été* = passé composé.)\n2. **Conserver « par on » comme complément d'agent** :\n   • *Erreur* : *On a construit ce pont en 1990* → *Ce pont a été construit par on en 1990.*\n   • *Forme correcte* : **Ce pont a été construit en 1990.** (Avec le sujet actif *on*, le complément d'agent disparaît toujours.)\n3. **Essayer de passiver une phrase sans COD** :\n   • *Erreur* : Chercher un passif pour *Les voyageurs partent à l'aube* ou *Il obéit à ses parents*.\n   • *Forme correcte* : **Transformation impossible** (pas de COD ; *à ses parents* est un COI).\n4. **Confondre passé composé actif avec « être » et présent passif** :\n   • *Repère* : *Les élèves **sont sortis** de la classe* = **voix active** (passé composé de *sortir*) ≠ *Les cahiers **sont distribués** par le professeur* = **voix passive** (présent passif de *distribuer*)."
-        },
-        {
-          "type": "schema",
-          "id": "schema_voix_passive"
         },
         {
           "type": "retenir",
@@ -1970,6 +1970,10 @@
           "texte": "Rapporter les paroles ou les pensées d'une personne est une opération essentielle dans le récit, le reportage journalistique et la communication quotidienne. En français, on dispose principalement de deux procédés : le **discours direct (DD)**, qui reproduit fidèlement les mots exacts prononcés en conservant la ponctuation du dialogue, et le **discours indirect (DI)**, qui intègre ces paroles dans une proposition subordonnée dépendant d'un **verbe introducteur de parole ou de pensée** (*dire, affirmer, demander, ordonner, penser...*). Dans les textes littéraires, on rencontre aussi le *discours indirect libre*, qui conserve les temps et pronoms du discours indirect sans mot subordonnant ni guillemets. Maîtriser le passage du discours direct au discours indirect — et l'opération inverse — est une compétence clé évaluée à l'examen régional de 3ᵉ AC."
         },
         {
+          "type": "schema",
+          "id": "discours_direct_indirect"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Comparaison entre discours direct et discours indirect"
         },
@@ -2011,10 +2015,6 @@
               "*ce jour-là, le lendemain, la veille, là / là-bas, à ce moment-là*"
             ]
           ]
-        },
-        {
-          "type": "schema",
-          "id": "discours_direct_indirect"
         },
         {
           "type": "sous_titre",
@@ -2209,6 +2209,10 @@
           "texte": "Dans un récit au passé — qu'il s'agisse d'un conte, d'une nouvelle policière, d'une biographie ou d'un roman — l'**imparfait** et le **passé simple** forment le couple fondamental de la narration littéraire. On parle du **système des temps du récit** (qui s'oppose au *système du discours*, fondé sur le présent et le passé composé dans les dialogues ou les lettres). Ces deux temps ne s'utilisent jamais au hasard : l'imparfait construit l'**arrière-plan** (le décor, les portraits, les habitudes et les actions qui durent), tandis que le passé simple fait surgir le **premier plan** (les événements soudains, les ruptures et la succession d'actions qui font avancer l'intrigue)."
         },
         {
+          "type": "schema",
+          "id": "frise_temps"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les valeurs complémentaires de l'imparfait et du passé simple"
         },
@@ -2245,10 +2249,6 @@
               "Il **se leva**, **prit** sa lampe et **sortit** dans la ruelle."
             ]
           ]
-        },
-        {
-          "type": "schema",
-          "id": "frise_temps"
         },
         {
           "type": "sous_titre",
@@ -2443,6 +2443,10 @@
           "texte": "L'accord du participe passé est l'un des piliers de l'orthographe grammaticale française et l'un des points les plus fréquemment évalués en dictée comme en langue à l'examen régional de 3ᵉ AC. Alors qu'employé avec l'auxiliaire **être**, le participe passé s'accorde toujours avec le sujet, employé avec l'auxiliaire **avoir**, il **ne s'accorde jamais avec le sujet**. Il obéit à une règle précise et méthodique : il reste invariable par défaut, et ne s'accorde en genre et en nombre que si le **complément d'objet direct (COD)** est placé **avant** le verbe."
         },
         {
+          "type": "schema",
+          "id": "arbre_participe_passe"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. La règle fondamentale : repérer le COD et sa position"
         },
@@ -2479,10 +2483,6 @@
               "Ces pommes, nous **les** avons **mangées**."
             ]
           ]
-        },
-        {
-          "type": "schema",
-          "id": "arbre_participe_passe"
         },
         {
           "type": "sous_titre",
@@ -2615,6 +2615,10 @@
         {
           "type": "paragraphe",
           "texte": "Le **subjonctif présent** est le mode par excellence de la **subjectivité** et de l'action envisagée dans l'esprit du locuteur. Alors que l'**indicatif** présente un fait comme réel, objectif ou certain (*Je sais qu'il vient*), le **subjonctif** exprime un fait souhaité, redouté, exigé, mis en doute ou simplement imaginé (*Je veux qu'il vienne*, *Je doute qu'il vienne*). Dans la grande majorité des cas, il apparaît dans une proposition subordonnée introduite par la conjonction **que** (ou **qu'**), même s'il peut aussi s'employer en proposition indépendante pour formuler un ordre à la 3ᵉ personne (*Qu'il entre !*) ou un souhait (*Pourvu qu'il réussisse !*)."
+        },
+        {
+          "type": "schema",
+          "id": "roue_circonstancielles"
         },
         {
           "type": "sous_titre",
@@ -2757,10 +2761,6 @@
         {
           "type": "piege",
           "texte": "**Quatre pièges classiques à éviter au subjonctif présent :**\n1. **Orthographe de « être » et « avoir »** :\n   *Erreur* : ~~Bien qu'il aie peu de temps~~ / ~~Il faut qu'elle soye prête~~\n   *Forme correcte* : **Bien qu'il ait peu de temps** / **Il faut qu'elle soit prête.** (Jamais de *-e* à *ait / soit* !)\n2. **Oublier le « i » à nous/vous ou doubler le « n » dans « prendre / venir »** :\n   *Erreur* : ~~Il faut que nous parlons~~ / ~~Je veux que vous prenniez des notes~~\n   *Forme correcte* : **Il faut que nous parlions** / **Je veux que vous preniez des notes.** (Un seul *n* à *nous/vous*.)\n3. **Mettre le subjonctif après « espérer que » ou « penser que » affirmatif** :\n   *Erreur* : ~~J'espère qu'il réussisse~~ / ~~Je pense qu'il soit prêt~~\n   *Forme correcte* : **J'espère qu'il réussira** / **Je pense qu'il est prêt.** (Indicatif obligatoire !)\n4. **Confondre indicatif présent et subjonctif présent au 1ᵉʳ groupe** :\n   Pour vérifier si une phrase demande le subjonctif (*qu'il parle* s'entend comme *il parle*), remplacez mentalement le verbe par **faire** ou **être** (*qu'il fasse / qu'il soit*)."
-        },
-        {
-          "type": "schema",
-          "id": "roue_circonstancielles"
         },
         {
           "type": "retenir",
@@ -3027,6 +3027,10 @@
           "texte": "Le **subjonctif passé** est le temps composé correspondant au subjonctif présent. Il appartient donc au même mode — celui de la subjectivité — et obéit exactement aux mêmes déclencheurs grammaticaux (volonté, doute, émotion, obligation, but, concession). Sa fonction spécifique est de marquer l'**antériorité** : il indique que l'action exprimée dans la proposition subordonnée est **déjà accomplie** au moment où se situe le verbe de la proposition principale, ou qu'elle devra être achevée avant un repère futur précis."
         },
         {
+          "type": "schema",
+          "id": "frise_temps"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Formation du subjonctif passé et choix de l'auxiliaire"
         },
@@ -3133,10 +3137,6 @@
         {
           "type": "piege",
           "texte": "**Quatre erreurs classiques à éviter au subjonctif passé :**\n1. **Conjuguer l'auxiliaire à l'indicatif (présent ou imparfait)** :\n   *Erreur* : ~~Je regrette qu'elle est partie~~ / ~~Je doutais qu'il avait fini~~\n   *Forme correcte* : **Je regrette qu'elle soit partie** / **Je doutais qu'il ait fini.** (L'auxiliaire est toujours au subjonctif présent.)\n2. **Choisir le mauvais auxiliaire (notamment pour les verbes de mouvement et pronominaux)** :\n   *Erreur* : ~~J'ai peur qu'elle ait tombée~~ / ~~Bien qu'ils s'aient levés tôt~~\n   *Forme correcte* : **J'ai peur qu'elle soit tombée** / **Bien qu'ils se soient levés tôt.**\n3. **Se tromper sur le subjonctif passé du verbe « être »** :\n   *Erreur* : ~~Je regrette qu'il soit été absent hier.~~\n   *Forme correcte* : **Je regrette qu'il ait été absent hier.** (Le verbe *être* se conjugue avec l'auxiliaire *avoir*.)\n4. **Oublier l'accord du participe passé avec « être »** :\n   *Erreur* : ~~Je suis ravi que mes sœurs soient venu.~~\n   *Forme correcte* : **Je suis ravi que mes sœurs soient venues.** (Accord obligatoire avec le sujet féminin pluriel.)"
-        },
-        {
-          "type": "schema",
-          "id": "frise_temps"
         },
         {
           "type": "retenir",
@@ -3394,6 +3394,10 @@
           "texte": "Le **conditionnel présent** est une forme verbale d'une grande richesse, indispensable tant à l'oral qu'à l'écrit. Il joue un double rôle en français : comme **mode**, il exprime un fait soumis à une condition (une hypothèse), une demande atténuée par **politesse**, un **souhait**, un **conseil** ou une **information non confirmée** ; comme **temps** (au sein de l'indicatif), il sert à exprimer le **futur dans le passé**, en particulier dans le discours indirect et le récit au passé. Sa formation très régulière en fait un allié précieux dès que l'on maîtrise les radicaux du futur simple."
         },
         {
+          "type": "schema",
+          "id": "roue_circonstancielles"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Formation du conditionnel présent"
         },
@@ -3529,10 +3533,6 @@
         {
           "type": "piege",
           "texte": "**Quatre pièges classiques à éviter au conditionnel présent :**\n1. **Employer le conditionnel juste après « si » conditionnel** :\n   *Erreur* : ~~Si j'aurais le temps, je viendrais.~~ / ~~Si tu serais plus attentif...~~\n   *Forme correcte* : **Si j'avais le temps, je viendrais.** / **Si tu étais plus attentif...** (Règle mnémotechnique : *« Les si n'aiment pas les -rais ! »*)\n2. **Confondre « je parlerai » (futur simple) et « je parlerais » (conditionnel présent)** :\n   *Erreur* : ~~Demain, je partirais tôt pour l'école.~~ (fait certain)\n   *Forme correcte* : **Demain, je partirai tôt pour l'école.** (Astuce : passez à *nous* → *nous partirons* = futur en *-ai* ; *nous partirions* = conditionnel en *-ais*.)\n3. **Oublier le « e » muet des verbes en -er (notamment -ier, -uer, -ouer)** :\n   *Erreur* : ~~je jourais, j'étudirais, je crérais~~\n   *Forme correcte* : **je jouerais, j'étudierais, je créerais.**\n4. **Oublier le double « r » de pouvoir, voir, courir, mourir, envoyer** :\n   *Erreur* : ~~je pourais, tu verais, il courait~~ (confondu avec l'imparfait !)\n   *Forme correcte* : **je pourrais, tu verrais, il courrait.**"
-        },
-        {
-          "type": "schema",
-          "id": "roue_circonstancielles"
         },
         {
           "type": "retenir",
@@ -3788,6 +3788,10 @@
           "texte": "Le **conditionnel passé** est le temps composé du conditionnel. Il sert à évoquer une action située dans le passé qui **ne s'est finalement pas réalisée** ou dont la réalité demeure **incertaine**. On l'emploie ainsi pour formuler une **hypothèse irréalisée dans le passé** (ce qui se serait produit si les circonstances avaient été différentes), pour exprimer un **regret** personnel, pour adresser un **reproche**, pour rapporter un **fait passé non confirmé**, ou encore pour marquer le **futur antérieur dans le passé** dans le discours indirect."
         },
         {
+          "type": "schema",
+          "id": "frise_temps"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Formation du conditionnel passé et règles d'accord"
         },
@@ -3924,10 +3928,6 @@
         {
           "type": "piege",
           "texte": "**Quatre pièges classiques à éviter au conditionnel passé :**\n1. **Mettre le conditionnel passé juste après « si »** :\n   *Erreur* : ~~Si j'aurais su, je serais venu.~~ / ~~S'ils seraient partis plus tôt...~~\n   *Forme correcte* : **Si j'avais su, je serais venu.** / **S'ils étaient partis plus tôt...** (Toujours le *plus-que-parfait* après *si* !)\n2. **Mélanger « si + plus-que-parfait » avec le conditionnel présent pour un fait entièrement passé** :\n   *Erreur* : ~~Si tu avais couru hier, tu attraperais le bus.~~\n   *Forme correcte* : **Si tu avais couru hier, tu aurais attrapé le bus.**\n3. **Oublier l'accord avec « être » ou se tromper d'auxiliaire** :\n   *Erreur* : ~~Elles auraient parties~~ / ~~Elles se seraient trompé~~\n   *Forme correcte* : **Elles seraient parties** / **Elles se seraient trompées.**\n4. **Oublier l'accent circonflexe sur « dû » au masculin singulier** :\n   *Erreur* : ~~J'aurais du partir plus tôt.~~\n   *Forme correcte* : **J'aurais dû partir plus tôt.** (Mais sans accent au féminin et au pluriel : *due, dus, dues*.)"
-        },
-        {
-          "type": "schema",
-          "id": "frise_temps"
         },
         {
           "type": "retenir",
@@ -4152,6 +4152,10 @@
           "texte": "Cette fiche récapitulative rassemble et met en parallèle les quatre temps majeurs étudiés dans cette partie : le **subjonctif présent**, le **subjonctif passé**, le **conditionnel présent** et le **conditionnel passé**. À l'examen régional de 3ᵉ AC, les questions de conjugaison mélangent souvent ces deux modes pour tester votre capacité à distinguer la **subjectivité** (subjonctif) de l'**hypothèse ou de l'éventualité** (conditionnel), tout en choisissant correctement entre **temps simple** (simultanéité ou futur) et **temps composé** (antériorité ou action déjà achevée)."
         },
         {
+          "type": "schema",
+          "id": "roue_circonstancielles"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Tableau récapitulatif des quatre modes et temps"
         },
@@ -4287,10 +4291,6 @@
         {
           "type": "piege",
           "texte": "**Quatre erreurs ultimes à bannir définitivement le jour de l'examen :**\n1. **Placer le conditionnel après « si »** :\n   *Erreur* : ~~Si j'aurais su, je serais venu.~~ / ~~Si tu pourrais m'aider...~~\n   *Forme correcte* : **Si j'avais su, je serais venu.** / **Si tu pouvais m'aider...**\n2. **Confondre les déclencheurs du subjonctif et de l'indicatif** :\n   *Erreur* : ~~Bien qu'il est absent~~ / ~~J'espère qu'il soit guéri~~ / ~~Même s'il fasse froid~~\n   *Forme correcte* : **Bien qu'il soit absent** / **J'espère qu'il est (ou sera) guéri** / **Même s'il fait froid.**\n3. **Confondre temps simple et temps composé face à un indice temporel** :\n   *Erreur* : ~~Je regrette qu'il parte hier.~~ / ~~Si tu avais révisé, tu réussirais hier.~~\n   *Forme correcte* : **Je regrette qu'il soit parti hier.** / **Si tu avais révisé, tu aurais réussi hier.**\n4. **Mélanger les radicaux du subjonctif et du conditionnel** :\n   *Erreur* : ~~Il faut qu'il ferait attention~~ / ~~Il sacherait la réponse~~\n   *Forme correcte* : **Il faut qu'il fasse attention** / **Il saurait la réponse.**"
-        },
-        {
-          "type": "schema",
-          "id": "roue_circonstancielles"
         },
         {
           "type": "retenir",
@@ -4502,6 +4502,14 @@
         {
           "type": "paragraphe",
           "texte": "Cette leçon de synthèse rassemble les **sept fiches de révision** de la Partie VI du *Cahier de Leçons* de Troisième Année Collège (subordonnées, accord du participe passé, pronoms relatifs simples, conjonctions de coordination, temps du récit, voix passive et discours rapporté) ainsi que les **exercices bilan** de type contrôle, de grammaire mixte et d'approfondissement."
+        },
+        {
+          "type": "schema",
+          "id": "arbre_participe_passe"
+        },
+        {
+          "type": "schema",
+          "id": "roue_circonstancielles"
         },
         {
           "type": "sous_titre",
@@ -4797,14 +4805,6 @@
         {
           "type": "exemple",
           "texte": "**Analyses et réécritures à travailler sur cahier :**\n• **Analyse de phrase (Type contrôle) :** « Bien qu'il soit fatigué, Ahmed continue à travailler parce qu'il veut réussir son examen que ses parents attendent avec impatience. » *(Concession + Principale + Cause + Relative)*.\n• **Analyse de propositions (Approfondi) :** « Bien que la nuit soit tombée, les enfants qui jouaient dans la cour refusaient de rentrer parce qu'ils voulaient finir leur partie. »\n• **Pronoms personnels :** « Ahmed a donné le livre à Fatima. Fatima a lu le livre et a rendu le livre à Ahmed. Ahmed a remercié Fatima. » → *Il le lui a donné. Elle l'a lu et le lui a rendu. Il l'a remerciée.*\n• **Caractérisation :** Enrichir « Un homme entrait dans une maison. Il portait un sac. » avec épithète, complément du nom, relative et apposition.\n• **Alternance actif/passif :** « Les ouvriers ont construit le pont en six mois. Le maire a inauguré le pont en présence des habitants. Les journalistes ont photographié la cérémonie. »\n• **Discours indirect (dialogue du médecin) :** Le médecin dit au patient qu'il est fatigué car il ne dort pas assez, de prendre ce médicament et de se reposer pendant trois jours. Le patient demande s'il peut continuer à travailler ; le médecin lui répond que non et lui ordonne de rester chez lui."
-        },
-        {
-          "type": "schema",
-          "id": "arbre_participe_passe"
-        },
-        {
-          "type": "schema",
-          "id": "roue_circonstancielles"
         },
         {
           "type": "retenir",
@@ -5653,6 +5653,10 @@
           "texte": "Ces tableaux récapitulent la conjugaison des **huit verbes les plus fréquents** à l'**imparfait** et au **passé simple** — les deux temps fondamentaux du récit au programme de Troisième Année Collège : *être, avoir, aller, faire, venir, voir, prendre* et *partir*."
         },
         {
+          "type": "schema",
+          "id": "frise_temps"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. ÊTRE"
         },
@@ -6007,10 +6011,6 @@
         {
           "type": "piege",
           "texte": "Attention aux orthographes pièges : à l'imparfait de **voir**, n'oubliez pas le **i** après le **y** (*nous voyions, vous voyiez*). Au passé simple, les personnes **nous** et **vous** prennent toujours un accent circonflexe (*fûmes, eûtes, allâmes, fîtes, vînmes, vîtes, prîmes, partîtes*)."
-        },
-        {
-          "type": "schema",
-          "id": "frise_temps"
         }
       ],
       "exercices": [

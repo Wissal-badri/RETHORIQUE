@@ -15,6 +15,10 @@
           "texte": "La **Une** désigne la toute première page d'un journal ou d'un magazine papier. Véritable vitrine de la publication, elle remplit une triple mission : **attirer le regard** du lecteur dans un kiosque, **hiérarchiser l'actualité** du jour en mettant en avant l'information majeure, et **orienter la lecture** vers les pages intérieures grâce à une mise en page structurée en colonnes."
         },
         {
+          "type": "schema",
+          "id": "schema_une_journal"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. L'anatomie de la Une : lire une page de haut en bas"
         },
@@ -98,10 +102,6 @@
         {
           "type": "piege",
           "texte": "**Erreurs fréquentes à éviter :**\n• Ne confondez pas la **manchette** (qui porte le nom officiel du journal) et le **bandeau** (bande étroite placée tout au-dessus pour annoncer un dossier).\n• Ne confondez pas la **tribune** (en haut, sous la manchette) avec le **rez-de-chaussée** (tout en bas de la page).\n• Ne confondez pas le **chapeau** (résumé en gras au-dessus de l'article) et la **légende** (phrase explicative sous une photo)."
-        },
-        {
-          "type": "schema",
-          "id": "schema_une_journal"
         },
         {
           "type": "retenir",
@@ -284,6 +284,10 @@
           "texte": "Dans la presse écrite, les titres d'articles doivent capter l'attention d'un lecteur pressé en une fraction de seconde. C'est pourquoi les journalistes privilégient la **phrase nominale**, c'est-à-dire une phrase construite **sans verbe conjugué**, autour d'un **nom noyau**. Obtenue par **nominalisation**, elle offre concision, dynamisme et impact visuel immédiat."
         },
         {
+          "type": "schema",
+          "id": "schema_une_journal"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Phrase verbale et phrase nominale : quelle différence ?"
         },
@@ -366,10 +370,6 @@
         {
           "type": "piege",
           "texte": "**Pièges classiques de la nominalisation :**\n• Ne fabriquez pas un nom au hasard : *fermer* donne **fermeture** (et non *fermement* ou *fermage*), *développer* donne **développement** (et non *développation*), *partir* donne **départ**.\n• Attention à ne pas confondre une **phrase nominale** avec une phrase contenant un verbe conjugué (*« Les joueurs fêtent leur succès »* est verbale) ou un simple infinitif (*« Découvrir un vaccin »*)."
-        },
-        {
-          "type": "schema",
-          "id": "schema_une_journal"
         },
         {
           "type": "retenir",
@@ -548,6 +548,14 @@
           "texte": "L'**éditorial** (souvent abrégé en *édito*) est un article d'opinion rédigé par le **rédacteur en chef** ou un **éditorialiste** reconnu. Placé en bonne position — à la Une, en page 2 ou en page 3 —, il reflète la ligne directrice du journal. Contrairement à une dépêche neutre ou à un fait divers, l'éditorial **commente l'actualité, assume un point de vue subjectif et cherche à convaincre** le lecteur."
         },
         {
+          "type": "schema",
+          "id": "schema_une_journal"
+        },
+        {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Un texte engagé, signé et soumis à la déontologie"
         },
@@ -616,14 +624,6 @@
         {
           "type": "piege",
           "texte": "**Erreurs fréquentes à éviter :**\n• Ne confondez pas **l'éditorial** (article d'opinion qui argumente) et le **fait divers** (récit factuel d'un incident insolite ou dramatique).\n• Ne croyez pas que le pronom **« nous »** est interdit dans un éditorial : au contraire, il renforce la solidarité entre la rédaction et les lecteurs.\n• N'écrivez pas un texte purement neutre : un éditorial sans thèse claire ni connecteurs logiques manque son objectif."
-        },
-        {
-          "type": "schema",
-          "id": "schema_une_journal"
-        },
-        {
-          "type": "schema",
-          "id": "schema_argumentation"
         },
         {
           "type": "retenir",
@@ -803,6 +803,10 @@
           "texte": "Le **fait divers** est un court article de presse qui relate un événement **réel, récent et localisé**, souvent insolite, accidentel, dramatique ou héroïque (cambriolage, incendie, sauvetage, geste d'honnêteté exceptionnel). Classé dans la rubrique *Faits divers* ou *Société*, il vise à informer avec précision tout en captivant le lecteur grâce à la règle universelle des **5 W** (ou **QQOQCP** en français)."
         },
         {
+          "type": "schema",
+          "id": "schema_une_journal"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. La règle des 5 W (QQOQCP) : ne rien oublier d'essentiel"
         },
@@ -877,10 +881,6 @@
         {
           "type": "piege",
           "texte": "**Erreurs fréquentes à éviter :**\n• Un fait divers n'est **jamais un conte imaginaire** : il rapporte des faits réels, ancrés dans un lieu et un temps vérifiables.\n• Ne confondez pas **Pourquoi ?** (la cause : *à cause d'une fuite de gaz*) et **Comment ?** (la manière : *en utilisant une échelle*).\n• N'employez pas le futur simple pour raconter des faits déjà accomplis : privilégiez le **passé composé**."
-        },
-        {
-          "type": "schema",
-          "id": "schema_une_journal"
         },
         {
           "type": "retenir",
@@ -1062,6 +1062,10 @@
           "texte": "L'**interview** est un entretien préparé au cours duquel un journaliste (l'**interviewer**) pose une série de questions à une personnalité ou à un témoin (l'**interviewé**) afin d'informer le public. Réussir une interview exige à la fois une méthode de communication respectueuse et une parfaite maîtrise de la **phrase interrogative** et des **niveaux de langue**."
         },
         {
+          "type": "schema",
+          "id": "discours_direct_indirect"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les trois étapes d'une interview réussie"
         },
@@ -1140,10 +1144,6 @@
         {
           "type": "piege",
           "texte": "**Pièges fréquents à éviter :**\n• On ne peut **jamais** répondre par *oui* ou *non* à une interrogation partielle (*« Où habitez-vous ? — Oui »* est absurde !).\n• Dans l'inversion sujet-verbe, n'oubliez jamais le **trait d'union** (*Avez-vous ?*, *Pensez-vous ?*).\n• Ne confondez pas **où** (mot interrogatif de lieu, avec accent grave) et **ou** (conjonction de choix, sans accent)."
-        },
-        {
-          "type": "schema",
-          "id": "discours_direct_indirect"
         },
         {
           "type": "retenir",
@@ -1325,6 +1325,10 @@
           "texte": "Le **texte théâtral** (ou texte dramatique), écrit par un **dramaturge**, est une œuvre littéraire unique conçue avant tout pour être **jouée sur scène** devant des spectateurs. Contrairement au roman, il ne comporte pas de narrateur extérieur : l'histoire avance uniquement grâce aux **paroles échangées** par les personnages et aux **indications scéniques** destinées à la mise en scène."
         },
         {
+          "type": "schema",
+          "id": "schema_theatre"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. L'organisation d'une pièce et les métiers du théâtre"
         },
@@ -1403,10 +1407,6 @@
         {
           "type": "piege",
           "texte": "**Erreurs fréquentes à éviter :**\n• Ne lisez **jamais** les didascalies à voix haute lors d'une mise en voix ou d'une représentation : elles indiquent ce que l'acteur doit *faire*, pas ce qu'il doit *dire*.\n• Ne confondez pas **monologue** (personnage *seul* en scène) et **tirade** (longue réplique *face à d'autres personnages*).\n• Ne confondez pas le **dramaturge** (qui écrit la pièce) et le **metteur en scène** (qui dirige les comédiens et le spectacle)."
-        },
-        {
-          "type": "schema",
-          "id": "schema_theatre"
         },
         {
           "type": "retenir",
@@ -1586,6 +1586,10 @@
           "texte": "À l'image du schéma narratif dans le récit, une pièce de théâtre suit une **structure dramatique** rigoureuse qui organise la montée de la tension puis sa résolution. De la première réplique jusqu'au tomber du rideau, cinq étapes clés — l'**exposition**, le **nœud**, les **péripéties**, le **coup de théâtre** et le **dénouement** — maintiennent en haleine la curiosité et l'émotion des spectateurs."
         },
         {
+          "type": "schema",
+          "id": "schema_theatre"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. La scène d'exposition : poser les bases de l'intrigue"
         },
@@ -1655,10 +1659,6 @@
         {
           "type": "piege",
           "texte": "**Erreurs fréquentes à éviter :**\n• Ne confondez pas la **scène d'exposition** (tout au début de la pièce) et le **dénouement** (tout à la fin).\n• Ne confondez pas une simple **péripétie** (un rebondissement parmi d'autres) et un **coup de théâtre** (un revirement brutal et totalement inattendu qui change tout).\n• L'**entracte** est une pause temporelle entre deux actes ; ce n'est pas une étape de l'intrigue."
-        },
-        {
-          "type": "schema",
-          "id": "schema_theatre"
         },
         {
           "type": "retenir",
@@ -1838,6 +1838,10 @@
           "texte": "La **voix active** et la **voix passive** permettent d'exprimer exactement le même fait en changeant le point de vue. À la voix active, le sujet **fait** l'action ; à la voix passive, le sujet **subit** l'action. Très prisée dans le discours journalistique — notamment dans les faits divers —, la voix passive met immédiatement en lumière la victime ou l'objet touché par l'événement."
         },
         {
+          "type": "schema",
+          "id": "schema_voix_passive"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Condition et mécanisme de la transformation passive"
         },
@@ -1911,10 +1915,6 @@
         {
           "type": "piege",
           "texte": "**Pièges classiques à déjouer :**\n• Ne prenez pas un passé composé actif avec *être* pour une voix passive ! Dans *« Les enfants **sont allés** au cinéma »*, le sujet fait l'action : c'est la **voix active**.\n• Ne changez jamais le temps du verbe : *« Le maire **a inauguré** la salle »* (passé composé) devient *« **a été inaugurée** »* et non *« est inaugurée »* (présent).\n• Pensez toujours à accorder le participe passé avec le **sujet passif** (jamais avec le complément d'agent)."
-        },
-        {
-          "type": "schema",
-          "id": "schema_voix_passive"
         },
         {
           "type": "retenir",
@@ -2097,6 +2097,10 @@
           "texte": "Pour rapporter les paroles ou les pensées d'une personne dans un article de journal, un fait divers ou un récit, le rédacteur dispose de deux procédés : le **discours direct**, qui cite fidèlement les paroles exactes entre guillemets, et le **discours indirect**, qui intègre ces paroles dans la phrase du narrateur sous forme de proposition subordonnée."
         },
         {
+          "type": "schema",
+          "id": "discours_direct_indirect"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Reconnaître discours direct et discours indirect"
         },
@@ -2171,10 +2175,6 @@
         {
           "type": "piege",
           "texte": "**Erreurs fréquentes à éviter :**\n• Au discours indirect, ne laissez **jamais** les guillemets, les deux-points ou le point d'interrogation à la fin de la phrase.\n• Ne confondez pas *que* (pour une phrase déclarative) et **si** (obligatoire pour une question fermée oui/non : on ne dit pas *« il demande que tu viens »*).\n• N'oubliez pas de choisir un verbe introducteur adapté : *déclarer/affirmer* pour une affirmation, *demander* pour une question, *ordonner/conseiller* pour un ordre."
-        },
-        {
-          "type": "schema",
-          "id": "discours_direct_indirect"
         },
         {
           "type": "retenir",
@@ -2354,6 +2354,10 @@
           "texte": "L'**adjectif qualificatif** précise les caractéristiques d'un nom et s'accorde avec lui en **genre** (masculin ou féminin) et en **nombre** (singulier ou pluriel). Cependant, les **adjectifs de couleur** obéissent à des règles d'orthographe particulières — très souvent évaluées en dictée et en contrôle — selon qu'ils sont simples, issus d'un nom ou composés de plusieurs mots."
         },
         {
+          "type": "schema",
+          "id": "carte_classes_mots"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. L'accord général et les adjectifs de couleur simples"
         },
@@ -2427,10 +2431,6 @@
         {
           "type": "piege",
           "texte": "**Pièges orthographiques classiques :**\n• N'ajoutez **jamais de -s** à *marron*, *orange* ou *chocolat* (*des yeux marrons* et *des tulipes oranges* sont des fautes très courantes).\n• Dans une couleur composée, n'accordez **ni le premier ni le second mot** : on écrit *des vestes **bleu marine*** (et jamais *bleues marine* ni *bleues marines*).\n• Mémorisez les 6 exceptions qui s'accordent grâce à une petite phrase : *« Des fleurs **roses** et **mauves**, des tissus **pourpres**, **écarlates**, **fauves** et **incarnats**. »*"
-        },
-        {
-          "type": "schema",
-          "id": "carte_classes_mots"
         },
         {
           "type": "retenir",

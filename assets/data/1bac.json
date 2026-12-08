@@ -15,6 +15,10 @@
           "texte": "La Boîte à Merveilles retrace la vie quotidienne d'une famille populaire dans la médina de Fès à travers les souvenirs d'enfance de Sidi Mohammed, un garçon de six ans solitaire et rêveur. Présenté comme une suite de scènes et de tableaux, le roman nous invite à parcourir trois saisons, de l'hiver à l'été, en révélant les traditions, superstitions et rituels de la société marocaine du début du XXe siècle. La boîte, contenant de menus objets hétéroclites, symbolise le refuge imaginaire de l'enfant face aux difficultés du monde réel des adultes."
         },
         {
+          "type": "schema",
+          "id": "schema_narratif"
+        },
+        {
           "type": "sous_titre",
           "texte": "Fiche de lecture"
         },
@@ -328,10 +332,6 @@
           ]
         },
         {
-          "type": "schema",
-          "id": "schema_narratif"
-        },
-        {
           "type": "retenir",
           "texte": "**Atelier — Sujets de production écrite (Type BAC)**\n\n1. **Sujet 1 :** À partir de votre lecture du roman, rédigez un paragraphe de 15 à 20 lignes montrant comment Ahmed Sefrioui utilise l'enfance comme prisme pour peindre la société marocaine du début du XXe siècle.\n\n2. **Sujet 2 :** La boîte à merveilles est décrite comme un refuge pour l'enfant. En vous appuyant sur des exemples précis tirés du roman, expliquez en quoi l'imagination est une forme d'évasion face aux difficultés du monde réel.\n\n3. **Sujet 3 :** Comparez la perception du bain maure par l'enfant et par les femmes adultes qui s'y rendent. Que révèle cette différence de point de vue sur la condition de l'enfant dans la société ?"
         }
@@ -579,6 +579,10 @@
           "texte": "L'œuvre se présente comme le journal intime d'un homme anonyme — son crime n'est jamais précisé — condamné à mort et enfermé d'abord à Bicêtre, puis à la Conciergerie. Cette absence de nom et de crime est délibérée : elle universalise le personnage et force le lecteur à l'empathie. Sur six semaines, le récit documente l'angoisse croissante du condamné : les rares visites (dont sa petite fille Marie qui ne le reconnaît plus), les interactions avec les gardiens et l'aumônier, les souvenirs douloureux, et l'attente insoutenable du bruit de la charrette qui mènera à la guillotine."
         },
         {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
           "type": "sous_titre",
           "texte": "Fiche de lecture"
         },
@@ -741,10 +745,6 @@
               "« Vivre en mourant, mourir en vivant »"
             ]
           ]
-        },
-        {
-          "type": "schema",
-          "id": "schema_argumentation"
         },
         {
           "type": "retenir",
@@ -960,6 +960,14 @@
         {
           "type": "paragraphe",
           "texte": "Pour comprendre *Antigone*, il est indispensable de connaître l'arrière-plan mythique. Œdipe, roi de Thèbes, avait tué son père Laïos sans le savoir et épousé sa propre mère Jocaste — accomplissant une prophétie qu'il avait tout fait pour fuir. Lorsque la vérité éclata, Jocaste se pendit et Œdipe se creva les yeux avant de s'exiler, guidé par sa fidèle fille Antigone. À sa mort, ses deux fils Étéocle et Polynice se disputèrent le trône de Thèbes et s'entre-tuèrent au cours d'un duel. Créon, leur oncle, accéda au pouvoir et décréta qu'Étéocle, défenseur de la cité, aurait des funérailles dignes, tandis que Polynice, considéré comme traître, serait laissé sans sépulture. C'est sur ce conflit que s'ouvre la pièce d'Anouilh."
+        },
+        {
+          "type": "schema",
+          "id": "schema_theatre"
+        },
+        {
+          "type": "schema",
+          "id": "schema_actanciel"
         },
         {
           "type": "sous_titre",
@@ -1216,14 +1224,6 @@
           ]
         },
         {
-          "type": "schema",
-          "id": "schema_theatre"
-        },
-        {
-          "type": "schema",
-          "id": "schema_actanciel"
-        },
-        {
           "type": "retenir",
           "texte": "**Atelier — Sujets de production écrite (Type BAC)**\n\n1. **Sujet 1 :** Dans *Antigone*, Anouilh oppose deux visions du monde : celle de l'idéal incarné par Antigone et celle du réalisme politique incarné par Créon. Dans un texte argumenté de 15 à 20 lignes, montrez que la pièce ne condamne pas définitivement l'un des deux personnages.\n\n2. **Sujet 2 :** Analysez la dimension politique d'*Antigone* d'Anouilh. En quoi la pièce, écrite et jouée sous l'Occupation nazie (1944), peut-elle être lue comme un acte de résistance ou comme une apologie de l'ordre établi ? Développez votre réponse en vous appuyant sur le texte.\n\n3. **Sujet 3 :** Comparez la figure de la révolte dans *Le Dernier Jour d'un Condamné* (Hugo) et dans *Antigone* (Anouilh). En quoi ces deux personnages incarnent-ils chacun à leur façon le refus de l'injustice ? Quelles différences distinguent leurs combats ?\n\n**Mot de l'auteur**\n\nCe guide pédagogique est le fruit de 48 années d'expérience au service de l'enseignement de la langue et de la littérature françaises. Il a été conçu pour accompagner les élèves de Première Baccalauréat dans leur maîtrise des trois œuvres au programme, en leur offrant des outils d'analyse rigoureux, des exercices progressifs et une initiation aux techniques de la rédaction littéraire.\n\n*— Bonne lecture et bon courage —*\n\n**CHAKIB BADRI · Professeur de Français · Première Baccalauréat**"
         }
@@ -1450,6 +1450,10 @@
           "texte": "Le discours direct consiste à rapporter les paroles ou les pensées d'un personnage exactement telles qu'elles ont été prononcées, sans aucune modification grammaticale ni filtre narratif. Omniprésent dans le roman autobiographique, le roman à thèse et le théâtre, il crée un puissant effet de réel, accélère le rythme de la scène et fait entendre la voix authentique du locuteur avec ses émotions, son niveau de langue et sa spontanéité. À l'Examen Régional de 1ère Année Baccalauréat, savoir identifier ses marques, justifier son effet stylistique et le rédiger sans faute de ponctuation constitue un atout décisif aussi bien en compréhension qu'en production écrite."
         },
         {
+          "type": "schema",
+          "id": "discours_direct_indirect"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les marques formelles et la ponctuation du discours direct"
         },
@@ -1552,10 +1556,6 @@
         {
           "type": "piege",
           "texte": "Pièges classiques à éviter le jour de l'Examen Régional :\n1. Oublier l'inversion du sujet en proposition incise : on écrit « Viens ici, ordonna Créon » ou « Viens ici, ordonna-t-il » — jamais « Viens ici, Créon ordonna » ni « ordonna-il » (pensez au « -t- » euphonique entre une voyelle finale et « il / elle / on » : demanda-t-elle).\n2. Mélanger discours direct et subordonnée en « que » : n'écrivez jamais Il déclare que : « Je viendrai », mais Il déclare : « Je viendrai ».\n3. Mettre une majuscule au verbe introducteur après « ? » ou « ! » : on écrit « Où vas-tu ? » demanda-t-il (et non « Demanda-t-il »).\n4. Modifier les temps ou les pronoms par réflexe : au discours direct, même si le verbe introducteur est au passé simple (« annonça »), les paroles entre guillemets restent exactement au temps prononcé par le personnage."
-        },
-        {
-          "type": "schema",
-          "id": "discours_direct_indirect"
         },
         {
           "type": "retenir",
@@ -1691,6 +1691,10 @@
           "texte": "Le discours indirect consiste à intégrer les paroles ou les pensées d'un personnage directement dans la phrase du narrateur au moyen d'une proposition subordonnée complétive, interrogative indirecte ou infinitive. Contrairement au discours direct, il efface les guillemets, les deux-points, les tirets et la ponctuation expressive (? / !) pour fondre la parole dans la continuité fluide du récit. En 1ère Année Baccalauréat, la transposition du discours direct au discours indirect constitue l'un des exercices de langue les plus fréquents à l'Examen Régional : elle exige une maîtrise simultanée des subordonnants, des pronoms, de la concordance des temps et des repères spatio-temporels."
         },
         {
+          "type": "schema",
+          "id": "discours_direct_indirect"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les mots subordonnants selon le type de phrase d'origine"
         },
@@ -1811,10 +1815,6 @@
               "Là / Là-bas"
             ]
           ]
-        },
-        {
-          "type": "schema",
-          "id": "discours_direct_indirect"
         },
         {
           "type": "exemple",
@@ -2033,6 +2033,10 @@
           "texte": "Les figures d'analogie établissent un rapprochement imagé entre deux réalités distinctes qui partagent un ou plusieurs points communs, afin de faire voir, ressentir ou comprendre une idée de manière saisissante. Omniprésentes dans les trois œuvres au programme de 1ère Année Baccalauréat — de la prose poétique de *La Boîte à Merveilles* aux visions hallucinées du *Dernier Jour d'un Condamné* jusqu'aux répliques tranchantes d'*Antigone* —, elles constituent l'un des piliers des questions de langue et de style à l'Examen Régional. Maîtriser leur identification précise et surtout leur effet stylistique est indispensable pour décrocher la totalité des points."
         },
         {
+          "type": "schema",
+          "id": "cartes_figures_style"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les cinq figures d'analogie essentielles"
         },
@@ -2074,10 +2078,6 @@
               "« La Justice tient une balance d'une main et un glaive de l'autre. »"
             ]
           ]
-        },
-        {
-          "type": "schema",
-          "id": "cartes_figures_style"
         },
         {
           "type": "sous_titre",
@@ -2260,6 +2260,10 @@
           "texte": "Les figures d'insistance et d'amplification constituent les armes privilégiées de l'émotion et de la persuasion. Elles servent à mettre en relief une idée capitale, à marteler une obsession ou à porter un sentiment jusqu'à son paroxysme grâce à la répétition structurée, à l'accumulation ou à l'exagération. Dans le programme de 1ère Année Baccalauréat, ces procédés sont au cœur des textes les plus intenses : les cris d'angoisse du narrateur de Victor Hugo dans *Le Dernier Jour d'un Condamné*, les répliques enflammées d'*Antigone* chez Jean Anouilh et les visions amplifiées de l'enfance dans *La Boîte à Merveilles* d'Ahmed Sefrioui."
         },
         {
+          "type": "schema",
+          "id": "cartes_figures_style"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Tableau des cinq figures d'insistance et d'amplification"
         },
@@ -2353,10 +2357,6 @@
         {
           "type": "piege",
           "texte": "Quatre pièges classiques à éviter le jour de l'Examen Régional :\n1. Confondre anaphore et épiphore : retenez un repère simple — Ana-phore = Avant (au DÉBUT des segments) ; Épi-phore = à la FIN.\n2. Confondre accumulation et gradation : toute gradation est une énumération, mais elle exige un ORDRE d'intensité croissant ou décroissant (ex. : « Va, cours, vole et nous venge »). S'il n'y a aucune progression logique d'intensité, il s'agit d'une accumulation.\n3. Confondre simple répétition maladroite et anaphore : l'anaphore est une répétition volontaire et symétrique en tête de propositions successives.\n4. Confondre hyperbole et métaphore : une hyperbole peut contenir une métaphore (« un océan de larmes »), mais son mécanisme premier est l'exagération démesurée."
-        },
-        {
-          "type": "schema",
-          "id": "cartes_figures_style"
         },
         {
           "type": "retenir",
@@ -2499,6 +2499,10 @@
           "texte": "Les figures d'opposition et d'atténuation comptent parmi les procédés les plus subtils de la langue littéraire. Les premières mettent en tension des réalités contraires pour cristalliser un dilemme moral, un conflit tragique ou un contraste frappant ; les secondes jouent sur la retenue, le non-dit et l'implicite pour adoucir une vérité brutale, suggérer beaucoup plus qu'on ne dit ou critiquer avec finesse. En 1ère Année Baccalauréat, leur maîtrise est cruciale pour décrypter l'affrontement idéologique d'*Antigone*, l'ironie mordante de Victor Hugo dans *Le Dernier Jour d'un Condamné* et la pudeur des coutumes dans *La Boîte à Merveilles*."
         },
         {
+          "type": "schema",
+          "id": "cartes_figures_style"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Tableau des sept figures d'opposition et d'atténuation"
         },
@@ -2598,10 +2602,6 @@
         {
           "type": "piege",
           "texte": "Quatre pièges majeurs à éviter le jour de l'Examen Régional :\n1. Confondre antithèse et oxymore : dans l'oxymore, les deux contraires sont COLLÉS dans le même groupe grammatical (« soleil noir », « obscure clarté ») ; dans l'antithèse, ils sont séparés dans la phrase (« le jour éclaire, la nuit cache »).\n2. Confondre litote et euphémisme : posez-vous la question de l'intention ! L'euphémisme ADOUCIT pour ne pas choquer (« il nous a quittés ») ; la litote RENFORCE en feignant d'atténuer (« il n'est pas bête » = il est très intelligent).\n3. Prendre l'ironie au premier degré : à l'examen, un lecteur inattentif peut se tromper complètement sur la thèse de l'auteur s'il ne repère pas l'antiphrase ironique.\n4. Confondre parallélisme (AB / AB) et chiasme (AB / BA) : vérifiez toujours que l'ordre des termes s'inverse dans la seconde moitié."
-        },
-        {
-          "type": "schema",
-          "id": "cartes_figures_style"
         },
         {
           "type": "retenir",
@@ -2737,6 +2737,10 @@
           "texte": "Le texte argumentatif a pour finalité de défendre un point de vue sur un sujet controversé afin de convaincre (en faisant appel à la raison et à la logique) ou de persuader (en touchant les sentiments, les valeurs et l'imagination) un destinataire. En 1ère Année Baccalauréat, sa maîtrise constitue l'enjeu central de l'Examen Régional : non seulement elle conditionne la réussite de la production écrite — notée sur 10 points sur 20 —, mais elle éclaire également la lecture des œuvres engagées et problématiques du programme, notamment le plaidoyer abolitionniste de Victor Hugo dans *Le Dernier Jour d'un Condamné* et le débat philosophique entre Créon et Antigone chez Jean Anouilh."
         },
         {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les cinq composantes structurelles d'un texte argumentatif"
         },
@@ -2830,10 +2834,6 @@
         {
           "type": "piege",
           "texte": "Quatre pièges majeurs à éviter le jour de l'Examen Régional :\n1. Confondre le THÈME et la THÈSE : le thème est le sujet général (un groupe nominal sans prise de position : « la peine de mort », « la lecture »), alors que la thèse est une phrase complète exprimant un point de vue précis (« La peine de mort est une pratique inhumaine qu'il faut abolir »).\n2. Donner un exemple sans argument : un exemple concret illustre une idée générale mais ne la démontre pas à lui seul ; énoncez toujours l'argument avant d'introduire l'exemple.\n3. Ignorer la contre-thèse : mentionner brièvement l'avis adverse (« Certes, certains pensent que... ») avant de le réfuter (« Toutefois... ») prouve votre maturité intellectuelle et renforce votre propre thèse.\n4. Employer un ton agressif ou familier : une copie de Baccalauréat exige un registre courant ou soutenu, nuancé et rigoureux."
-        },
-        {
-          "type": "schema",
-          "id": "schema_argumentation"
         },
         {
           "type": "retenir",
@@ -2953,6 +2953,10 @@
           "texte": "Pour bâtir une démonstration solide et résister aux objections, il ne suffit pas d'accumuler des affirmations personnelles : encore faut-il choisir et combiner des types d'arguments variés, rigoureux et adaptés au sujet traité. À l'Examen Régional de 1ère Année Baccalauréat, connaître la typologie des arguments sert un double objectif : d'une part, analyser avec précision les procédés de persuasion employés dans un extrait argumentatif ou théâtral (*Antigone*, *Le Dernier Jour d'un Condamné*) ; d'autre part, enrichir sa propre production écrite en évitant les raisonnements faibles ou fallacieux."
         },
         {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les six grands types d'arguments à maîtriser"
         },
@@ -3051,10 +3055,6 @@
         {
           "type": "piege",
           "texte": "Quatre pièges classiques à éviter à l'Examen Régional :\n1. Employer un argument ad hominem dans sa propre production écrite : sachez l'identifier dans un texte support, mais ne l'utilisez JAMAIS pour convaincre votre correcteur — attaquez toujours les idées, jamais les personnes.\n2. Citer une autorité hors sujet ou inventer une fausse citation : un argument d'autorité ne vaut que si la source est reconnue dans le domaine concerné (un écrivain sur la littérature, l'UNESCO sur l'éducation, un médecin sur la santé).\n3. Confondre argument analogique et simple comparaison décorative : l'analogie sert à PROUVER ou éclairer une logique, pas seulement à embellir une phrase.\n4. Aligner trois fois le même argument reformulé différemment : variez réellement les angles (social, moral, psychologique, économique) et les types d'arguments."
-        },
-        {
-          "type": "schema",
-          "id": "schema_argumentation"
         },
         {
           "type": "retenir",
@@ -3185,6 +3185,10 @@
           "texte": "Les connecteurs logiques — également appelés articulateurs logiques ou mots de liaison — sont les charnières invisibles qui assurent la cohésion d'un texte et rendent explicites les relations de sens entre les phrases et les paragraphes : cause, conséquence, opposition, concession, but, addition, illustration ou conclusion. Sans eux, une copie ressemble à une simple juxtaposition d'idées décousues ; employés avec justesse et variété, ils révèlent une pensée claire, nuancée et rigoureuse. À l'Examen Régional de 1ère Bac, leur maîtrise pèse directement sur la note de langue et sur le critère de cohérence textuelle de la production écrite."
         },
         {
+          "type": "schema",
+          "id": "roue_circonstancielles"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Tableau complet des 11 relations logiques"
         },
@@ -3304,10 +3308,6 @@
         {
           "type": "piege",
           "texte": "Quatre fautes de grammaire très sanctionnées à l'Examen Régional :\n1. Écrire « malgré que + verbe » : « Malgré » est une préposition toujours suivie d'un NOM (« malgré la pluie », « malgré son jeune âge »). Devant un verbe conjugué, utilisez « bien que » ou « quoique » + SUBJONCTIF.\n2. Oublier le subjonctif après « bien que », « quoique », « afin que », « pour que », « de peur que » : on écrit « bien qu'il SOIT innocent » (et jamais « bien qu'il est innocent »).\n3. Confondre « grâce à » et « à cause de » : « grâce à » introduit une cause POSITIVE (« grâce à son courage ») ; « à cause de » introduit une cause NÉGATIVE (« à cause de la tempête »).\n4. Placer « car » en début de phrase ou accumuler deux connecteurs redondants (« mais cependant », « car en effet ») : utilisez « Comme » ou « Puisque » en tête de phrase, et un seul connecteur à la fois."
-        },
-        {
-          "type": "schema",
-          "id": "roue_circonstancielles"
         },
         {
           "type": "retenir",
@@ -3451,6 +3451,10 @@
           "texte": "Le texte théâtral se distingue fondamentalement du roman et de la poésie par sa double nature : il est écrit pour être lu sur la page, mais avant tout conçu pour être incarné sur une scène, par des comédiens en chair et en os, devant un public assemblé. Absence de narrateur omniscient, primauté absolue de la parole en acte et principe de la **double énonciation** — chaque réplique prononcée par un personnage s'adresse simultanément à son interlocuteur sur scène et aux spectateurs dans la salle — font du théâtre un art vivant de la tension et du regard. En 1ère Année Baccalauréat, la maîtrise de ses caractéristiques formelles est indispensable pour étudier *Antigone* de Jean Anouilh."
         },
         {
+          "type": "schema",
+          "id": "schema_theatre"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les huit composantes essentielles du texte théâtral"
         },
@@ -3546,10 +3550,6 @@
         {
           "type": "piege",
           "texte": "Quatre pièges classiques à éviter le jour de l'Examen Régional :\n1. Confondre monologue et aparté : dans le monologue, le personnage est SEUL sur scène et exprime ses pensées à voix haute ; dans l'aparté, d'autres personnages sont PRÉSENTS sur scène mais, par convention, seul le public entend la réplique.\n2. Confondre tirade et monologue : une tirade est simplement une longue réplique adressée à un interlocuteur présent (ex. : la tirade de Créon à Antigone), alors que le monologue suppose la solitude sur scène.\n3. Prendre une didascalie pour une parole prononcée : les indications en italique ou entre parenthèses appartiennent à la voix de l'auteur et guident le jeu scénique ; elles ne sont jamais dites par les comédiens.\n4. Dire qu'*Antigone* d'Anouilh comporte cinq actes : contrairement à la tragédie classique, la pièce d'Anouilh est d'un seul tenant, sans découpage en actes ni en scènes."
-        },
-        {
-          "type": "schema",
-          "id": "schema_theatre"
         },
         {
           "type": "retenir",
@@ -3690,6 +3690,10 @@
           "texte": "Depuis les amphithéâtres de la Grèce antique jusqu'aux scènes expérimentales du XXe siècle, l'art théâtral s'est ramifié en plusieurs genres majeurs, chacun porteur d'une vision singulière du monde et de l'homme. Chaque genre obéit à des codes précis concernant le statut du héros, la nature du conflit, le niveau de langue, l'issue de l'intrigue et l'effet recherché sur le spectateur : inspirer la terreur et la pitié, corriger les mœurs par le rire, mêler le sublime au grotesque ou exposer le vertige du non-sens. En 1ère Année Baccalauréat, savoir situer *Antigone* de Jean Anouilh au carrefour de la tragédie antique et de la tragédie moderne est un savoir fondamental."
         },
         {
+          "type": "schema",
+          "id": "schema_theatre"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Panorama des principaux genres théâtraux"
         },
@@ -3779,10 +3783,6 @@
         {
           "type": "piege",
           "texte": "Quatre pièges classiques à éviter le jour de l'Examen Régional :\n1. Confondre tragédie classique et tragédie moderne : dans *Antigone* d'Anouilh (1944), les codes tragiques (fatalité, mort annoncée, chœur) coexistent avec des anachronismes, la prose et un langage parfois familier (les gardes jouant aux cartes, le café).\n2. Confondre drame romantique et tragédie : la tragédie classique impose la séparation des genres, les vers et les trois unités ; le drame romantique (Hugo, *Hernani*) rejette explicitement ces règles et mêle le tragique et le comique.\n3. Réduire la comédie au seul divertissement : la grande comédie (Molière) comporte presque toujours une critique sociale et morale acerbe des vices humains.\n4. Confondre « drame » au sens courant (« un événement triste ») et « drame » comme genre théâtral précis (drame bourgeois ou drame romantique)."
-        },
-        {
-          "type": "schema",
-          "id": "schema_theatre"
         },
         {
           "type": "retenir",
@@ -3930,6 +3930,10 @@
           "texte": "Le conflit dramatique constitue le cœur battant de toute œuvre théâtrale : sans opposition, il n'y a ni tension, ni progression de l'action, ni véritable enjeu pour le spectateur. Au théâtre, l'intrigue ne progresse pas grâce aux explications d'un narrateur, mais par le choc direct de volontés, de passions, d'intérêts ou de systèmes de valeurs inconciliables. Dans Antigone de Jean Anouilh (1944), œuvre majeure du programme de Première Baccalauréat, le conflit oppose la loi morale et sacrée incarnée par Antigone à la loi politique et à la raison d'État défendues par Créon — deux positions cohérentes et défendables, ce qui confère à la pièce toute sa grandeur tragique."
         },
         {
+          "type": "schema",
+          "id": "schema_theatre"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Qu'est-ce qu'un conflit dramatique irréductible ?"
         },
@@ -4052,10 +4056,6 @@
         {
           "type": "piege",
           "texte": "Pièges classiques à l'Examen Régional :\n1. La lecture manichéenne : ne réduisez jamais Créon à un simple tyran cruel ni Antigone à une victime passive. La tragédie naît précisément du choc de deux légitimités défendables mais incompatibles.\n2. Confondre « conflit dramatique » et « simple dispute » : une querelle passagère qui se règle par des excuses n'est pas un conflit tragique ; montrez toujours pourquoi le compromis est impossible.\n3. Oublier les indices formels : en analyse d'extrait théâtral, citez toujours le rythme des répliques (stichomythie, tirade), les didascalies et les oppositions lexicales pour prouver la tension.\n4. Confondre conflit extérieur et conflit intérieur : un dilemme dans la conscience d'un seul personnage (comme Hémon) est un conflit intérieur, distinct de l'affrontement direct entre deux adversaires."
-        },
-        {
-          "type": "schema",
-          "id": "schema_theatre"
         },
         {
           "type": "retenir",
@@ -4204,6 +4204,10 @@
           "texte": "Une production écrite réussie à l'Examen Régional ne relève jamais du hasard ni de l'inspiration soudaine : elle est le fruit d'une méthode rigoureuse en cinq étapes successives. De nombreux candidats perdent des points précieux non par manque d'idées, mais parce qu'ils se précipitent sur leur copie sans analyser la consigne, sans bâtir de plan équilibré ou sans relire leur texte. Maîtriser cette procédure complète vous permet de sécuriser la structure, d'éviter le hors-sujet, de développer suffisamment vos paragraphes (25 à 35 lignes minimum) et de présenter au correcteur une copie claire, cohérente et convaincante."
         },
         {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Vue d'ensemble : les 5 étapes incontournables"
         },
@@ -4330,10 +4334,6 @@
         {
           "type": "piege",
           "texte": "Les quatre erreurs les plus sanctionnées le jour de l'examen :\n1. Commencer à rédiger immédiatement sans analyser les mots-clés ni bâtir de plan au brouillon, ce qui mène presque toujours au hors-sujet ou à la panne sèche au bout de dix lignes.\n2. Rédiger un seul bloc compact de trente lignes sans alinéas ni paragraphes : même avec de bonnes idées, une copie illisible est lourdement pénalisée sur la cohérence.\n3. Citer un exemple littéraire sans l'analyser (« On voit cela dans Antigone ») : un exemple non analysé ne démontre rien.\n4. Négliger la double relecture finale (fond puis forme) par manque de gestion du temps, laissant passer des fautes d'accord élémentaires qui auraient pu être corrigées en cinq minutes."
-        },
-        {
-          "type": "schema",
-          "id": "schema_argumentation"
         },
         {
           "type": "retenir",
@@ -4481,6 +4481,10 @@
           "texte": "Un texte riche ne se résume jamais à un texte artificiellement long rempli de répétitions ou de phrases creuses. La véritable richesse d'une production écrite de Première Baccalauréat provient de trois leviers complémentaires : la précision du vocabulaire soutenu, la variété des connecteurs logiques et la maîtrise des structures syntaxiques. Lorsque vous développez vos nuances, que vous remplacez les mots passe-partout par des termes exacts et que vous analysez véritablement vos exemples, votre copie gagne naturellement en profondeur, en élégance et en longueur."
         },
         {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Substituts pour ne jamais répéter « mais »"
         },
@@ -4601,10 +4605,6 @@
         {
           "type": "piege",
           "texte": "Pièges classiques à éviter lors de l'enrichissement stylistique :\n1. Oublier la construction grammaticale du substitut choisi : on écrit « recourir à des arguments », « s'appuyer sur un exemple », « témoigner d'une injustice », mais « mobiliser des arguments » (COD direct). Une erreur de préposition annule l'effet du mot soutenu.\n2. Empiler des mots rares sans maîtriser leur sens exact : un terme courant employé avec justesse vaut toujours mieux qu'un mot savant utilisé à contresens.\n3. Faire du « remplissage » (répéter la même idée avec trois synonymes différents) : allonger un texte signifie approfondir l'explication et l'analyse, non diluer la pensée.\n4. Confondre la nuance logique des connecteurs : n'utilisez pas « par conséquent » (conséquence) à la place de « cependant » (opposition) ni « en effet » (explication) à la place de « en revanche » (opposition)."
-        },
-        {
-          "type": "schema",
-          "id": "schema_argumentation"
         },
         {
           "type": "retenir",
@@ -4790,6 +4790,10 @@
           "texte": "Cette leçon met en pratique l'ensemble des règles méthodologiques et stylistiques des leçons 12 et 13 à travers un modèle intégral de production écrite commenté étape par étape, suivi de 20 sujets classés en cinq grands thèmes pour vous entraîner dans les conditions du Baccalauréat."
         },
         {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
           "type": "sous_titre",
           "texte": "Modèle commenté — Sujet : « La littérature peut-elle changer le monde ? »"
         },
@@ -4808,10 +4812,6 @@
         {
           "type": "exemple",
           "texte": "CONCLUSION\n[Réponse à la problématique] Au terme de cette réflexion, force est de constater que la littérature ne change pas le monde par décret, mais par infiltration — en modifiant imperceptiblement la façon dont les hommes perçoivent leur condition. [Bilan] Si elle ne remplace pas l'action politique ou sociale, elle la prépare, l'inspire et lui donne ses mots. [Ouverture] Cette réflexion nous conduit à nous demander si, à l'ère du numérique et des réseaux sociaux, la littérature conserve encore ce rôle privilégié — ou si de nouvelles formes d'écriture prennent désormais le relais."
-        },
-        {
-          "type": "schema",
-          "id": "schema_argumentation"
         },
         {
           "type": "retenir",
@@ -5347,6 +5347,10 @@
           "texte": "Dans tout texte argumentatif — qu'il s'agisse d'un essai, d'un plaidoyer, d'une tirade théâtrale ou d'un roman engagé —, l'énonciateur cherche à faire adhérer son destinataire à une thèse ou à le dissuader d'adhérer à une thèse adverse. Pour atteindre cet objectif, la rhétorique classique distingue deux grandes stratégies complémentaires : convaincre, qui s'adresse à la raison et à l'intelligence critique, et persuader, qui mobilise la sensibilité, les émotions et l'imagination. Savoir distinguer, analyser et combiner ces deux démarches est indispensable à l'Examen Régional de 1ère Bac."
         },
         {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Tableau comparatif : convaincre vs persuader"
         },
@@ -5459,10 +5463,6 @@
         {
           "type": "piege",
           "texte": "Pièges classiques à l'Examen Régional :\n1. Penser que convaincre et persuader s'excluent mutuellement : au contraire, les plus grands textes argumentatifs (comme Le Dernier Jour d'un Condamné de Victor Hugo) associent la solidité logique et la force émotionnelle.\n2. Rédiger une dissertation purement émotionnelle (remplie de points d'exclamation et de grands sentiments sans preuves ni exemples précis) : en dissertation, appuyez-vous d'abord sur la raison.\n3. Confondre « persuader » et « mentir » : la persuasion n'est pas forcément malhonnête ; elle devient problématique seulement lorsqu'elle manipule le public en cachant les faits.\n4. Oublier de citer les procédés : en compréhension de texte, prouvez toujours la conviction par les connecteurs/faits et la persuasion par les figures de style, la ponctuation ou le lexique affectif."
-        },
-        {
-          "type": "schema",
-          "id": "schema_argumentation"
         },
         {
           "type": "retenir",
@@ -5876,6 +5876,10 @@
           "texte": "La dissertation — ou texte argumentatif structuré — est l'exercice roi de la production écrite en Première Baccalauréat. Elle invite le candidat à réfléchir méthodiquement à une question littéraire, morale ou de société, à confronter plusieurs points de vue à l'aide d'arguments organisés et d'exemples précis, puis à formuler une réponse personnelle, nuancée et convaincante. Loin d'être un simple étalage de connaissances, la dissertation évalue avant tout votre capacité à problématiser, à structurer une pensée logique et à écrire dans une langue claire et soutenue."
         },
         {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Structure et proportions d'une dissertation équilibrée"
         },
@@ -5998,10 +6002,6 @@
         {
           "type": "piege",
           "texte": "Les quatre défauts les plus sanctionnés en dissertation à l'Examen Régional :\n1. Le hors-sujet : faute d'avoir analysé chaque mot-clé de l'énoncé, le candidat récite un cours ou un plan tout fait qui ne correspond pas à la question exacte.\n2. Le plan déséquilibré : une thèse très longue (20 lignes) suivie d'une antithèse expédiée en 3 lignes, ou un devoir sans paragraphes distincts.\n3. La liste d'idées abstraites sans exemples concrets, ou au contraire le résumé d'une œuvre entière à la place d'un exemple ciblé et analysé.\n4. Répondre à la problématique dès l'introduction ou ajouter un nouvel argument inédit dans la conclusion."
-        },
-        {
-          "type": "schema",
-          "id": "schema_argumentation"
         },
         {
           "type": "retenir",
@@ -6138,6 +6138,10 @@
           "texte": "La tonalité littéraire — également appelée registre littéraire — désigne l'effet émotionnel, esthétique ou intellectuel qu'un texte produit sur son lecteur ou son spectateur. Contrairement au genre (roman, théâtre, poésie), qui relève de la forme globale de l'œuvre, une même tonalité peut traverser tous les genres et plusieurs tonalités peuvent coexister au sein d'un même extrait. À l'Examen Régional de 1ère Bac, identifier avec justesse la tonalité dominante d'un passage et la justifier par des procédés précis est une question quasi systématique."
         },
         {
+          "type": "schema",
+          "id": "cartes_figures_style"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les six tonalités incontournables en 1ère Bac"
         },
@@ -6260,10 +6264,6 @@
         {
           "type": "piege",
           "texte": "Pièges classiques à l'Examen Régional :\n1. Confondre « tonalité / registre littéraire » (tragique, pathétique, lyrique, ironique, épique, polémique) et « registre de langue » (familier, courant, soutenu).\n2. Confondre tragique et pathétique : vérifiez toujours s'il y a fatalité et destin inéluctable (tragique) ou mise en scène de la souffrance pour éveiller la pitié (pathétique).\n3. Croire qu'un texte ne comporte qu'une seule tonalité : un passage du Dernier Jour d'un Condamné peut parfaitement associer pathétique et polémique, ou pathétique et ironique.\n4. Nommer la tonalité sans citer le texte : une réponse sèche (« La tonalité est pathétique ») ne rapporte qu'une fraction des points si elle n'est pas justifiée par des citations et procédés précis."
-        },
-        {
-          "type": "schema",
-          "id": "cartes_figures_style"
         },
         {
           "type": "retenir",
@@ -7410,6 +7410,10 @@
           "texte": "Observer des modèles rédigés au niveau attendu à l'examen est le moyen le plus sûr de comprendre comment s'articulent une idée directrice, un argument, un exemple littéraire analysé et une conclusion partielle. Cette leçon présente trois paragraphes modèles (thèse, antithèse, synthèse) ainsi que deux plans détaillés complets sur des sujets classiques du Baccalauréat."
         },
         {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
           "type": "sous_titre",
           "texte": "Modèles de paragraphes argumentés — Type BAC"
         },
@@ -7472,10 +7476,6 @@
         {
           "type": "paragraphe",
           "texte": "**CONCLUSION**\n- Réponse nuancée : la liberté absolue est une illusion ; la vraie liberté est le choix conscient de ses engagements dans un cadre\n- Ouverture : Sartre — « l'homme est condamné à être libre »"
-        },
-        {
-          "type": "schema",
-          "id": "schema_argumentation"
         },
         {
           "type": "retenir",

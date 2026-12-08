@@ -15,6 +15,10 @@
           "texte": "Dans la réalité littéraire comme dans la presse, un texte relève rarement d'un seul type à l'état pur : il se caractérise par une **dominante textuelle** (sa visée globale) dans laquelle s'insèrent des séquences secondaires. Maîtriser la **typologie textuelle** dès le Tronc Commun permet d'identifier avec précision l'intention de l'auteur, de repérer l'organisation interne d'un extrait et d'adapter sa propre écriture aux consignes de production écrite."
         },
         {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les cinq grands types de textes et leurs indices linguistiques"
         },
@@ -88,10 +92,6 @@
         {
           "type": "piege",
           "texte": "**Piège fréquent au lycée :** Ne confondez pas le **texte explicatif** et le **texte argumentatif**. L'explicatif répond à la question *« Comment / pourquoi ce phénomène existe-t-il ? »* sur un ton neutre et objectif (ex. : la photosynthèse dans un manuel). L'argumentatif répond à une question controversée en prenant parti (*« Pour ou contre ? »*) avec une thèse défendue contre d'autres opinions. De même, ne confondez pas *genre* (nouvelle, fable) et *type* (narratif, argumentatif)."
-        },
-        {
-          "type": "schema",
-          "id": "schema_argumentation"
         },
         {
           "type": "retenir",
@@ -272,6 +272,10 @@
           "texte": "Né au XIXe siècle en réaction contre l'idéalisme et les élans passionnés du romantisme, le **réalisme** ambitionne de peindre la société telle qu'elle est, sans embellissement, dans ses aspects les plus quotidiens comme les plus cruels. Disciple de Gustave Flaubert, **Guy de Maupassant** (1850-1893) porte à sa perfection la **nouvelle réaliste** : un récit bref, resserré autour d'un fait unique, qui éclaire les travers de la paysannerie normande et de la bourgeoisie."
         },
         {
+          "type": "schema",
+          "id": "schema_narratif"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les lois de la nouvelle réaliste et l'effet de réel"
         },
@@ -345,10 +349,6 @@
         {
           "type": "piege",
           "texte": "**Piège fréquent à l'examen :** Ne dites jamais que Maupassant « raconte une histoire vraie » au sens journalistique : une nouvelle réaliste reste une **fiction**, mais construite pour paraître *vraisemblable* grâce à l'effet de réel. Attention aussi à ne pas confondre les deux familles dans *Aux champs* : ce sont les **Vallin** qui vendent Jean, et les **Tuvache** qui refusent et subissent la colère de Charlot."
-        },
-        {
-          "type": "schema",
-          "id": "schema_narratif"
         },
         {
           "type": "retenir",
@@ -531,6 +531,14 @@
           "texte": "Développée au XIXe siècle en marge du romantisme, la **nouvelle fantastique** fait vaciller les certitudes de la raison en introduisant un événement inexplicable au cœur d'un univers parfaitement réel et quotidien. Contrairement au conte de fées où la magie va de soi, le fantastique repose sur le trouble, l'angoisse et l'impossibilité de trancher entre une explication logique et une intervention surnaturelle."
         },
         {
+          "type": "schema",
+          "id": "schema_narratif"
+        },
+        {
+          "type": "schema",
+          "id": "schema_actanciel"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. La définition de Tzvetan Todorov : fantastique, étrange et merveilleux"
         },
@@ -599,14 +607,6 @@
         {
           "type": "piege",
           "texte": "**Piège fréquent :** Ne confondez pas **fantastique** et **merveilleux** (ou *fantasy*). Si un dragon parle dans un conte de Perrault ou dans un univers magique sans étonner personne, c'est du **merveilleux**. Pour qu'il y ait **fantastique**, il faut que le surnaturel fasse *scandale* dans un monde réel et suscite l'**hésitation**."
-        },
-        {
-          "type": "schema",
-          "id": "schema_narratif"
-        },
-        {
-          "type": "schema",
-          "id": "schema_actanciel"
         },
         {
           "type": "retenir",
@@ -790,6 +790,10 @@
           "texte": "Créée en 1670 devant la cour de Louis XIV au château de Chambord, *Le Bourgeois gentilhomme* est une **comédie-ballet** en cinq actes écrite par **Molière** (Jean-Baptiste Poquelin) sur une musique de **Jean-Baptiste Lully**. Mêlant théâtre parlé, chant et danse, cette pièce magistrale illustre la devise latine de la comédie classique : **« Castigat ridendo mores »**, c'est-à-dire *corriger les mœurs par le rire*."
         },
         {
+          "type": "schema",
+          "id": "schema_theatre"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Intrigue, personnages et satire sociale"
         },
@@ -867,10 +871,6 @@
         {
           "type": "piege",
           "texte": "**Piège fréquent :** Ne confondez pas **didascalies** et **répliques** (les didascalies ne sont jamais prononcées par les comédiens), ni **monologue** (le personnage est seul sur scène) et **aparté** (d'autres personnages sont présents mais ne sont pas censés entendre)."
-        },
-        {
-          "type": "schema",
-          "id": "schema_theatre"
         },
         {
           "type": "retenir",
@@ -1048,6 +1048,10 @@
           "texte": "Dans le récit littéraire au passé, l'**imparfait** et le **passé simple** forment un couple indissociable qui structure la perspective narrative. À la manière d'un metteur en scène au cinéma, l'écrivain emploie l'imparfait pour installer le décor et la durée en **arrière-plan**, puis fait surgir le passé simple pour projeter au **premier plan** les événements décisifs qui font progresser l'intrigue."
         },
         {
+          "type": "schema",
+          "id": "frise_temps"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Opposition aspectuelle : arrière-plan (imparfait) et premier plan (passé simple)"
         },
@@ -1102,10 +1106,6 @@
         {
           "type": "piege",
           "texte": "**Pièges orthographiques majeurs au passé simple :**\n1. **Jamais d'accent circonflexe à la 3e personne du singulier** de l'indicatif : on écrit *il prit, il fut, il voulut* (l'accent circonflexe *qu'il prît, qu'il fût* appartient au subjonctif imparfait !).\n2. À la 1re personne du singulier des verbes du 1er groupe, ne confondez pas le passé simple (**je parlai**, sans *-s*) avec l'imparfait (**je parlais**, avec *-s*)."
-        },
-        {
-          "type": "schema",
-          "id": "frise_temps"
         },
         {
           "type": "retenir",
@@ -1284,6 +1284,10 @@
           "texte": "Tout texte est le produit d'un acte individuel de parole appelé **énonciation** : un **locuteur** (ou énonciateur) s'adresse à un **destinataire** (ou interlocuteur) dans un lieu et à un moment précis. Analyser l'énonciation et la **modalisation**, c'est repérer si l'auteur s'efface derrière une apparente neutralité ou s'il laisse transparaître son jugement, ses émotions et son degré de certitude."
         },
         {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Énoncé ancré et énoncé coupé de la situation d'énonciation"
         },
@@ -1357,10 +1361,6 @@
         {
           "type": "piege",
           "texte": "**Piège fréquent :** Ne croyez pas que la présence du pronom *« je »* soit indispensable pour qu'un texte soit subjectif. Un article écrit à la 3e personne peut être violemment modalisé par ses adjectifs (*déplorable, remarquable*), ses guillemets de distance ou son conditionnel de doute."
-        },
-        {
-          "type": "schema",
-          "id": "schema_argumentation"
         },
         {
           "type": "retenir",
@@ -1545,6 +1545,10 @@
           "texte": "Tout message humain ne se limite pas à ce qui est écrit ou prononcé littéralement. Derrière le niveau **explicite** (le sens clair, formulé noir sur blanc) se cache souvent un niveau **implicite**, que le lecteur ou l'auditeur doit reconstruire par déduction. En linguistique comme en analyse littéraire, on distingue deux mécanismes majeurs de l'implicite : le **présupposé** et le **sous-entendu**."
         },
         {
+          "type": "schema",
+          "id": "cartes_figures_style"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Explicite, présupposé et sous-entendu : définitions et fonctionnement"
         },
@@ -1613,10 +1617,6 @@
         {
           "type": "piege",
           "texte": "**Piège fréquent à l'examen :** Ne confondez pas présupposé et sous-entendu ! Appliquez toujours le **test de la négation** au brouillon : si l'information implicite disparaît ou peut être reniée, c'est un **sous-entendu** ; si elle reste immuablement vraie grâce à un mot précis (*encore, continuer, cesser*), c'est un **présupposé**."
-        },
-        {
-          "type": "schema",
-          "id": "cartes_figures_style"
         },
         {
           "type": "retenir",
@@ -1795,6 +1795,14 @@
           "texte": "Alors qu'une phrase simple ne comporte qu'un seul verbe conjugué (une seule proposition indépendante), une **phrase complexe** réunit au moins deux verbes conjugués, donc plusieurs propositions. Maîtriser l'architecture de la phrase complexe permet d'articuler des idées nuancées (cause, conséquence, concession, but) et d'éviter les fautes de construction ou de mode verbal en rédaction."
         },
         {
+          "type": "schema",
+          "id": "schema_phrase_complexe"
+        },
+        {
+          "type": "schema",
+          "id": "roue_circonstancielles"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les trois modes de liaison : juxtaposition, coordination et subordination"
         },
@@ -1869,14 +1877,6 @@
         {
           "type": "piege",
           "texte": "**Trois pièges classiques à éviter absolument :**\n1. N'utilisez jamais l'indicatif après **bien que** ou **pour que** : on ne dit pas *« bien qu'il pleut »* mais *« bien qu'il **pleuve** »*.\n2. N'utilisez pas *que* à la place de **dont** devant un verbe construit avec *de* : on dit *« le film **dont** je te parle »* (et non *que je te parle*).\n3. Ne confondez pas *ou* (conjonction de coordination = choix) et **où** (pronom relatif de lieu/temps, avec accent grave)."
-        },
-        {
-          "type": "schema",
-          "id": "schema_phrase_complexe"
-        },
-        {
-          "type": "schema",
-          "id": "roue_circonstancielles"
         },
         {
           "type": "retenir",
@@ -2057,6 +2057,10 @@
           "texte": "Un texte n'est pas une simple suite de phrases isolées : il forme un tissu continu dont les fils sont noués par la **cohésion textuelle**. Cette cohésion repose sur deux piliers complémentaires : les **connecteurs logiques** (qui articulent les idées) et les **reprises anaphoriques**, qui permettent de désigner un même être, objet ou concept tout au long du texte sans tomber dans la répétition lourde et monotone."
         },
         {
+          "type": "schema",
+          "id": "schema_fonctions"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Qu'est-ce qu'une anaphore ? Antécédent, anaphore et cataphore"
         },
@@ -2126,10 +2130,6 @@
         {
           "type": "piege",
           "texte": "**Deux pièges à éviter en grammaire et en rédaction :**\n1. Ne confondez pas **l'anaphore grammaticale** (reprise d'un élément dans le texte, étudiée ici) et **l'anaphore figure de style** (répétition d'un même mot en début de vers ou de phrase).\n2. En rédaction, vérifiez toujours que vos pronoms (*il, elle, celui-ci*) ne créent aucune **ambiguïté** : si deux personnages masculins viennent d'être cités, préférez une reprise lexicale précise plutôt qu'un simple *« il »*."
-        },
-        {
-          "type": "schema",
-          "id": "schema_fonctions"
         },
         {
           "type": "retenir",
@@ -2312,6 +2312,10 @@
           "texte": "Une **figure de style** (ou figure de rhétorique) est un procédé d'écriture qui s'écarte de l'usage ordinaire et littéral de la langue afin de produire un effet esthétique, émotionnel ou persuasif. Au Tronc Commun, l'analyse littéraire s'appuie en priorité sur trois grandes familles de figures : les figures d'**analogie** (qui rapprochent), les figures d'**opposition** (qui créent un contraste) et les figures d'**amplification** (qui intensifient)."
         },
         {
+          "type": "schema",
+          "id": "cartes_figures_style"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Les figures d'analogie : comparaison, métaphore et personnification"
         },
@@ -2378,10 +2382,6 @@
         {
           "type": "piege",
           "texte": "**Deux confusions classiques à bannir :**\n1. **Antithèse vs Oxymore** : Dans *« Le jour fuit, la nuit tombe »*, les contraires sont séparés dans deux propositions → **antithèse**. Dans *« un soleil noir »* ou *« une douce violence »*, les deux mots opposés sont collés dans le même groupe nominal → **oxymore**.\n2. **Hyperbole vs Euphémisme** : L'hyperbole **amplifie** (*mourir de faim*), alors que l'euphémisme **atténue** une vérité dure (*il nous a quittés* pour *il est mort*)."
-        },
-        {
-          "type": "schema",
-          "id": "cartes_figures_style"
         },
         {
           "type": "retenir",
@@ -2561,6 +2561,10 @@
           "texte": "La **versification française** désigne l'ensemble des règles musicales et rythmiques qui organisent la poésie traditionnelle : le décompte des syllabes (le **mètre**), le rythme interne du vers, le jeu sonore des **rimes** et l'architecture des **strophes** et des formes fixes. Connaître ces règles permet d'entendre la musicalité d'un poème et de comprendre comment la forme sert l'émotion du poète."
         },
         {
+          "type": "schema",
+          "id": "cartes_figures_style"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Le mètre et la règle fondamentale du « e » muet"
         },
@@ -2635,10 +2639,6 @@
         {
           "type": "piege",
           "texte": "**Piège majeur du décompte syllabique :** À l'oral moderne, nous avalons souvent les *« e »* muets intérieurs (*« une perle »* prononcé en 2 syllabes). En poésie classique, **tout « e » muet devant une consonne se prononce et compte pour 1 syllabe** : *U/ne/ per/le* compte 3 syllabes en fin de vers (*u-ne-per*, le dernier *e* s'élidant) et 4 syllabes devant une consonne (*U/ne/ per/le/ blan/che* = 5 syllabes)."
-        },
-        {
-          "type": "schema",
-          "id": "cartes_figures_style"
         },
         {
           "type": "retenir",
@@ -2817,6 +2817,10 @@
           "texte": "Au lycée marocain, la maîtrise de la **production écrite** conditionne la réussite aux contrôles continus comme aux examens futurs. Deux exercices fondamentaux structurent le programme du Tronc Commun : la rédaction d'un **texte argumentatif** (défendre une réflexion personnelle organisée) et le **résumé de texte** (contracter fidèlement la pensée d'un auteur sans jamais la déformer ni la commenter)."
         },
         {
+          "type": "schema",
+          "id": "schema_argumentation"
+        },
+        {
           "type": "sous_titre",
           "texte": "1. Construire un texte argumentatif rigoureux"
         },
@@ -2882,10 +2886,6 @@
         {
           "type": "piege",
           "texte": "**Pièges fréquents qui coûtent des points le jour du contrôle :**\n1. **Dans le résumé** : écrire *« L'auteur dit que... »* transforme le résumé en *compte rendu* et fait perdre des points. Parlez directement comme si vous étiez l'auteur en version condensée.\n2. **Dans le texte argumentatif** : rédiger un bloc unique sans alinéas, ou aligner des exemples sans formuler l'argument général qu'ils illustrent."
-        },
-        {
-          "type": "schema",
-          "id": "schema_argumentation"
         },
         {
           "type": "retenir",
