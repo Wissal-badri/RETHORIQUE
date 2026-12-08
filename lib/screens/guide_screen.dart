@@ -18,7 +18,7 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
 
   late AnimationController _turnController;
 
-  static const int _totalPages = 8;
+  static const int _totalPages = 10;
 
   @override
   void initState() {
@@ -753,6 +753,52 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
       case 4:
         return _buildChapterPage(
           numero: 'CHAPITRE III',
+          titre: 'Schémas, Maquettes & Diagrammes',
+          icon: Icons.account_tree_outlined,
+          intro:
+              'Pour rendre chaque notion visuelle et mémorable, Rhétorique intègre 14 diagrammes, courbes et maquettes interactives couvrant les 5 niveaux du Collège au Lycée.',
+          points: const [
+            (
+              'L’espace dédié dès l’accueil',
+              'Touchez la carte « Schémas & Diagrammes interactifs » sur l’écran d’accueil pour explorer les 14 outils visuels au même endroit, filtrés par thème (Récit & Théâtre, Grammaire, Conjugaison, Style).'
+            ),
+            (
+              'Maquettes & diagrammes littéraires',
+              'Manipulez la courbe du schéma narratif (5 étapes), le diagramme actanciel à 6 pôles, la maquette cliquable de la Une d’un journal, l’architecture théâtrale et le plan de dissertation.'
+            ),
+            (
+              'Outils de langue interactifs',
+              'Testez en direct le mécanisme Voix active ↔ Voix passive sur 5 temps, l’arbre de décision du participe passé, la frise chronologique, la roue des subordonnées et les cartes à retourner des figures de style.'
+            ),
+          ],
+          astuce: 'Chaque schéma est aussi affiché dès le haut de sa leçon (juste après l’introduction) : touchez ses étapes ou zones pour réviser en 2 minutes.',
+        );
+      case 5:
+        return _buildChapterPage(
+          numero: 'CHAPITRE IV',
+          titre: 'Exporter ses cours en PDF',
+          icon: Icons.picture_as_pdf_outlined,
+          intro:
+              'Chaque leçon de l’application peut être exportée instantanément au format PDF afin d’être imprimée, archivée dans un classeur ou révisée hors-écran.',
+          points: const [
+            (
+              'Deux accès rapides dans chaque cours',
+              'Touchez l’icône PDF dorée en haut à droite de la barre du cours (à côté de A− / A+) ou le bouton « EXPORTER LE COURS EN PDF » situé en bas de la leçon.'
+            ),
+            (
+              'Mise en page fidèle au style Rhétorique',
+              'Le fichier généré reprend les mêmes polices classiques (PinyonScript & Tinos), le fond parchemin, la lettrine dorée, les tableaux épurés multi-pages et les encadrés Exemples, À retenir et Pièges à éviter.'
+            ),
+            (
+              'Téléchargement & partage immédiats',
+              'Sur navigateur web, le PDF se télécharge directement sur votre ordinateur ; sur téléphone, la feuille de partage native vous permet de l’enregistrer, l’imprimer ou l’envoyer.'
+            ),
+          ],
+          astuce: 'Exportez vos fiches de révision et les guides des 3 œuvres de 1ère Bac pour les relire tranquillement avant les contrôles et l’examen régional.',
+        );
+      case 6:
+        return _buildChapterPage(
+          numero: 'CHAPITRE V',
           titre: 'S’entraîner avec les exercices',
           icon: Icons.mode_edit_outline,
           intro:
@@ -760,7 +806,7 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
           points: const [
             (
               'Formats variés',
-              'Selon la leçon, vous rencontrerez des QCM, des phrases à compléter, des transformations grammaticales ou des analyses de texte.'
+              'Selon la leçon, vous rencontrerez des QCM, des phrases à compléter, des transformations grammaticales, des Vrai/Faux et des exercices d’association.'
             ),
             (
               'Correction immédiate et expliquée',
@@ -773,9 +819,9 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
           ],
           astuce: 'Lisez attentivement l’explication en vert ou bordeaux après une erreur : c’est là que l’on progresse le plus vite.',
         );
-      case 5:
+      case 7:
         return _buildChapterPage(
-          numero: 'CHAPITRE IV',
+          numero: 'CHAPITRE VI',
           titre: 'Suivre son bilan & sa progression',
           icon: Icons.workspace_premium_outlined,
           intro:
@@ -796,9 +842,9 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
           ],
           astuce: 'Visez au moins 80 % de réussite sur chaque leçon avant de passer à la suivante.',
         );
-      case 6:
+      case 8:
         return _buildChapterPage(
-          numero: 'CHAPITRE V',
+          numero: 'CHAPITRE VII',
           titre: 'Méthode de révision efficace',
           icon: Icons.lightbulb_outline,
           intro:
@@ -806,7 +852,7 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
           points: const [
             (
               'La règle des 15 minutes par jour',
-              'Étudiez une seule leçon par séance : 7 minutes de lecture attentive (tableaux + pièges à éviter) puis 8 minutes d’exercices.'
+              'Étudiez une seule leçon par séance : 7 minutes de lecture attentive (schéma + tableaux + pièges à éviter) puis 8 minutes d’exercices.'
             ),
             (
               'Alterner les disciplines',
@@ -819,7 +865,7 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
           ],
           astuce: 'En production écrite, relisez toujours vos accords (participe passé, sujet-verbe, homophones) grâce aux réflexes acquis ici.',
         );
-      case 7:
+      case 9:
       default:
         return _buildFinalPage();
     }
@@ -829,10 +875,12 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
     final chapters = [
       ('I', 'Choisir son niveau d’étude', 2),
       ('II', 'Étudier une leçon complète', 3),
-      ('III', 'S’entraîner avec les exercices', 4),
-      ('IV', 'Suivre son bilan & sa progression', 5),
-      ('V', 'Méthode de révision efficace', 6),
-      ('VI', 'Mot de l’auteur & Colophon', 7),
+      ('III', 'Schémas, Maquettes & Diagrammes', 4),
+      ('IV', 'Exporter ses cours en PDF', 5),
+      ('V', 'S’entraîner avec les exercices', 6),
+      ('VI', 'Suivre son bilan & sa progression', 7),
+      ('VII', 'Méthode de révision efficace', 8),
+      ('VIII', 'Mot de l’auteur & Colophon', 9),
     ];
 
     return Column(
