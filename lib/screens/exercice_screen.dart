@@ -1,3 +1,4 @@
+import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import '../models/exercice.dart';
@@ -82,55 +83,149 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
     if (nonRepondues > 0) {
       showDialog(
         context: context,
-        builder: (ctx) => AlertDialog(
-          backgroundColor: AppColors.background,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(12),
-            side: const BorderSide(color: AppColors.gold, width: 1.5),
-          ),
-          title: Row(
-            children: const [
-              Icon(Icons.help_outline, color: AppColors.gold, size: 24),
-              SizedBox(width: 8),
-              Text(
-                'Questions sans réponse',
-                style: TextStyle(
-                  fontFamily: AppTheme.fontTinos,
-                  fontWeight: FontWeight.bold,
-                  fontSize: 18,
-                  color: AppColors.navy,
+        barrierColor: AppColors.navy.withValues(alpha: 0.55),
+        builder: (ctx) => Dialog(
+          backgroundColor: Colors.transparent,
+          insetPadding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 380),
+            child: Container(
+              decoration: BoxDecoration(
+                color: AppColors.background,
+                borderRadius: BorderRadius.circular(18),
+                border: Border.all(color: AppColors.border, width: 1.5),
+                boxShadow: [
+                  BoxShadow(
+                    color: AppColors.navy.withValues(alpha: 0.25),
+                    blurRadius: 24,
+                    offset: const Offset(0, 12),
+                  ),
+                ],
+              ),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(17),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Container(
+                      width: double.infinity,
+                      padding: const EdgeInsets.only(top: 22, bottom: 16, left: 20, right: 20),
+                      decoration: BoxDecoration(
+                        color: AppColors.card.withValues(alpha: 0.75),
+                        border: Border(
+                          bottom: BorderSide(color: AppColors.border.withValues(alpha: 0.8), width: 1),
+                        ),
+                      ),
+                      child: Column(
+                        children: [
+                          Container(
+                            width: 52,
+                            height: 52,
+                            decoration: BoxDecoration(
+                              color: AppColors.gold.withValues(alpha: 0.14),
+                              shape: BoxShape.circle,
+                              border: Border.all(
+                                color: AppColors.gold.withValues(alpha: 0.5),
+                                width: 1.4,
+                              ),
+                            ),
+                            child: const Icon(
+                              Icons.help_outline_rounded,
+                              color: AppColors.gold,
+                              size: 28,
+                            ),
+                          ),
+                          const SizedBox(height: 12),
+                          const Text(
+                            'Questions sans réponse',
+                            textAlign: TextAlign.center,
+                            style: TextStyle(
+                              fontFamily: AppTheme.fontTinos,
+                              fontSize: 20,
+                              fontWeight: FontWeight.bold,
+                              color: AppColors.navy,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(22, 18, 22, 22),
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Text(
+                            'Il reste $nonRepondues question${nonRepondues > 1 ? 's' : ''} sans réponse. Souhaitez-vous lancer la correction quand même ?',
+                            textAlign: TextAlign.center,
+                            style: const TextStyle(
+                              fontFamily: AppTheme.fontTinos,
+                              fontSize: 15,
+                              color: AppColors.ink,
+                              height: 1.5,
+                            ),
+                          ),
+                          const SizedBox(height: 22),
+                          Row(
+                            children: [
+                              Expanded(
+                                child: OutlinedButton(
+                                  onPressed: () => Navigator.pop(ctx),
+                                  style: OutlinedButton.styleFrom(
+                                    foregroundColor: AppColors.navy,
+                                    side: const BorderSide(color: AppColors.border, width: 1.4),
+                                    backgroundColor: AppColors.surfaceElevated,
+                                    padding: const EdgeInsets.symmetric(vertical: 13),
+                                    shape: RoundedRectangleBorder(
+                                      borderRadius: BorderRadius.circular(10),
+                                    ),
+                                  ),
+                                  child: const Text(
+                                    'Continuer',
+                                    style: TextStyle(
+                                      fontFamily: AppTheme.fontTinos,
+                                      fontSize: 15,
+                                      fontWeight: FontWeight.bold,
+                                    ),
+                                  ),
+                                ),
+                              ),
+                              const SizedBox(width: 12),
+                              Expanded(
+                                child: ElevatedButton(
+                                  onPressed: () {
+                                    Navigator.pop(ctx);
+                                    _lancerCorrection();
+                                  },
+                                  style: ElevatedButton.styleFrom(
+                                    backgroundColor: AppColors.navy,
+                                    foregroundColor: Colors.white,
+                                    elevation: 0,
+                                    padding: const EdgeInsets.symmetric(vertical: 13),
+                                    shape: RoundedRectangleBorder(
+                                      borderRadius: BorderRadius.circular(10),
+                                      side: const BorderSide(color: AppColors.gold, width: 1),
+                                    ),
+                                  ),
+                                  child: const Text(
+                                    'Corriger',
+                                    style: TextStyle(
+                                      fontFamily: AppTheme.fontTinos,
+                                      fontSize: 15,
+                                      fontWeight: FontWeight.bold,
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
                 ),
               ),
-            ],
-          ),
-          content: Text(
-            'Il reste $nonRepondues question${nonRepondues > 1 ? 's' : ''} sans réponse.\n\nSouhaitez-vous corriger quand même ?',
-            style: const TextStyle(
-              fontFamily: AppTheme.fontTinos,
-              fontSize: 15,
-              color: AppColors.ink,
             ),
           ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(ctx),
-              child: const Text(
-                'Continuer l’exercice',
-                style: TextStyle(color: AppColors.navy, fontWeight: FontWeight.bold),
-              ),
-            ),
-            ElevatedButton(
-              onPressed: () {
-                Navigator.pop(ctx);
-                _lancerCorrection();
-              },
-              style: ElevatedButton.styleFrom(
-                backgroundColor: AppColors.gold,
-                foregroundColor: Colors.white,
-              ),
-              child: const Text('Corriger quand même'),
-            ),
-          ],
         ),
       );
     } else {
@@ -157,7 +252,17 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
     return Scaffold(
       backgroundColor: AppColors.background,
       appBar: AppBar(
-        title: Text(_exercice.titre),
+        title: Text(
+          _exercice.titre,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: const TextStyle(
+            fontFamily: AppTheme.fontTinos,
+            fontSize: 19,
+            fontWeight: FontWeight.bold,
+            color: Colors.white,
+          ),
+        ),
       ),
       body: Column(
         children: [
@@ -499,7 +604,9 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
   Widget _buildAssociation(int index, Question q) {
     final paires = q.paires ?? [];
     final assocMap = _associations[index] ?? {};
-    final droites = paires.map((p) => p.droite).toList();
+    // Dédupliquer et mélanger de manière déterministe les choix de droite
+    final droites = paires.map((p) => p.droite).toSet().toList()
+      ..shuffle(math.Random(q.enonce.hashCode ^ index));
 
     return Column(
       children: paires.map((p) {
@@ -540,10 +647,25 @@ class _ExerciceScreenState extends State<ExerciceScreen> {
                     filled: true,
                     fillColor: Colors.white,
                   ),
+                  selectedItemBuilder: (context) {
+                    return droites.map((d) {
+                      return Text(
+                        d,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(fontSize: 12, color: AppColors.ink),
+                      );
+                    }).toList();
+                  },
                   items: droites.map((d) {
                     return DropdownMenuItem(
                       value: d,
-                      child: Text(d, style: const TextStyle(fontSize: 12, color: AppColors.ink)),
+                      child: Text(
+                        d,
+                        maxLines: 3,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(fontSize: 12, color: AppColors.ink, height: 1.25),
+                      ),
                     );
                   }).toList(),
                   onChanged: (val) {

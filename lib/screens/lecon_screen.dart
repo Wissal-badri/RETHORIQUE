@@ -1,6 +1,8 @@
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../models/lecon.dart';
+import '../services/pdf_export_service.dart';
 import '../services/storage_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/lettrine_text.dart';
@@ -9,13 +11,50 @@ import '../widgets/rich_text_parser.dart';
 import '../widgets/schemas/schema_dispatcher.dart';
 import 'exercice_screen.dart';
 
-class LeconScreen extends StatelessWidget {
+class LeconScreen extends StatefulWidget {
   final Lecon lecon;
 
   const LeconScreen({super.key, required this.lecon});
 
   @override
+  State<LeconScreen> createState() => _LeconScreenState();
+}
+
+class _LeconScreenState extends State<LeconScreen> {
+  bool _isExportingPdf = false;
+
+  Future<void> _exportPdf() async {
+    if (_isExportingPdf) return;
+    setState(() => _isExportingPdf = true);
+    try {
+      await PdfExportService.exportLeconToPdf(widget.lecon);
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(
+            content: Text('Cours exporté en PDF avec succès.'),
+            backgroundColor: AppColors.navy,
+          ),
+        );
+      }
+    } catch (e) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text('Erreur lors de l’export PDF : $e'),
+            backgroundColor: AppColors.error,
+          ),
+        );
+      }
+    } finally {
+      if (mounted) {
+        setState(() => _isExportingPdf = false);
+      }
+    }
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final lecon = widget.lecon;
     final storage = Provider.of<StorageService>(context);
     final double fontScale = storage.fontScale;
 
@@ -31,6 +70,21 @@ class LeconScreen extends StatelessWidget {
       appBar: AppBar(
         title: Text(lecon.categorieLibelle),
         actions: [
+          // Exporter la leçon en PDF
+          IconButton(
+            icon: _isExportingPdf
+                ? const SizedBox(
+                    width: 18,
+                    height: 18,
+                    child: CircularProgressIndicator(
+                      strokeWidth: 2,
+                      color: AppColors.goldLight,
+                    ),
+                  )
+                : const Icon(Icons.picture_as_pdf_outlined, color: AppColors.goldLight),
+            tooltip: 'Exporter en PDF',
+            onPressed: _isExportingPdf ? null : _exportPdf,
+          ),
           // Contrôleur de taille de police A- / A+
           IconButton(
             icon: const Text(
@@ -51,10 +105,13 @@ class LeconScreen extends StatelessWidget {
         ],
       ),
       body: SingleChildScrollView(
-        padding: const EdgeInsets.symmetric(horizontal: 20.0, vertical: 24.0),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
+        padding: const EdgeInsets.symmetric(horizontal: 22.0, vertical: 24.0),
+        child: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 720),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
             // Badge catégorie et niveau
             Wrap(
               alignment: WrapAlignment.center,
@@ -203,8 +260,42 @@ class LeconScreen extends StatelessWidget {
                 ],
               ),
             ),
+            const SizedBox(height: 12),
+
+            // Bouton secondaire élégant « Exporter le cours en PDF »
+            OutlinedButton.icon(
+              onPressed: _isExportingPdf ? null : _exportPdf,
+              icon: _isExportingPdf
+                  ? const SizedBox(
+                      width: 18,
+                      height: 18,
+                      child: CircularProgressIndicator(
+                        strokeWidth: 2,
+                        color: AppColors.navy,
+                      ),
+                    )
+                  : const Icon(Icons.picture_as_pdf_outlined, color: AppColors.gold, size: 20),
+              label: Text(
+                _isExportingPdf ? 'GÉNÉRATION DU PDF...' : 'EXPORTER LE COURS EN PDF',
+                style: TextStyle(
+                  fontFamily: AppTheme.fontTinos,
+                  fontSize: 14.5 * fontScale,
+                  fontWeight: FontWeight.bold,
+                  letterSpacing: 0.9,
+                  color: AppColors.navy,
+                ),
+              ),
+              style: OutlinedButton.styleFrom(
+                backgroundColor: AppColors.surfaceElevated,
+                side: const BorderSide(color: AppColors.gold, width: 1.2),
+                padding: const EdgeInsets.symmetric(vertical: 15, horizontal: 16),
+                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+              ),
+            ),
             const SizedBox(height: 32),
-          ],
+              ],
+            ),
+          ),
         ),
       ),
     );
@@ -212,40 +303,32 @@ class LeconScreen extends StatelessWidget {
 
   Widget _buildExempleCard(String texte, double fontScale) {
     return Container(
-      margin: const EdgeInsets.symmetric(vertical: 12.0),
-      padding: const EdgeInsets.all(16.0),
+      margin: const EdgeInsets.symmetric(vertical: 14.0),
+      padding: const EdgeInsets.fromLTRB(16.0, 12.0, 14.0, 12.0),
       decoration: BoxDecoration(
-        color: AppColors.card,
-        borderRadius: BorderRadius.circular(10),
-        border: Border.all(color: AppColors.gold.withValues(alpha: 0.5), width: 1.2),
-        boxShadow: [
-          BoxShadow(
-            color: AppColors.gold.withValues(alpha: 0.04),
-            blurRadius: 6,
-            offset: const Offset(0, 2),
-          ),
-        ],
+        color: AppColors.card.withValues(alpha: 0.42),
+        border: const Border(
+          left: BorderSide(color: AppColors.gold, width: 3.0),
+        ),
+        borderRadius: const BorderRadius.only(
+          topRight: Radius.circular(8),
+          bottomRight: Radius.circular(8),
+        ),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Row(
-            children: const [
-              Icon(Icons.menu_book, size: 16, color: AppColors.gold),
-              SizedBox(width: 6),
-              Text(
-                'EXEMPLES & ILLUSTRATIONS',
-                style: TextStyle(
-                  fontFamily: AppTheme.fontTinos,
-                  fontSize: 11,
-                  fontWeight: FontWeight.bold,
-                  letterSpacing: 1.0,
-                  color: AppColors.gold,
-                ),
-              ),
-            ],
+          const Text(
+            'EXEMPLES & ILLUSTRATIONS',
+            style: TextStyle(
+              fontFamily: AppTheme.fontTinos,
+              fontSize: 10.5,
+              fontWeight: FontWeight.bold,
+              letterSpacing: 1.2,
+              color: AppColors.gold,
+            ),
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 6),
           RichTextParser.buildRichText(
             texte,
             baseStyle: TextStyle(
@@ -253,7 +336,7 @@ class LeconScreen extends StatelessWidget {
               fontSize: 15.5 * fontScale,
               fontStyle: FontStyle.italic,
               color: AppColors.navy,
-              height: 1.5,
+              height: 1.55,
             ),
           ),
         ],
@@ -263,30 +346,28 @@ class LeconScreen extends StatelessWidget {
 
   Widget _buildSousTitre(String texte, double fontScale) {
     return Padding(
-      padding: const EdgeInsets.only(top: 14.0, bottom: 10.0),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.center,
+      padding: const EdgeInsets.only(top: 22.0, bottom: 10.0),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Container(
-            width: 4,
-            height: 20 * fontScale,
-            decoration: BoxDecoration(
-              color: AppColors.gold,
-              borderRadius: BorderRadius.circular(2),
+          Text(
+            texte,
+            style: TextStyle(
+              fontFamily: AppTheme.fontTinos,
+              fontSize: 18.5 * fontScale,
+              fontWeight: FontWeight.bold,
+              color: AppColors.navy,
+              letterSpacing: 0.3,
+              height: 1.3,
             ),
           ),
-          const SizedBox(width: 10),
-          Expanded(
-            child: Text(
-              texte,
-              style: TextStyle(
-                fontFamily: AppTheme.fontTinos,
-                fontSize: 18 * fontScale,
-                fontWeight: FontWeight.bold,
-                color: AppColors.navy,
-                letterSpacing: 0.4,
-                height: 1.3,
-              ),
+          const SizedBox(height: 5),
+          Container(
+            width: 36,
+            height: 2,
+            decoration: BoxDecoration(
+              color: AppColors.gold.withValues(alpha: 0.7),
+              borderRadius: BorderRadius.circular(1),
             ),
           ),
         ],
@@ -296,35 +377,32 @@ class LeconScreen extends StatelessWidget {
 
   Widget _buildRetenirCard(String texte, double fontScale) {
     return Container(
-      margin: const EdgeInsets.symmetric(vertical: 12.0),
-      padding: const EdgeInsets.all(16.0),
+      margin: const EdgeInsets.symmetric(vertical: 14.0),
+      padding: const EdgeInsets.fromLTRB(16.0, 12.0, 14.0, 12.0),
       decoration: BoxDecoration(
-        color: AppColors.navy.withValues(alpha: 0.05),
-        borderRadius: BorderRadius.circular(10),
-        border: Border.all(color: AppColors.navy.withValues(alpha: 0.25), width: 1.2),
+        color: AppColors.navy.withValues(alpha: 0.035),
+        border: const Border(
+          left: BorderSide(color: AppColors.navy, width: 3.0),
+        ),
+        borderRadius: const BorderRadius.only(
+          topRight: Radius.circular(8),
+          bottomRight: Radius.circular(8),
+        ),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Row(
-            children: const [
-              Icon(Icons.auto_awesome, size: 16, color: AppColors.navy),
-              SizedBox(width: 6),
-              Expanded(
-                child: Text(
-                  'À RETENIR — ESSENTIEL DU COURS',
-                  style: TextStyle(
-                    fontFamily: AppTheme.fontTinos,
-                    fontSize: 11,
-                    fontWeight: FontWeight.bold,
-                    letterSpacing: 1.0,
-                    color: AppColors.navy,
-                  ),
-                ),
-              ),
-            ],
+          const Text(
+            'À RETENIR',
+            style: TextStyle(
+              fontFamily: AppTheme.fontTinos,
+              fontSize: 10.5,
+              fontWeight: FontWeight.bold,
+              letterSpacing: 1.2,
+              color: AppColors.navy,
+            ),
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 6),
           RichTextParser.buildRichText(
             texte,
             baseStyle: TextStyle(
@@ -341,35 +419,32 @@ class LeconScreen extends StatelessWidget {
 
   Widget _buildPiegeCard(String texte, double fontScale) {
     return Container(
-      margin: const EdgeInsets.symmetric(vertical: 12.0),
-      padding: const EdgeInsets.all(16.0),
+      margin: const EdgeInsets.symmetric(vertical: 14.0),
+      padding: const EdgeInsets.fromLTRB(16.0, 12.0, 14.0, 12.0),
       decoration: BoxDecoration(
-        color: AppColors.error.withValues(alpha: 0.05),
-        borderRadius: BorderRadius.circular(10),
-        border: Border.all(color: AppColors.error.withValues(alpha: 0.35), width: 1.2),
+        color: AppColors.error.withValues(alpha: 0.035),
+        border: const Border(
+          left: BorderSide(color: AppColors.error, width: 3.0),
+        ),
+        borderRadius: const BorderRadius.only(
+          topRight: Radius.circular(8),
+          bottomRight: Radius.circular(8),
+        ),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Row(
-            children: const [
-              Icon(Icons.warning_amber_rounded, size: 17, color: AppColors.error),
-              SizedBox(width: 6),
-              Expanded(
-                child: Text(
-                  'PIÈGES À ÉVITER & ASTUCES',
-                  style: TextStyle(
-                    fontFamily: AppTheme.fontTinos,
-                    fontSize: 11,
-                    fontWeight: FontWeight.bold,
-                    letterSpacing: 1.0,
-                    color: AppColors.error,
-                  ),
-                ),
-              ),
-            ],
+          const Text(
+            'PIÈGES À ÉVITER',
+            style: TextStyle(
+              fontFamily: AppTheme.fontTinos,
+              fontSize: 10.5,
+              fontWeight: FontWeight.bold,
+              letterSpacing: 1.2,
+              color: AppColors.error,
+            ),
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 6),
           RichTextParser.buildRichText(
             texte,
             baseStyle: TextStyle(
@@ -391,65 +466,61 @@ class LeconScreen extends StatelessWidget {
 
     if (colCount == 0) return const SizedBox.shrink();
 
-    // Poids proportionnels intelligents pour que chaque colonne respire sans jamais scroller horizontalement
+    // Poids proportionnels équilibrés sans scroll horizontal
     final Map<int, TableColumnWidth> columnWidths = {};
     if (colCount == 2) {
-      columnWidths[0] = const FlexColumnWidth(1.1);
-      columnWidths[1] = const FlexColumnWidth(1.9);
-    } else if (colCount == 3) {
       columnWidths[0] = const FlexColumnWidth(1.05);
+      columnWidths[1] = const FlexColumnWidth(1.95);
+    } else if (colCount == 3) {
+      columnWidths[0] = const FlexColumnWidth(1.0);
       columnWidths[1] = const FlexColumnWidth(1.55);
-      columnWidths[2] = const FlexColumnWidth(1.4);
+      columnWidths[2] = const FlexColumnWidth(1.45);
     } else {
       for (int i = 0; i < colCount; i++) {
         columnWidths[i] = const FlexColumnWidth(1.0);
       }
     }
 
-    final double cellPaddingH = colCount >= 5 ? 5.0 : (colCount >= 4 ? 7.0 : 10.0);
-    final double cellPaddingV = colCount >= 5 ? 8.0 : 10.0;
-    final double headerFontSize = (colCount >= 5 ? 11.5 : (colCount >= 4 ? 12.5 : 13.5)) * fontScale;
-    final double bodyFontSize = (colCount >= 5 ? 11.5 : (colCount >= 4 ? 12.5 : 13.5)) * fontScale;
+    final double cellPaddingH = colCount >= 5 ? 4.5 : (colCount >= 4 ? 7.0 : 10.0);
+    final double cellPaddingV = colCount >= 5 ? 9.0 : 11.0;
+    final double headerFontSize = (colCount >= 5 ? 11.0 : (colCount >= 4 ? 11.5 : 12.0)) * fontScale;
+    final double bodyFontSize = (colCount >= 5 ? 11.5 : (colCount >= 4 ? 12.5 : 13.8)) * fontScale;
 
     return Container(
-      margin: const EdgeInsets.symmetric(vertical: 14.0),
+      margin: const EdgeInsets.symmetric(vertical: 16.0),
       decoration: BoxDecoration(
-        color: AppColors.surfaceElevated,
-        borderRadius: BorderRadius.circular(10),
-        border: Border.all(color: AppColors.border, width: 1.2),
-        boxShadow: [
-          BoxShadow(
-            color: AppColors.navy.withValues(alpha: 0.04),
-            blurRadius: 8,
-            offset: const Offset(0, 2),
-          ),
-        ],
+        border: Border(
+          top: BorderSide(color: AppColors.navy.withValues(alpha: 0.25), width: 1.2),
+          bottom: BorderSide(color: AppColors.navy.withValues(alpha: 0.25), width: 1.2),
+        ),
       ),
-      clipBehavior: Clip.antiAlias,
       child: Table(
         columnWidths: columnWidths,
-        defaultVerticalAlignment: TableCellVerticalAlignment.middle,
+        defaultVerticalAlignment: TableCellVerticalAlignment.top,
         border: TableBorder(
-          horizontalInside: BorderSide(color: AppColors.border.withValues(alpha: 0.7), width: 0.9),
-          verticalInside: BorderSide(color: AppColors.border.withValues(alpha: 0.55), width: 0.8),
+          horizontalInside: BorderSide(color: AppColors.border.withValues(alpha: 0.5), width: 0.7),
         ),
         children: [
           if (bloc.entetes.isNotEmpty)
             TableRow(
-              decoration: const BoxDecoration(
-                color: AppColors.navy,
+              decoration: BoxDecoration(
+                color: AppColors.card.withValues(alpha: 0.45),
+                border: Border(
+                  bottom: BorderSide(color: AppColors.gold.withValues(alpha: 0.7), width: 1.1),
+                ),
               ),
               children: bloc.entetes.map((h) {
                 return Padding(
-                  padding: EdgeInsets.symmetric(horizontal: cellPaddingH, vertical: 11),
+                  padding: EdgeInsets.symmetric(horizontal: cellPaddingH, vertical: 10),
                   child: Text(
-                    h,
+                    h.toUpperCase(),
                     style: TextStyle(
                       fontFamily: AppTheme.fontTinos,
                       fontWeight: FontWeight.bold,
-                      color: Colors.white,
+                      color: AppColors.navy,
                       fontSize: headerFontSize,
-                      height: 1.3,
+                      letterSpacing: 0.5,
+                      height: 1.25,
                     ),
                   ),
                 );
@@ -458,11 +529,10 @@ class LeconScreen extends StatelessWidget {
           ...bloc.lignes.asMap().entries.map((entry) {
             final int rowIndex = entry.key;
             final List<String> row = entry.value;
-            final bool isEven = rowIndex.isEven;
 
             return TableRow(
               decoration: BoxDecoration(
-                color: isEven ? AppColors.surfaceElevated : AppColors.card.withValues(alpha: 0.45),
+                color: rowIndex.isOdd ? AppColors.card.withValues(alpha: 0.22) : Colors.transparent,
               ),
               children: List.generate(colCount, (colIdx) {
                 final String cellText = colIdx < row.length ? row[colIdx] : '';
@@ -477,7 +547,7 @@ class LeconScreen extends StatelessWidget {
                       fontSize: bodyFontSize,
                       fontWeight: isFirstCol ? FontWeight.bold : FontWeight.normal,
                       color: isFirstCol ? AppColors.navy : AppColors.ink,
-                      height: 1.4,
+                      height: 1.42,
                     ),
                   ),
                 );

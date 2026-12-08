@@ -1,0 +1,631 @@
+import 'package:flutter/services.dart';
+import 'package:pdf/pdf.dart';
+import 'package:pdf/widgets.dart' as pw;
+import 'package:printing/printing.dart';
+import '../models/lecon.dart';
+
+class PdfExportService {
+  // Palette classique Rhétorique (identique à AppColors)
+  static const PdfColor _bgParchment = PdfColor.fromInt(0xFFFAF7F0);
+  static const PdfColor _cardCream = PdfColor.fromInt(0xFFF1E9DA);
+  static const PdfColor _borderSand = PdfColor.fromInt(0xFFD9CBB0);
+  static const PdfColor _navy = PdfColor.fromInt(0xFF14284B);
+  static const PdfColor _ink = PdfColor.fromInt(0xFF1B2437);
+  static const PdfColor _gold = PdfColor.fromInt(0xFFA8873A);
+  static const PdfColor _errorBordeaux = PdfColor.fromInt(0xFF8E3B3B);
+  static const PdfColor _tintNavy = PdfColor.fromInt(0xFFF0F2F6);
+  static const PdfColor _tintBordeaux = PdfColor.fromInt(0xFFF8EFEF);
+  static const PdfColor _tintGold = PdfColor.fromInt(0xFFF6F0E4);
+  static const PdfColor _rowAlt = PdfColor.fromInt(0xFFF7F2E7);
+
+  static pw.Font? _tinosRegular;
+  static pw.Font? _tinosBold;
+  static pw.Font? _tinosItalic;
+  static pw.Font? _tinosBoldItalic;
+  static pw.Font? _pinyonScript;
+
+  static Future<void> _ensureFontsLoaded() async {
+    if (_tinosRegular != null) return;
+
+    final results = await Future.wait([
+      rootBundle.load('assets/fonts/Tinos-Regular.ttf'),
+      rootBundle.load('assets/fonts/Tinos-Bold.ttf'),
+      rootBundle.load('assets/fonts/Tinos-Italic.ttf'),
+      rootBundle.load('assets/fonts/Tinos-BoldItalic.ttf'),
+      rootBundle.load('assets/fonts/PinyonScript-Regular.ttf'),
+    ]);
+
+    _tinosRegular = pw.Font.ttf(results[0]);
+    _tinosBold = pw.Font.ttf(results[1]);
+    _tinosItalic = pw.Font.ttf(results[2]);
+    _tinosBoldItalic = pw.Font.ttf(results[3]);
+    _pinyonScript = pw.Font.ttf(results[4]);
+  }
+
+  /// Génère le PDF stylisé d'une leçon et déclenche le téléchargement / partage.
+  static Future<void> exportLeconToPdf(Lecon lecon) async {
+    await _ensureFontsLoaded();
+
+    final bytes = await _buildLeconPdfBytes(lecon);
+    final filename = '${_slugify(lecon.titre)}.pdf';
+
+    await Printing.sharePdf(
+      bytes: bytes,
+      filename: filename,
+    );
+  }
+
+  static Future<Uint8List> _buildLeconPdfBytes(Lecon lecon) async {
+    final doc = pw.Document(
+      title: lecon.titre,
+      author: 'BADRI Chakib — Professeur de français',
+      subject: '${lecon.categorieLibelle} — ${lecon.niveau}',
+      creator: 'Rhétorique — L’art de Molière',
+    );
+
+    final theme = pw.ThemeData.withFont(
+      base: _tinosRegular!,
+      bold: _tinosBold!,
+      italic: _tinosItalic!,
+      boldItalic: _tinosBoldItalic!,
+    );
+
+    final baseBodyStyle = pw.TextStyle(
+      font: _tinosRegular,
+      fontSize: 11.2,
+      color: _ink,
+      lineSpacing: 3.4,
+    );
+
+    doc.addPage(
+      pw.MultiPage(
+        pageTheme: pw.PageTheme(
+          pageFormat: PdfPageFormat.a4,
+          theme: theme,
+          margin: const pw.EdgeInsets.fromLTRB(44, 54, 44, 52),
+          buildBackground: (context) => pw.FullPage(
+            ignoreMargins: true,
+            child: pw.Container(
+              color: _bgParchment,
+              padding: const pw.EdgeInsets.all(18),
+              child: pw.Container(
+                decoration: pw.BoxDecoration(
+                  border: pw.Border.all(color: _borderSand, width: 0.6),
+                ),
+              ),
+            ),
+          ),
+        ),
+        header: (context) => _buildRunningHeader(lecon, context),
+        footer: (context) => _buildRunningFooter(context),
+        build: (context) {
+          final widgets = <pw.Widget>[
+            _buildTitleBanner(lecon),
+            pw.SizedBox(height: 14),
+          ];
+
+          for (int i = 0; i < lecon.contenu.length; i++) {
+            final bloc = lecon.contenu[i];
+            if (bloc is BlocParagraphe) {
+              if (i == 0) {
+                widgets.add(_buildLettrineParagraph(bloc.texte, baseBodyStyle));
+              } else {
+                widgets.add(
+                  pw.Padding(
+                    padding: const pw.EdgeInsets.only(bottom: 10),
+                    child: _buildRichText(bloc.texte, baseBodyStyle),
+                  ),
+                );
+              }
+            } else if (bloc is BlocSousTitre) {
+              widgets.add(_buildSousTitre(bloc.texte));
+            } else if (bloc is BlocExemple) {
+              widgets.add(
+                _buildCallout(
+                  label: 'EXEMPLES & ILLUSTRATIONS',
+                  texte: bloc.texte,
+                  accentColor: _gold,
+                  bgColor: _tintGold,
+                  textStyle: baseBodyStyle.copyWith(
+                    font: _tinosItalic,
+                    fontStyle: pw.FontStyle.italic,
+                    color: _navy,
+                    fontSize: 10.6,
+                  ),
+                ),
+              );
+            } else if (bloc is BlocRetenir) {
+              widgets.add(
+                _buildCallout(
+                  label: 'À RETENIR',
+                  texte: bloc.texte,
+                  accentColor: _navy,
+                  bgColor: _tintNavy,
+                  textStyle: baseBodyStyle.copyWith(fontSize: 10.6),
+                ),
+              );
+            } else if (bloc is BlocPiege) {
+              widgets.add(
+                _buildCallout(
+                  label: 'PIÈGES À ÉVITER',
+                  texte: bloc.texte,
+                  accentColor: _errorBordeaux,
+                  bgColor: _tintBordeaux,
+                  textStyle: baseBodyStyle.copyWith(fontSize: 10.6),
+                ),
+              );
+            } else if (bloc is BlocTableau) {
+              widgets.add(_buildTableau(bloc));
+            } else if (bloc is BlocSchema) {
+              widgets.add(_buildSchemaNote(bloc.id));
+            }
+          }
+
+          return widgets;
+        },
+      ),
+    );
+
+    return doc.save();
+  }
+
+  static pw.Widget _buildRunningHeader(Lecon lecon, pw.Context context) {
+    return pw.Container(
+      margin: const pw.EdgeInsets.only(bottom: 14),
+      padding: const pw.EdgeInsets.only(bottom: 6),
+      decoration: const pw.BoxDecoration(
+        border: pw.Border(
+          bottom: pw.BorderSide(color: _gold, width: 0.8),
+        ),
+      ),
+      child: pw.Row(
+        mainAxisAlignment: pw.MainAxisAlignment.spaceBetween,
+        crossAxisAlignment: pw.CrossAxisAlignment.end,
+        children: [
+          pw.Text(
+            'Rhétorique',
+            style: pw.TextStyle(
+              font: _pinyonScript,
+              fontSize: 22,
+              color: _navy,
+            ),
+          ),
+          pw.Text(
+            _sanitize('${lecon.categorieLibelle.toUpperCase()}  •  ${lecon.niveau.toUpperCase()}'),
+            style: pw.TextStyle(
+              font: _tinosBold,
+              fontSize: 8.5,
+              letterSpacing: 1.0,
+              color: _gold,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  static pw.Widget _buildRunningFooter(pw.Context context) {
+    return pw.Container(
+      margin: const pw.EdgeInsets.only(top: 12),
+      padding: const pw.EdgeInsets.only(top: 6),
+      decoration: const pw.BoxDecoration(
+        border: pw.Border(
+          top: pw.BorderSide(color: _borderSand, width: 0.7),
+        ),
+      ),
+      child: pw.Row(
+        mainAxisAlignment: pw.MainAxisAlignment.spaceBetween,
+        children: [
+          pw.Text(
+            '© BADRI Chakib · Professeur de français · Groupe Scolaire Jean-Henri Lambert, Casablanca',
+            style: pw.TextStyle(
+              font: _tinosItalic,
+              fontSize: 8,
+              color: _ink,
+            ),
+          ),
+          pw.Text(
+            'Page ${context.pageNumber} / ${context.pagesCount}',
+            style: pw.TextStyle(
+              font: _tinosBold,
+              fontSize: 8.5,
+              color: _navy,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  static pw.Widget _buildTitleBanner(Lecon lecon) {
+    return pw.Column(
+      crossAxisAlignment: pw.CrossAxisAlignment.center,
+      children: [
+        pw.Row(
+          mainAxisAlignment: pw.MainAxisAlignment.center,
+          children: [
+            pw.Container(
+              padding: const pw.EdgeInsets.symmetric(horizontal: 10, vertical: 3),
+              decoration: const pw.BoxDecoration(
+                color: _navy,
+                borderRadius: pw.BorderRadius.all(pw.Radius.circular(12)),
+              ),
+              child: pw.Text(
+                _sanitize(lecon.categorieLibelle.toUpperCase()),
+                style: pw.TextStyle(
+                  font: _tinosBold,
+                  fontSize: 8.5,
+                  letterSpacing: 0.9,
+                  color: PdfColors.white,
+                ),
+              ),
+            ),
+            pw.SizedBox(width: 8),
+            pw.Container(
+              padding: const pw.EdgeInsets.symmetric(horizontal: 10, vertical: 3),
+              decoration: pw.BoxDecoration(
+                color: _cardCream,
+                borderRadius: const pw.BorderRadius.all(pw.Radius.circular(12)),
+                border: pw.Border.all(color: _gold, width: 0.8),
+              ),
+              child: pw.Text(
+                _sanitize(lecon.niveau),
+                style: pw.TextStyle(
+                  font: _tinosBold,
+                  fontSize: 8.5,
+                  color: _navy,
+                ),
+              ),
+            ),
+          ],
+        ),
+        pw.SizedBox(height: 10),
+        pw.Text(
+          _sanitize(lecon.titre.toUpperCase()),
+          textAlign: pw.TextAlign.center,
+          style: pw.TextStyle(
+            font: _tinosBold,
+            fontSize: 16.5,
+            letterSpacing: 1.0,
+            color: _navy,
+            lineSpacing: 2.5,
+          ),
+        ),
+        pw.SizedBox(height: 10),
+        pw.Row(
+          mainAxisAlignment: pw.MainAxisAlignment.center,
+          children: [
+            pw.Container(width: 65, height: 0.8, color: _gold),
+            pw.Padding(
+              padding: const pw.EdgeInsets.symmetric(horizontal: 8),
+              child: pw.Container(
+                width: 5,
+                height: 5,
+                decoration: const pw.BoxDecoration(
+                  color: _gold,
+                  shape: pw.BoxShape.circle,
+                ),
+              ),
+            ),
+            pw.Container(width: 65, height: 0.8, color: _gold),
+          ],
+        ),
+      ],
+    );
+  }
+
+  static pw.Widget _buildLettrineParagraph(String rawText, pw.TextStyle baseStyle) {
+    final cleaned = _sanitize(rawText).trim();
+    if (cleaned.isEmpty) return pw.SizedBox.shrink();
+
+    final firstChar = cleaned[0];
+    final rest = cleaned.substring(1);
+
+    return pw.Padding(
+      padding: const pw.EdgeInsets.only(bottom: 12),
+      child: pw.RichText(
+        textAlign: pw.TextAlign.justify,
+        text: pw.TextSpan(
+          children: [
+            pw.TextSpan(
+              text: firstChar,
+              style: pw.TextStyle(
+                font: _tinosBold,
+                fontSize: 22,
+                color: _gold,
+              ),
+            ),
+            ..._parseSpans(rest, baseStyle),
+          ],
+        ),
+      ),
+    );
+  }
+
+  static pw.Widget _buildSousTitre(String texte) {
+    return pw.Padding(
+      padding: const pw.EdgeInsets.only(top: 14, bottom: 7),
+      child: pw.Column(
+        crossAxisAlignment: pw.CrossAxisAlignment.start,
+        children: [
+          pw.Text(
+            _sanitize(texte),
+            style: pw.TextStyle(
+              font: _tinosBold,
+              fontSize: 13.2,
+              color: _navy,
+              letterSpacing: 0.3,
+            ),
+          ),
+          pw.SizedBox(height: 3),
+          pw.Container(
+            width: 34,
+            height: 1.5,
+            color: _gold,
+          ),
+        ],
+      ),
+    );
+  }
+
+  static pw.Widget _buildCallout({
+    required String label,
+    required String texte,
+    required PdfColor accentColor,
+    required PdfColor bgColor,
+    required pw.TextStyle textStyle,
+  }) {
+    return pw.Container(
+      margin: const pw.EdgeInsets.symmetric(vertical: 8),
+      padding: const pw.EdgeInsets.fromLTRB(12, 9, 11, 9),
+      decoration: pw.BoxDecoration(
+        color: bgColor,
+        border: pw.Border(
+          left: pw.BorderSide(color: accentColor, width: 2.6),
+        ),
+      ),
+      child: pw.Column(
+        crossAxisAlignment: pw.CrossAxisAlignment.start,
+        children: [
+          pw.Text(
+            label,
+            style: pw.TextStyle(
+              font: _tinosBold,
+              fontSize: 8.5,
+              letterSpacing: 1.0,
+              color: accentColor,
+            ),
+          ),
+          pw.SizedBox(height: 4),
+          _buildRichText(texte, textStyle, textAlign: pw.TextAlign.left),
+        ],
+      ),
+    );
+  }
+
+  static pw.Widget _buildTableau(BlocTableau bloc) {
+    final int colCount = bloc.entetes.isNotEmpty
+        ? bloc.entetes.length
+        : (bloc.lignes.isNotEmpty ? bloc.lignes.first.length : 0);
+
+    if (colCount == 0) return pw.SizedBox.shrink();
+
+    final Map<int, pw.TableColumnWidth> columnWidths = {};
+    if (colCount == 2) {
+      columnWidths[0] = const pw.FlexColumnWidth(1.05);
+      columnWidths[1] = const pw.FlexColumnWidth(1.95);
+    } else if (colCount == 3) {
+      columnWidths[0] = const pw.FlexColumnWidth(1.0);
+      columnWidths[1] = const pw.FlexColumnWidth(1.55);
+      columnWidths[2] = const pw.FlexColumnWidth(1.45);
+    } else {
+      for (int i = 0; i < colCount; i++) {
+        columnWidths[i] = const pw.FlexColumnWidth(1.0);
+      }
+    }
+
+    final double fontSize = colCount >= 5 ? 8.8 : (colCount >= 4 ? 9.4 : 9.8);
+    final double padH = colCount >= 5 ? 5.0 : 7.0;
+    final double padV = 6.5;
+
+    final rows = <pw.TableRow>[];
+
+    if (bloc.entetes.isNotEmpty) {
+      rows.add(
+        pw.TableRow(
+          repeat: true,
+          decoration: const pw.BoxDecoration(
+            color: _cardCream,
+            border: pw.Border(
+              top: pw.BorderSide(color: _navy, width: 1.0),
+              bottom: pw.BorderSide(color: _gold, width: 1.0),
+            ),
+          ),
+          children: bloc.entetes.map((h) {
+            return pw.Padding(
+              padding: pw.EdgeInsets.symmetric(horizontal: padH, vertical: 7),
+              child: pw.Text(
+                _sanitize(h.toUpperCase()),
+                style: pw.TextStyle(
+                  font: _tinosBold,
+                  fontSize: fontSize - 0.5,
+                  letterSpacing: 0.4,
+                  color: _navy,
+                ),
+              ),
+            );
+          }).toList(),
+        ),
+      );
+    }
+
+    for (int r = 0; r < bloc.lignes.length; r++) {
+      final row = bloc.lignes[r];
+      final bool isLast = r == bloc.lignes.length - 1;
+      rows.add(
+        pw.TableRow(
+          decoration: pw.BoxDecoration(
+            color: r.isOdd ? _rowAlt : null,
+            border: pw.Border(
+              bottom: pw.BorderSide(
+                color: isLast ? _navy : _borderSand,
+                width: isLast ? 1.0 : 0.5,
+              ),
+            ),
+          ),
+          children: List.generate(colCount, (c) {
+            final cell = c < row.length ? row[c] : '';
+            final isFirstCol = c == 0;
+            return pw.Padding(
+              padding: pw.EdgeInsets.symmetric(horizontal: padH, vertical: padV),
+              child: _buildRichText(
+                cell,
+                pw.TextStyle(
+                  font: isFirstCol ? _tinosBold : _tinosRegular,
+                  fontSize: fontSize,
+                  color: isFirstCol ? _navy : _ink,
+                  lineSpacing: 2.0,
+                ),
+                textAlign: pw.TextAlign.left,
+              ),
+            );
+          }),
+        ),
+      );
+    }
+
+    return pw.Padding(
+      padding: const pw.EdgeInsets.symmetric(vertical: 10),
+      child: pw.Table(
+        columnWidths: columnWidths,
+        defaultVerticalAlignment: pw.TableCellVerticalAlignment.top,
+        children: rows,
+      ),
+    );
+  }
+
+  static pw.Widget _buildSchemaNote(String schemaId) {
+    const labels = {
+      'frise_temps': 'Frise chronologique interactive des temps de l’indicatif',
+      'arbre_participe_passe': 'Arbre de décision interactif : Accord du participe passé',
+      'carte_classes_mots': 'Carte mentale des 10 classes grammaticales',
+      'schema_phrase_complexe': 'Schéma de structure de la phrase complexe',
+      'roue_circonstancielles': 'Roue interactive des subordonnées circonstancielles',
+      'schema_fonctions': 'Schéma d’analyse syntaxique des fonctions',
+      'cartes_figures_style': 'Cartes interactives des figures de style',
+      'discours_direct_indirect': 'Tableau interactif de transposition au discours indirect',
+    };
+    final titre = labels[schemaId] ?? 'Schéma interactif du cours';
+
+    return pw.Container(
+      margin: const pw.EdgeInsets.symmetric(vertical: 8),
+      padding: const pw.EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+      decoration: pw.BoxDecoration(
+        color: _cardCream,
+        border: pw.Border.all(color: _borderSand, width: 0.7),
+        borderRadius: const pw.BorderRadius.all(pw.Radius.circular(6)),
+      ),
+      child: pw.Text(
+        'Schéma interactif disponible dans l’application Rhétorique : $titre.',
+        style: pw.TextStyle(
+          font: _tinosItalic,
+          fontSize: 9.5,
+          color: _navy,
+        ),
+      ),
+    );
+  }
+
+  static pw.Widget _buildRichText(
+    String rawText,
+    pw.TextStyle baseStyle, {
+    pw.TextAlign textAlign = pw.TextAlign.justify,
+  }) {
+    final cleaned = _sanitize(rawText);
+    return pw.RichText(
+      textAlign: textAlign,
+      text: pw.TextSpan(children: _parseSpans(cleaned, baseStyle)),
+    );
+  }
+
+  static List<pw.InlineSpan> _parseSpans(String text, pw.TextStyle baseStyle) {
+    final spans = <pw.InlineSpan>[];
+    final regex = RegExp(r'(\*\*[^*]+\*\*|\*[^*]+\*)');
+    int lastEnd = 0;
+
+    for (final match in regex.allMatches(text)) {
+      if (match.start > lastEnd) {
+        spans.add(pw.TextSpan(text: text.substring(lastEnd, match.start), style: baseStyle));
+      }
+
+      final token = match.group(0)!;
+      if (token.startsWith('**') && token.endsWith('**')) {
+        spans.add(
+          pw.TextSpan(
+            text: token.substring(2, token.length - 2),
+            style: baseStyle.copyWith(
+              font: baseStyle.fontStyle == pw.FontStyle.italic ? _tinosBoldItalic : _tinosBold,
+              fontWeight: pw.FontWeight.bold,
+              color: _navy,
+            ),
+          ),
+        );
+      } else if (token.startsWith('*') && token.endsWith('*')) {
+        spans.add(
+          pw.TextSpan(
+            text: token.substring(1, token.length - 1),
+            style: baseStyle.copyWith(
+              font: baseStyle.fontWeight == pw.FontWeight.bold ? _tinosBoldItalic : _tinosItalic,
+              fontStyle: pw.FontStyle.italic,
+            ),
+          ),
+        );
+      }
+      lastEnd = match.end;
+    }
+
+    if (lastEnd < text.length) {
+      spans.add(pw.TextSpan(text: text.substring(lastEnd), style: baseStyle));
+    }
+    return spans;
+  }
+
+  /// Remplace les caractères décoratifs/emojis non présents dans Tinos
+  /// afin d'éviter tout carré manquant dans le PDF généré.
+  static String _sanitize(String input) {
+    return input
+        .replaceAll('➔', '->')
+        .replaceAll('→', '->')
+        .replaceAll('↔', '<->')
+        .replaceAll('✦', '•')
+        .replaceAll('◆', '•')
+        .replaceAll('❧', '•')
+        .replaceAll('✿', '•')
+        .replaceAll('■', '•')
+        .replaceAll('❦', '*')
+        .replaceAll('①', '1.')
+        .replaceAll('②', '2.')
+        .replaceAll('③', '3.')
+        .replaceAll('④', '4.')
+        .replaceAll('⑤', '5.')
+        .replaceAll('💡', '')
+        .replaceAll('✅', '[OK]')
+        .replaceAll('❌', '[X]')
+        .replaceAll('≠', '!=')
+        .replaceAll('ᵉ', 'e')
+        .replaceAll('ʳᵉ', 're')
+        .replaceAll('ʳ', 'r');
+  }
+
+  static String _slugify(String input) {
+    const withAccents = 'àáâãäåçèéêëìíîïñòóôõöùúûüýÿÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖÙÚÛÜÝ';
+    const withoutAccents = 'aaaaaaceeeeiiiinooooouuuuyyAAAAAACEEEEIIIINOOOOOUUUUY';
+    String s = input;
+    for (int i = 0; i < withAccents.length; i++) {
+      s = s.replaceAll(withAccents[i], withoutAccents[i]);
+    }
+    s = s.toLowerCase().replaceAll(RegExp(r'[^a-z0-9]+'), '_');
+    s = s.replaceAll(RegExp(r'^_+|_+$'), '');
+    return s.isEmpty ? 'lecon_rhetorique' : 'rhetorique_$s';
+  }
+}
