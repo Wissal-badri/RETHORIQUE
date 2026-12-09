@@ -140,9 +140,11 @@ class _RoueCirconstanciellesWidgetState extends State<RoueCirconstanciellesWidge
                   children: [
                     Icon(active['icone'] as IconData, color: AppColors.gold, size: 22),
                     const SizedBox(width: 8),
-                    Text(
-                      'Subordonnée de ${active['nom']}',
-                      style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 15, color: AppColors.navy),
+                    Expanded(
+                      child: Text(
+                        'Subordonnée de ${active['nom']}',
+                        style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 15, color: AppColors.navy),
+                      ),
                     ),
                   ],
                 ),

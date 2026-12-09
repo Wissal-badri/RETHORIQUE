@@ -289,12 +289,20 @@ class _LeconScreenState extends State<LeconScreen> {
     return Scaffold(
       backgroundColor: rc.background,
       appBar: AppBar(
-        title: Text(lecon.categorieLibelle),
+        title: Text(
+          lecon.categorieLibelle,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+        ),
         actions: [
           IconButton(
+            visualDensity: VisualDensity.compact,
+            padding: EdgeInsets.zero,
+            constraints: const BoxConstraints(minWidth: 34, minHeight: 34),
             icon: Icon(
               isFav ? Icons.bookmark_rounded : Icons.bookmark_border_rounded,
               color: isFav ? rc.goldLight : Colors.white,
+              size: 21,
             ),
             tooltip: isFav ? 'Retirer des favoris' : 'Épingler dans Mes révisions',
             onPressed: () {
@@ -303,20 +311,30 @@ class _LeconScreenState extends State<LeconScreen> {
             },
           ),
           IconButton(
+            visualDensity: VisualDensity.compact,
+            padding: EdgeInsets.zero,
+            constraints: const BoxConstraints(minWidth: 34, minHeight: 34),
             icon: Icon(
               _isAudioActive ? Icons.stop_circle_outlined : Icons.volume_up_outlined,
               color: _isAudioActive ? Colors.white : rc.goldLight,
+              size: 21,
             ),
             tooltip: _isAudioActive ? 'Arrêter la lecture audio' : 'Écouter la leçon',
             onPressed: _toggleAudioReading,
           ),
           IconButton(
-            icon: Icon(Icons.palette_outlined, color: rc.goldLight),
+            visualDensity: VisualDensity.compact,
+            padding: EdgeInsets.zero,
+            constraints: const BoxConstraints(minWidth: 34, minHeight: 34),
+            icon: Icon(Icons.palette_outlined, color: rc.goldLight, size: 21),
             tooltip: 'Thème de lecture',
             onPressed: () => ThemePickerSheet.show(context),
           ),
           IconButton(
-            icon: Icon(Icons.picture_as_pdf_outlined, color: rc.goldLight),
+            visualDensity: VisualDensity.compact,
+            padding: EdgeInsets.zero,
+            constraints: const BoxConstraints(minWidth: 34, minHeight: 34),
+            icon: Icon(Icons.picture_as_pdf_outlined, color: rc.goldLight, size: 21),
             tooltip: 'Options d’export PDF',
             onPressed: () {
               ExportPdfSheet.showForLecon(
@@ -327,17 +345,23 @@ class _LeconScreenState extends State<LeconScreen> {
             },
           ),
           IconButton(
+            visualDensity: VisualDensity.compact,
+            padding: EdgeInsets.zero,
+            constraints: const BoxConstraints(minWidth: 32, minHeight: 34),
             icon: const Text(
               'A−',
-              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15, color: Colors.white),
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 13.5, color: Colors.white),
             ),
             tooltip: 'Réduire le texte',
             onPressed: () => storage.decreaseFontSize(),
           ),
           IconButton(
+            visualDensity: VisualDensity.compact,
+            padding: EdgeInsets.zero,
+            constraints: const BoxConstraints(minWidth: 32, minHeight: 34),
             icon: const Text(
               'A+',
-              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 17, color: Colors.white),
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15, color: Colors.white),
             ),
             tooltip: 'Agrandir le texte',
             onPressed: () => storage.increaseFontSize(),
@@ -585,33 +609,39 @@ class _LeconScreenState extends State<LeconScreen> {
                       const SizedBox(height: 12),
 
                       // Bouton secondaire « Exporter le cours en PDF »
-                      OutlinedButton.icon(
-                        onPressed: _isExportingPdf ? null : _exportPdf,
-                        icon: _isExportingPdf
-                            ? SizedBox(
-                                width: 18,
-                                height: 18,
-                                child: CircularProgressIndicator(
-                                  strokeWidth: 2,
-                                  color: rc.primaryText,
-                                ),
-                              )
-                            : Icon(Icons.picture_as_pdf_outlined, color: rc.gold, size: 20),
-                        label: Text(
-                          _isExportingPdf ? 'GÉNÉRATION DU PDF...' : 'EXPORTER LE COURS EN PDF',
-                          style: TextStyle(
-                            fontFamily: AppTheme.fontTinos,
-                            fontSize: 14.5 * fontScale,
-                            fontWeight: FontWeight.bold,
-                            letterSpacing: 0.9,
-                            color: rc.primaryText,
-                          ),
-                        ),
+                      OutlinedButton(
+                        onPressed: () {
+                          ExportPdfSheet.showForLecon(
+                            context,
+                            lecon: lecon,
+                            personalNote: storage.getNote(lecon.id),
+                          );
+                        },
                         style: OutlinedButton.styleFrom(
                           backgroundColor: rc.surfaceElevated,
                           side: BorderSide(color: rc.gold, width: 1.2),
                           padding: const EdgeInsets.symmetric(vertical: 15, horizontal: 16),
                           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                        ),
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            Icon(Icons.picture_as_pdf_outlined, color: rc.gold, size: 20),
+                            const SizedBox(width: 8),
+                            Flexible(
+                              child: Text(
+                                'EXPORTER LE COURS EN PDF',
+                                textAlign: TextAlign.center,
+                                style: TextStyle(
+                                  fontFamily: AppTheme.fontTinos,
+                                  fontSize: 14.5 * fontScale,
+                                  fontWeight: FontWeight.bold,
+                                  letterSpacing: 0.9,
+                                  color: rc.primaryText,
+                                ),
+                              ),
+                            ),
+                          ],
                         ),
                       ),
                       const SizedBox(height: 32),
@@ -642,17 +672,21 @@ class _LeconScreenState extends State<LeconScreen> {
             children: [
               Icon(Icons.edit_note_rounded, color: rc.gold, size: 20),
               const SizedBox(width: 6),
-              Text(
-                'MES NOTES PERSONNELLES',
-                style: TextStyle(
-                  fontFamily: AppTheme.fontTinos,
-                  fontSize: 11,
-                  fontWeight: FontWeight.bold,
-                  letterSpacing: 1.1,
-                  color: rc.gold,
+              Expanded(
+                child: Text(
+                  'MES NOTES PERSONNELLES',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    fontFamily: AppTheme.fontTinos,
+                    fontSize: 11,
+                    fontWeight: FontWeight.bold,
+                    letterSpacing: 1.1,
+                    color: rc.gold,
+                  ),
                 ),
               ),
-              const Spacer(),
+              const SizedBox(width: 8),
               Text(
                 'Sauvegarde auto',
                 style: TextStyle(

@@ -85,9 +85,9 @@ class _BadgesScreenState extends State<BadgesScreen> {
                             Row(
                               mainAxisAlignment: MainAxisAlignment.spaceAround,
                               children: [
-                                _buildStatCol('🔥 ${streak.currentStreak}', 'Série actuelle', rc),
-                                _buildStatCol('🏆 ${streak.bestStreak}', 'Meilleure série', rc),
-                                _buildStatCol(jokerDispo ? '🛡️ 1' : '🛡️ 0', 'Joker / semaine', rc),
+                                Expanded(child: _buildStatCol('🔥 ${streak.currentStreak}', 'Série actuelle', rc)),
+                                Expanded(child: _buildStatCol('🏆 ${streak.bestStreak}', 'Meilleure série', rc)),
+                                Expanded(child: _buildStatCol(jokerDispo ? '🛡️ 1' : '🛡️ 0', 'Joker / semaine', rc)),
                               ],
                             ),
                             const SizedBox(height: 14),

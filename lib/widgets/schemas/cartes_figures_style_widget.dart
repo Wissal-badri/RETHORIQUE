@@ -155,23 +155,28 @@ class _CartesFiguresStyleWidgetState extends State<CartesFiguresStyleWidget> {
                           )
                         : Column(
                             mainAxisAlignment: MainAxisAlignment.center,
+                            mainAxisSize: MainAxisSize.min,
                             children: [
-                              const Icon(Icons.touch_app_outlined, color: AppColors.gold, size: 28),
-                              const SizedBox(height: 8),
+                              const Icon(Icons.touch_app_outlined, color: AppColors.gold, size: 24),
+                              const SizedBox(height: 6),
                               Text(
                                 item['figure']!,
                                 textAlign: TextAlign.center,
+                                maxLines: 2,
+                                overflow: TextOverflow.ellipsis,
                                 style: const TextStyle(
                                   fontFamily: AppTheme.fontTinos,
                                   fontWeight: FontWeight.bold,
-                                  fontSize: 15,
+                                  fontSize: 14.5,
                                   color: AppColors.navy,
                                 ),
                               ),
-                              const SizedBox(height: 6),
+                              const SizedBox(height: 4),
                               const Text(
                                 'Touche pour voir la définition & l’exemple',
                                 textAlign: TextAlign.center,
+                                maxLines: 2,
+                                overflow: TextOverflow.ellipsis,
                                 style: TextStyle(fontSize: 10, color: AppColors.gold),
                               ),
                             ],

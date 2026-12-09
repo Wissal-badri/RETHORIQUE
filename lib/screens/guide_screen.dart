@@ -161,13 +161,16 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
                       children: [
                         Icon(Icons.swipe_outlined, size: 15, color: AppColors.goldLight.withValues(alpha: 0.85)),
                         const SizedBox(width: 6),
-                        Text(
-                          'Glissez la page ou touchez les flèches pour feuilleter',
-                          style: TextStyle(
-                            fontFamily: AppTheme.fontTinos,
-                            fontSize: 12.5,
-                            fontStyle: FontStyle.italic,
-                            color: Colors.white.withValues(alpha: 0.78),
+                        Flexible(
+                          child: Text(
+                            'Glissez la page ou touchez les flèches pour feuilleter',
+                            textAlign: TextAlign.center,
+                            style: TextStyle(
+                              fontFamily: AppTheme.fontTinos,
+                              fontSize: 12.5,
+                              fontStyle: FontStyle.italic,
+                              color: Colors.white.withValues(alpha: 0.78),
+                            ),
                           ),
                         ),
                       ],
@@ -586,10 +589,14 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
                     borderRadius: BorderRadius.circular(5),
                     border: Border.all(color: AppColors.gold.withValues(alpha: 0.4), width: 0.8),
                   ),
-                  padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
-                  child: Column(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    children: [
+                  padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 18),
+                  child: LayoutBuilder(
+                    builder: (context, constraints) => SingleChildScrollView(
+                      child: ConstrainedBox(
+                        constraints: BoxConstraints(minHeight: constraints.maxHeight),
+                        child: Column(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: [
                       Column(
                         children: [
                           Text(
@@ -680,6 +687,7 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
                           const SizedBox(height: 12),
                           Text(
                             'Édition Classique • BADRI Chakib',
+                            textAlign: TextAlign.center,
                             style: TextStyle(
                               fontFamily: AppTheme.fontTinos,
                               fontSize: 11.5,
@@ -695,6 +703,9 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
               ),
             ),
           ),
+        ),
+      ),
+    ),
         ],
       ),
     );
@@ -1303,24 +1314,29 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
             ),
           ),
           Expanded(
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: List.generate(_totalPages, (idx) {
-                final bool active = idx == _currentPage;
-                return GestureDetector(
-                  onTap: () => _goToPage(idx),
-                  child: AnimatedContainer(
-                    duration: const Duration(milliseconds: 220),
-                    margin: const EdgeInsets.symmetric(horizontal: 3),
-                    width: active ? 18 : 7,
-                    height: 7,
-                    decoration: BoxDecoration(
-                      color: active ? AppColors.goldLight : Colors.white.withValues(alpha: 0.3),
-                      borderRadius: BorderRadius.circular(4),
-                    ),
-                  ),
-                );
-              }),
+            child: Center(
+              child: SingleChildScrollView(
+                scrollDirection: Axis.horizontal,
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: List.generate(_totalPages, (idx) {
+                    final bool active = idx == _currentPage;
+                    return GestureDetector(
+                      onTap: () => _goToPage(idx),
+                      child: AnimatedContainer(
+                        duration: const Duration(milliseconds: 220),
+                        margin: const EdgeInsets.symmetric(horizontal: 2.5),
+                        width: active ? 16 : 6,
+                        height: 6,
+                        decoration: BoxDecoration(
+                          color: active ? AppColors.goldLight : Colors.white.withValues(alpha: 0.3),
+                          borderRadius: BorderRadius.circular(4),
+                        ),
+                      ),
+                    );
+                  }),
+                ),
+              ),
             ),
           ),
           TextButton(

@@ -161,14 +161,17 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                                 child: Align(
                                   alignment: Alignment.centerLeft,
                                   widthFactor: _revealAnim.value,
-                                  child: Text(
-                                    'Rhétorique',
-                                    style: TextStyle(
-                                      fontFamily: AppTheme.fontPinyon,
-                                      fontSize: 64,
-                                      fontWeight: FontWeight.bold,
-                                      color: rc.primaryText,
-                                      height: 1.1,
+                                  child: FittedBox(
+                                    fit: BoxFit.scaleDown,
+                                    child: Text(
+                                      'Rhétorique',
+                                      style: TextStyle(
+                                        fontFamily: AppTheme.fontPinyon,
+                                        fontSize: 64,
+                                        fontWeight: FontWeight.bold,
+                                        color: rc.primaryText,
+                                        height: 1.1,
+                                      ),
                                     ),
                                   ),
                                 ),
@@ -801,14 +804,18 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
             ),
           ),
           const SizedBox(width: 8),
-          Text(
-            titre,
-            style: TextStyle(
-              fontFamily: AppTheme.fontTinos,
-              fontSize: 12,
-              fontWeight: FontWeight.bold,
-              letterSpacing: 1.2,
-              color: rc.primaryText,
+          Flexible(
+            child: Text(
+              titre,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(
+                fontFamily: AppTheme.fontTinos,
+                fontSize: 12,
+                fontWeight: FontWeight.bold,
+                letterSpacing: 1.2,
+                color: rc.primaryText,
+              ),
             ),
           ),
           const SizedBox(width: 8),
