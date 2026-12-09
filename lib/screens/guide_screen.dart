@@ -866,7 +866,6 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
           astuce: 'En production écrite, relisez toujours vos accords (participe passé, sujet-verbe, homophones) grâce aux réflexes acquis ici.',
         );
       case 9:
-      case 9:
         return _buildChapterPage(
           numero: 'CHAPITRE VIII',
           titre: 'Thèmes, Favoris & Carnet d’erreurs',
