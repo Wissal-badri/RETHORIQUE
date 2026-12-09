@@ -206,6 +206,43 @@ class StorageService extends ChangeNotifier {
     await setFontScale(_fontScale - 0.1);
   }
 
+  // --- Export / Import brut pour la sauvegarde locale (Phase 4.3) ---
+  Map<String, dynamic> exportAllPrefs() {
+    if (!_isInitialized) return {};
+    final map = <String, dynamic>{};
+    for (final k in _prefs.getKeys()) {
+      final val = _prefs.get(k);
+      if (val is String || val is int || val is double || val is bool) {
+        map[k] = val;
+      } else if (val is List<String>) {
+        map[k] = val;
+      }
+    }
+    return map;
+  }
+
+  Future<void> importAllPrefs(Map<String, dynamic> data) async {
+    if (!_isInitialized) await init();
+    await _prefs.clear();
+    for (final entry in data.entries) {
+      final v = entry.value;
+      if (v is String) {
+        await _prefs.setString(entry.key, v);
+      } else if (v is int) {
+        await _prefs.setInt(entry.key, v);
+      } else if (v is double) {
+        await _prefs.setDouble(entry.key, v);
+      } else if (v is bool) {
+        await _prefs.setBool(entry.key, v);
+      } else if (v is List) {
+        await _prefs.setStringList(entry.key, v.map((e) => e.toString()).toList());
+      }
+    }
+    // Recharger l'état en mémoire
+    _isInitialized = false;
+    await init();
+  }
+
   // --- Réinitialisation de la progression ---
   Future<void> resetAllProgress() async {
     if (!_isInitialized) await init();
