@@ -524,6 +524,63 @@ class AProposScreen extends StatelessWidget {
 
             const OrnamentDivider(symbol: '❦', width: 200),
 
+            // Sélecteur de niveau principal (Phase 5)
+            Container(
+              margin: const EdgeInsets.only(bottom: 14),
+              padding: const EdgeInsets.all(14),
+              decoration: BoxDecoration(
+                color: rc.card,
+                borderRadius: BorderRadius.circular(10),
+                border: Border.all(color: rc.border),
+              ),
+              child: Row(
+                children: [
+                  Icon(Icons.school_outlined, color: rc.gold, size: 22),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          'Mon niveau principal',
+                          style: TextStyle(
+                            fontFamily: AppTheme.fontTinos,
+                            fontSize: 15,
+                            fontWeight: FontWeight.bold,
+                            color: rc.primaryText,
+                          ),
+                        ),
+                        Text(
+                          storage.preferredLevelCode == null
+                              ? 'Tous les niveaux'
+                              : storage.preferredLevelCode!.toUpperCase(),
+                          style: TextStyle(
+                            fontFamily: AppTheme.fontTinos,
+                            fontSize: 12.5,
+                            color: rc.ink.withValues(alpha: 0.78),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  DropdownButton<String?>(
+                    value: storage.preferredLevelCode,
+                    dropdownColor: rc.surfaceElevated,
+                    underline: const SizedBox.shrink(),
+                    items: const [
+                      DropdownMenuItem(value: null, child: Text('Tous')),
+                      DropdownMenuItem(value: '1ac', child: Text('1AC')),
+                      DropdownMenuItem(value: '2ac', child: Text('2AC')),
+                      DropdownMenuItem(value: '3ac', child: Text('3AC')),
+                      DropdownMenuItem(value: 'tc', child: Text('Tronc Commun')),
+                      DropdownMenuItem(value: '1bac', child: Text('1ère Bac')),
+                    ],
+                    onChanged: (val) => storage.setPreferredLevel(val),
+                  ),
+                ],
+              ),
+            ),
+
             // Sélecteur de thème de lecture
             Container(
               margin: const EdgeInsets.only(bottom: 16),

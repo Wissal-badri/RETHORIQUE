@@ -18,7 +18,7 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
 
   late AnimationController _turnController;
 
-  static const int _totalPages = 10;
+  static const int _totalPages = 14;
 
   @override
   void initState() {
@@ -866,6 +866,99 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
           astuce: 'En production écrite, relisez toujours vos accords (participe passé, sujet-verbe, homophones) grâce aux réflexes acquis ici.',
         );
       case 9:
+      case 9:
+        return _buildChapterPage(
+          numero: 'CHAPITRE VIII',
+          titre: 'Thèmes, Favoris & Carnet d’erreurs',
+          icon: Icons.palette_outlined,
+          intro:
+              'Rhétorique s’adapte à votre confort visuel et mémorise intelligemment vos points de révision grâce aux nouveaux outils de la version 2.',
+          points: const [
+            (
+              '3 thèmes de lecture',
+              'Choisissez entre Parchemin, Sépia (doux pour les yeux) ou Nuit (bleu nuit), ou suivez automatiquement le thème de votre appareil.'
+            ),
+            (
+              'Favoris, notes, marque-page & surlignage',
+              'Épinglez une leçon avec le ruban, prenez des notes personnelles en bas du cours, surlignez un paragraphe par appui long, et retrouvez tout dans « Mes révisions ».'
+            ),
+            (
+              'Carnet d’erreurs & Recherche globale',
+              'Chaque faute aux exercices rejoint le Carnet d’erreurs et n’en sort qu’après 2 réussites consécutives. La barre de recherche en haut de l’accueil explore les 126 leçons sans tenir compte des accents.'
+            ),
+          ],
+          astuce: 'Incluez vos notes personnelles lors de l’export PDF pour créer des fiches de révision sur mesure !',
+        );
+      case 10:
+        return _buildChapterPage(
+          numero: 'CHAPITRE IX',
+          titre: 'Examen blanc, Flashcards & Défi',
+          icon: Icons.timer_outlined,
+          intro:
+              'Entraînez-vous dans les conditions réelles des examens régionaux et ancrez durablement les règles grâce à la répétition espacée.',
+          points: const [
+            (
+              'Examen blanc chronométré',
+              'Lancez un « Examen régional 3AC », un « Examen régional 1ère Bac » ou un contrôle personnalisé (durée, compétences), avec minuteur, drapeau « À revoir », note /20 et export PDF du sujet + corrigé.'
+            ),
+            (
+              'Cartes mémoire (Leitner 5 boîtes)',
+              'Retournez vos cartes 3D chaque jour : maîtrisées, elles montent de boîte (1j, 2j, 4j, 8j, 16j) ; hésitantes ou oubliées, elles reviennent plus vite.'
+            ),
+            (
+              'Défi du jour, Série & Médaillons',
+              '5 questions rapides par jour entretiennent votre flamme dorée (protégée par 1 joker automatique par semaine) et débloquent vos médaillons.'
+            ),
+          ],
+          astuce: 'Faites le Défi du jour chaque matin : il priorise automatiquement les notions de votre Carnet d’erreurs.',
+        );
+      case 11:
+        return _buildChapterPage(
+          numero: 'CHAPITRE X',
+          titre: 'Conjugueur, Dictionnaire & Dictée',
+          icon: Icons.spellcheck_rounded,
+          intro:
+              'Trois outils de référence 100 % hors-ligne vous accompagnent dans toutes vos rédactions et révisions de langue.',
+          points: const [
+            (
+              'Conjugueur complet & recherche inverse',
+              'Plus de 300 verbes et tous les verbes réguliers conjugués à tous les modes et temps. Tapez même une forme conjuguée (ex. « fassions ») pour retrouver l’infinitif !'
+            ),
+            (
+              'Dictionnaire des figures & lexiques',
+              '28 figures de style classées par famille avec exemples d’œuvres, le lexique grammatical 3AC et le vocabulaire des 3 œuvres de 1ère Bac.'
+            ),
+            (
+              'Dictée audio & Écoute des cours',
+              'Écoutez les 10 dictées préparées phrase par phrase avec annonce de la ponctuation, obtenez une correction mot par mot /20, ou cliquez sur l’icône haut-parleur d’une leçon pour l’écouter.'
+            ),
+          ],
+          astuce: 'Passez la dictée en vitesse « Lente » lors de votre première écoute, puis en « Normale » pour vous relire.',
+        );
+      case 12:
+        return _buildChapterPage(
+          numero: 'CHAPITRE XI',
+          titre: 'Tableau de bord, PDF & Sauvegarde',
+          icon: Icons.insights_outlined,
+          intro:
+              'Suivez vos progrès en un coup d’œil, imprimez des cahiers complets et transférez votre progression d’un appareil à l’autre.',
+          points: const [
+            (
+              'Tableau de bord & Radar',
+              'Visualisez votre profil sur les 8 compétences, vos 3 points forts, vos 3 notions à réviser et votre courbe d’évolution sur 30 jours.'
+            ),
+            (
+              'Export PDF avancé (Parchemin)',
+              'Exportez un cours complet avec exercices et corrigé, une fiche d’exercices vierge pour la classe, votre bilan d’élève ou le Cahier complet d’un niveau.'
+            ),
+            (
+              'Sauvegarde & Restauration JSON',
+              'Dans « À propos », exportez votre progression en JSON et restaurez-la sur un autre téléphone avec aperçu avant confirmation.'
+            ),
+          ],
+          astuce: 'Définissez votre niveau principal dans « À propos » pour le garder épinglé en haut de l’écran d’accueil.',
+        );
+      case 13:
       default:
         return _buildFinalPage();
     }
@@ -880,7 +973,11 @@ class _GuideScreenState extends State<GuideScreen> with SingleTickerProviderStat
       ('V', 'S’entraîner avec les exercices', 6),
       ('VI', 'Suivre son bilan & sa progression', 7),
       ('VII', 'Méthode de révision efficace', 8),
-      ('VIII', 'Mot de l’auteur & Colophon', 9),
+      ('VIII', 'Thèmes, Favoris & Carnet d’erreurs', 9),
+      ('IX', 'Examen blanc, Flashcards & Défi', 10),
+      ('X', 'Conjugueur, Dictionnaire & Dictée', 11),
+      ('XI', 'Tableau de bord, PDF & Sauvegarde', 12),
+      ('XII', 'Mot de l’auteur & Colophon', 13),
     ];
 
     return Column(

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import '../models/lecon.dart';
 import '../models/niveau.dart';
 import '../services/data_service.dart';
 import '../services/error_notebook_service.dart';
@@ -21,6 +22,7 @@ import 'examen_config_screen.dart';
 import 'flashcards_hub_screen.dart';
 import 'global_search_screen.dart';
 import 'guide_screen.dart';
+import 'lecon_screen.dart';
 import 'mes_revisions_screen.dart';
 import 'niveau_screen.dart';
 import 'schemas_gallery_screen.dart';
@@ -81,12 +83,27 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
     super.dispose();
   }
 
+  Lecon? _findLastLecon(String? id) {
+    if (id == null) return null;
+    for (final n in _niveaux) {
+      for (final l in n.lecons) {
+        if (l.id == id) return l;
+      }
+    }
+    return null;
+  }
+
   @override
   Widget build(BuildContext context) {
     final rc = context.rc;
     final storage = Provider.of<StorageService>(context);
     final notebook = Provider.of<ErrorNotebookService>(context);
     final gamif = Provider.of<GamificationService>(context);
+    final lastLecon = _findLastLecon(storage.lastLeconId);
+    final preferredCode = storage.preferredLevelCode;
+    final preferredNiveau = preferredCode == null
+        ? null
+        : _niveaux.where((n) => n.code == preferredCode).firstOrNull;
 
     return Scaffold(
       backgroundColor: rc.background,
@@ -193,40 +210,105 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                     const SizedBox(height: 8),
 
                     // Barre de recherche globale multi-niveaux (Phase 1.4)
-                    GestureDetector(
-                      onTap: () {
-                        Navigator.push(
-                          context,
-                          MaterialPageRoute(builder: (_) => const GlobalSearchScreen()),
-                        );
-                      },
-                      child: Container(
-                        margin: const EdgeInsets.only(bottom: 14),
-                        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-                        decoration: BoxDecoration(
-                          color: rc.surfaceElevated,
-                          borderRadius: BorderRadius.circular(12),
-                          border: Border.all(color: rc.border, width: 1.2),
-                        ),
-                        child: Row(
-                          children: [
-                            Icon(Icons.search, color: rc.gold, size: 20),
-                            const SizedBox(width: 10),
-                            Expanded(
-                              child: Text(
-                                'Rechercher dans tous les niveaux…',
-                                style: TextStyle(
-                                  fontFamily: AppTheme.fontTinos,
-                                  fontSize: 14,
-                                  fontStyle: FontStyle.italic,
-                                  color: rc.ink.withValues(alpha: 0.6),
+                    Semantics(
+                      button: true,
+                      label: 'Rechercher une leçon, une règle ou un schéma dans tous les niveaux',
+                      child: GestureDetector(
+                        onTap: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(builder: (_) => const GlobalSearchScreen()),
+                          );
+                        },
+                        child: Container(
+                          margin: const EdgeInsets.only(bottom: 14),
+                          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+                          decoration: BoxDecoration(
+                            color: rc.surfaceElevated,
+                            borderRadius: BorderRadius.circular(12),
+                            border: Border.all(color: rc.border, width: 1.2),
+                          ),
+                          child: Row(
+                            children: [
+                              Icon(Icons.search, color: rc.gold, size: 20),
+                              const SizedBox(width: 10),
+                              Expanded(
+                                child: Text(
+                                  'Rechercher dans tous les niveaux…',
+                                  style: TextStyle(
+                                    fontFamily: AppTheme.fontTinos,
+                                    fontSize: 14,
+                                    fontStyle: FontStyle.italic,
+                                    color: rc.ink.withValues(alpha: 0.6),
+                                  ),
                                 ),
                               ),
-                            ),
-                          ],
+                            ],
+                          ),
                         ),
                       ),
                     ),
+
+                    // Carte « Reprendre la lecture » (Phase 5)
+                    if (lastLecon != null)
+                      Container(
+                        margin: const EdgeInsets.only(bottom: 12),
+                        child: Material(
+                          color: rc.surfaceElevated,
+                          borderRadius: BorderRadius.circular(12),
+                          child: InkWell(
+                            borderRadius: BorderRadius.circular(12),
+                            onTap: () {
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(builder: (_) => LeconScreen(lecon: lastLecon)),
+                              );
+                            },
+                            child: Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+                              decoration: BoxDecoration(
+                                borderRadius: BorderRadius.circular(12),
+                                border: Border.all(color: rc.gold, width: 1.3),
+                              ),
+                              child: Row(
+                                children: [
+                                  Icon(Icons.play_circle_outline_rounded, color: rc.gold, size: 26),
+                                  const SizedBox(width: 12),
+                                  Expanded(
+                                    child: Column(
+                                      crossAxisAlignment: CrossAxisAlignment.start,
+                                      children: [
+                                        Text(
+                                          'REPRENDRE LA LECTURE',
+                                          style: TextStyle(
+                                            fontFamily: AppTheme.fontTinos,
+                                            fontSize: 10.5,
+                                            fontWeight: FontWeight.bold,
+                                            letterSpacing: 1.1,
+                                            color: rc.gold,
+                                          ),
+                                        ),
+                                        Text(
+                                          lastLecon.titre,
+                                          maxLines: 1,
+                                          overflow: TextOverflow.ellipsis,
+                                          style: TextStyle(
+                                            fontFamily: AppTheme.fontTinos,
+                                            fontSize: 15,
+                                            fontWeight: FontWeight.bold,
+                                            color: rc.primaryText,
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                  Icon(Icons.chevron_right_rounded, color: rc.gold),
+                                ],
+                              ),
+                            ),
+                          ),
+                        ),
+                      ),
 
                     // Accès rapides : Mes révisions & Carnet d'erreurs (Phase 1.2 & 1.3)
                     Row(
@@ -559,6 +641,22 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                       ),
                     ),
                     const SizedBox(height: 14),
+
+                    // Niveau principal mis en avant (Phase 5)
+                    if (preferredNiveau != null) ...[
+                      _buildSectionHeader(rc, 'MON NIVEAU PRINCIPAL'),
+                      Builder(
+                        builder: (context) {
+                          final allExIds = preferredNiveau.lecons
+                              .expand((l) => l.exercices.map((e) => e.id))
+                              .toList();
+                          final progress = storage.getLeconProgress(preferredNiveau.code, allExIds);
+                          final double pct = (progress['pct'] as double?) ?? 0.0;
+                          return _buildNiveauCard(context, rc, preferredNiveau, pct);
+                        },
+                      ),
+                      const SizedBox(height: 6),
+                    ],
 
                     // Section Collège
                     _buildSectionHeader(rc, 'CYCLE COLLÉGIAL'),

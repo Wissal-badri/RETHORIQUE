@@ -14,6 +14,8 @@ class StorageService extends ChangeNotifier {
   Map<String, double> _bookmarks = {};
   Map<String, List<int>> _highlights = {};
   String? _lastLeconId;
+  String? _preferredLevelCode;
+  bool _hasCompletedOnboarding = false;
 
   bool get isInitialized => _isInitialized;
   double get fontScale => _fontScale;
@@ -21,12 +23,16 @@ class StorageService extends ChangeNotifier {
   Set<String> get favorites => Set.unmodifiable(_favorites);
   Map<String, String> get notes => Map.unmodifiable(_notes);
   String? get lastLeconId => _lastLeconId;
+  String? get preferredLevelCode => _preferredLevelCode;
+  bool get hasCompletedOnboarding => _hasCompletedOnboarding;
 
   Future<void> init() async {
     _prefs = await SharedPreferences.getInstance();
     _fontScale = _prefs.getDouble('font_scale') ?? 1.0;
     _readingTheme = AppReadingTheme.fromKey(_prefs.getString('v2_theme_mode'));
     _lastLeconId = _prefs.getString('v2_last_lecon_id');
+    _preferredLevelCode = _prefs.getString('v2_preferred_level');
+    _hasCompletedOnboarding = _prefs.getBool('v2_onboarding_done') ?? false;
 
     final favList = _prefs.getStringList('v2_favorites') ?? [];
     _favorites = favList.toSet();
@@ -45,6 +51,22 @@ class StorageService extends ChangeNotifier {
   Future<void> setRawJson(String key, String value) async {
     if (!_isInitialized) await init();
     await _prefs.setString(key, value);
+    notifyListeners();
+  }
+
+  // --- Niveau principal & premier lancement (Phase 5) ---
+  Future<void> setPreferredLevel(String? levelCode, {bool markOnboardingDone = true}) async {
+    if (!_isInitialized) await init();
+    _preferredLevelCode = levelCode;
+    if (levelCode == null || levelCode.isEmpty) {
+      await _prefs.remove('v2_preferred_level');
+    } else {
+      await _prefs.setString('v2_preferred_level', levelCode);
+    }
+    if (markOnboardingDone) {
+      _hasCompletedOnboarding = true;
+      await _prefs.setBool('v2_onboarding_done', true);
+    }
     notifyListeners();
   }
 
