@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import '../models/lecon.dart';
-import '../services/pdf_export_service.dart';
 import '../services/storage_service.dart';
 import '../services/tts_service.dart';
 import '../theme/app_theme.dart';
@@ -33,7 +32,6 @@ class _LeconScreenState extends State<LeconScreen> {
   late final TextEditingController _noteController;
   final Map<int, GlobalKey> _blockKeys = {};
 
-  bool _isExportingPdf = false;
   double? _savedBookmarkOffset;
   bool _showResumeBanner = false;
   double _lastSavedOffset = 0;
@@ -180,93 +178,6 @@ class _LeconScreenState extends State<LeconScreen> {
           _speakFromBlock(idx + 1);
         }
       },
-    );
-  }
-
-  Future<void> _exportPdf() async {
-    if (_isExportingPdf) return;
-    final storage = Provider.of<StorageService>(context, listen: false);
-    final noteText = storage.getNote(widget.lecon.id);
-
-    bool includeNotes = false;
-    if (noteText.trim().isNotEmpty) {
-      final result = await _askIncludeNotes(context);
-      if (result == null) return; // Annulé
-      includeNotes = result;
-    }
-
-    setState(() => _isExportingPdf = true);
-    try {
-      await PdfExportService.exportLeconToPdf(
-        widget.lecon,
-        notesPersonnelles: includeNotes ? noteText : null,
-      );
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-            content: const Text('Cours exporté en PDF avec succès.'),
-            backgroundColor: context.rc.appBarBg,
-          ),
-        );
-      }
-    } catch (e) {
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-            content: Text('Erreur lors de l’export PDF : $e'),
-            backgroundColor: context.rc.error,
-          ),
-        );
-      }
-    } finally {
-      if (mounted) {
-        setState(() => _isExportingPdf = false);
-      }
-    }
-  }
-
-  Future<bool?> _askIncludeNotes(BuildContext context) {
-    bool checked = true;
-    final rc = context.rc;
-    return showDialog<bool>(
-      context: context,
-      builder: (ctx) => StatefulBuilder(
-        builder: (ctx, setLocal) => AlertDialog(
-          backgroundColor: rc.background,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(14),
-            side: BorderSide(color: rc.gold, width: 1.2),
-          ),
-          title: Text(
-            'Exporter en PDF',
-            style: TextStyle(
-              fontFamily: AppTheme.fontTinos,
-              fontWeight: FontWeight.bold,
-              color: rc.primaryText,
-            ),
-          ),
-          content: CheckboxListTile(
-            value: checked,
-            onChanged: (v) => setLocal(() => checked = v ?? true),
-            activeColor: rc.gold,
-            contentPadding: EdgeInsets.zero,
-            title: Text(
-              'Inclure mes notes personnelles',
-              style: TextStyle(fontFamily: AppTheme.fontTinos, fontSize: 15, color: rc.ink),
-            ),
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(ctx),
-              child: Text('Annuler', style: TextStyle(color: rc.ink)),
-            ),
-            ElevatedButton(
-              onPressed: () => Navigator.pop(ctx, checked),
-              child: const Text('Exporter'),
-            ),
-          ],
-        ),
-      ),
     );
   }
 
