@@ -7,6 +7,7 @@ import 'services/exam_generator_service.dart';
 import 'services/flashcard_service.dart';
 import 'services/gamification_service.dart';
 import 'services/storage_service.dart';
+import 'services/tts_service.dart';
 import 'theme/app_theme.dart';
 
 void main() async {
@@ -19,6 +20,7 @@ void main() async {
   final examService = ExamGeneratorService(storageService);
   final flashcardService = FlashcardService(storageService);
   final gamificationService = GamificationService(storageService);
+  final ttsService = TtsService();
 
   runApp(
     RhetoriqueApp(
@@ -27,6 +29,7 @@ void main() async {
       examService: examService,
       flashcardService: flashcardService,
       gamificationService: gamificationService,
+      ttsService: ttsService,
     ),
   );
 }
@@ -38,6 +41,7 @@ class RhetoriqueApp extends StatelessWidget {
   final ExamGeneratorService? examService;
   final FlashcardService? flashcardService;
   final GamificationService? gamificationService;
+  final TtsService? ttsService;
 
   const RhetoriqueApp({
     super.key,
@@ -47,6 +51,7 @@ class RhetoriqueApp extends StatelessWidget {
     this.examService,
     this.flashcardService,
     this.gamificationService,
+    this.ttsService,
   });
 
   @override
@@ -57,6 +62,7 @@ class RhetoriqueApp extends StatelessWidget {
     final exams = examService ?? ExamGeneratorService(storage);
     final flashcards = flashcardService ?? FlashcardService(storage);
     final gamif = gamificationService ?? GamificationService(storage);
+    final tts = ttsService ?? TtsService();
 
     return MultiProvider(
       providers: [
@@ -66,6 +72,7 @@ class RhetoriqueApp extends StatelessWidget {
         ChangeNotifierProvider<ExamGeneratorService>.value(value: exams),
         ChangeNotifierProvider<FlashcardService>.value(value: flashcards),
         ChangeNotifierProvider<GamificationService>.value(value: gamif),
+        ChangeNotifierProvider<TtsService>.value(value: tts),
       ],
       child: Consumer<StorageService>(
         builder: (context, store, _) {

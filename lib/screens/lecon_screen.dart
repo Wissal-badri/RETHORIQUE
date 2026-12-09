@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../models/lecon.dart';
 import '../services/pdf_export_service.dart';
 import '../services/storage_service.dart';
+import '../services/tts_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/lettrine_text.dart';
 import '../widgets/ornament_divider.dart';
@@ -35,6 +36,8 @@ class _LeconScreenState extends State<LeconScreen> {
   double? _savedBookmarkOffset;
   bool _showResumeBanner = false;
   double _lastSavedOffset = 0;
+  int? _readingBlockIndex;
+  bool _isAudioActive = false;
 
   @override
   void initState() {
@@ -86,6 +89,9 @@ class _LeconScreenState extends State<LeconScreen> {
 
   @override
   void dispose() {
+    if (_isAudioActive) {
+      Provider.of<TtsService>(context, listen: false).stop();
+    }
     if (_scrollController.hasClients) {
       final storage = Provider.of<StorageService>(context, listen: false);
       storage.saveBookmarkOffset(widget.lecon.id, _scrollController.offset);
@@ -93,6 +99,87 @@ class _LeconScreenState extends State<LeconScreen> {
     _scrollController.dispose();
     _noteController.dispose();
     super.dispose();
+  }
+
+  String? _textForBloc(BlocContenu bloc) {
+    if (bloc is BlocParagraphe) return bloc.texte;
+    if (bloc is BlocSousTitre) return bloc.texte;
+    if (bloc is BlocExemple) return 'Exemple : ${bloc.texte}';
+    if (bloc is BlocRetenir) return 'À retenir : ${bloc.texte}';
+    if (bloc is BlocPiege) return 'Piège à éviter : ${bloc.texte}';
+    return null;
+  }
+
+  Future<void> _toggleAudioReading() async {
+    final tts = Provider.of<TtsService>(context, listen: false);
+    if (_isAudioActive) {
+      await tts.stop();
+      if (mounted) {
+        setState(() {
+          _isAudioActive = false;
+          _readingBlockIndex = null;
+        });
+      }
+      return;
+    }
+
+    await tts.init();
+    if (!tts.isAvailable) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(
+              tts.statusMessage ?? 'Synthèse vocale française indisponible sur cet appareil.',
+            ),
+          ),
+        );
+      }
+      return;
+    }
+
+    setState(() => _isAudioActive = true);
+    _speakFromBlock(0);
+  }
+
+  Future<void> _speakFromBlock(int startIndex) async {
+    if (!mounted || !_isAudioActive) return;
+    final tts = Provider.of<TtsService>(context, listen: false);
+    final blocs = widget.lecon.contenu;
+
+    int idx = startIndex;
+    while (idx < blocs.length && _textForBloc(blocs[idx]) == null) {
+      idx++;
+    }
+    if (idx >= blocs.length) {
+      if (mounted) {
+        setState(() {
+          _isAudioActive = false;
+          _readingBlockIndex = null;
+        });
+      }
+      return;
+    }
+
+    setState(() => _readingBlockIndex = idx);
+    final keyCtx = _blockKeys[idx]?.currentContext;
+    if (keyCtx != null) {
+      Scrollable.ensureVisible(
+        keyCtx,
+        duration: const Duration(milliseconds: 350),
+        curve: Curves.easeOut,
+        alignment: 0.25,
+      );
+    }
+
+    final text = _textForBloc(blocs[idx])!;
+    await tts.speak(
+      text,
+      onComplete: () {
+        if (mounted && _isAudioActive) {
+          _speakFromBlock(idx + 1);
+        }
+      },
+    );
   }
 
   Future<void> _exportPdf() async {
@@ -213,6 +300,14 @@ class _LeconScreenState extends State<LeconScreen> {
               HapticFeedback.selectionClick();
               storage.toggleFavorite(lecon.id);
             },
+          ),
+          IconButton(
+            icon: Icon(
+              _isAudioActive ? Icons.stop_circle_outlined : Icons.volume_up_outlined,
+              color: _isAudioActive ? Colors.white : rc.goldLight,
+            ),
+            tooltip: _isAudioActive ? 'Arrêter la lecture audio' : 'Écouter la leçon',
+            onPressed: _toggleAudioReading,
           ),
           IconButton(
             icon: Icon(Icons.palette_outlined, color: rc.goldLight),
@@ -370,7 +465,7 @@ class _LeconScreenState extends State<LeconScreen> {
                       ...lecon.contenu.asMap().entries.map((entry) {
                         final int index = entry.key;
                         final BlocContenu bloc = entry.value;
-                        final bool isHighlighted = highlights.contains(index);
+                        final bool isHighlighted = highlights.contains(index) || _readingBlockIndex == index;
 
                         Widget child;
                         if (bloc is BlocParagraphe) {
