@@ -2,8 +2,12 @@ import 'package:flutter/services.dart';
 import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
 import 'package:printing/printing.dart';
+import '../models/erreur_item.dart';
 import '../models/examen_blanc.dart';
+import '../models/exercice.dart';
 import '../models/lecon.dart';
+import '../models/niveau.dart';
+import 'stats_service.dart';
 
 class PdfExportService {
   // Palette classique Rhétorique (identique à AppColors)
@@ -782,6 +786,461 @@ class PdfExportService {
       bytes: bytes,
       filename: '${_slugify(result.config.titre)}.pdf',
     );
+  }
+
+  /// Exporte une leçon complète : cours + exercices + corrigé en fin (optionnel).
+  static Future<void> exportLeconCompleteToPdf(
+    Lecon lecon, {
+    String? notesPersonnelles,
+    bool includeExercices = true,
+    bool includeCorrige = true,
+  }) async {
+    await _ensureFontsLoaded();
+    final doc = pw.Document(
+      title: lecon.titre,
+      author: 'BADRI Chakib — Professeur de français',
+      creator: 'Rhétorique — L’art de Molière',
+    );
+    final baseBodyStyle = pw.TextStyle(font: _tinosRegular, fontSize: 11, color: _ink, lineSpacing: 3.2);
+
+    doc.addPage(
+      pw.MultiPage(
+        pageTheme: _parcheminPageTheme(),
+        header: (ctx) => _buildRunningHeader(lecon, ctx),
+        footer: (ctx) => _buildRunningFooter(ctx),
+        build: (ctx) {
+          final widgets = <pw.Widget>[
+            _buildTitleBanner(lecon),
+            pw.SizedBox(height: 12),
+            ..._buildLeconContentWidgets(lecon, baseBodyStyle, notesPersonnelles),
+          ];
+          if (includeExercices && lecon.exercices.isNotEmpty) {
+            widgets.add(pw.SizedBox(height: 14));
+            widgets.addAll(_buildExercicesWidgets(lecon.exercices, includeCorrige: false));
+            if (includeCorrige) {
+              widgets.add(pw.NewPage());
+              widgets.addAll(_buildCorrigesWidgets(lecon.exercices));
+            }
+          }
+          return widgets;
+        },
+      ),
+    );
+
+    final bytes = await doc.save();
+    await Printing.sharePdf(bytes: bytes, filename: '${_slugify(lecon.titre)}_complet.pdf');
+  }
+
+  /// Exporte une fiche d'exercices vierge (sans corrigé) prête à imprimer pour la classe.
+  static Future<void> exportFicheExercicesViergeToPdf(Lecon lecon) async {
+    await _ensureFontsLoaded();
+    final doc = pw.Document(
+      title: 'Fiche d’exercices — ${lecon.titre}',
+      author: 'BADRI Chakib — Professeur de français',
+      creator: 'Rhétorique — L’art de Molière',
+    );
+
+    doc.addPage(
+      pw.MultiPage(
+        pageTheme: _parcheminPageTheme(),
+        header: (ctx) => _buildRunningHeader(lecon, ctx),
+        footer: (ctx) => _buildRunningFooter(ctx),
+        build: (ctx) => [
+          pw.Container(
+            padding: const pw.EdgeInsets.all(12),
+            decoration: pw.BoxDecoration(
+              color: _cardCream,
+              borderRadius: pw.BorderRadius.circular(8),
+              border: pw.Border.all(color: _gold, width: 1.1),
+            ),
+            child: pw.Column(
+              crossAxisAlignment: pw.CrossAxisAlignment.start,
+              children: [
+                pw.Text('FICHE D’EXERCICES — ${lecon.niveau.toUpperCase()}', style: pw.TextStyle(font: _tinosBold, fontSize: 10, color: _gold)),
+                pw.SizedBox(height: 4),
+                pw.Text(_sanitize(lecon.titre), style: pw.TextStyle(font: _tinosBold, fontSize: 16, color: _navy)),
+                pw.SizedBox(height: 8),
+                pw.Text('Nom & Prénom : _______________________________   Classe : __________   Date : ____________', style: pw.TextStyle(font: _tinosRegular, fontSize: 10, color: _ink)),
+              ],
+            ),
+          ),
+          pw.SizedBox(height: 14),
+          ..._buildExercicesWidgets(lecon.exercices, includeCorrige: false),
+        ],
+      ),
+    );
+
+    final bytes = await doc.save();
+    await Printing.sharePdf(bytes: bytes, filename: '${_slugify(lecon.titre)}_fiche_vierge.pdf');
+  }
+
+  /// Exporte le Cahier complet d'un niveau (page de garde, sommaire, leçons choisies, exercices, corrigés)
+  /// avec mise à jour asynchrone de la progression pour ne pas bloquer l'interface.
+  static Future<void> exportCahierNiveauToPdf({
+    required Niveau niveau,
+    required List<Lecon> selectedLecons,
+    bool includeExercices = true,
+    bool includeCorrige = true,
+    void Function(double progress, String status)? onProgress,
+  }) async {
+    await _ensureFontsLoaded();
+    final doc = pw.Document(
+      title: 'Cahier Rhétorique — ${niveau.nom}',
+      author: 'BADRI Chakib — Professeur de français',
+      creator: 'Rhétorique — L’art de Molière',
+    );
+    final baseBodyStyle = pw.TextStyle(font: _tinosRegular, fontSize: 10.6, color: _ink, lineSpacing: 3.0);
+
+    // 1. Page de garde
+    doc.addPage(
+      pw.Page(
+        pageTheme: _parcheminPageTheme(),
+        build: (ctx) => pw.Center(
+          child: pw.Container(
+            padding: const pw.EdgeInsets.all(28),
+            decoration: pw.BoxDecoration(
+              color: _cardCream,
+              borderRadius: pw.BorderRadius.circular(12),
+              border: pw.Border.all(color: _gold, width: 1.8),
+            ),
+            child: pw.Column(
+              mainAxisSize: pw.MainAxisSize.min,
+              children: [
+                pw.Text('Rhétorique', style: pw.TextStyle(font: _pinyonScript, fontSize: 52, color: _navy)),
+                pw.SizedBox(height: 6),
+                pw.Text('« L’art de Molière »', style: pw.TextStyle(font: _tinosItalic, fontSize: 16, color: _gold)),
+                pw.SizedBox(height: 20),
+                pw.Text('CAHIER COMPLET DE COURS & EXERCICES', style: pw.TextStyle(font: _tinosBold, fontSize: 12, color: _gold)),
+                pw.SizedBox(height: 8),
+                pw.Text(_sanitize(niveau.nom), style: pw.TextStyle(font: _tinosBold, fontSize: 22, color: _navy)),
+                pw.SizedBox(height: 6),
+                pw.Text('${selectedLecons.length} leçons sélectionnées', style: pw.TextStyle(font: _tinosRegular, fontSize: 12, color: _ink)),
+                pw.SizedBox(height: 24),
+                pw.Text('BADRI Chakib — Professeur de français', style: pw.TextStyle(font: _tinosBold, fontSize: 12, color: _navy)),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+
+    // 2. Sommaire
+    doc.addPage(
+      pw.MultiPage(
+        pageTheme: _parcheminPageTheme(),
+        footer: (ctx) => _buildRunningFooter(ctx),
+        build: (ctx) => [
+          pw.Text('SOMMAIRE — ${niveau.nom.toUpperCase()}', style: pw.TextStyle(font: _tinosBold, fontSize: 15, color: _navy)),
+          pw.SizedBox(height: 10),
+          ...selectedLecons.asMap().entries.map((e) => pw.Padding(
+                padding: const pw.EdgeInsets.only(bottom: 5),
+                child: pw.Row(
+                  children: [
+                    pw.Text('${e.key + 1}. ', style: pw.TextStyle(font: _tinosBold, fontSize: 10.5, color: _gold)),
+                    pw.Expanded(child: pw.Text(_sanitize(e.value.titre), style: pw.TextStyle(font: _tinosRegular, fontSize: 10.5, color: _ink))),
+                    pw.Text(e.value.competenceLibelle, style: pw.TextStyle(font: _tinosItalic, fontSize: 9.5, color: _navy)),
+                  ],
+                ),
+              )),
+        ],
+      ),
+    );
+
+    // 3. Leçons une par une avec yield pour la barre de progression
+    for (int i = 0; i < selectedLecons.length; i++) {
+      final lecon = selectedLecons[i];
+      onProgress?.call(0.1 + 0.75 * ((i + 1) / selectedLecons.length), 'Mise en page (${i + 1}/${selectedLecons.length}) : ${lecon.titre}');
+      await Future<void>.delayed(Duration.zero);
+
+      doc.addPage(
+        pw.MultiPage(
+          pageTheme: _parcheminPageTheme(),
+          header: (ctx) => _buildRunningHeader(lecon, ctx),
+          footer: (ctx) => _buildRunningFooter(ctx),
+          build: (ctx) {
+            final widgets = <pw.Widget>[
+              _buildTitleBanner(lecon),
+              pw.SizedBox(height: 10),
+              ..._buildLeconContentWidgets(lecon, baseBodyStyle, null),
+            ];
+            if (includeExercices && lecon.exercices.isNotEmpty) {
+              widgets.add(pw.SizedBox(height: 12));
+              widgets.addAll(_buildExercicesWidgets(lecon.exercices, includeCorrige: false));
+              if (includeCorrige) {
+                widgets.add(pw.SizedBox(height: 10));
+                widgets.addAll(_buildCorrigesWidgets(lecon.exercices));
+              }
+            }
+            return widgets;
+          },
+        ),
+      );
+    }
+
+    onProgress?.call(0.92, 'Finalisation du fichier PDF…');
+    await Future<void>.delayed(Duration.zero);
+    final bytes = await doc.save();
+    onProgress?.call(1.0, 'Prêt !');
+    await Printing.sharePdf(bytes: bytes, filename: 'rhetorique_cahier_${niveau.code}.pdf');
+  }
+
+  /// Exporte le Bilan complet de l'élève (statistiques par compétence + carnet d'erreurs).
+  static Future<void> exportBilanEleveToPdf({
+    required StatsSnapshot stats,
+    required List<ErreurItem> erreurs,
+  }) async {
+    await _ensureFontsLoaded();
+    final doc = pw.Document(
+      title: 'Bilan de progression — Rhétorique',
+      author: 'BADRI Chakib — Professeur de français',
+      creator: 'Rhétorique — L’art de Molière',
+    );
+
+    doc.addPage(
+      pw.MultiPage(
+        pageTheme: _parcheminPageTheme(),
+        footer: (ctx) => _buildRunningFooter(ctx),
+        build: (ctx) => [
+          pw.Container(
+            padding: const pw.EdgeInsets.all(14),
+            decoration: pw.BoxDecoration(
+              color: _cardCream,
+              borderRadius: pw.BorderRadius.circular(8),
+              border: pw.Border.all(color: _gold, width: 1.3),
+            ),
+            child: pw.Column(
+              crossAxisAlignment: pw.CrossAxisAlignment.start,
+              children: [
+                pw.Text('BILAN DE PROGRESSION DE L’ÉLÈVE', style: pw.TextStyle(font: _tinosBold, fontSize: 15, color: _navy)),
+                pw.SizedBox(height: 6),
+                pw.Text(
+                  'Réussite globale : ${stats.moyenneGlobalePct.toInt()} %  •  Leçons validées : ${stats.totalLeconsValidees}/${stats.totalLecons}  •  Série : ${stats.streakActuel} jours',
+                  style: pw.TextStyle(font: _tinosBold, fontSize: 10.5, color: _gold),
+                ),
+              ],
+            ),
+          ),
+          pw.SizedBox(height: 14),
+          pw.Text('I. RÉSULTATS PAR COMPÉTENCE', style: pw.TextStyle(font: _tinosBold, fontSize: 12.5, color: _navy)),
+          pw.SizedBox(height: 6),
+          pw.TableHelper.fromTextArray(
+            headers: const ['Compétence', 'Score', 'Réussite'],
+            data: stats.parCompetence
+                .map((c) => [c.libelle, '${c.score} / ${c.total}', '${c.pourcentage.toInt()} %'])
+                .toList(),
+            headerStyle: pw.TextStyle(font: _tinosBold, fontSize: 10, color: PdfColors.white),
+            headerDecoration: const pw.BoxDecoration(color: _navy),
+            cellStyle: pw.TextStyle(font: _tinosRegular, fontSize: 10, color: _ink),
+            oddRowDecoration: const pw.BoxDecoration(color: _rowAlt),
+          ),
+          if (erreurs.isNotEmpty) ...[
+            pw.SizedBox(height: 16),
+            pw.Text('II. CARNET D’ERREURS À RETRAVAILLER (${erreurs.length})', style: pw.TextStyle(font: _tinosBold, fontSize: 12.5, color: _navy)),
+            pw.SizedBox(height: 6),
+            ...erreurs.take(20).map((e) => pw.Container(
+                  margin: const pw.EdgeInsets.only(bottom: 7),
+                  padding: const pw.EdgeInsets.all(8),
+                  decoration: pw.BoxDecoration(
+                    color: _tintBordeaux,
+                    borderRadius: pw.BorderRadius.circular(5),
+                    border: pw.Border.all(color: _borderSand, width: 0.6),
+                  ),
+                  child: pw.Column(
+                    crossAxisAlignment: pw.CrossAxisAlignment.start,
+                    children: [
+                      pw.Text(_sanitize('${e.leconTitre} — ${e.question.enonce}'), style: pw.TextStyle(font: _tinosBold, fontSize: 9.8, color: _navy)),
+                      pw.Text(_sanitize('Bonne réponse : ${e.bonneReponse}'), style: pw.TextStyle(font: _tinosRegular, fontSize: 9.5, color: _ink)),
+                    ],
+                  ),
+                )),
+          ],
+        ],
+      ),
+    );
+
+    final bytes = await doc.save();
+    await Printing.sharePdf(bytes: bytes, filename: 'rhetorique_bilan_eleve.pdf');
+  }
+
+  static pw.PageTheme _parcheminPageTheme() {
+    final theme = pw.ThemeData.withFont(
+      base: _tinosRegular!,
+      bold: _tinosBold!,
+      italic: _tinosItalic!,
+      boldItalic: _tinosBoldItalic!,
+    );
+    return pw.PageTheme(
+      pageFormat: PdfPageFormat.a4,
+      theme: theme,
+      margin: const pw.EdgeInsets.fromLTRB(44, 54, 44, 52),
+      buildBackground: (context) => pw.FullPage(
+        ignoreMargins: true,
+        child: pw.Container(
+          color: _bgParchment,
+          padding: const pw.EdgeInsets.all(18),
+          child: pw.Container(
+            decoration: pw.BoxDecoration(
+              border: pw.Border.all(color: _borderSand, width: 0.6),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  static List<pw.Widget> _buildLeconContentWidgets(
+    Lecon lecon,
+    pw.TextStyle baseBodyStyle,
+    String? notesPersonnelles,
+  ) {
+    final widgets = <pw.Widget>[];
+    for (int i = 0; i < lecon.contenu.length; i++) {
+      final bloc = lecon.contenu[i];
+      if (bloc is BlocParagraphe) {
+        if (i == 0) {
+          widgets.add(_buildLettrineParagraph(bloc.texte, baseBodyStyle));
+        } else {
+          widgets.add(
+            pw.Padding(
+              padding: const pw.EdgeInsets.only(bottom: 10),
+              child: _buildRichText(bloc.texte, baseBodyStyle),
+            ),
+          );
+        }
+      } else if (bloc is BlocSousTitre) {
+        widgets.add(_buildSousTitre(bloc.texte));
+      } else if (bloc is BlocExemple) {
+        widgets.add(
+          _buildCallout(
+            label: 'EXEMPLES & ILLUSTRATIONS',
+            texte: bloc.texte,
+            accentColor: _gold,
+            bgColor: _tintGold,
+            textStyle: baseBodyStyle.copyWith(
+              font: _tinosItalic,
+              fontStyle: pw.FontStyle.italic,
+              color: _navy,
+              fontSize: 10.6,
+            ),
+          ),
+        );
+      } else if (bloc is BlocRetenir) {
+        widgets.add(
+          _buildCallout(
+            label: 'À RETENIR',
+            texte: bloc.texte,
+            accentColor: _navy,
+            bgColor: _tintNavy,
+            textStyle: baseBodyStyle.copyWith(fontSize: 10.6),
+          ),
+        );
+      } else if (bloc is BlocPiege) {
+        widgets.add(
+          _buildCallout(
+            label: 'PIÈGES À ÉVITER',
+            texte: bloc.texte,
+            accentColor: _errorBordeaux,
+            bgColor: _tintBordeaux,
+            textStyle: baseBodyStyle.copyWith(fontSize: 10.6),
+          ),
+        );
+      } else if (bloc is BlocTableau) {
+        widgets.add(_buildTableau(bloc));
+      } else if (bloc is BlocSchema) {
+        widgets.add(
+          _buildCallout(
+            label: 'SCHÉMA INTERACTIF DANS L’APPLICATION',
+            texte: 'Retrouvez le diagramme cliquable « ${bloc.id} » dans l’application Rhétorique.',
+            accentColor: _gold,
+            bgColor: _tintGold,
+            textStyle: baseBodyStyle.copyWith(fontSize: 10, font: _tinosItalic),
+          ),
+        );
+      }
+    }
+    if (notesPersonnelles != null && notesPersonnelles.trim().isNotEmpty) {
+      widgets.add(pw.SizedBox(height: 10));
+      widgets.add(
+        pw.Container(
+          padding: const pw.EdgeInsets.all(10),
+          decoration: pw.BoxDecoration(
+            color: _tintGold,
+            borderRadius: pw.BorderRadius.circular(6),
+            border: pw.Border.all(color: _gold, width: 0.8),
+          ),
+          child: pw.Column(
+            crossAxisAlignment: pw.CrossAxisAlignment.start,
+            children: [
+              pw.Text('MES NOTES PERSONNELLES', style: pw.TextStyle(font: _tinosBold, fontSize: 10, color: _gold)),
+              pw.SizedBox(height: 4),
+              pw.Text(_sanitize(notesPersonnelles), style: baseBodyStyle),
+            ],
+          ),
+        ),
+      );
+    }
+    return widgets;
+  }
+
+  static List<pw.Widget> _buildExercicesWidgets(List<Exercice> exercices, {required bool includeCorrige}) {
+    final widgets = <pw.Widget>[
+      pw.Text('EXERCICES D’APPLICATION', style: pw.TextStyle(font: _tinosBold, fontSize: 13, color: _navy)),
+      pw.SizedBox(height: 8),
+    ];
+    for (int e = 0; e < exercices.length; e++) {
+      final ex = exercices[e];
+      widgets.add(pw.Text('Exercice ${e + 1} — ${_sanitize(ex.titre)}', style: pw.TextStyle(font: _tinosBold, fontSize: 11, color: _gold)));
+      widgets.add(pw.Text(_sanitize(ex.consigne), style: pw.TextStyle(font: _tinosItalic, fontSize: 10, color: _ink)));
+      widgets.add(pw.SizedBox(height: 4));
+      for (int qIdx = 0; qIdx < ex.questions.length; qIdx++) {
+        final q = ex.questions[qIdx];
+        widgets.add(pw.Padding(
+          padding: const pw.EdgeInsets.only(bottom: 4),
+          child: pw.Text('${qIdx + 1}. ${_sanitize(q.enonce)}', style: pw.TextStyle(font: _tinosRegular, fontSize: 10, color: _ink)),
+        ));
+        if (q.options != null && q.options!.isNotEmpty) {
+          widgets.add(pw.Padding(
+            padding: const pw.EdgeInsets.only(left: 12, bottom: 4),
+            child: pw.Text(
+              q.options!.map((o) => '[ ] ${_sanitize(o)}').join('   '),
+              style: pw.TextStyle(font: _tinosRegular, fontSize: 9.5, color: _navy),
+            ),
+          ));
+        }
+      }
+      widgets.add(pw.SizedBox(height: 8));
+    }
+    return widgets;
+  }
+
+  static List<pw.Widget> _buildCorrigesWidgets(List<Exercice> exercices) {
+    final widgets = <pw.Widget>[
+      pw.Text('CORRIGÉS DES EXERCICES', style: pw.TextStyle(font: _tinosBold, fontSize: 13, color: _navy)),
+      pw.SizedBox(height: 8),
+    ];
+    for (int e = 0; e < exercices.length; e++) {
+      final ex = exercices[e];
+      widgets.add(pw.Text('Exercice ${e + 1} — ${_sanitize(ex.titre)}', style: pw.TextStyle(font: _tinosBold, fontSize: 10.5, color: _gold)));
+      for (int qIdx = 0; qIdx < ex.questions.length; qIdx++) {
+        final q = ex.questions[qIdx];
+        String repStr = q.reponse?.toString() ?? '';
+        if (q.reponse is int && q.options != null) {
+          final idx = q.reponse as int;
+          if (idx >= 0 && idx < q.options!.length) repStr = q.options![idx];
+        } else if (q.reponse is bool) {
+          repStr = (q.reponse as bool) ? 'Vrai' : 'Faux';
+        }
+        widgets.add(pw.Padding(
+          padding: const pw.EdgeInsets.only(bottom: 3),
+          child: pw.Text(
+            '${qIdx + 1}. ${_sanitize(repStr)}${q.explication.isNotEmpty ? ' — ${_sanitize(q.explication)}' : ''}',
+            style: pw.TextStyle(font: _tinosRegular, fontSize: 9.5, color: _ink),
+          ),
+        ));
+      }
+      widgets.add(pw.SizedBox(height: 6));
+    }
+    return widgets;
   }
 
   /// Remplace les caractères décoratifs/emojis non présents dans Tinos

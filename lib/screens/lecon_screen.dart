@@ -6,6 +6,7 @@ import '../services/pdf_export_service.dart';
 import '../services/storage_service.dart';
 import '../services/tts_service.dart';
 import '../theme/app_theme.dart';
+import '../widgets/export_pdf_sheet.dart';
 import '../widgets/lettrine_text.dart';
 import '../widgets/ornament_divider.dart';
 import '../widgets/rich_text_parser.dart';
@@ -315,18 +316,15 @@ class _LeconScreenState extends State<LeconScreen> {
             onPressed: () => ThemePickerSheet.show(context),
           ),
           IconButton(
-            icon: _isExportingPdf
-                ? SizedBox(
-                    width: 18,
-                    height: 18,
-                    child: CircularProgressIndicator(
-                      strokeWidth: 2,
-                      color: rc.goldLight,
-                    ),
-                  )
-                : Icon(Icons.picture_as_pdf_outlined, color: rc.goldLight),
-            tooltip: 'Exporter en PDF',
-            onPressed: _isExportingPdf ? null : _exportPdf,
+            icon: Icon(Icons.picture_as_pdf_outlined, color: rc.goldLight),
+            tooltip: 'Options d’export PDF',
+            onPressed: () {
+              ExportPdfSheet.showForLecon(
+                context,
+                lecon: lecon,
+                personalNote: storage.getNote(lecon.id),
+              );
+            },
           ),
           IconButton(
             icon: const Text(

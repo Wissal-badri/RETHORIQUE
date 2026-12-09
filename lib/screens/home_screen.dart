@@ -13,6 +13,7 @@ import 'a_propos_screen.dart';
 import 'badges_screen.dart';
 import 'carnet_erreurs_screen.dart';
 import 'conjugueur_screen.dart';
+import 'dashboard_screen.dart';
 import 'dictee_screen.dart';
 import 'dictionnaire_screen.dart';
 import 'daily_challenge_screen.dart';
@@ -379,16 +380,36 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                       ],
                     ),
                     const SizedBox(height: 10),
-                    _buildQuickToolCard(
-                      context,
-                      icon: Icons.record_voice_over_outlined,
-                      title: 'Dictée audio',
-                      subtitle: 'Écoute et correction mot par mot',
-                      rc: rc,
-                      onTap: () => Navigator.push(
-                        context,
-                        MaterialPageRoute(builder: (_) => const DicteeScreen()),
-                      ),
+                    Row(
+                      children: [
+                        Expanded(
+                          child: _buildQuickToolCard(
+                            context,
+                            icon: Icons.record_voice_over_outlined,
+                            title: 'Dictée audio',
+                            subtitle: 'Correction /20',
+                            rc: rc,
+                            onTap: () => Navigator.push(
+                              context,
+                              MaterialPageRoute(builder: (_) => const DicteeScreen()),
+                            ),
+                          ),
+                        ),
+                        const SizedBox(width: 10),
+                        Expanded(
+                          child: _buildQuickToolCard(
+                            context,
+                            icon: Icons.insights_outlined,
+                            title: 'Tableau de bord',
+                            subtitle: 'Radar & progrès',
+                            rc: rc,
+                            onTap: () => Navigator.push(
+                              context,
+                              MaterialPageRoute(builder: (_) => const DashboardScreen()),
+                            ),
+                          ),
+                        ),
+                      ],
                     ),
                     const SizedBox(height: 12),
 

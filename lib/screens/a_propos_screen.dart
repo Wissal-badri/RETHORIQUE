@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
+import '../services/backup_service.dart';
 import '../services/error_notebook_service.dart';
 import '../services/exam_generator_service.dart';
 import '../services/flashcard_service.dart';
@@ -13,6 +14,177 @@ import 'guide_screen.dart';
 
 class AProposScreen extends StatelessWidget {
   const AProposScreen({super.key});
+
+  void _exporterSauvegarde(BuildContext context) {
+    final rc = context.rc;
+    final storage = Provider.of<StorageService>(context, listen: false);
+    final jsonStr = BackupService.exportBackupJson(storage);
+
+    showDialog(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        backgroundColor: rc.background,
+        title: Text(
+          'Exporter ma progression',
+          style: TextStyle(fontFamily: AppTheme.fontTinos, fontWeight: FontWeight.bold, color: rc.primaryText),
+        ),
+        content: SizedBox(
+          width: 420,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text(
+                'Copiez cette sauvegarde JSON et conservez-la (dans vos notes ou un fichier) pour la restaurer sur un autre appareil.',
+                style: TextStyle(fontFamily: AppTheme.fontTinos, fontSize: 13.5, color: rc.ink),
+              ),
+              const SizedBox(height: 10),
+              Container(
+                height: 140,
+                padding: const EdgeInsets.all(8),
+                decoration: BoxDecoration(
+                  color: rc.surfaceElevated,
+                  borderRadius: BorderRadius.circular(8),
+                  border: Border.all(color: rc.border),
+                ),
+                child: SingleChildScrollView(
+                  child: SelectableText(
+                    jsonStr,
+                    style: TextStyle(fontSize: 11, fontFamily: 'monospace', color: rc.ink),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(ctx),
+            child: Text('Fermer', style: TextStyle(color: rc.primaryText)),
+          ),
+          ElevatedButton.icon(
+            onPressed: () async {
+              await Clipboard.setData(ClipboardData(text: jsonStr));
+              if (ctx.mounted) {
+                Navigator.pop(ctx);
+                ScaffoldMessenger.of(context).showSnackBar(
+                  SnackBar(
+                    content: const Text('Sauvegarde copiée dans le presse-papiers !'),
+                    backgroundColor: rc.navy,
+                  ),
+                );
+              }
+            },
+            icon: const Icon(Icons.copy, size: 16),
+            label: const Text('Copier le JSON'),
+            style: ElevatedButton.styleFrom(backgroundColor: rc.navy, foregroundColor: Colors.white),
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _importerSauvegarde(BuildContext context) {
+    final rc = context.rc;
+    final ctrl = TextEditingController();
+    BackupPreview? preview;
+    String? errorMsg;
+
+    showDialog(
+      context: context,
+      builder: (ctx) => StatefulBuilder(
+        builder: (ctx, setDlgState) => AlertDialog(
+          backgroundColor: rc.background,
+          title: Text(
+            'Restaurer une sauvegarde',
+            style: TextStyle(fontFamily: AppTheme.fontTinos, fontWeight: FontWeight.bold, color: rc.primaryText),
+          ),
+          content: SizedBox(
+            width: 420,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(
+                  'Collez votre sauvegarde JSON Rhétorique pour afficher un aperçu avant restauration :',
+                  style: TextStyle(fontFamily: AppTheme.fontTinos, fontSize: 13.5, color: rc.ink),
+                ),
+                const SizedBox(height: 8),
+                TextField(
+                  controller: ctrl,
+                  maxLines: 5,
+                  style: TextStyle(fontSize: 11.5, fontFamily: 'monospace', color: rc.ink),
+                  decoration: InputDecoration(
+                    hintText: '{ "app": "Rhétorique", ... }',
+                    filled: true,
+                    fillColor: rc.surfaceElevated,
+                    border: OutlineInputBorder(borderRadius: BorderRadius.circular(8)),
+                  ),
+                  onChanged: (v) {
+                    final parsed = BackupService.parseAndPreview(v);
+                    setDlgState(() {
+                      preview = parsed;
+                      errorMsg = v.trim().isEmpty
+                          ? null
+                          : (parsed == null ? 'Format de sauvegarde Rhétorique invalide.' : null);
+                    });
+                  },
+                ),
+                if (errorMsg != null) ...[
+                  const SizedBox(height: 6),
+                  Text(errorMsg!, style: TextStyle(fontSize: 12, color: rc.error, fontWeight: FontWeight.bold)),
+                ],
+                if (preview != null) ...[
+                  const SizedBox(height: 10),
+                  Container(
+                    padding: const EdgeInsets.all(10),
+                    decoration: BoxDecoration(
+                      color: rc.card,
+                      borderRadius: BorderRadius.circular(8),
+                      border: Border.all(color: rc.gold),
+                    ),
+                    child: Text(
+                      'Aperçu valide (v${preview!.version}) :\n'
+                      '• ${preview!.nbScores} scores d’exercices\n'
+                      '• ${preview!.nbFavoris} favoris • ${preview!.nbNotes} notes\n'
+                      '• ${preview!.nbErreurs} erreurs • ${preview!.nbExamens} examens blancs\n\n'
+                      'Attention : la restauration remplacera les données actuelles.',
+                      style: TextStyle(fontFamily: AppTheme.fontTinos, fontSize: 12.5, color: rc.ink),
+                    ),
+                  ),
+                ],
+              ],
+            ),
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(ctx),
+              child: Text('Annuler', style: TextStyle(color: rc.primaryText)),
+            ),
+            ElevatedButton(
+              onPressed: preview == null
+                  ? null
+                  : () async {
+                      final storage = Provider.of<StorageService>(context, listen: false);
+                      await BackupService.applyRestore(storage, preview!);
+                      if (ctx.mounted) {
+                        Navigator.pop(ctx);
+                        ScaffoldMessenger.of(context).showSnackBar(
+                          SnackBar(
+                            content: const Text('Progression restaurée avec succès !'),
+                            backgroundColor: rc.navy,
+                          ),
+                        );
+                      }
+                    },
+              style: ElevatedButton.styleFrom(backgroundColor: rc.navy, foregroundColor: Colors.white),
+              child: const Text('Confirmer la restauration'),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
 
   void _confirmerReinitialisation(BuildContext context) {
     showDialog(
@@ -488,6 +660,43 @@ class AProposScreen extends StatelessWidget {
                 foregroundColor: Colors.white,
                 padding: const EdgeInsets.symmetric(vertical: 14),
               ),
+            ),
+
+            const SizedBox(height: 12),
+
+            // Boutons Sauvegarde & Restauration (Phase 4.3)
+            Row(
+              children: [
+                Expanded(
+                  child: OutlinedButton.icon(
+                    onPressed: () => _exporterSauvegarde(context),
+                    icon: Icon(Icons.upload_file_outlined, color: rc.gold, size: 19),
+                    label: Text(
+                      'Sauvegarder',
+                      style: TextStyle(color: rc.primaryText, fontWeight: FontWeight.bold),
+                    ),
+                    style: OutlinedButton.styleFrom(
+                      side: BorderSide(color: rc.gold),
+                      padding: const EdgeInsets.symmetric(vertical: 13),
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: OutlinedButton.icon(
+                    onPressed: () => _importerSauvegarde(context),
+                    icon: Icon(Icons.download_outlined, color: rc.gold, size: 19),
+                    label: Text(
+                      'Restaurer',
+                      style: TextStyle(color: rc.primaryText, fontWeight: FontWeight.bold),
+                    ),
+                    style: OutlinedButton.styleFrom(
+                      side: BorderSide(color: rc.gold),
+                      padding: const EdgeInsets.symmetric(vertical: 13),
+                    ),
+                  ),
+                ),
+              ],
             ),
 
             const SizedBox(height: 12),

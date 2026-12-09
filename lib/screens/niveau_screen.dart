@@ -6,6 +6,7 @@ import '../services/data_service.dart';
 import '../services/storage_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/circular_progress_gold.dart';
+import '../widgets/export_pdf_sheet.dart';
 import 'examen_config_screen.dart';
 import 'lecon_screen.dart';
 
@@ -83,6 +84,11 @@ class _NiveauScreenState extends State<NiveauScreen> {
       appBar: AppBar(
         title: Text(widget.niveau.nom),
         actions: [
+          IconButton(
+            tooltip: 'Exporter le cahier PDF (${widget.niveau.nom})',
+            icon: Icon(Icons.picture_as_pdf_outlined, color: rc.goldLight),
+            onPressed: () => ExportPdfSheet.showForNiveau(context, niveau: widget.niveau),
+          ),
           IconButton(
             tooltip: 'Examen blanc (${widget.niveau.nom})',
             icon: Icon(Icons.timer_outlined, color: rc.goldLight),
