@@ -16,7 +16,7 @@ import 'carnet_erreurs_screen.dart';
 import 'conjugueur_screen.dart';
 import 'dashboard_screen.dart';
 import 'dictee_screen.dart';
-import 'dictionnaire_screen.dart';
+import 'dictionnaire_francais_screen.dart';
 import 'daily_challenge_screen.dart';
 import 'examen_config_screen.dart';
 import 'flashcards_hub_screen.dart';
@@ -454,11 +454,11 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                             context,
                             icon: Icons.translate_outlined,
                             title: 'Dictionnaire',
-                            subtitle: 'Figures & lexique',
+                            subtitle: 'Tous les mots du français',
                             rc: rc,
                             onTap: () => Navigator.push(
                               context,
-                              MaterialPageRoute(builder: (_) => const DictionnaireScreen()),
+                              MaterialPageRoute(builder: (_) => const DictionnaireFrancaisScreen()),
                             ),
                           ),
                         ),

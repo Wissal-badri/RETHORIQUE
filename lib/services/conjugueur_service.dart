@@ -1,4 +1,19 @@
+import 'dart:convert';
+import 'package:flutter/services.dart';
 import 'correction_engine.dart';
+
+enum VerbeFiltre {
+  tous('Tous'),
+  groupe1('1er groupe'),
+  groupe2('2e groupe'),
+  groupe3('3e groupe'),
+  reguliers('Réguliers'),
+  irreguliers('Irréguliers'),
+  pronominaux('Pronominaux');
+
+  final String label;
+  const VerbeFiltre(this.label);
+}
 
 class ConjugaisonResult {
   final String infinitif;
@@ -738,6 +753,11 @@ class ConjugueurService {
     if (base == 'aller') return 3;
     if (base.endsWith('er')) return 1;
     if (_verbes2eGroupe.contains(base)) return 2;
+    if (base.endsWith('ir') &&
+        !_irreguliers.containsKey(base) &&
+        _tryDerivedIrregular(base) == null) {
+      return 2;
+    }
     return 3;
   }
 
@@ -747,7 +767,7 @@ class ConjugueurService {
       return _irreguliers[base];
     }
 
-    // 2. Dérivé par préfixe d'un irrégulier connu (ex: comprendre -> prendre, revenir -> venir, produire -> ...)
+    // 2. Dérivé par préfixe d'un irrégulier connu (ex: comprendre -> prendre, revenir -> venir, inscrire -> écrire...)
     final derived = _tryDerivedIrregular(base);
     if (derived != null) return derived;
 
@@ -755,8 +775,8 @@ class ConjugueurService {
     final pattern3 = _tryThirdGroupPattern(base);
     if (pattern3 != null) return pattern3;
 
-    // 4. 2e groupe (-ir en -issant)
-    if (_verbes2eGroupe.contains(base)) {
+    // 4. 2e groupe (-ir en -issant) : tous les verbes en -ir non irréguliers
+    if (_verbes2eGroupe.contains(base) || (base.endsWith('ir') && base.length >= 4)) {
       final stem = base.substring(0, base.length - 2);
       return _IrregSpec(
         present: ['${stem}is', '${stem}is', '${stem}it', '${stem}issons', '${stem}issez', '${stem}issent'],
@@ -782,16 +802,24 @@ class ConjugueurService {
   static _IrregSpec? _tryDerivedIrregular(String base) {
     const families = [
       'prendre', 'mettre', 'venir', 'tenir', 'ouvrir', 'offrir', 'souffrir',
-      'courir', 'écrire', 'dire', 'faire', 'voir', 'connaître', 'paraître',
+      'courir', 'écrire', 'crire', 'dire', 'faire', 'voir', 'connaître', 'paraître',
       'naître', 'vivre', 'suivre', 'rire', 'lire', 'partir', 'sortir',
-      'dormir', 'servir', 'sentir', 'recevoir', 'cevoir', 'clure', 'quérir',
-      'valoir', 'plaire', 'battre', 'cueillir',
+      'dormir', 'servir', 'sentir', 'mentir', 'recevoir', 'cevoir', 'clure', 'quérir',
+      'valoir', 'plaire', 'battre', 'cueillir', 'vaincre', 'asseoir',
     ];
 
     for (final root in families) {
       if (base.endsWith(root) && base.length > root.length) {
         final prefix = base.substring(0, base.length - root.length);
         // Cas spéciaux de modèles
+        if (root == 'crire') {
+          final rSpec = _irreguliers['écrire']!;
+          return _prefixSpec(prefix, rSpec, stripPrefix: 'é', aux: 'avoir');
+        }
+        if (root == 'mentir') {
+          final rSpec = _irreguliers['sentir']!;
+          return _prefixSpec('${prefix}m', rSpec, stripPrefix: 's', aux: 'avoir');
+        }
         if (root == 'cevoir') {
           final rSpec = _irreguliers['recevoir']!;
           return _prefixSpec(prefix, rSpec, stripPrefix: 're', aux: 'avoir');
@@ -1170,13 +1198,101 @@ class ConjugueurService {
     return List.unmodifiable(_reverseIndex![norm] ?? const []);
   }
 
-  /// Recherche instantanée dans le catalogue des verbes (par préfixe ou sous-chaîne sans accents).
-  static List<String> suggererVerbes(String query, {int limit = 15}) {
+  static List<String>? _catalogueEtendu;
+  static bool _chargementEnCours = false;
+
+  /// Charge la base complète de 5 000+ verbes depuis `assets/data/verbes_fr.json`.
+  static Future<void> chargerCatalogueEtendu() async {
+    if (_catalogueEtendu != null || _chargementEnCours) return;
+    _chargementEnCours = true;
+    try {
+      final raw = await rootBundle.loadString('assets/data/verbes_fr.json');
+      final list = (json.decode(raw) as List<dynamic>).map((e) => e.toString()).toList();
+      final merged = <String>{...catalogueVerbes, ...list}.toList()..sort();
+      _catalogueEtendu = merged;
+    } catch (_) {
+      _catalogueEtendu = catalogueVerbes;
+    } finally {
+      _chargementEnCours = false;
+    }
+  }
+
+  /// Liste complète active (5 000+ verbes une fois chargée, sinon catalogue embarqué).
+  static List<String> get tousLesVerbes => _catalogueEtendu ?? catalogueVerbes;
+
+  static bool estPronominal(String verbe) {
+    final v = verbe.trim().toLowerCase().replaceAll('’', "'");
+    return v.startsWith('se ') || v.startsWith("s'");
+  }
+
+  static String _sansPronom(String verbe) {
+    final v = verbe.trim().toLowerCase().replaceAll('’', "'");
+    if (v.startsWith('se ')) return v.substring(3).trim();
+    if (v.startsWith("s'")) return v.substring(2).trim();
+    return v;
+  }
+
+  /// Retourne le groupe du verbe : 0 (Auxiliaire), 1, 2 ou 3.
+  static int getGroupe(String verbe) => _detectGroupe(_sansPronom(verbe));
+
+  /// Indique si le verbe est régulier (1er ou 2e groupe, hors aller/envoyer).
+  static bool estRegulier(String verbe) {
+    final base = _sansPronom(verbe);
+    if (base == 'aller' || base == 'envoyer' || base == 'renvoyer') return false;
+    final g = _detectGroupe(base);
+    return g == 1 || g == 2;
+  }
+
+  static bool correspondAuFiltre(String verbe, VerbeFiltre filtre) {
+    switch (filtre) {
+      case VerbeFiltre.tous:
+        return true;
+      case VerbeFiltre.groupe1:
+        return getGroupe(verbe) == 1;
+      case VerbeFiltre.groupe2:
+        return getGroupe(verbe) == 2;
+      case VerbeFiltre.groupe3:
+        return getGroupe(verbe) == 3 || getGroupe(verbe) == 0;
+      case VerbeFiltre.reguliers:
+        return estRegulier(verbe);
+      case VerbeFiltre.irreguliers:
+        return !estRegulier(verbe);
+      case VerbeFiltre.pronominaux:
+        return estPronominal(verbe);
+    }
+  }
+
+  static int compterVerbes(VerbeFiltre filtre) {
+    if (filtre == VerbeFiltre.tous) return tousLesVerbes.length;
+    int count = 0;
+    for (final v in tousLesVerbes) {
+      if (correspondAuFiltre(v, filtre)) count++;
+    }
+    return count;
+  }
+
+  /// Recherche instantanée dans le catalogue des verbes avec filtre de groupe / régularité.
+  static List<String> suggererVerbes(
+    String query, {
+    VerbeFiltre filtre = VerbeFiltre.tous,
+    int limit = 25,
+  }) {
     final norm = CorrectionEngine.normaliserSansAccents(query.trim());
-    if (norm.isEmpty) return catalogueVerbes.take(limit).toList();
+    final source = tousLesVerbes;
+    if (norm.isEmpty) {
+      final out = <String>[];
+      for (final v in source) {
+        if (correspondAuFiltre(v, filtre)) {
+          out.add(v);
+          if (out.length >= limit) break;
+        }
+      }
+      return out;
+    }
     final starts = <String>[];
     final contains = <String>[];
-    for (final v in catalogueVerbes) {
+    for (final v in source) {
+      if (!correspondAuFiltre(v, filtre)) continue;
       final vn = CorrectionEngine.normaliserSansAccents(v);
       if (vn.startsWith(norm)) {
         starts.add(v);

@@ -223,7 +223,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "La première page d'un journal s'appelle la [Une].",
+              "enonce": "La première page d'un journal s'appelle la ___.",
               "reponse": "Une",
               "acceptees": [
                 "Une",
@@ -232,7 +232,7 @@
               "explication": "C'est la page capitale de tout titre de presse."
             },
             {
-              "enonce": "Le gros titre du journal imprimé en haut de la page figure dans la [manchette].",
+              "enonce": "Le gros titre du journal imprimé en haut de la page figure dans la ___.",
               "reponse": "manchette",
               "acceptees": [
                 "manchette"
@@ -240,7 +240,7 @@
               "explication": "La manchette contient le nom officiel de la publication."
             },
             {
-              "enonce": "Le texte court placé au-dessus de l'article pour le résumer est le [chapeau].",
+              "enonce": "Le texte court placé au-dessus de l'article pour le résumer est le ___.",
               "reponse": "chapeau",
               "acceptees": [
                 "chapeau",
@@ -250,7 +250,7 @@
               "explication": "Le chapeau résume en quelques lignes percutantes l'information."
             },
             {
-              "enonce": "La périodicité d'un magazine qui paraît tous les mois est [mensuel].",
+              "enonce": "La périodicité d'un magazine qui paraît tous les mois est ___.",
               "reponse": "mensuel",
               "acceptees": [
                 "mensuel",
@@ -259,7 +259,7 @@
               "explication": "Un mensuel sort 12 fois par an."
             },
             {
-              "enonce": "Le bas de la Une est également appelé le [rez-de-chaussée] ou pied de page.",
+              "enonce": "Le bas de la Une est également appelé le ___ ou pied de page.",
               "reponse": "rez-de-chaussée",
               "acceptees": [
                 "rez-de-chaussée",
@@ -497,7 +497,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le verbe 'construire' donne le nom d'action la [construction].",
+              "enonce": "Le verbe 'construire' donne le nom d'action la ___.",
               "reponse": "construction",
               "acceptees": [
                 "construction"
@@ -505,7 +505,7 @@
               "explication": "Construire → construction."
             },
             {
-              "enonce": "Le verbe 'déménager' donne le nom le [déménagement].",
+              "enonce": "Le verbe 'déménager' donne le nom le ___.",
               "reponse": "déménagement",
               "acceptees": [
                 "déménagement",
@@ -514,7 +514,7 @@
               "explication": "Déménager → déménagement."
             },
             {
-              "enonce": "Le verbe 'atterrir' donne le nom l'[atterrissage].",
+              "enonce": "Le verbe 'atterrir' donne le nom l'___.",
               "reponse": "atterrissage",
               "acceptees": [
                 "atterrissage"
@@ -522,7 +522,7 @@
               "explication": "Atterrir → atterrissage."
             },
             {
-              "enonce": "Le verbe 'visiter' donne le nom la [visite].",
+              "enonce": "Le verbe 'visiter' donne le nom la ___.",
               "reponse": "visite",
               "acceptees": [
                 "visite"
@@ -530,7 +530,7 @@
               "explication": "Visiter → visite (dérivation sans suffixe lourd)."
             },
             {
-              "enonce": "Le verbe 'partir' donne le nom d'action le [départ].",
+              "enonce": "Le verbe 'partir' donne le nom d'action le ___.",
               "reponse": "départ",
               "acceptees": [
                 "départ",
@@ -757,7 +757,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le journaliste qui rédige des articles d'opinion pour commenter l'actualité est un [éditorialiste].",
+              "enonce": "Le journaliste qui rédige des articles d'opinion pour commenter l'actualité est un ___.",
               "reponse": "éditorialiste",
               "acceptees": [
                 "éditorialiste",
@@ -766,7 +766,7 @@
               "explication": "L'éditorialiste analyse le sens politique et social des événements."
             },
             {
-              "enonce": "La personne responsable de la ligne éditoriale et de l'équipe des journalistes est le rédacteur en [chef].",
+              "enonce": "La personne responsable de la ligne éditoriale et de l'équipe des journalistes est le rédacteur en ___.",
               "reponse": "chef",
               "acceptees": [
                 "chef"
@@ -774,7 +774,7 @@
               "explication": "Le rédacteur en chef dirige la rédaction."
             },
             {
-              "enonce": "L'opinion défendue avec des arguments dans un éditorial s'appelle la [thèse].",
+              "enonce": "L'opinion défendue avec des arguments dans un éditorial s'appelle la ___.",
               "reponse": "thèse",
               "acceptees": [
                 "thèse",
@@ -783,7 +783,7 @@
               "explication": "La thèse est la conviction affirmée dans le texte."
             },
             {
-              "enonce": "L'ensemble des règles morales respectées par la profession des journalistes s'appelle la [déontologie].",
+              "enonce": "L'ensemble des règles morales respectées par la profession des journalistes s'appelle la ___.",
               "reponse": "déontologie",
               "acceptees": [
                 "déontologie",
@@ -792,7 +792,7 @@
               "explication": "La déontologie journalistique impose le respect de la vérité et des personnes."
             },
             {
-              "enonce": "Dans un collège, le journal réalisé par les élèves est appelé le journal [scolaire].",
+              "enonce": "Dans un collège, le journal réalisé par les élèves est appelé le journal ___.",
               "reponse": "scolaire",
               "acceptees": [
                 "scolaire"
@@ -1020,7 +1020,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "La question qui identifie le lieu où s'est déroulé l'accident est : [Où] ?",
+              "enonce": "La question qui identifie le lieu où s'est déroulé l'accident est : ___ ?",
               "reponse": "Où",
               "acceptees": [
                 "Où",
@@ -1029,7 +1029,7 @@
               "explication": "Où localise l'espace géographique."
             },
             {
-              "enonce": "La question qui détermine le moment précis de l'événement est : [Quand] ?",
+              "enonce": "La question qui détermine le moment précis de l'événement est : ___ ?",
               "reponse": "Quand",
               "acceptees": [
                 "Quand",
@@ -1038,7 +1038,7 @@
               "explication": "Quand fixe le repère temporel."
             },
             {
-              "enonce": "La question qui précise l'identité des personnes impliquées est : [Qui] ?",
+              "enonce": "La question qui précise l'identité des personnes impliquées est : ___ ?",
               "reponse": "Qui",
               "acceptees": [
                 "Qui",
@@ -1047,7 +1047,7 @@
               "explication": "Qui nomme les acteurs et témoins."
             },
             {
-              "enonce": "La question qui décrit la nature des faits est : [Quoi] ?",
+              "enonce": "La question qui décrit la nature des faits est : ___ ?",
               "reponse": "Quoi",
               "acceptees": [
                 "Quoi",
@@ -1056,7 +1056,7 @@
               "explication": "Quoi explique l'action produite."
             },
             {
-              "enonce": "La question qui recherche l'origine et le motif de l'incident est : [Pourquoi] ?",
+              "enonce": "La question qui recherche l'origine et le motif de l'incident est : ___ ?",
               "reponse": "Pourquoi",
               "acceptees": [
                 "Pourquoi",
@@ -1289,7 +1289,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "[Pourquoi] avez-vous choisi d'écrire sur ce thème dramatique ?",
+              "enonce": "___ avez-vous choisi d'écrire sur ce thème dramatique ?",
               "reponse": "Pourquoi",
               "acceptees": [
                 "Pourquoi",
@@ -1298,7 +1298,7 @@
               "explication": "Pourquoi interroge sur la motivation ou la cause."
             },
             {
-              "enonce": "[Quand] aura lieu la première représentation de votre pièce au théâtre ?",
+              "enonce": "___ aura lieu la première représentation de votre pièce au théâtre ?",
               "reponse": "Quand",
               "acceptees": [
                 "Quand",
@@ -1307,7 +1307,7 @@
               "explication": "Quand interroge sur la date ou le temps."
             },
             {
-              "enonce": "[Combien] d'exemplaires de votre journal avez-vous distribués ?",
+              "enonce": "___ d'exemplaires de votre journal avez-vous distribués ?",
               "reponse": "Combien",
               "acceptees": [
                 "Combien",
@@ -1316,7 +1316,7 @@
               "explication": "Combien interroge sur la quantité numérique."
             },
             {
-              "enonce": "[Comment] avez-vous surmonté les difficultés techniques de mise en scène ?",
+              "enonce": "___ avez-vous surmonté les difficultés techniques de mise en scène ?",
               "reponse": "Comment",
               "acceptees": [
                 "Comment",
@@ -1325,7 +1325,7 @@
               "explication": "Comment interroge sur la manière et les moyens."
             },
             {
-              "enonce": "[Qui] a composé la musique originale du spectacle ?",
+              "enonce": "___ a composé la musique originale du spectacle ?",
               "reponse": "Qui",
               "acceptees": [
                 "Qui",
@@ -1558,7 +1558,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Une indication scénique écrite en italique par l'auteur s'appelle une [didascalie].",
+              "enonce": "Une indication scénique écrite en italique par l'auteur s'appelle une ___.",
               "reponse": "didascalie",
               "acceptees": [
                 "didascalie"
@@ -1566,7 +1566,7 @@
               "explication": "Elle guide la gestuelle et l'intonation."
             },
             {
-              "enonce": "Un personnage qui prononce un long discours seul sur scène fait un [monologue].",
+              "enonce": "Un personnage qui prononce un long discours seul sur scène fait un ___.",
               "reponse": "monologue",
               "acceptees": [
                 "monologue"
@@ -1574,7 +1574,7 @@
               "explication": "Mono = un seul."
             },
             {
-              "enonce": "Les coulisses et l'espace situé hors de la vue des spectateurs constituent le [hors-scène].",
+              "enonce": "Les coulisses et l'espace situé hors de la vue des spectateurs constituent le ___.",
               "reponse": "hors-scène",
               "acceptees": [
                 "hors-scène",
@@ -1584,7 +1584,7 @@
               "explication": "Le hors-scène abrite ce qui ne peut être montré directement."
             },
             {
-              "enonce": "La personne qui fabrique et conçoit les habits des comédiens est le [costumier].",
+              "enonce": "La personne qui fabrique et conçoit les habits des comédiens est le ___.",
               "reponse": "costumier",
               "acceptees": [
                 "costumier"
@@ -1592,7 +1592,7 @@
               "explication": "Les costumes situent l'époque et le milieu social."
             },
             {
-              "enonce": "Une réplique courte prononcée à l'attention exclusive du public est un [aparté].",
+              "enonce": "Une réplique courte prononcée à l'attention exclusive du public est un ___.",
               "reponse": "aparté",
               "acceptees": [
                 "aparté",
@@ -1816,7 +1816,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "La toute première scène qui présente les personnages est la scène d'[exposition].",
+              "enonce": "La toute première scène qui présente les personnages est la scène d'___.",
               "reponse": "exposition",
               "acceptees": [
                 "exposition"
@@ -1824,7 +1824,7 @@
               "explication": "Elle expose la situation de départ."
             },
             {
-              "enonce": "Le moment où l'action dramatique est le plus embrouillée et critique s'appelle le [nœud].",
+              "enonce": "Le moment où l'action dramatique est le plus embrouillée et critique s'appelle le ___.",
               "reponse": "nœud",
               "acceptees": [
                 "nœud",
@@ -1833,7 +1833,7 @@
               "explication": "Le nœud concentre le conflit dramatique."
             },
             {
-              "enonce": "Un revirement soudain et spectaculaire de la situation est un coup de [théâtre].",
+              "enonce": "Un revirement soudain et spectaculaire de la situation est un coup de ___.",
               "reponse": "théâtre",
               "acceptees": [
                 "théâtre",
@@ -1842,7 +1842,7 @@
               "explication": "Le coup de théâtre crée la stupéfaction."
             },
             {
-              "enonce": "La dernière scène qui règle tous les destins est le [dénouement].",
+              "enonce": "La dernière scène qui règle tous les destins est le ___.",
               "reponse": "dénouement",
               "acceptees": [
                 "dénouement",
@@ -1851,7 +1851,7 @@
               "explication": "Le dénouement dénoue les fils de l'histoire."
             },
             {
-              "enonce": "L'intervalle de repos entre deux actes de théâtre s'appelle l'[entracte].",
+              "enonce": "L'intervalle de repos entre deux actes de théâtre s'appelle l'___.",
               "reponse": "entracte",
               "acceptees": [
                 "entracte"
@@ -2077,7 +2077,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Les deux pièces de théâtre ont été (jouer) [jouées] avec brio par les élèves.",
+              "enonce": "Les deux pièces de théâtre ont été (jouer) ___ avec brio par les élèves.",
               "reponse": "jouées",
               "acceptees": [
                 "jouées",
@@ -2086,7 +2086,7 @@
               "explication": "Accord avec 'Les deux pièces' (féminin pluriel) : jouées."
             },
             {
-              "enonce": "L'éditorial du journal scolaire [est] rédigé chaque mois par le comité de rédaction.",
+              "enonce": "L'éditorial du journal scolaire ___ rédigé chaque mois par le comité de rédaction.",
               "reponse": "est",
               "acceptees": [
                 "est",
@@ -2096,7 +2096,7 @@
               "explication": "Auxiliaire être au présent : est."
             },
             {
-              "enonce": "La lettre d'invitation a été (envoyer) [envoyée] au directeur hier matin.",
+              "enonce": "La lettre d'invitation a été (envoyer) ___ au directeur hier matin.",
               "reponse": "envoyée",
               "acceptees": [
                 "envoyée",
@@ -2105,7 +2105,7 @@
               "explication": "Accord avec 'La lettre' (féminin singulier)."
             },
             {
-              "enonce": "Ce jeune dramaturge est respecté [de] tous ses confrères.",
+              "enonce": "Ce jeune dramaturge est respecté ___ tous ses confrères.",
               "reponse": "de",
               "acceptees": [
                 "de",
@@ -2114,7 +2114,7 @@
               "explication": "Avec les verbes d'estime ou de sentiment, on utilise souvent la préposition 'de'."
             },
             {
-              "enonce": "Les affiches de prévention seront (imprimer) [imprimées] demain à l'aube.",
+              "enonce": "Les affiches de prévention seront (imprimer) ___ demain à l'aube.",
               "reponse": "imprimées",
               "acceptees": [
                 "imprimées",
@@ -2342,7 +2342,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "L'interviewé répond [qu'] il prépare une nouvelle pièce de théâtre.",
+              "enonce": "L'interviewé répond ___ il prépare une nouvelle pièce de théâtre.",
               "reponse": "qu'",
               "acceptees": [
                 "qu'",
@@ -2351,7 +2351,7 @@
               "explication": "La complétive déclarative s'introduit par que / qu'."
             },
             {
-              "enonce": "Le journaliste lui demande [si] le spectacle aura lieu à Rabat.",
+              "enonce": "Le journaliste lui demande ___ le spectacle aura lieu à Rabat.",
               "reponse": "si",
               "acceptees": [
                 "si"
@@ -2359,7 +2359,7 @@
               "explication": "Question fermée (oui/non) → 'si'."
             },
             {
-              "enonce": "Il veut savoir [ce] que pense le public de sa prestation.",
+              "enonce": "Il veut savoir ___ que pense le public de sa prestation.",
               "reponse": "ce",
               "acceptees": [
                 "ce"
@@ -2367,7 +2367,7 @@
               "explication": "« Qu'est-ce que vous pensez ? » → « ce que »."
             },
             {
-              "enonce": "Le metteur en scène exige [de] commencer la répétition immédiatement.",
+              "enonce": "Le metteur en scène exige ___ commencer la répétition immédiatement.",
               "reponse": "de",
               "acceptees": [
                 "de",
@@ -2376,7 +2376,7 @@
               "explication": "Transformation de l'impératif : de + infinitif."
             },
             {
-              "enonce": "Le comédien explique [où] il a trouvé l'inspiration pour son personnage.",
+              "enonce": "Le comédien explique ___ il a trouvé l'inspiration pour son personnage.",
               "reponse": "où",
               "acceptees": [
                 "où",
@@ -2603,7 +2603,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le peintre a mélangé des encres (noir) [noires] et blanches.",
+              "enonce": "Le peintre a mélangé des encres (noir) ___ et blanches.",
               "reponse": "noires",
               "acceptees": [
                 "noires"
@@ -2611,7 +2611,7 @@
               "explication": "Couleur simple accordée avec 'encres' (fém. pluriel)."
             },
             {
-              "enonce": "Il a cueilli de magnifiques tulipes (orange) [orange] dans le pré.",
+              "enonce": "Il a cueilli de magnifiques tulipes (orange) ___ dans le pré.",
               "reponse": "orange",
               "acceptees": [
                 "orange"
@@ -2619,7 +2619,7 @@
               "explication": "Invariable car nom de fruit."
             },
             {
-              "enonce": "Ses joues étaient (écarlate) [écarlates] sous le coup de l'émotion.",
+              "enonce": "Ses joues étaient (écarlate) ___ sous le coup de l'émotion.",
               "reponse": "écarlates",
               "acceptees": [
                 "écarlates"
@@ -2627,7 +2627,7 @@
               "explication": "Écarlate fait partie des exceptions qui s'accordent au pluriel."
             },
             {
-              "enonce": "Les coureurs portaient des maillots (jaune clair) [jaune clair].",
+              "enonce": "Les coureurs portaient des maillots (jaune clair) ___.",
               "reponse": "jaune clair",
               "acceptees": [
                 "jaune clair"
@@ -2635,7 +2635,7 @@
               "explication": "Couleur composée invariable."
             },
             {
-              "enonce": "Elle aime peindre avec des teintes (gris) [grises] et feutrées.",
+              "enonce": "Elle aime peindre avec des teintes (gris) ___ et feutrées.",
               "reponse": "grises",
               "acceptees": [
                 "grises"
@@ -4110,7 +4110,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "(Être, 2e pers. sing.) [Sois] ponctuel demain matin pour la sortie scolaire.",
+              "enonce": "(Être, 2e pers. sing.) ___ ponctuel demain matin pour la sortie scolaire.",
               "reponse": "Sois",
               "acceptees": [
                 "Sois",
@@ -4119,7 +4119,7 @@
               "explication": "Le verbe « être » fait « sois » à la 2e personne du singulier de l'impératif."
             },
             {
-              "enonce": "(Avoir, 2e pers. plur.) [Ayez] confiance en vos capacités avant le contrôle.",
+              "enonce": "(Avoir, 2e pers. plur.) ___ confiance en vos capacités avant le contrôle.",
               "reponse": "Ayez",
               "acceptees": [
                 "Ayez",
@@ -4128,7 +4128,7 @@
               "explication": "Le verbe « avoir » se conjugue « aie, ayons, ayez » à l'impératif présent."
             },
             {
-              "enonce": "(Ouvrir, 2e pers. sing.) [Ouvre] ton manuel à la page quarante-deux.",
+              "enonce": "(Ouvrir, 2e pers. sing.) ___ ton manuel à la page quarante-deux.",
               "reponse": "Ouvre",
               "acceptees": [
                 "Ouvre",
@@ -4137,7 +4137,7 @@
               "explication": "Les verbes en -ir comme « ouvrir, offrir, cueillir » se terminent par -e (sans -s) à la 2e personne du singulier."
             },
             {
-              "enonce": "(Finir, 1re pers. plur.) [Finissons] notre article avant la fin de la séance.",
+              "enonce": "(Finir, 1re pers. plur.) ___ notre article avant la fin de la séance.",
               "reponse": "Finissons",
               "acceptees": [
                 "Finissons",
@@ -4146,7 +4146,7 @@
               "explication": "Verbe du 2e groupe : la 1re personne du pluriel prend la terminaison -issons."
             },
             {
-              "enonce": "(Vouloir, 2e pers. plur.) [Veuillez] trouver ci-joint ma demande d'inscription au club.",
+              "enonce": "(Vouloir, 2e pers. plur.) ___ trouver ci-joint ma demande d'inscription au club.",
               "reponse": "Veuillez",
               "acceptees": [
                 "Veuillez",
@@ -4449,7 +4449,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le professeur veut que nous (finir) [finissions] l'exercice en silence.",
+              "enonce": "Le professeur veut que nous (finir) ___ l'exercice en silence.",
               "reponse": "finissions",
               "acceptees": [
                 "finissions"
@@ -4457,7 +4457,7 @@
               "explication": "Verbe du 2e groupe : radical « finiss- » + terminaison « -ions » → « finissions »."
             },
             {
-              "enonce": "Je suis heureux que tu (pouvoir) [puisses] participer au concours.",
+              "enonce": "Je suis heureux que tu (pouvoir) ___ participer au concours.",
               "reponse": "puisses",
               "acceptees": [
                 "puisses"
@@ -4465,7 +4465,7 @@
               "explication": "« Pouvoir » a un radical irrégulier « puiss- » au subjonctif présent : « que tu puisses »."
             },
             {
-              "enonce": "Il est nécessaire qu'ils (aller) [aillent] voir le directeur.",
+              "enonce": "Il est nécessaire qu'ils (aller) ___ voir le directeur.",
               "reponse": "aillent",
               "acceptees": [
                 "aillent"
@@ -4473,7 +4473,7 @@
               "explication": "« Aller » au subjonctif présent fait « qu'ils aillent »."
             },
             {
-              "enonce": "Avant que vous ne (partir) [partiez], fermez les fenêtres de la classe.",
+              "enonce": "Avant que vous ne (partir) ___, fermez les fenêtres de la classe.",
               "reponse": "partiez",
               "acceptees": [
                 "partiez"
@@ -4481,7 +4481,7 @@
               "explication": "Radical « part- » (de « ils partent ») + terminaison « -iez » → « partiez »."
             },
             {
-              "enonce": "Je ne crois pas qu'elle (savoir) [sache] la réponse exacte.",
+              "enonce": "Je ne crois pas qu'elle (savoir) ___ la réponse exacte.",
               "reponse": "sache",
               "acceptees": [
                 "sache"
@@ -4716,7 +4716,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Notre équipe a remporté le tournoi [grâce à] son esprit collectif.",
+              "enonce": "Notre équipe a remporté le tournoi ___ son esprit collectif.",
               "reponse": "grâce à",
               "acceptees": [
                 "grâce à",
@@ -4725,7 +4725,7 @@
               "explication": "« Grâce à » introduit une cause positive devant un groupe nominal."
             },
             {
-              "enonce": "Le journaliste vérifie ses sources [afin de] publier un article fiable.",
+              "enonce": "Le journaliste vérifie ses sources ___ publier un article fiable.",
               "reponse": "afin de",
               "acceptees": [
                 "afin de",
@@ -4734,7 +4734,7 @@
               "explication": "Même sujet dans les deux actions + infinitif : « afin de » (ou « pour ») exprime le but."
             },
             {
-              "enonce": "Le professeur répète la consigne [pour que] tous les élèves la comprennent.",
+              "enonce": "Le professeur répète la consigne ___ tous les élèves la comprennent.",
               "reponse": "pour que",
               "acceptees": [
                 "pour que",
@@ -4743,7 +4743,7 @@
               "explication": "Deux sujets différents (« le professeur » et « tous les élèves ») + subjonctif : « pour que » (ou « afin que »)."
             },
             {
-              "enonce": "La salle était pleine à craquer, [si bien que] certains spectateurs sont restés debout.",
+              "enonce": "La salle était pleine à craquer, ___ certains spectateurs sont restés debout.",
               "reponse": "si bien que",
               "acceptees": [
                 "si bien que",
@@ -4754,7 +4754,7 @@
               "explication": "« Si bien que » introduit une conséquence logique suivie de l'indicatif."
             },
             {
-              "enonce": "Amine porte un manteau épais [car] le vent souffle fort ce matin.",
+              "enonce": "Amine porte un manteau épais ___ le vent souffle fort ce matin.",
               "reponse": "car",
               "acceptees": [
                 "car",
@@ -5009,7 +5009,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le théâtre est un art [qui] réunit le texte et le jeu des acteurs.",
+              "enonce": "Le théâtre est un art ___ réunit le texte et le jeu des acteurs.",
               "reponse": "qui",
               "acceptees": [
                 "qui"
@@ -5017,7 +5017,7 @@
               "explication": "« Qui » est sujet du verbe « réunit »."
             },
             {
-              "enonce": "Voici la pièce de Molière [que] nous étudions ce trimestre.",
+              "enonce": "Voici la pièce de Molière ___ nous étudions ce trimestre.",
               "reponse": "que",
               "acceptees": [
                 "que"
@@ -5025,7 +5025,7 @@
               "explication": "« Que » est COD du verbe « étudions » (nous étudions cette pièce)."
             },
             {
-              "enonce": "C'est un camarade [dont] tout le monde apprécie la générosité.",
+              "enonce": "C'est un camarade ___ tout le monde apprécie la générosité.",
               "reponse": "dont",
               "acceptees": [
                 "dont"
@@ -5033,7 +5033,7 @@
               "explication": "On apprécie « la générosité DE ce camarade » : « dont » est complément du nom « la générosité »."
             },
             {
-              "enonce": "Je n'oublierai jamais le jour [où] notre journal scolaire a été imprimé.",
+              "enonce": "Je n'oublierai jamais le jour ___ notre journal scolaire a été imprimé.",
               "reponse": "où",
               "acceptees": [
                 "où"
@@ -5041,7 +5041,7 @@
               "explication": "« Où » remplace un complément circonstanciel de temps (« ce jour-là »)."
             },
             {
-              "enonce": "Les outils [dont] tu as besoin sont rangés dans le placard.",
+              "enonce": "Les outils ___ tu as besoin sont rangés dans le placard.",
               "reponse": "dont",
               "acceptees": [
                 "dont"
@@ -5301,7 +5301,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Khadija a rangé [ses] affaires dans son cartable avant de sortir.",
+              "enonce": "Khadija a rangé ___ affaires dans son cartable avant de sortir.",
               "reponse": "ses",
               "acceptees": [
                 "ses"
@@ -5309,7 +5309,7 @@
               "explication": "Ce sont les affaires de Khadija (les siennes → au singulier : son affaire) : déterminant possessif « ses »."
             },
             {
-              "enonce": "[Quelle] magnifique représentation théâtrale nous avons vue hier !",
+              "enonce": "___ magnifique représentation théâtrale nous avons vue hier !",
               "reponse": "Quelle",
               "acceptees": [
                 "Quelle",
@@ -5318,7 +5318,7 @@
               "explication": "Déterminant exclamatif accordé au féminin singulier avec le nom « représentation »."
             },
             {
-              "enonce": "Les journalistes juniors relisent [leurs] articles avant l'impression.",
+              "enonce": "Les journalistes juniors relisent ___ articles avant l'impression.",
               "reponse": "leurs",
               "acceptees": [
                 "leurs"
@@ -5326,7 +5326,7 @@
               "explication": "Déterminant possessif placé devant le nom pluriel « articles » : il prend un -s."
             },
             {
-              "enonce": "[C'est] un fait divers surprenant qui fait la Une du journal.",
+              "enonce": "___ un fait divers surprenant qui fait la Une du journal.",
               "reponse": "C'est",
               "acceptees": [
                 "C'est",
@@ -5335,7 +5335,7 @@
               "explication": "On peut remplacer par « Cela est un fait divers… » : il faut écrire « C'est »."
             },
             {
-              "enonce": "Le directeur [leur] a remis un diplôme d'encouragement.",
+              "enonce": "Le directeur ___ a remis un diplôme d'encouragement.",
               "reponse": "leur",
               "acceptees": [
                 "leur"
@@ -5917,7 +5917,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Un malentendu entre deux personnages qui croient parler de la même chose s'appelle un [quiproquo].",
+              "enonce": "Un malentendu entre deux personnages qui croient parler de la même chose s'appelle un ___.",
               "reponse": "quiproquo",
               "acceptees": [
                 "quiproquo"
@@ -5925,7 +5925,7 @@
               "explication": "Le quiproquo est le procédé phare du comique de situation."
             },
             {
-              "enonce": "Les jeux de mots, les déformations de vocabulaire et le jargon savant relèvent du comique de [mots].",
+              "enonce": "Les jeux de mots, les déformations de vocabulaire et le jargon savant relèvent du comique de ___.",
               "reponse": "mots",
               "acceptees": [
                 "mots"
@@ -5933,7 +5933,7 @@
               "explication": "Tout procédé comique fondé sur le langage est du comique de mots."
             },
             {
-              "enonce": "Les indications scéniques qui précisent les chutes ou les mimiques des acteurs sont les [didascalies].",
+              "enonce": "Les indications scéniques qui précisent les chutes ou les mimiques des acteurs sont les ___.",
               "reponse": "didascalies",
               "acceptees": [
                 "didascalies"
@@ -5941,7 +5941,7 @@
               "explication": "Les didascalies (en italique) renseignent sur le jeu corporel et la mise en scène."
             },
             {
-              "enonce": "Lorsque le rire provient d'un défaut humain exagéré comme l'avarice ou la vanité, on parle de comique de [caractère].",
+              "enonce": "Lorsque le rire provient d'un défaut humain exagéré comme l'avarice ou la vanité, on parle de comique de ___.",
               "reponse": "caractère",
               "acceptees": [
                 "caractère",

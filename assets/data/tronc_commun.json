@@ -213,7 +213,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le texte qui donne des instructions, des ordres ou des recommandations est appelé texte [injonctif] ou prescriptif.",
+              "enonce": "Le texte qui donne des instructions, des ordres ou des recommandations est appelé texte ___ ou prescriptif.",
               "reponse": "injonctif",
               "acceptees": [
                 "injonctif",
@@ -222,7 +222,7 @@
               "explication": "Le mode injonctif s'adresse directement au lecteur pour prescrire une action."
             },
             {
-              "enonce": "Dans l'argumentation, l'opinion ou l'idée maîtresse défendue par l'auteur s'appelle la [thèse].",
+              "enonce": "Dans l'argumentation, l'opinion ou l'idée maîtresse défendue par l'auteur s'appelle la ___.",
               "reponse": "thèse",
               "acceptees": [
                 "thèse",
@@ -231,7 +231,7 @@
               "explication": "La thèse est la prise de position fondamentale de l'énonciateur."
             },
             {
-              "enonce": "Dans un récit, le temps verbal par excellence pour les actions brèves de premier plan est le [passé simple].",
+              "enonce": "Dans un récit, le temps verbal par excellence pour les actions brèves de premier plan est le ___.",
               "reponse": "passé simple",
               "acceptees": [
                 "passé simple",
@@ -240,7 +240,7 @@
               "explication": "Le passé simple exprime des faits ponctuels, délimités et successifs."
             },
             {
-              "enonce": "Pour soutenir une thèse, l'auteur formule des [arguments] qu'il illustre par des exemples concrets.",
+              "enonce": "Pour soutenir une thèse, l'auteur formule des ___ qu'il illustre par des exemples concrets.",
               "reponse": "arguments",
               "acceptees": [
                 "arguments",
@@ -249,7 +249,7 @@
               "explication": "Les arguments constituent les preuves logiques étayant la réflexion."
             },
             {
-              "enonce": "La description organisée d'un personnage (traits physiques et psychologiques) s'appelle un [portrait].",
+              "enonce": "La description organisée d'un personnage (traits physiques et psychologiques) s'appelle un ___.",
               "reponse": "portrait",
               "acceptees": [
                 "portrait"
@@ -475,7 +475,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "La fin inattendue et frappante d'une nouvelle est couramment appelée la [chute].",
+              "enonce": "La fin inattendue et frappante d'une nouvelle est couramment appelée la ___.",
               "reponse": "chute",
               "acceptees": [
                 "chute"
@@ -483,7 +483,7 @@
               "explication": "La chute donne tout son sens ou son ironie au récit bref."
             },
             {
-              "enonce": "Dans « Aux champs », le couple bourgeois stérile qui souhaite adopter un enfant s'appelle M. et Mme [d'Hubières].",
+              "enonce": "Dans « Aux champs », le couple bourgeois stérile qui souhaite adopter un enfant s'appelle M. et Mme ___.",
               "reponse": "d'Hubières",
               "acceptees": [
                 "d'Hubières",
@@ -494,7 +494,7 @@
               "explication": "Mme d'Hubières remarque les enfants jouant dans la poussière devant les masures."
             },
             {
-              "enonce": "Le courant littéraire qui cherche à peindre fidèlement les mœurs et la société s'appelle le [réalisme].",
+              "enonce": "Le courant littéraire qui cherche à peindre fidèlement les mœurs et la société s'appelle le ___.",
               "reponse": "réalisme",
               "acceptees": [
                 "réalisme",
@@ -503,7 +503,7 @@
               "explication": "Le réalisme s'est développé au XIXe siècle en réaction au romantisme idéalisé."
             },
             {
-              "enonce": "Le marché normand où se déroule l'intrigue de « La Ficelle » est celui de la ville de [Goderville].",
+              "enonce": "Le marché normand où se déroule l'intrigue de « La Ficelle » est celui de la ville de ___.",
               "reponse": "Goderville",
               "acceptees": [
                 "Goderville",
@@ -512,7 +512,7 @@
               "explication": "Goderville est le cadre géographique normand authentique choisi par Maupassant."
             },
             {
-              "enonce": "Le procédé stylistique par lequel un auteur donne l'illusion de la stricte vérité historique et géographique s'appelle l'effet de [réel].",
+              "enonce": "Le procédé stylistique par lequel un auteur donne l'illusion de la stricte vérité historique et géographique s'appelle l'effet de ___.",
               "reponse": "réel",
               "acceptees": [
                 "réel",
@@ -738,7 +738,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le sentiment d'incertitude entre illusion et surnaturel au cœur du fantastique s'appelle l'[hésitation].",
+              "enonce": "Le sentiment d'incertitude entre illusion et surnaturel au cœur du fantastique s'appelle l'___.",
               "reponse": "hésitation",
               "acceptees": [
                 "hésitation",
@@ -747,7 +747,7 @@
               "explication": "L'hésitation maintient le suspense intellectuel et émotionnel."
             },
             {
-              "enonce": "Dans le récit fantastique, le motif du sosie ou alter ego maléfique porte le nom de [double].",
+              "enonce": "Dans le récit fantastique, le motif du sosie ou alter ego maléfique porte le nom de ___.",
               "reponse": "double",
               "acceptees": [
                 "double",
@@ -757,7 +757,7 @@
               "explication": "Le thème du double illustre la scission psychologique de la personnalité."
             },
             {
-              "enonce": "Dans « Le Chevalier double », l'étoile bienfaisante qui protège Oluf est l'étoile [verte].",
+              "enonce": "Dans « Le Chevalier double », l'étoile bienfaisante qui protège Oluf est l'étoile ___.",
               "reponse": "verte",
               "acceptees": [
                 "verte",
@@ -766,7 +766,7 @@
               "explication": "L'étoile verte symbolise l'espérance et la pureté, opposée à l'étoile rouge sanguinaire."
             },
             {
-              "enonce": "L'auteur célèbre de « La Vénus d'Ille » et de « Colomba » est Prosper [Mérimée].",
+              "enonce": "L'auteur célèbre de « La Vénus d'Ille » et de « Colomba » est Prosper ___.",
               "reponse": "Mérimée",
               "acceptees": [
                 "Mérimée",
@@ -775,7 +775,7 @@
               "explication": "Mérimée fut inspecteur général des Monuments historiques français."
             },
             {
-              "enonce": "Une apparition effrayante de personne décédée ou de créature surnaturelle est désignée sous le nom de [spectre].",
+              "enonce": "Une apparition effrayante de personne décédée ou de créature surnaturelle est désignée sous le nom de ___.",
               "reponse": "spectre",
               "acceptees": [
                 "spectre",
@@ -1008,7 +1008,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Une longue tirade prononcée par un personnage seul sur scène qui exprime ses pensées secrètes s'appelle un [monologue].",
+              "enonce": "Une longue tirade prononcée par un personnage seul sur scène qui exprime ses pensées secrètes s'appelle un ___.",
               "reponse": "monologue",
               "acceptees": [
                 "monologue"
@@ -1016,7 +1016,7 @@
               "explication": "Le monologue dévoile les états d'âme intimes d'un protagoniste."
             },
             {
-              "enonce": "L'auteur d'une pièce de théâtre est désigné par le terme de [dramaturge].",
+              "enonce": "L'auteur d'une pièce de théâtre est désigné par le terme de ___.",
               "reponse": "dramaturge",
               "acceptees": [
                 "dramaturge"
@@ -1024,7 +1024,7 @@
               "explication": "Le dramaturge compose le texte de la pièce."
             },
             {
-              "enonce": "La première scène ou le premier acte qui présente les personnages, le lieu et l'intrigue est la scène d'[exposition].",
+              "enonce": "La première scène ou le premier acte qui présente les personnages, le lieu et l'intrigue est la scène d'___.",
               "reponse": "exposition",
               "acceptees": [
                 "exposition"
@@ -1032,7 +1032,7 @@
               "explication": "L'exposition informe le spectateur de tout ce qui est nécessaire pour comprendre l'action."
             },
             {
-              "enonce": "L'enchaînement rapide de répliques très courtes vers par vers ou mot à mot s'appelle une [stichomythie].",
+              "enonce": "L'enchaînement rapide de répliques très courtes vers par vers ou mot à mot s'appelle une ___.",
               "reponse": "stichomythie",
               "acceptees": [
                 "stichomythie"
@@ -1040,7 +1040,7 @@
               "explication": "La stichomythie donne un rythme vif et tendu aux échanges dramatiques."
             },
             {
-              "enonce": "Le moment où le conflit dramatique trouve son règlement final (heureux ou malheureux) est le [dénouement].",
+              "enonce": "Le moment où le conflit dramatique trouve son règlement final (heureux ou malheureux) est le ___.",
               "reponse": "dénouement",
               "acceptees": [
                 "dénouement",
@@ -1249,7 +1249,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Dès qu'il aperçut le danger, il (décider) [décida] de faire demi-tour.",
+              "enonce": "Dès qu'il aperçut le danger, il (décider) ___ de faire demi-tour.",
               "reponse": "décida",
               "acceptees": [
                 "décida",
@@ -1258,7 +1258,7 @@
               "explication": "Verbe du 1er groupe à la 3e personne du singulier : terminaison en -a."
             },
             {
-              "enonce": "Les deux rivaux (finir) [finirent] par conclure une trêve fragile.",
+              "enonce": "Les deux rivaux (finir) ___ par conclure une trêve fragile.",
               "reponse": "finirent",
               "acceptees": [
                 "finirent"
@@ -1266,7 +1266,7 @@
               "explication": "Verbe du 2e groupe à la 3e personne du pluriel : -irent."
             },
             {
-              "enonce": "Face au magistrat, l'accusé (vouloir) [voulut] clamer son innocence.",
+              "enonce": "Face au magistrat, l'accusé (vouloir) ___ clamer son innocence.",
               "reponse": "voulut",
               "acceptees": [
                 "voulut"
@@ -1274,7 +1274,7 @@
               "explication": "Verbe irrégulier en -u- : il voulut."
             },
             {
-              "enonce": "Ils (être) [furent] surpris par la violence de l'ouragan nocturne.",
+              "enonce": "Ils (être) ___ surpris par la violence de l'ouragan nocturne.",
               "reponse": "furent",
               "acceptees": [
                 "furent"
@@ -1282,7 +1282,7 @@
               "explication": "L'auxiliaire être au passé simple fait : ils furent."
             },
             {
-              "enonce": "Victor Hugo (écrire) [écrivit] un réquisitoire mémorable contre l'échafaud.",
+              "enonce": "Victor Hugo (écrire) ___ un réquisitoire mémorable contre l'échafaud.",
               "reponse": "écrivit",
               "acceptees": [
                 "écrivit",
@@ -1510,7 +1510,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Les mots qui expriment un jugement favorable et valorisant forment le lexique [mélioratif].",
+              "enonce": "Les mots qui expriment un jugement favorable et valorisant forment le lexique ___.",
               "reponse": "mélioratif",
               "acceptees": [
                 "mélioratif",
@@ -1520,7 +1520,7 @@
               "explication": "Le registre laudatif ou mélioratif s'oppose au péjoratif."
             },
             {
-              "enonce": "Les mots qui ne prennent sens que par rapport à la situation de communication (je, ici, demain) s'appellent des [déictiques].",
+              "enonce": "Les mots qui ne prennent sens que par rapport à la situation de communication (je, ici, demain) s'appellent des ___.",
               "reponse": "déictiques",
               "acceptees": [
                 "déictiques",
@@ -1529,7 +1529,7 @@
               "explication": "Les déictiques ancrent le message dans l'ici et le maintenant de l'orateur."
             },
             {
-              "enonce": "Le verbe impersonnel « il [semble] que » exprime une apparence ou une impression subjective.",
+              "enonce": "Le verbe impersonnel « il ___ que » exprime une apparence ou une impression subjective.",
               "reponse": "semble",
               "acceptees": [
                 "semble",
@@ -1539,7 +1539,7 @@
               "explication": "Il semble que traduit l'incertitude ou la réserve."
             },
             {
-              "enonce": "La figure de style consistant à exprimer une idée par son contraire avec une intention moqueuse s'appelle l'[antiphrase].",
+              "enonce": "La figure de style consistant à exprimer une idée par son contraire avec une intention moqueuse s'appelle l'___.",
               "reponse": "antiphrase",
               "acceptees": [
                 "antiphrase"
@@ -1547,7 +1547,7 @@
               "explication": "L'antiphrase est l'instrument privilégié de l'ironie."
             },
             {
-              "enonce": "L'attitude d'un locuteur qui présente les faits sans laisser transparaître aucune émotion personnelle s'appelle l'[objectivité].",
+              "enonce": "L'attitude d'un locuteur qui présente les faits sans laisser transparaître aucune émotion personnelle s'appelle l'___.",
               "reponse": "objectivité",
               "acceptees": [
                 "objectivité",
@@ -1771,7 +1771,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "L'information induite par un mot déclencheur qui résiste à la négation s'appelle le [présupposé].",
+              "enonce": "L'information induite par un mot déclencheur qui résiste à la négation s'appelle le ___.",
               "reponse": "présupposé",
               "acceptees": [
                 "présupposé",
@@ -1780,7 +1780,7 @@
               "explication": "Le présupposé est intrinsèquement lié à la structure grammaticale."
             },
             {
-              "enonce": "L'information indirecte et masquée que l'auditeur doit déduire du contexte s'appelle le [sous-entendu].",
+              "enonce": "L'information indirecte et masquée que l'auditeur doit déduire du contexte s'appelle le ___.",
               "reponse": "sous-entendu",
               "acceptees": [
                 "sous-entendu",
@@ -1789,7 +1789,7 @@
               "explication": "Le sous-entendu relève de la pragmatique de la communication."
             },
             {
-              "enonce": "Le niveau de message exprimé en termes clairs et directs est le sens [explicite].",
+              "enonce": "Le niveau de message exprimé en termes clairs et directs est le sens ___.",
               "reponse": "explicite",
               "acceptees": [
                 "explicite"
@@ -1797,7 +1797,7 @@
               "explication": "L'explicite s'oppose à l'implicite."
             },
             {
-              "enonce": "Dans « Il a encore perdu ses clés », l'adverbe « [encore] » présuppose la réitération de l'événement.",
+              "enonce": "Dans « Il a encore perdu ses clés », l'adverbe « ___ » présuppose la réitération de l'événement.",
               "reponse": "encore",
               "acceptees": [
                 "encore"
@@ -1805,7 +1805,7 @@
               "explication": "Encore indique que l'action s'est déjà produite par le passé."
             },
             {
-              "enonce": "L'attitude consistant à feindre de louer pour mieux blâmer relève de la tonalité [ironique].",
+              "enonce": "L'attitude consistant à feindre de louer pour mieux blâmer relève de la tonalité ___.",
               "reponse": "ironique",
               "acceptees": [
                 "ironique"
@@ -2037,7 +2037,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "La ville [où] est né Molière est Paris.",
+              "enonce": "La ville ___ est né Molière est Paris.",
               "reponse": "où",
               "acceptees": [
                 "où",
@@ -2046,7 +2046,7 @@
               "explication": "Le pronom relatif 'où' renvoie à un antécédent désignant un lieu."
             },
             {
-              "enonce": "Les parents Tuvache refusèrent [parce] qu'ils ne voulaient pas vendre leur enfant.",
+              "enonce": "Les parents Tuvache refusèrent ___ qu'ils ne voulaient pas vendre leur enfant.",
               "reponse": "parce",
               "acceptees": [
                 "parce",
@@ -2056,7 +2056,7 @@
               "explication": "Parce que introduit la cause du refus."
             },
             {
-              "enonce": "Le maître d'armes exige que Jourdain [prenne] son épée avec fermeté.",
+              "enonce": "Le maître d'armes exige que Jourdain ___ son épée avec fermeté.",
               "reponse": "prenne",
               "acceptees": [
                 "prenne"
@@ -2064,7 +2064,7 @@
               "explication": "Le verbe exiger commande le subjonctif présent (prendre → qu'il prenne)."
             },
             {
-              "enonce": "Voici le document [dont] nous avons longuement débattu hier.",
+              "enonce": "Voici le document ___ nous avons longuement débattu hier.",
               "reponse": "dont",
               "acceptees": [
                 "dont"
@@ -2072,7 +2072,7 @@
               "explication": "On débat 'de' quelque chose → pronom relatif 'dont'."
             },
             {
-              "enonce": "La comédie est si divertissante [que] les spectateurs éclatent de rire.",
+              "enonce": "La comédie est si divertissante ___ les spectateurs éclatent de rire.",
               "reponse": "que",
               "acceptees": [
                 "que",
@@ -2295,7 +2295,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le mot ou l'expression générique englobant une classe d'éléments s'appelle un [hyperonyme].",
+              "enonce": "Le mot ou l'expression générique englobant une classe d'éléments s'appelle un ___.",
               "reponse": "hyperonyme",
               "acceptees": [
                 "hyperonyme"
@@ -2303,7 +2303,7 @@
               "explication": "Par exemple, 'arbre' est l'hyperonyme de chêne, olivier et palmier."
             },
             {
-              "enonce": "L'expression qui remplace un mot par une locution explicative (comme « l'astre du jour » pour le soleil) est une [périphrase].",
+              "enonce": "L'expression qui remplace un mot par une locution explicative (comme « l'astre du jour » pour le soleil) est une ___.",
               "reponse": "périphrase",
               "acceptees": [
                 "périphrase",
@@ -2312,7 +2312,7 @@
               "explication": "La périphrase caractérise poétiquement ou emphatiquement un être."
             },
             {
-              "enonce": "Les pronoms (le, la, lui, y, en) qui évitent la répétition d'un groupe nominal sont des substituts [pronominaux].",
+              "enonce": "Les pronoms (le, la, lui, y, en) qui évitent la répétition d'un groupe nominal sont des substituts ___.",
               "reponse": "pronominaux",
               "acceptees": [
                 "pronominaux",
@@ -2322,7 +2322,7 @@
               "explication": "Les substituts pronominaux assurent la continuité grammaticale."
             },
             {
-              "enonce": "L'élément textuel cité précédemment auquel renvoie une anaphore s'appelle son [antécédent].",
+              "enonce": "L'élément textuel cité précédemment auquel renvoie une anaphore s'appelle son ___.",
               "reponse": "antécédent",
               "acceptees": [
                 "antécédent",
@@ -2333,7 +2333,7 @@
               "explication": "L'antécédent est le point de référence de la reprise."
             },
             {
-              "enonce": "La reprise textuelle orientée vers l'avant (annonçant un terme futur) s'appelle une [cataphore].",
+              "enonce": "La reprise textuelle orientée vers l'avant (annonçant un terme futur) s'appelle une ___.",
               "reponse": "cataphore",
               "acceptees": [
                 "cataphore"
@@ -2553,7 +2553,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "La figure qui exagère les faits au-delà du vraisemblable est l'[hyperbole].",
+              "enonce": "La figure qui exagère les faits au-delà du vraisemblable est l'___.",
               "reponse": "hyperbole",
               "acceptees": [
                 "hyperbole"
@@ -2561,7 +2561,7 @@
               "explication": "L'hyperbole amplifie l'expression de l'émotion ou de la grandeur."
             },
             {
-              "enonce": "L'alliance de deux termes antinomiques côte à côte comme « une sainte diablesse » est un [oxymore].",
+              "enonce": "L'alliance de deux termes antinomiques côte à côte comme « une sainte diablesse » est un ___.",
               "reponse": "oxymore",
               "acceptees": [
                 "oxymore"
@@ -2569,7 +2569,7 @@
               "explication": "L'oxymore crée une tension poétique paradoxale."
             },
             {
-              "enonce": "Une analogie établie à l'aide du mot-outil « pareil à » constitue une [comparaison].",
+              "enonce": "Une analogie établie à l'aide du mot-outil « pareil à » constitue une ___.",
               "reponse": "comparaison",
               "acceptees": [
                 "comparaison"
@@ -2577,7 +2577,7 @@
               "explication": "La présence du mot comparatif caractérise la comparaison."
             },
             {
-              "enonce": "L'assimilation poétique sans outil comparatif est désignée sous le nom de [métaphore].",
+              "enonce": "L'assimilation poétique sans outil comparatif est désignée sous le nom de ___.",
               "reponse": "métaphore",
               "acceptees": [
                 "métaphore",
@@ -2586,7 +2586,7 @@
               "explication": "La métaphore opère un transfert de sens immédiat."
             },
             {
-              "enonce": "La figure consistant à faire parler ou agir la Mort comme un être vivant est une [personnification].",
+              "enonce": "La figure consistant à faire parler ou agir la Mort comme un être vivant est une ___.",
               "reponse": "personnification",
               "acceptees": [
                 "personnification",
@@ -2816,7 +2816,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Un vers composé de dix syllabes est appelé un [décasyllabe].",
+              "enonce": "Un vers composé de dix syllabes est appelé un ___.",
               "reponse": "décasyllabe",
               "acceptees": [
                 "décasyllabe",
@@ -2825,7 +2825,7 @@
               "explication": "Déca = dix en grec."
             },
             {
-              "enonce": "Une strophe classique de quatre vers porte le nom de [quatrain].",
+              "enonce": "Une strophe classique de quatre vers porte le nom de ___.",
               "reponse": "quatrain",
               "acceptees": [
                 "quatrain"
@@ -2833,7 +2833,7 @@
               "explication": "Le quatrain est la strophe de base du sonnet."
             },
             {
-              "enonce": "Chacune des deux moitiés d'un alexandrin séparées par la césure est un [hémistiche].",
+              "enonce": "Chacune des deux moitiés d'un alexandrin séparées par la césure est un ___.",
               "reponse": "hémistiche",
               "acceptees": [
                 "hémistiche",
@@ -2842,7 +2842,7 @@
               "explication": "L'hémistiche désigne la demi-mesure du vers."
             },
             {
-              "enonce": "Le rejet bref d'un ou deux mots au début du vers suivant s'appelle le [rejet].",
+              "enonce": "Le rejet bref d'un ou deux mots au début du vers suivant s'appelle le ___.",
               "reponse": "rejet",
               "acceptees": [
                 "rejet"
@@ -2850,7 +2850,7 @@
               "explication": "Le rejet met en relief dramatique le mot isolé en tête de vers."
             },
             {
-              "enonce": "La forme poétique fixe d'origine italienne composée de quatorze vers est le [sonnet].",
+              "enonce": "La forme poétique fixe d'origine italienne composée de quatorze vers est le ___.",
               "reponse": "sonnet",
               "acceptees": [
                 "sonnet"
@@ -3069,7 +3069,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Pour introduire le premier argument de son raisonnement, on écrit souvent : « En [premier] lieu... ».",
+              "enonce": "Pour introduire le premier argument de son raisonnement, on écrit souvent : « En ___ lieu... ».",
               "reponse": "premier",
               "acceptees": [
                 "premier",
@@ -3078,7 +3078,7 @@
               "explication": "En premier lieu ouvre l'énumération ordonnée."
             },
             {
-              "enonce": "Le connecteur « par [conséquent] » annonce la conséquence logique d'un fait exposé.",
+              "enonce": "Le connecteur « par ___ » annonce la conséquence logique d'un fait exposé.",
               "reponse": "conséquent",
               "acceptees": [
                 "conséquent",
@@ -3087,7 +3087,7 @@
               "explication": "Par conséquent introduit la déduction."
             },
             {
-              "enonce": "Pour clore la dissertation et faire le bilan final, on commence le paragraphe par « En [conclusion] » ou « Pour conclure ».",
+              "enonce": "Pour clore la dissertation et faire le bilan final, on commence le paragraphe par « En ___ » ou « Pour conclure ».",
               "reponse": "conclusion",
               "acceptees": [
                 "conclusion",
@@ -3096,7 +3096,7 @@
               "explication": "En conclusion signale le bilan terminal."
             },
             {
-              "enonce": "L'idée qui s'oppose à la thèse de départ est appelée l'[antithèse].",
+              "enonce": "L'idée qui s'oppose à la thèse de départ est appelée l'___.",
               "reponse": "antithèse",
               "acceptees": [
                 "antithèse",
@@ -3105,7 +3105,7 @@
               "explication": "L'antithèse réfute ou nuance la thèse initiale."
             },
             {
-              "enonce": "L'opération intellectuelle consistant à condenser un texte sans en changer le sens est la [contraction] de texte ou résumé.",
+              "enonce": "L'opération intellectuelle consistant à condenser un texte sans en changer le sens est la ___ de texte ou résumé.",
               "reponse": "contraction",
               "acceptees": [
                 "contraction",
@@ -3696,7 +3696,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "« J'ai visité ce musée hier. » → Elle raconta qu'elle avait visité ce musée la [veille].",
+              "enonce": "« J'ai visité ce musée hier. » → Elle raconta qu'elle avait visité ce musée la ___.",
               "reponse": "veille",
               "acceptees": [
                 "veille"
@@ -3704,7 +3704,7 @@
               "explication": "Dans un récit au passé, « hier » devient « la veille »."
             },
             {
-              "enonce": "« Je pars aujourd'hui. » → Il annonça qu'il partait ce [jour-là].",
+              "enonce": "« Je pars aujourd'hui. » → Il annonça qu'il partait ce ___.",
               "reponse": "jour-là",
               "acceptees": [
                 "jour-là",
@@ -3713,7 +3713,7 @@
               "explication": "L'indicateur « aujourd'hui » se transpose en « ce jour-là »."
             },
             {
-              "enonce": "« Viendras-tu ? » → Il lui demanda [s'il] viendrait.",
+              "enonce": "« Viendras-tu ? » → Il lui demanda ___ viendrait.",
               "reponse": "s'il",
               "acceptees": [
                 "s'il",
@@ -3722,7 +3722,7 @@
               "explication": "L'interrogation totale est introduite par « si », qui s'élide devant « il » en « s'il »."
             },
             {
-              "enonce": "« Qu'avez-vous vu ? » → Le juge leur demanda [ce] qu'ils avaient vu.",
+              "enonce": "« Qu'avez-vous vu ? » → Le juge leur demanda ___ qu'ils avaient vu.",
               "reponse": "ce",
               "acceptees": [
                 "ce"
@@ -4289,7 +4289,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le sens objectif et neutre d'un mot donné par le dictionnaire s'appelle sa [dénotation].",
+              "enonce": "Le sens objectif et neutre d'un mot donné par le dictionnaire s'appelle sa ___.",
               "reponse": "dénotation",
               "acceptees": [
                 "dénotation",
@@ -4298,7 +4298,7 @@
               "explication": "La dénotation s'oppose à la connotation, qui relève des valeurs implicites."
             },
             {
-              "enonce": "Un mot qui valorise ce qu'il désigne (comme « splendeur » ou « palais ») a une connotation [méliorative].",
+              "enonce": "Un mot qui valorise ce qu'il désigne (comme « splendeur » ou « palais ») a une connotation ___.",
               "reponse": "méliorative",
               "acceptees": [
                 "méliorative",
@@ -4308,7 +4308,7 @@
               "explication": "On qualifie de mélioratif un terme qui porte un jugement favorable."
             },
             {
-              "enonce": "Le fait qu'un même mot possède plusieurs sens selon le contexte s'appelle la [polysémie].",
+              "enonce": "Le fait qu'un même mot possède plusieurs sens selon le contexte s'appelle la ___.",
               "reponse": "polysémie",
               "acceptees": [
                 "polysémie",
@@ -4317,7 +4317,7 @@
               "explication": "La polysémie (du grec « poly » = plusieurs, « séma » = sens) fonde le champ sémantique."
             },
             {
-              "enonce": "Un terme qui dévalorise ce qu'il nomme (comme « paperasse » ou « marmaille ») a une connotation [péjorative].",
+              "enonce": "Un terme qui dévalorise ce qu'il nomme (comme « paperasse » ou « marmaille ») a une connotation ___.",
               "reponse": "péjorative",
               "acceptees": [
                 "péjorative",
@@ -4934,7 +4934,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Si j'avais su ton adresse, je t'[aurais] écrit une lettre.",
+              "enonce": "Si j'avais su ton adresse, je t'___ écrit une lettre.",
               "reponse": "aurais",
               "acceptees": [
                 "aurais"
@@ -4942,7 +4942,7 @@
               "explication": "Après « si + plus-que-parfait », la principale se met au conditionnel passé (« aurais écrit »)."
             },
             {
-              "enonce": "Nous maintiendrons la randonnée, à [moins] que l'orage n'éclate.",
+              "enonce": "Nous maintiendrons la randonnée, à ___ que l'orage n'éclate.",
               "reponse": "moins",
               "acceptees": [
                 "moins"
@@ -4950,7 +4950,7 @@
               "explication": "La locution « à moins que » exprime la restriction conditionnelle (= sauf si)."
             },
             {
-              "enonce": "Prends mon numéro au cas [où] tu aurais besoin d'aide.",
+              "enonce": "Prends mon numéro au cas ___ tu aurais besoin d'aide.",
               "reponse": "où",
               "acceptees": [
                 "où",
@@ -4959,7 +4959,7 @@
               "explication": "« Au cas où » (avec accent grave sur « où ») est suivi du conditionnel."
             },
             {
-              "enonce": "Pourvu qu'il [soit] à l'heure pour le départ du train !",
+              "enonce": "Pourvu qu'il ___ à l'heure pour le départ du train !",
               "reponse": "soit",
               "acceptees": [
                 "soit"
@@ -5219,7 +5219,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "En [dépit] de ses efforts, l'équipe n'a pas remporté la finale.",
+              "enonce": "En ___ de ses efforts, l'équipe n'a pas remporté la finale.",
               "reponse": "dépit",
               "acceptees": [
                 "dépit",
@@ -5228,7 +5228,7 @@
               "explication": "La locution prépositive « en dépit de » est synonyme soutenu de « malgré »."
             },
             {
-              "enonce": "Bien qu'il [sache] la réponse, il n'a pas levé la main.",
+              "enonce": "Bien qu'il ___ la réponse, il n'a pas levé la main.",
               "reponse": "sache",
               "acceptees": [
                 "sache"
@@ -5236,7 +5236,7 @@
               "explication": "« Savoir » au subjonctif présent (3e pers. sing.) après « bien que » : « qu'il sache »."
             },
             {
-              "enonce": "[Certes], cette solution coûte cher, mais elle est durable.",
+              "enonce": "___, cette solution coûte cher, mais elle est durable.",
               "reponse": "Certes",
               "acceptees": [
                 "Certes",
@@ -5245,7 +5245,7 @@
               "explication": "« Certes » ouvre la concession argumentative avant le « mais »."
             },
             {
-              "enonce": "Sa sœur aime les sciences, [tandis] que lui préfère la littérature.",
+              "enonce": "Sa sœur aime les sciences, ___ que lui préfère la littérature.",
               "reponse": "tandis",
               "acceptees": [
                 "tandis",
@@ -5782,7 +5782,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "— Tu as raison sur le coût du projet, [concéda] Karim, mais ses bénéfices à long terme sont majeurs.",
+              "enonce": "— Tu as raison sur le coût du projet, ___ Karim, mais ses bénéfices à long terme sont majeurs.",
               "reponse": "concéda",
               "acceptees": [
                 "concéda",
@@ -5793,7 +5793,7 @@
               "explication": "Le verbe « concéder » (ou « reconnaître / admettre ») introduit une concession partielle."
             },
             {
-              "enonce": "— Cet argument ne tient pas, [objecta] Nadia, car les chiffres officiels prouvent le contraire.",
+              "enonce": "— Cet argument ne tient pas, ___ Nadia, car les chiffres officiels prouvent le contraire.",
               "reponse": "objecta",
               "acceptees": [
                 "objecta",
@@ -5805,7 +5805,7 @@
               "explication": "« Objecter » (ou « rétorquer / répliquer ») introduit une réfutation directe."
             },
             {
-              "enonce": "Pour invalider l'idée que « tous les jeux vidéo isolent », on peut citer un [contre-exemple] comme les jeux coopératifs en équipe.",
+              "enonce": "Pour invalider l'idée que « tous les jeux vidéo isolent », on peut citer un ___ comme les jeux coopératifs en équipe.",
               "reponse": "contre-exemple",
               "acceptees": [
                 "contre-exemple",
@@ -5814,7 +5814,7 @@
               "explication": "Le contre-exemple oppose un cas concret à une affirmation trop générale."
             },
             {
-              "enonce": "À la fin d'un débat constructif, les interlocuteurs peuvent parvenir à un [compromis] équilibré.",
+              "enonce": "À la fin d'un débat constructif, les interlocuteurs peuvent parvenir à un ___ équilibré.",
               "reponse": "compromis",
               "acceptees": [
                 "compromis",

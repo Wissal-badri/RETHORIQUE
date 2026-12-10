@@ -8778,6 +8778,550 @@
           ]
         }
       ]
+    },
+    {
+      "id": "1bac-toutes-figures-de-style",
+      "categorie": "style",
+      "competence": "style",
+      "titre": "Toutes les figures de style — Synthèse complète 1ère Bac",
+      "niveau": "1ère Bac",
+      "aValider": false,
+      "tags": [
+        "figures_de_style",
+        "analogie",
+        "opposition",
+        "insistance",
+        "attenuation",
+        "substitution",
+        "regional_1bac"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les **figures de style** occupent une place centrale à l’**Examen Régional de 1ère Bac** : elles font presque systématiquement l’objet d’une ou deux questions en étude de texte (identifier la figure dans un énoncé tiré de *La Boîte à Merveilles*, *Le Dernier Jour d’un Condamné* ou *Antigone*, et expliquer l’effet produit). Une figure de style est un procédé d’expression qui s’écarte de l’usage ordinaire de la langue pour rendre le propos plus imagé, plus émouvant ou plus persuasif. Cette synthèse regroupe les **7 grandes familles** et les **28 figures incontournables** du programme."
+        },
+        {
+          "type": "schema",
+          "id": "cartes_figures_style"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Les figures d’analogie (rapprochement et création d’images)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les **figures d’analogie** créent une image en rapprochant deux réalités distinctes qui partagent un point commun : un **comparé** (ce dont on parle) et un **comparant** (l’image choisie). Elles permettent de faire voir, de rendre concret un sentiment abstrait ou d’exprimer la subjectivité du narrateur (comme le regard imaginaire de Sidi Mohammed ou l’angoisse du Condamné)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Figure",
+            "Définition",
+            "Exemple des œuvres au programme",
+            "Effet produit"
+          ],
+          "lignes": [
+            [
+              "Comparaison",
+              "Rapprochement d’un comparé et d’un comparant à l’aide d’un outil comparatif (comme, tel, semblable à, pareil à…).",
+              "« Elle est toute petite, toute noire, **comme** une petite bête. » (*Antigone*) / « Les femmes s’agitaient **comme** des ombres. » (*La Boîte à Merveilles*)",
+              "Rend la description visuelle, concrète et expressive."
+            ],
+            [
+              "Métaphore",
+              "Rapprochement direct entre deux réalités **sans outil comparatif** (assimilation immédiate).",
+              "« Le bain maure était un **enfer**. » (*La Boîte à Merveilles*) / « Cette pensée infernale, **ce spectre de plomb**… » (*Le Dernier Jour d’un Condamné*)",
+              "Crée une image forte, poétique ou saisissante en fusionnant les deux réalités."
+            ],
+            [
+              "Métaphore filée",
+              "Suite de métaphores appartenant au même champ lexical développées sur une phrase ou tout un paragraphe.",
+              "Dans *Le Dernier Jour d’un Condamné*, la prison est décrite comme un « tombeau », un « cachot de pierre », un « sépulcre » où le détenu est déjà « enseveli ».",
+              "Installe une atmosphère obsédante et amplifie la portée symbolique du texte."
+            ],
+            [
+              "Personnification",
+              "Attribution de caractéristiques, d’émotions ou d’actions humaines à un objet, un animal ou une chose inanimée.",
+              "« Les objets de ma boîte **me souriaient** et **me parlaient**. » (*La Boîte à Merveilles*) / « Le cachot **m’étouffe** et **me regarde**. » (*Le Dernier Jour d’un Condamné*)",
+              "Anime le décor, traduit la solitude du personnage ou rend le lieu menaçant."
+            ],
+            [
+              "Allégorie",
+              "Représentation concrète (souvent personnifiée, parfois avec une majuscule) d’une idée abstraite (la Mort, la Justice, le Destin).",
+              "Dans *Antigone*, le **Destin** et la **Tragédie** sont présentés comme une machine implacable au ressort déjà bandé ; chez Hugo, la **Guillotine** incarne la Mort légale.",
+              "Donne une présence tangible et solennelle à une notion morale ou philosophique."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Les figures d’opposition (contraste, ironie et tension dramatique)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les **figures d’opposition** mettent face à face deux réalités, deux idées ou deux valeurs contraires. Elles sont essentielles dans le **théâtre tragique** (*Antigone* face à Créon) et dans le **plaidoyer argumentatif** (*Le Dernier Jour d’un Condamné*), où le contraste souligne l’injustice, le déchirement intérieur ou l’ironie amère."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Figure",
+            "Définition",
+            "Exemple des œuvres au programme",
+            "Effet produit"
+          ],
+          "lignes": [
+            [
+              "Antithèse",
+              "Rapprochement dans une même phrase ou un même passage de deux mots ou idées de sens opposé (séparés dans la phrase).",
+              "« Moi, je suis **ici** pour vous dire **non** et pour mourir ; vous, vous êtes là pour dire **oui**. » (*Antigone*) / « Autrefois j’étais **libre**, aujourd’hui je suis **captif**. » (*Le Dernier Jour d’un Condamné*)",
+              "Met en relief un conflit radical, un contraste frappant entre deux mondes ou deux personnages."
+            ],
+            [
+              "Oxymore",
+              "Alliance immédiate, côte à côte dans le même groupe grammatical, de deux termes parfaitement contradictoires.",
+              "« Une **obscure clarté** » / « Un **silence assourdissant** » / Dans *Le Dernier Jour d’un Condamné* : la « **douce agonie** » ou « un **mort vivant** ».",
+              "Crée un choc poétique ou tragique qui exprime un déchirement inexplicable."
+            ],
+            [
+              "Antiphrase",
+              "Procédé d’ironie consistant à dire le contraire de ce que l’on pense tout en faisant comprendre son véritable avis.",
+              "Dans *Le Dernier Jour d’un Condamné*, qualifier la foule avide de sang d’« **aimable peuple** » ou la guillotine de « **douce invention** ».",
+              "Dénonce avec ironie, sarcasme ou indignation une cruauté ou une absurdité."
+            ],
+            [
+              "Paradoxe",
+              "Idée ou affirmation qui va à l’encontre de l’opinion commune ou de la logique habituelle pour mieux faire réfléchir.",
+              "Dans *Antigone* : « C’est **propre**, la tragédie. C’est **reposant**, c’est **sûr**. » (alors qu’on associe la tragédie au sang et au malheur).",
+              "Surprend le lecteur et provoque une réflexion philosophique sur le sens des mots."
+            ],
+            [
+              "Chiasme",
+              "Disposition croisée de quatre termes selon le schéma symétrique **AB / BA**.",
+              "« Il faut **manger** pour **vivre** et non **vivre** pour **manger**. » / Dans *Antigone* : opposer « **dire oui** au **bonheur** » et « le **bonheur** de **dire non** ».",
+              "Renforce une opposition ou une formule frappante facile à mémoriser."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Modèle de réponse (style Examen Régional) — *Le Dernier Jour d’un Condamné* :**\n*Extrait :* « Condamné à mort ! Voilà cinq semaines que j’habite avec cette pensée, toujours seul avec elle, toujours glacé de sa présence, toujours courbé sous son poids. »\n• **Figures repérées :** **Personnification** (*« j’habite avec cette pensée… glacé de sa présence »*) et **anaphore** (*« toujours… toujours… toujours… »*).\n• **Interprétation de l’effet :** En personnifiant l’idée de la mort comme un compagnon glacial et écrasant, et en martelant l’adverbe *« toujours »*, Victor Hugo traduit l’**obsession permanente** et la **torture morale** que subit le détenu, afin d’émouvoir le lecteur et de dénoncer la peine capitale."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Les figures d’insistance et d’amplification (intensité et rythme)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les **figures d’insistance et d’amplification** servent à grossir un trait, marteler une idée ou accentuer une émotion (colère, peur, émerveillement, révolte). Très fréquentes dans les scènes de crise de *La Boîte à Merveilles*, dans les monologues du Condamné et dans les tirades passionnées d’*Antigone*, elles donnent au texte une forte charge pathétique ou polémique."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Figure",
+            "Définition",
+            "Exemple des œuvres au programme",
+            "Effet produit"
+          ],
+          "lignes": [
+            [
+              "Hyperbole",
+              "Exagération volontaire d’une réalité, d’un sentiment ou d’une situation pour frapper l’esprit.",
+              "« Je **mourais** de peur » ; « Des **flots** de larmes » (*La Boîte à Merveilles*) / « Des **siècles** d’angoisse en une heure » (*Le Dernier Jour d’un Condamné*).",
+              "Dramatise une scène, amplifie la souffrance ou crée un effet comique/pathétique."
+            ],
+            [
+              "Anaphore",
+              "Répétition d’un même mot ou groupe de mots en **début** de phrases, de propositions ou de vers successifs.",
+              "« **Vous** me dégoûtez tous avec votre bonheur ! **Vous** avec votre vie qu’il faut aimer coûte que coûte… » (*Antigone*).",
+              "Crée un effet d’insistance obsédante, d’émotion intense ou de force oratoire."
+            ],
+            [
+              "Accumulation",
+              "Succession rapide et abondante de mots ou groupes de mots de même nature (souvent dans un effet de désordre ou de trop-plein).",
+              "L’inventaire hétéroclite de la boîte de Sidi Mohammed : « boutons de porcelaine, clous, boules de verre, anneaux de cuivre, cadenas sans clé… » (*La Boîte à Merveilles*).",
+              "Produit un effet de foisonnement, d’étouffement, de richesse ou de panique."
+            ],
+            [
+              "Énumération",
+              "Liste ordonnée d’éléments successifs (plus méthodique et structurée que l’accumulation).",
+              "Dans *Le Dernier Jour d’un Condamné*, le détenu cite les lieux de sa vie passée : « ma mère, ma femme, ma petite Marie ».",
+              "Détaille méthodiquement une réalité ou dresse un inventaire émouvant."
+            ],
+            [
+              "Gradation",
+              "Suite de termes rangés par ordre d’intensité croissante (**ascendante**) ou décroissante (**descendante**).",
+              "« Je ne veux pas comprendre, je ne veux pas **céder**, je veux **tout**, tout de suite, ou **mourir** ! » (*Antigone*).",
+              "Fait monter la tension dramatique jusqu’à un sommet (ou souligne un effondrement)."
+            ],
+            [
+              "Pléonasme",
+              "Répétition d’une idée déjà contenue dans un autre mot (faute de style involontaire, ou figure voulue pour insister).",
+              "« Je l’ai **vu de mes propres yeux** » ; « **Monter en haut** de la terrasse » (*La Boîte à Merveilles*, oralité expressive).",
+              "Renforce l’authenticité d’un témoignage ou l’insistance affective du locuteur."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Les figures d’atténuation et de substitution"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À l’inverse de l’amplification, les **figures d’atténuation** adoucissent une réalité brutale ou suggèrent plus qu’elles ne disent. Les **figures de substitution**, quant à elles, remplacent un terme par un autre qui lui est lié par un rapport logique, matériel ou descriptif afin d’éviter une répétition ou de mettre en valeur un aspect précis."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Figure",
+            "Famille & Définition",
+            "Exemple des œuvres au programme",
+            "Effet produit"
+          ],
+          "lignes": [
+            [
+              "Euphémisme",
+              "**Atténuation** — Remplacement d’une expression choquante, triste ou brutale par une formulation adoucie.",
+              "« Il **nous a quittés** » pour « il est mort » (mort du coiffeur Sidi Mohamed Ben Tahar, *La Boîte à Merveilles*) ; « **la chose** » pour la guillotine (*Le Dernier Jour d’un Condamné*).",
+              "Atténue la violence d’une réalité (mort, maladie, exécution) par pudeur ou crainte."
+            ],
+            [
+              "Litote",
+              "**Atténuation** — Dire **moins** pour faire entendre **beaucoup plus** (souvent à la forme négative).",
+              "« Ce n’est **pas un mauvais** homme » (= il est très bon) ; dans *Antigone* : « Je ne suis **pas très** rassurée » (= je suis terrifiée).",
+              "Renforce paradoxalement l’expression par la retenue et la suggestion."
+            ],
+            [
+              "Prétérition",
+              "**Atténuation** — Faire semblant de ne pas vouloir dire une chose tout en l’énonçant clairement.",
+              "« **Je ne parlerai pas** de la cruauté des juges ni de l’indifférence de la foule… » (procédé rhétorique fréquent dans le plaidoyer).",
+              "Attire habilement l’attention du lecteur sur l’argument qu’on feint de passer sous silence."
+            ],
+            [
+              "Métonymie",
+              "**Substitution** — Désigner une réalité par un autre mot qui entretient avec elle un lien logique (contenant/contenu, lieu/institution, cause/effet, instrument/personne).",
+              "« **Toute la maison** pleurait » (= tous les habitants de Dar Chouafa, *La Boîte à Merveilles*) ; « **Thèbes** exige un exemple » (= les habitants de Thèbes, *Antigone*).",
+              "Crée un raccourci expressif qui met en lumière le cadre, le symbole ou le groupe."
+            ],
+            [
+              "Synecdoque",
+              "**Substitution** — Cas particulier de métonymie qui désigne le **tout par la partie** (ou la partie par le tout, ou l’objet par sa matière).",
+              "« Le **fer** s’abattit » (= le couperet de la guillotine, *Le Dernier Jour d’un Condamné*) ; « Un **toit** pour abriter la famille » (= une maison).",
+              "Focalise le regard sur un détail concret et saisissant."
+            ],
+            [
+              "Périphrase",
+              "**Substitution** — Remplacer un nom simple par un groupe de mots qui le définit ou le caractérise.",
+              "« **La ville impériale** » (= Fès, *La Boîte à Merveilles*) ; « **La machine sinistre** » (= la guillotine, *Le Dernier Jour d’un Condamné*) ; « **Le roi de Thèbes** » (= Créon).",
+              "Évite les répétitions et apporte un jugement mélioratif ou péjoratif sur ce qu’on désigne."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Modèle de réponse (style Examen Régional) — *La Boîte à Merveilles* :**\n*Extrait :* « Le bain maure me parut un enfer peuplé de démons noirs qui s’agitaient dans une vapeur étouffante. »\n• **Figures repérées :** **Métaphore** (*« un enfer »*, *« démons noirs »*) soutenue par une **hyperbole** (*« étouffante »*).\n• **Interprétation de l’effet :** Ces figures traduisent la **focalisation interne** du petit garçon de six ans : le lieu banal du hammam est transfiguré par son imagination inquiète en un espace cauchemardesque, ce qui rend sensibles son malaise et son sentiment d’oppression."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "5. Les figures de construction et de sonorité (syntaxe et musique des mots)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les **figures de construction** (ou de syntaxe) jouent sur l’organisation grammaticale de la phrase pour créer du rythme, de la vivacité ou de la persuasion. Les **figures de sonorité** reposent sur la répétition ou l’imitation des sons (consonnes, voyelles, bruits) afin de faire « entendre » ce que le texte décrit."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Figure",
+            "Famille & Définition",
+            "Exemple des œuvres au programme",
+            "Effet produit"
+          ],
+          "lignes": [
+            [
+              "Parallélisme",
+              "**Construction** — Reprise d’une même structure syntaxique dans deux propositions ou phrases voisines.",
+              "« **Je suis là pour** vous dire non ; **vous êtes là pour** me faire mourir. » (*Antigone*).",
+              "Souligne une symétrie, renforce une opposition et donne du souffle au discours."
+            ],
+            [
+              "Ellipse",
+              "**Construction** — Suppression volontaire d’un ou plusieurs mots (souvent le verbe) que le lecteur rétablit facilement.",
+              "« Heureux qui comme Ulysse… » / Dans *Le Dernier Jour d’un Condamné* : « **Cinq heures.** Encore une heure. Plus qu’un instant. »",
+              "Accélère le rythme, imite la pensée haletante ou crée un style concis et percutant."
+            ],
+            [
+              "Question rhétorique",
+              "**Construction** — Fausse question qui n’attend pas de réponse car celle-ci est évidente ou déjà contenue dans la question.",
+              "« **Quel bonheur ?** Quel petit bonheur sale et étriqué voulez-vous que j’accepte ? » (*Antigone*) / « **De quel droit** ôte-t-on la vie à un homme ? » (*Le Dernier Jour d’un Condamné*).",
+              "Implique directement le lecteur/spectateur et donne une grande force argumentative."
+            ],
+            [
+              "Allitération",
+              "**Sonorité** — Répétition rapprochée d’un même **son consonne** dans une phrase ou un vers.",
+              "« Pour qui **s**ont **c**es **s**erpents qui **s**ifflent **s**ur vos têtes ? » (son [s]) / Le frottement dur des [k] et [r] dans les descriptions de Bicêtre.",
+              "Imite un bruit (sifflement, choc, dureté) et renforce l’atmosphère du passage."
+            ],
+            [
+              "Assonance",
+              "**Sonorité** — Répétition rapprochée d’un même **son voyelle** dans une phrase ou un vers.",
+              "« Les sangl**o**ts l**o**ngs des vi**o**l**o**ns de l’aut**o**mne » (son [ɔ̃]) ; voyelles ouvertes et traînantes dans les lamentations de Lalla Zoubida.",
+              "Crée une musicalité mélancolique, douce ou lancinante."
+            ],
+            [
+              "Onomatopée",
+              "**Sonorité** — Mot qui imite directement un bruit naturel, mécanique ou animal.",
+              "« **Tic-tac** » de l’horloge qui égrène les dernières heures ; « **Boum** », « **Crac** », « **Chut** ».",
+              "Rend la scène vivante, sonore et immédiatement perceptible."
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "texte": "**Modèle de réponse (style Examen Régional) — *Antigone* (Jean Anouilh) :**\n*Extrait :* « Je ne veux pas comprendre un peu. Je ne veux pas être modeste et me contenter d’un petit morceau si j’ai été bien sage. Je veux être sûre de tout aujourd’hui… »\n• **Figures repérées :** **Anaphore** (*« Je ne veux pas… Je ne veux pas… Je veux… »*), **parallélisme de construction** et **antithèse** (*« un petit morceau »* / *« tout »*).\n• **Interprétation de l’effet :** Le martèlement du pronom *« Je »* et l’opposition entre la médiocrité du compromis (*« un petit morceau »*) et l’exigence d’absolu (*« tout »*) mettent en relief l’**intransigeance héroïque** d’Antigone, qui rejette le bonheur ordinaire proposé par Créon."
+        },
+        {
+          "type": "piege",
+          "texte": "**Les 4 confusions classiques à éviter le jour de l’Examen Régional :**\n1. **Comparaison vs Métaphore :** la comparaison comporte **toujours un outil comparatif** (*comme, tel, semblable à, ressemble à*) ; la métaphore n’en a **aucun**.\n2. **Antithèse vs Oxymore :** dans l’**antithèse**, les deux contraires sont *séparés* dans la phrase (*« Le jour naît quand la nuit meurt »*) ; dans l’**oxymore**, ils sont *collés* dans le même groupe (*« un soleil noir », « une obscure clarté »*).\n3. **Euphémisme vs Litote :** l’**euphémisme** adoucit une vérité pénible pour ne pas choquer (*« il s’est éteint »* = il est mort) ; la **litote** dit moins pour suggérer *beaucoup plus* (*« je ne te hais point »* = je t’aime passionnément).\n4. **Métonymie vs Synecdoque :** la **synecdoque** repose strictement sur un rapport d’inclusion (*la partie pour le tout* ou *la matière pour l’objet*, ex. : *une voile* pour un bateau, *le fer* pour la lame) ; la **métonymie** couvre les autres liens logiques (*boire un verre*, *lire Victor Hugo*, *toute la maison dort*)."
+        },
+        {
+          "type": "retenir",
+          "texte": "**Méthode gagnante en 3 étapes à l’Examen Régional : Repérer → Nommer → Interpréter**\n1. **Repérer :** citez avec précision les mots clés entre guillemets (outil comparatif, mots répétés, termes opposés…).\n2. **Nommer :** indiquez le nom exact de la figure (ex. : *métaphore, antithèse, hyperbole, anaphore*).\n3. **Interpréter l’effet :** expliquez *pourquoi* l’auteur l’emploie dans ce passage précis (traduire la peur, dénoncer la peine de mort, montrer la solitude de l’enfant, souligner la révolte d’Antigone…).\n\n**Les 7 familles à connaître :** Analogie (5) • Opposition (5) • Insistance & Amplification (6) • Atténuation (3) • Substitution (3) • Construction (3) • Sonorité (3) = **28 figures maîtrisées**."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1bac-toutes-figures-de-style-ex1",
+          "titre": "QCM : Identifier les figures de style (Examen Régional)",
+          "consigne": "Identifiez la figure de style dominante dans chacun des énoncés suivants.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "« Le bain maure était un véritable enfer où s’agitaient des ombres gémissantes. » — Quelle figure de style identifie-t-on dans « Le bain maure était un véritable enfer » ?",
+              "options": [
+                "Une comparaison",
+                "Une métaphore",
+                "Une litote",
+                "Une métonymie"
+              ],
+              "reponse": 1,
+              "explication": "Le bain maure (comparé) est assimilé directement à « un véritable enfer » (comparant) sans aucun outil comparatif : c’est une métaphore."
+            },
+            {
+              "enonce": "« Un silence assourdissant régnait dans la cellule du condamné. » — Quelle figure unit les mots « silence » et « assourdissant » ?",
+              "options": [
+                "Une antithèse",
+                "Un oxymore",
+                "Un euphémisme",
+                "Un pléonasme"
+              ],
+              "reponse": 1,
+              "explication": "Deux mots de sens radicalement opposés (« silence » et « assourdissant ») sont placés côte à côte dans le même groupe nominal : c’est un oxymore."
+            },
+            {
+              "enonce": "« Toute la maison de Dar Chouafa se réveilla en sursaut au cri de Rahma. » — Quelle figure est employée dans « Toute la maison » ?",
+              "options": [
+                "Une métonymie",
+                "Une allégorie",
+                "Une antiphrase",
+                "Une onomatopée"
+              ],
+              "reponse": 0,
+              "explication": "Le contenant (« la maison ») désigne le contenu (les habitants de la maison) : c’est une métonymie."
+            },
+            {
+              "enonce": "« Toujours seul avec cette pensée, toujours glacé de sa présence, toujours courbé sous son poids. » — Quelle figure caractérise la répétition de « toujours » en début de groupe ?",
+              "options": [
+                "Une énumération",
+                "Une ellipse",
+                "Une anaphore",
+                "Une périphrase"
+              ],
+              "reponse": 2,
+              "explication": "La répétition du même mot (« toujours ») en tête de groupes successifs est une anaphore, qui traduit l’obsession du condamné."
+            },
+            {
+              "enonce": "« Quel bonheur étriqué et misérable voulez-vous donc que j’accepte ? » — Quel procédé est utilisé dans cette phrase d’Antigone ?",
+              "options": [
+                "Une prétérition",
+                "Une question rhétorique",
+                "Une synecdoque",
+                "Une assonance"
+              ],
+              "reponse": 1,
+              "explication": "Il s’agit d’une fausse question (question rhétorique) qui n’attend pas de réponse et exprime le rejet catégorique d’Antigone."
+            }
+          ]
+        },
+        {
+          "id": "1bac-toutes-figures-de-style-ex2",
+          "titre": "Association : Figures de style, définitions et exemples",
+          "consigne": "Associez chaque figure de style à sa définition ou à l’exemple qui l’illustre.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Associez chaque figure d’analogie ou de substitution à sa définition exacte.",
+              "paires": [
+                {
+                  "gauche": "Comparaison",
+                  "droite": "Rapprochement de deux réalités à l’aide d’un outil comparatif"
+                },
+                {
+                  "gauche": "Personnification",
+                  "droite": "Attribution de comportements humains à un objet ou une chose"
+                },
+                {
+                  "gauche": "Périphrase",
+                  "droite": "Remplacement d’un mot par un groupe descriptif (ex. : la ville impériale)"
+                },
+                {
+                  "gauche": "Synecdoque",
+                  "droite": "Désignation du tout par une partie ou par la matière"
+                }
+              ],
+              "explication": "Distinguer analogie (comparaison, personnification) et substitution (périphrase, synecdoque) évite les confusions les plus courantes."
+            },
+            {
+              "enonce": "Associez chaque figure d’opposition à son exemple typique.",
+              "paires": [
+                {
+                  "gauche": "Antithèse",
+                  "droite": "« Autrefois j’étais libre, aujourd’hui je suis captif. »"
+                },
+                {
+                  "gauche": "Oxymore",
+                  "droite": "« Une obscure clarté » / « un mort vivant »"
+                },
+                {
+                  "gauche": "Antiphrase",
+                  "droite": "« Quelle aimable foule avide de voir couler le sang ! »"
+                },
+                {
+                  "gauche": "Chiasme",
+                  "droite": "« Il faut manger pour vivre et non vivre pour manger. »"
+                }
+              ],
+              "explication": "L’antithèse sépare les contraires, l’oxymore les colle, l’antiphrase manie l’ironie et le chiasme croise la structure (AB/BA)."
+            },
+            {
+              "enonce": "Associez chaque figure d’insistance ou d’amplification à son mécanisme.",
+              "paires": [
+                {
+                  "gauche": "Hyperbole",
+                  "droite": "Exagération volontaire pour dramatiser ou frapper l’esprit"
+                },
+                {
+                  "gauche": "Gradation",
+                  "droite": "Suite de termes rangés par intensité croissante ou décroissante"
+                },
+                {
+                  "gauche": "Anaphore",
+                  "droite": "Répétition d’un même mot en début de phrases ou de propositions"
+                },
+                {
+                  "gauche": "Pléonasme",
+                  "droite": "Répétition d’une idée déjà contenue dans le mot voisin"
+                }
+              ],
+              "explication": "Ces quatre figures appartiennent à la famille de l’insistance et de l’amplification."
+            },
+            {
+              "enonce": "Associez chaque figure d’atténuation à sa formulation caractéristique.",
+              "paires": [
+                {
+                  "gauche": "Euphémisme",
+                  "droite": "« Il nous a quittés » (pour adoucir « il est mort »)"
+                },
+                {
+                  "gauche": "Litote",
+                  "droite": "« Ce n’est pas mauvais » (pour signifier « c’est excellent »)"
+                },
+                {
+                  "gauche": "Prétérition",
+                  "droite": "« Je ne mentionnerai même pas son égoïsme… »"
+                }
+              ],
+              "explication": "L’euphémisme adoucit une réalité dure, la litote suggère plus en disant moins, et la prétérition dit ce qu’elle feint de taire."
+            },
+            {
+              "enonce": "Associez chaque figure de construction ou de sonorité à son procédé.",
+              "paires": [
+                {
+                  "gauche": "Allitération",
+                  "droite": "Répétition rapprochée d’un même son consonne"
+                },
+                {
+                  "gauche": "Assonance",
+                  "droite": "Répétition rapprochée d’un même son voyelle"
+                },
+                {
+                  "gauche": "Ellipse",
+                  "droite": "Suppression volontaire d’un mot facilement rétabli par le lecteur"
+                },
+                {
+                  "gauche": "Onomatopée",
+                  "droite": "Mot qui imite directement un bruit (ex. : tic-tac, crac)"
+                }
+              ],
+              "explication": "Ne confondez pas allitération (consonnes) et assonance (voyelles) ; l’ellipse joue sur la syntaxe."
+            }
+          ]
+        },
+        {
+          "id": "1bac-toutes-figures-de-style-ex3",
+          "titre": "Texte à trous : Nommer avec exactitude la figure de style",
+          "consigne": "Complétez chaque phrase avec le nom exact de la figure de style correspondante (sans déterminant).",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Lorsque Victor Hugo décrit la prison comme un être vivant qui étouffe le détenu, il emploie une ___.",
+              "reponse": "personnification",
+              "acceptees": [
+                "personnification",
+                "Personnification"
+              ],
+              "explication": "Attribuer des actions ou sentiments humains à un lieu ou un objet inanimé s’appelle une personnification."
+            },
+            {
+              "enonce": "Remplacer le mot « guillotine » par l’expression « la sinistre machine » constitue une ___.",
+              "reponse": "périphrase",
+              "acceptees": [
+                "périphrase",
+                "periphrase",
+                "Périphrase"
+              ],
+              "explication": "La périphrase remplace un terme simple par un groupe de mots descriptif qui le caractérise."
+            },
+            {
+              "enonce": "Dire « il nous a quittés » au lieu de « il est mort » pour adoucir une réalité douloureuse est un ___.",
+              "reponse": "euphémisme",
+              "acceptees": [
+                "euphémisme",
+                "euphemisme",
+                "Euphémisme"
+              ],
+              "explication": "L’euphémisme atténue une vérité brutale, triste ou taboue."
+            },
+            {
+              "enonce": "Exagérer volontairement une souffrance en disant « J’ai versé des torrents de larmes » est une ___.",
+              "reponse": "hyperbole",
+              "acceptees": [
+                "hyperbole",
+                "Hyperbole"
+              ],
+              "explication": "L’hyperbole consiste à amplifier ou exagérer une réalité pour frapper l’imagination."
+            },
+            {
+              "enonce": "Dire « Je ne te hais point » pour faire entendre « Je t’aime passionnément » (dire moins pour suggérer plus) est une ___.",
+              "reponse": "litote",
+              "acceptees": [
+                "litote",
+                "Litote"
+              ],
+              "explication": "La litote emploie une formulation atténuée (souvent négative) pour exprimer une idée beaucoup plus forte."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

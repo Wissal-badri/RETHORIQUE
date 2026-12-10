@@ -108,7 +108,22 @@ class ExamGeneratorService extends ChangeNotifier {
         }
         final diff = estimerDifficulte(ex.type);
         for (int i = 0; i < ex.questions.length; i++) {
-          final q = ex.questions[i];
+          final rawQ = ex.questions[i];
+          // Sécurité : masquer tout [mot] éventuel dans les énoncés à trous
+          final sanitizedEnonce = ex.type == 'trous'
+              ? rawQ.enonce.replaceAll(RegExp(r'\[(?!\.\.\.\])[^\]]+\]'), '___')
+              : rawQ.enonce;
+          final q = sanitizedEnonce == rawQ.enonce
+              ? rawQ
+              : Question(
+                  enonce: sanitizedEnonce,
+                  options: rawQ.options,
+                  reponse: rawQ.reponse,
+                  acceptees: rawQ.acceptees,
+                  paires: rawQ.paires,
+                  elements: rawQ.elements,
+                  explication: rawQ.explication,
+                );
           final normKey = CorrectionEngine.normaliserSansAccents(q.enonce);
           if (normKey.isEmpty || seenEnonces.contains(normKey)) continue;
           seenEnonces.add(normKey);

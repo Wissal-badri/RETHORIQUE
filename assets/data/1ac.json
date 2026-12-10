@@ -208,7 +208,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "L'événement soudain qui déclenche l'intrigue est l'élément [perturbateur] (ou modificateur).",
+              "enonce": "L'événement soudain qui déclenche l'intrigue est l'élément ___ (ou modificateur).",
               "reponse": "perturbateur",
               "acceptees": [
                 "perturbateur",
@@ -217,7 +217,7 @@
               "explication": "Il perturbe le calme initial."
             },
             {
-              "enonce": "Les aventures successives du héros constituent les [péripéties].",
+              "enonce": "Les aventures successives du héros constituent les ___.",
               "reponse": "péripéties",
               "acceptees": [
                 "péripéties",
@@ -227,7 +227,7 @@
               "explication": "Actions vécues par le héros."
             },
             {
-              "enonce": "La dernière étape marquant la fin du récit est la situation [finale].",
+              "enonce": "La dernière étape marquant la fin du récit est la situation ___.",
               "reponse": "finale",
               "acceptees": [
                 "finale"
@@ -235,7 +235,7 @@
               "explication": "Situation finale."
             },
             {
-              "enonce": "Le moment où le héros résout son problème est l'élément de [résolution].",
+              "enonce": "Le moment où le héros résout son problème est l'élément de ___.",
               "reponse": "résolution",
               "acceptees": [
                 "résolution",
@@ -246,7 +246,7 @@
               "explication": "Résolution des épreuves."
             },
             {
-              "enonce": "L'ensemble ordonné des 5 étapes du récit s'appelle le schéma [narratif].",
+              "enonce": "L'ensemble ordonné des 5 étapes du récit s'appelle le schéma ___.",
               "reponse": "narratif",
               "acceptees": [
                 "narratif"
@@ -471,7 +471,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "La description du caractère et de l'âme d'une personne constitue son portrait [moral].",
+              "enonce": "La description du caractère et de l'âme d'une personne constitue son portrait ___.",
               "reponse": "moral",
               "acceptees": [
                 "moral",
@@ -480,7 +480,7 @@
               "explication": "Le portrait moral décrit les qualités et défauts intérieurs."
             },
             {
-              "enonce": "Un portrait flatteur qui met en valeur les qualités est qualifié de [valorisant] (ou mélioratif).",
+              "enonce": "Un portrait flatteur qui met en valeur les qualités est qualifié de ___ (ou mélioratif).",
               "reponse": "valorisant",
               "acceptees": [
                 "valorisant",
@@ -490,7 +490,7 @@
               "explication": "Il valorise le personnage."
             },
             {
-              "enonce": "La démarche qui consiste à décrire un personnage de la tête aux pieds suit un ordre [spatial].",
+              "enonce": "La démarche qui consiste à décrire un personnage de la tête aux pieds suit un ordre ___.",
               "reponse": "spatial",
               "acceptees": [
                 "spatial",
@@ -499,7 +499,7 @@
               "explication": "Organisation du regard dans l'espace."
             },
             {
-              "enonce": "L'expansion du nom qui qualifie directement le regard (« des yeux [étincelants] ») est un adjectif épithète.",
+              "enonce": "L'expansion du nom qui qualifie directement le regard (« des yeux ___ ») est un adjectif épithète.",
               "reponse": "étincelants",
               "acceptees": [
                 "étincelants",
@@ -509,7 +509,7 @@
               "explication": "Adjectif qualificatif."
             },
             {
-              "enonce": "L'opposé d'un portrait valorisant est un portrait [dévalorisant].",
+              "enonce": "L'opposé d'un portrait valorisant est un portrait ___.",
               "reponse": "dévalorisant",
               "acceptees": [
                 "dévalorisant",
@@ -734,7 +734,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le soleil (briller) [brillait] dans le ciel quand un éclair apparut.",
+              "enonce": "Le soleil (briller) ___ dans le ciel quand un éclair apparut.",
               "reponse": "brillait",
               "acceptees": [
                 "brillait"
@@ -742,7 +742,7 @@
               "explication": "Arrière-plan à l'imparfait."
             },
             {
-              "enonce": "Soudain, le chevalier (sauter) [sauta] sur son fidèle destrier.",
+              "enonce": "Soudain, le chevalier (sauter) ___ sur son fidèle destrier.",
               "reponse": "sauta",
               "acceptees": [
                 "sauta"
@@ -750,7 +750,7 @@
               "explication": "Action ponctuelle et soudaine au passé simple."
             },
             {
-              "enonce": "Tous les soirs, la fée (visiter) [visitait] les chaumières du village.",
+              "enonce": "Tous les soirs, la fée (visiter) ___ les chaumières du village.",
               "reponse": "visitait",
               "acceptees": [
                 "visitait"
@@ -758,7 +758,7 @@
               "explication": "Habitude dans le passé (imparfait itératif)."
             },
             {
-              "enonce": "Les deux enfants (trouver) [trouvèrent] une cabane abandonnée.",
+              "enonce": "Les deux enfants (trouver) ___ une cabane abandonnée.",
               "reponse": "trouvèrent",
               "acceptees": [
                 "trouvèrent",
@@ -767,7 +767,7 @@
               "explication": "Action de premier plan au passé simple pluriel."
             },
             {
-              "enonce": "Il (faire) [faisait] un froid glacial dans la caverne de glace.",
+              "enonce": "Il (faire) ___ un froid glacial dans la caverne de glace.",
               "reponse": "faisait",
               "acceptees": [
                 "faisait"
@@ -994,7 +994,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le personnage qui soutient et aide le héros dans sa quête est un [adjuvant].",
+              "enonce": "Le personnage qui soutient et aide le héros dans sa quête est un ___.",
               "reponse": "adjuvant",
               "acceptees": [
                 "adjuvant",
@@ -1004,7 +1004,7 @@
               "explication": "L'adjuvant facilite la réussite."
             },
             {
-              "enonce": "L'adversaire qui dresse des embûches contre le héros est un [opposant].",
+              "enonce": "L'adversaire qui dresse des embûches contre le héros est un ___.",
               "reponse": "opposant",
               "acceptees": [
                 "opposant",
@@ -1013,7 +1013,7 @@
               "explication": "L'opposant crée la difficulté dramatique."
             },
             {
-              "enonce": "Le but poursuivi par le héros représente l'[objet] de la quête.",
+              "enonce": "Le but poursuivi par le héros représente l'___ de la quête.",
               "reponse": "objet",
               "acceptees": [
                 "objet"
@@ -1021,7 +1021,7 @@
               "explication": "L'objet désiré."
             },
             {
-              "enonce": "Celui qui tire bénéfice de la quête réussie est le [destinataire].",
+              "enonce": "Celui qui tire bénéfice de la quête réussie est le ___.",
               "reponse": "destinataire",
               "acceptees": [
                 "destinataire"
@@ -1029,7 +1029,7 @@
               "explication": "Le destinataire reçoit le fruit de la quête."
             },
             {
-              "enonce": "Le héros central qui mène l'aventure est le [sujet].",
+              "enonce": "Le héros central qui mène l'aventure est le ___.",
               "reponse": "sujet",
               "acceptees": [
                 "sujet"
@@ -1252,7 +1252,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "« Il [était] une fois un brave pêcheur qui habitait près d'un grand lac. »",
+              "enonce": "« Il ___ une fois un brave pêcheur qui habitait près d'un grand lac. »",
               "reponse": "était",
               "acceptees": [
                 "était",
@@ -1261,7 +1261,7 @@
               "explication": "Formule canonique avec le verbe être à l'imparfait."
             },
             {
-              "enonce": "La première étape du schéma narratif s'appelle la situation [initiale].",
+              "enonce": "La première étape du schéma narratif s'appelle la situation ___.",
               "reponse": "initiale",
               "acceptees": [
                 "initiale"
@@ -1269,7 +1269,7 @@
               "explication": "Elle présente le départ de l'histoire."
             },
             {
-              "enonce": "Un beau matin, [soudain], un monstre apparut au milieu des flots.",
+              "enonce": "Un beau matin, ___, un monstre apparut au milieu des flots.",
               "reponse": "soudain",
               "acceptees": [
                 "soudain",
@@ -1278,7 +1278,7 @@
               "explication": "Connecteur temporel marquant la rupture."
             },
             {
-              "enonce": "L'événement inattendu qui déclenche les aventures est l'élément [perturbateur].",
+              "enonce": "L'événement inattendu qui déclenche les aventures est l'élément ___.",
               "reponse": "perturbateur",
               "acceptees": [
                 "perturbateur",
@@ -1287,7 +1287,7 @@
               "explication": "Il perturbe le calme de départ."
             },
             {
-              "enonce": "Le temps du récit qui sert à brosser le portrait des héros au début est l'[imparfait].",
+              "enonce": "Le temps du récit qui sert à brosser le portrait des héros au début est l'___.",
               "reponse": "imparfait",
               "acceptees": [
                 "imparfait"
@@ -1510,7 +1510,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "« Au secours ! À l'aide ! » (crier) [cria] le voyageur attaqué par les loups.",
+              "enonce": "« Au secours ! À l'aide ! » (crier) ___ le voyageur attaqué par les loups.",
               "reponse": "cria",
               "acceptees": [
                 "cria",
@@ -1519,7 +1519,7 @@
               "explication": "Crier ou hurler correspond à l'appel de détresse au passé simple."
             },
             {
-              "enonce": "« Je vous en supplie, épargnez-moi ! » (supplier) [supplia] le pauvre captif.",
+              "enonce": "« Je vous en supplie, épargnez-moi ! » (supplier) ___ le pauvre captif.",
               "reponse": "supplia",
               "acceptees": [
                 "supplia"
@@ -1527,7 +1527,7 @@
               "explication": "Supplier traduit une prière désespérée."
             },
             {
-              "enonce": "« Ne faites aucun bruit, ils dorment », (chuchoter) [chuchota] Ali à voix basse.",
+              "enonce": "« Ne faites aucun bruit, ils dorment », (chuchoter) ___ Ali à voix basse.",
               "reponse": "chuchota",
               "acceptees": [
                 "chuchota",
@@ -1536,7 +1536,7 @@
               "explication": "Chuchota traduit la discrétion."
             },
             {
-              "enonce": "« C'est faux, je n'ai rien volé ! » (rétorquer) [rétorqua] l'enfant avec force.",
+              "enonce": "« C'est faux, je n'ai rien volé ! » (rétorquer) ___ l'enfant avec force.",
               "reponse": "rétorqua",
               "acceptees": [
                 "rétorqua",
@@ -1547,7 +1547,7 @@
               "explication": "Rétorquer = répondre vivement en réplique."
             },
             {
-              "enonce": "La petite proposition insérée dans la réplique (comme « dit-il ») s'appelle une proposition [incise].",
+              "enonce": "La petite proposition insérée dans la réplique (comme « dit-il ») s'appelle une proposition ___.",
               "reponse": "incise",
               "acceptees": [
                 "incise"
@@ -1765,7 +1765,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le chevalier portait une armure (métal) en [métal].",
+              "enonce": "Le chevalier portait une armure (métal) en ___.",
               "reponse": "métal",
               "acceptees": [
                 "métal",
@@ -1775,7 +1775,7 @@
               "explication": "Complément du nom de matière introduit par en."
             },
             {
-              "enonce": "La fleur [qui] s'épanouit au matin embaume la pièce.",
+              "enonce": "La fleur ___ s'épanouit au matin embaume la pièce.",
               "reponse": "qui",
               "acceptees": [
                 "qui"
@@ -1783,7 +1783,7 @@
               "explication": "Pronom relatif sujet."
             },
             {
-              "enonce": "Les deux princesses étaient vêtues de robes (vert) [vertes].",
+              "enonce": "Les deux princesses étaient vêtues de robes (vert) ___.",
               "reponse": "vertes",
               "acceptees": [
                 "vertes"
@@ -1791,7 +1791,7 @@
               "explication": "Accord de l'adjectif épithète au féminin pluriel."
             },
             {
-              "enonce": "Le nom principal enrichi par des expansions s'appelle le nom [noyau].",
+              "enonce": "Le nom principal enrichi par des expansions s'appelle le nom ___.",
               "reponse": "noyau",
               "acceptees": [
                 "noyau"
@@ -1799,7 +1799,7 @@
               "explication": "Le nom noyau est le centre du groupe nominal."
             },
             {
-              "enonce": "Dans « La boîte [à] merveilles », la préposition est « à ».",
+              "enonce": "Dans « La boîte ___ merveilles », la préposition est « à ».",
               "reponse": "à",
               "acceptees": [
                 "à",
@@ -2018,7 +2018,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le type de phrase qui sert à donner un ordre est le type [impératif] ou injonctif.",
+              "enonce": "Le type de phrase qui sert à donner un ordre est le type ___ ou injonctif.",
               "reponse": "impératif",
               "acceptees": [
                 "impératif",
@@ -2028,7 +2028,7 @@
               "explication": "L'impératif donne ordres et conseils."
             },
             {
-              "enonce": "La négation de « Il fait encore froid » est « Il [ne] fait plus froid ».",
+              "enonce": "La négation de « Il fait encore froid » est « Il ___ fait plus froid ».",
               "reponse": "ne",
               "acceptees": [
                 "ne",
@@ -2037,7 +2037,7 @@
               "explication": "Ne... plus nie la continuité exprimée par encore."
             },
             {
-              "enonce": "La phrase « [Quelle] surprise agréable ! » est une phrase exclamative.",
+              "enonce": "La phrase « ___ surprise agréable ! » est une phrase exclamative.",
               "reponse": "Quelle",
               "acceptees": [
                 "Quelle",
@@ -2046,7 +2046,7 @@
               "explication": "Quel / quelle introduit l'exclamation admirative."
             },
             {
-              "enonce": "La forme opposée à la forme affirmative est la forme [négative].",
+              "enonce": "La forme opposée à la forme affirmative est la forme ___.",
               "reponse": "négative",
               "acceptees": [
                 "négative",
@@ -2055,7 +2055,7 @@
               "explication": "La forme négative nie le prédicat."
             },
             {
-              "enonce": "Une phrase qui met en relief un élément par 'c'est... qui' est à la forme [emphatique].",
+              "enonce": "Une phrase qui met en relief un élément par 'c'est... qui' est à la forme ___.",
               "reponse": "emphatique",
               "acceptees": [
                 "emphatique"
@@ -2282,7 +2282,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le complément d'objet qui se construit sans préposition est le [COD].",
+              "enonce": "Le complément d'objet qui se construit sans préposition est le ___.",
               "reponse": "COD",
               "acceptees": [
                 "COD",
@@ -2291,7 +2291,7 @@
               "explication": "Complément d'Objet Direct."
             },
             {
-              "enonce": "Dans « Il habite [à] Fès », le complément circonstanciel de lieu est introduit par la préposition « à ».",
+              "enonce": "Dans « Il habite ___ Fès », le complément circonstanciel de lieu est introduit par la préposition « à ».",
               "reponse": "à",
               "acceptees": [
                 "à",
@@ -2300,7 +2300,7 @@
               "explication": "Préposition de lieu."
             },
             {
-              "enonce": "Le complément circonstanciel qui répond à la question « comment ? » est le CC de [manière].",
+              "enonce": "Le complément circonstanciel qui répond à la question « comment ? » est le CC de ___.",
               "reponse": "manière",
               "acceptees": [
                 "manière",
@@ -2309,7 +2309,7 @@
               "explication": "Il renseigne sur la manière."
             },
             {
-              "enonce": "Dans « Sarah écrit une lettre à sa mère », « à sa mère » est un [COI] (ou COS).",
+              "enonce": "Dans « Sarah écrit une lettre à sa mère », « à sa mère » est un ___ (ou COS).",
               "reponse": "COI",
               "acceptees": [
                 "COI",
@@ -2318,7 +2318,7 @@
               "explication": "Complément d'Objet Indirect."
             },
             {
-              "enonce": "Un verbe qui exige un complément d'objet direct est appelé verbe [transitif].",
+              "enonce": "Un verbe qui exige un complément d'objet direct est appelé verbe ___.",
               "reponse": "transitif",
               "acceptees": [
                 "transitif"
@@ -2541,7 +2541,7 @@
           "type": "trous",
           "questions": [
             {
-              "enonce": "Le chasseur [a] préparé son arc pour la battue.",
+              "enonce": "Le chasseur ___ préparé son arc pour la battue.",
               "reponse": "a",
               "acceptees": [
                 "a"
@@ -2549,7 +2549,7 @@
               "explication": "Verbe avoir (avait préparé)."
             },
             {
-              "enonce": "Le conte [est] une histoire captivante pour les enfants.",
+              "enonce": "Le conte ___ une histoire captivante pour les enfants.",
               "reponse": "est",
               "acceptees": [
                 "est"
@@ -2557,7 +2557,7 @@
               "explication": "Verbe être (était une histoire)."
             },
             {
-              "enonce": "Les élèves [sont] réunis dans la cour du collège.",
+              "enonce": "Les élèves ___ réunis dans la cour du collège.",
               "reponse": "sont",
               "acceptees": [
                 "sont"
@@ -2565,7 +2565,7 @@
               "explication": "Verbe être au pluriel (étaient réunis)."
             },
             {
-              "enonce": "Ils [ont] remporté le premier prix du concours d'écriture.",
+              "enonce": "Ils ___ remporté le premier prix du concours d'écriture.",
               "reponse": "ont",
               "acceptees": [
                 "ont"
@@ -2573,7 +2573,7 @@
               "explication": "Verbe avoir (avaient remporté)."
             },
             {
-              "enonce": "La clairière [où] dansaient les fées s'illuminait la nuit.",
+              "enonce": "La clairière ___ dansaient les fées s'illuminait la nuit.",
               "reponse": "où",
               "acceptees": [
                 "où",
@@ -6530,6 +6530,309 @@
               "enonce": "Les fables de Jean de La Fontaine s'inspirent notamment des récits d'Ésope et de la tradition orientale.",
               "reponse": true,
               "explication": "Vrai : La Fontaine s'est inspiré d'Ésope, de Phèdre et du recueil oriental *Kalila et Dimna*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ac-participe-passe",
+      "categorie": "orth",
+      "competence": "orthographe",
+      "titre": "Le participe passé : formation et règles d’accord",
+      "niveau": "1ère AC",
+      "aValider": false,
+      "tags": [
+        "participe_passe",
+        "accord",
+        "etre",
+        "avoir",
+        "cod"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le **participe passé** est une forme verbale essentielle du français. Il joue un double rôle : d’une part, il sert à former tous les **temps composés** avec les auxiliaires *être* et *avoir* (*elle est partie, nous avons compris*) ; d’autre part, employé seul, il qualifie un nom à la manière d’un **adjectif qualificatif** (*une porte fermée, des exercices réussis*). Bien maîtriser sa formation et ses règles d’accord permet d’éviter la majorité des fautes d’orthographe en rédaction."
+        },
+        {
+          "type": "schema",
+          "id": "arbre_participe_passe"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "1. Comment former le participe passé ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La terminaison du participe passé dépend du **groupe** auquel appartient le verbe :\n• **1er groupe (verbes en -er) :** le participe passé se termine toujours en **-é** (*parler → parlé, chanter → chanté, aller → allé*).\n• **2e groupe (verbes en -ir faisant -issons) :** le participe passé se termine toujours en **-i** (*finir → fini, choisir → choisi, réussir → réussi*).\n• **3e groupe :** les terminaisons sont variées : **-i** (*parti*), **-u** (*vu, venu, lu*), **-is** (*pris, mis*), **-it** (*écrit, dit, fait*), **-t** (*peint, craint*) ou **-ert** (*ouvert, offert*).\n\n**Astuce infaillible pour trouver la lettre muette finale (3e groupe) :** mettez le participe passé au **féminin** ! La consonne finale muette au masculin s’entend aussitôt au féminin : *une décision pri**s**e → pri**s*** ; *une tâche fai**t**e → fai**t*** ; *une lettre écri**t**e → écri**t*** ; *une fenêtre ouver**t**e → ouver**t***."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Groupe du verbe",
+            "Terminaison au masculin",
+            "Exemples (infinitif → PP)",
+            "Astuce du féminin"
+          ],
+          "lignes": [
+            [
+              "1er groupe (-er)",
+              "-é",
+              "regarder → regardé ; tomber → tombé",
+              "regardée, tombée (pas de lettre muette)"
+            ],
+            [
+              "2e groupe (-ir / -issons)",
+              "-i",
+              "finir → fini ; grandir → grandi",
+              "finie, grandie (terminaison simple en -i)"
+            ],
+            [
+              "3e groupe en -i / -u",
+              "-i / -u",
+              "partir → parti ; vendre → vendu ; lire → lu",
+              "partie, vendue, lue (pas de consonne muette)"
+            ],
+            [
+              "3e groupe en -is",
+              "-is",
+              "prendre → pris ; mettre → mis ; apprendre → appris",
+              "prise, mise, apprise → on entend le « s »"
+            ],
+            [
+              "3e groupe en -it / -t / -ert",
+              "-it / -t / -ert",
+              "écrire → écrit ; faire → fait ; ouvrir → ouvert",
+              "écrite, faite, ouverte → on entend le « t »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "2. Le participe passé employé seul (sans auxiliaire)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsqu’il n’est accompagné d’aucun auxiliaire (*être* ou *avoir*), le participe passé fonctionne exactement comme un **adjectif qualificatif**. Il s’accorde donc toujours en **genre** (masculin / féminin) et en **nombre** (singulier / pluriel) avec le **nom** ou le **pronom** qu’il qualifie. Pour trouver l’accord, il suffit de repérer le nom auquel il se rapporte."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Participe passé employé seul (comme adjectif) :**\n• *Un cahier **ouvert*** → masculin singulier (accorde avec *cahier*).\n• *Une fenêtre **ouverte*** → féminin singulier (accorde avec *fenêtre*).\n• *Des élèves **fatigués** mais **satisfaits*** → masculin pluriel (accorde avec *élèves*).\n• ***Étonnées** par la nouvelle, les filles se sont tues.* → féminin pluriel (accorde avec *les filles*)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "3. Le participe passé employé avec l’auxiliaire « être »"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Avec l’auxiliaire **être**, le participe passé s’accorde toujours en **genre** et en **nombre** avec le **sujet** du verbe. Pour repérer le sujet sans hésitation, posez la question *« Qui est-ce qui + verbe ? »* ou *« Qu’est-ce qui + verbe ? »*.\n• Si le sujet est féminin singulier : on ajoute **-e** (*Salma est arrivé**e***).\n• Si le sujet est masculin pluriel : on ajoute **-s** (*Les garçons sont parti**s***).\n• Si le sujet est féminin pluriel : on ajoute **-es** (*Les lettres sont arrivé**es***).\n• Si le sujet réunit un nom masculin et un nom féminin, l’accord se fait au **masculin pluriel** (*Youssef et Nadia sont venu**s***)."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "4. Le participe passé employé avec l’auxiliaire « avoir »"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Avec l’auxiliaire **avoir**, la règle générale est simple : le participe passé **ne s’accorde JAMAIS avec le sujet**. Il reste donc le plus souvent **invariable** : *Les élèves ont **révisé** leurs leçons* ; *Elle a **lu** un roman*.\n\n**Le cas particulier du COD placé avant le verbe :** le participe passé employé avec *avoir* s’accorde en genre et en nombre avec le **Complément d’Objet Direct (COD)** uniquement lorsque ce COD est placé **avant** le verbe. Pour trouver le COD, posez la question *« Sujet + verbe + qui ? ou quoi ? »* :\n• **COD après le verbe → invariable :** *Elle a mangé **des pommes*** (elle a mangé quoi ? *des pommes*, placé après → *mangé*).\n• **COD avant le verbe → accord avec le COD :** *Les pommes qu’elle a **mangées** étaient mûres* (elle a mangé quoi ? *les pommes* [fém. plur.], repris par *qu’* avant le verbe → *mangées*)."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Situation du participe passé",
+            "Règle d’accord",
+            "Question à poser",
+            "Exemple illustré"
+          ],
+          "lignes": [
+            [
+              "Employé seul (sans auxiliaire)",
+              "Accord avec le nom ou pronom qualifié",
+              "Qui / quoi est + participe passé ?",
+              "Des fleurs **cueillies** ce matin."
+            ],
+            [
+              "Avec l’auxiliaire « être »",
+              "Accord avec le sujet du verbe",
+              "Qui est-ce qui + verbe ?",
+              "Mes cousines sont **venues** nous voir."
+            ],
+            [
+              "Avec « avoir » (sans COD ou COD après)",
+              "Invariable (masculin singulier)",
+              "Sujet + verbe + qui / quoi ? (après)",
+              "Elles ont **écrit** une belle lettre."
+            ],
+            [
+              "Avec « avoir » (COD placé avant)",
+              "Accord avec ce COD (genre et nombre)",
+              "Sujet + verbe + qui / quoi ? (avant)",
+              "La lettre qu’elles ont **écrite** est belle."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "5. Ne pas confondre « -é » (participe passé) et « -er » (infinitif)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour les verbes du 1er groupe, l’infinitif (**-er**) et le participe passé (**-é**) se prononcent exactement de la même façon. Pour ne plus jamais hésiter, utilisez l’**astuce « vendre / vendu »** (ou *mordre / mordu*) : remplacez le verbe du 1er groupe par le verbe du 3e groupe *vendre*.\n• Si la phrase fonctionne avec **vendre** (infinitif) → écrivez **-er**.\n• Si la phrase fonctionne avec **vendu** (participe passé) → écrivez **-é** (et pensez à l’accorder si besoin !).\n\nPar ailleurs, après une **préposition** (*à, de, pour, sans, par*) ou après un premier verbe conjugué (*je veux, il doit, nous allons*), le verbe est toujours à l’**infinitif (-er)**."
+        },
+        {
+          "type": "exemple",
+          "texte": "**Application des règles et de l’astuce « vendre / vendu » :**\n• *Il veut **terminer** son dessin.* → On peut dire *« Il veut **vendre** »* → infinitif en **-er**.\n• *Il a **terminé** son dessin.* → On peut dire *« Il a **vendu** »* → participe passé en **-é** (invariable avec *avoir*, COD après).\n• *Les exercices que nous avons **corrigés** sont simples.* → On peut dire *« que nous avons **vendus** »* → COD *les exercices* avant *avoir* → **corrigés**.\n• *Les portes sont **restées** fermées.* → Auxiliaire *être*, sujet *les portes* (fém. plur.) → **restées** ; *fermées* employé comme adjectif → **fermées**."
+        },
+        {
+          "type": "piege",
+          "texte": "**Quatre pièges classiques à éviter absolument :**\n1. **Accorder avec le sujet quand l’auxiliaire est « avoir » :** on écrit *Les filles ont **couru*** (et non *courues* !).\n2. **Oublier la lettre muette d’un participe passé du 3e groupe :** on écrit *Il a **pris** son livre* et *Elle a **fait** son devoir* (pensez au féminin : *prise, faite*).\n3. **Écrire -é après une préposition :** après *pour, de, à, sans*, on met toujours l’infinitif (*pour **réussir**, sans **hésiter***).\n4. **Confondre COI et COD avant « avoir » :** dans *Je **leur** ai parlé*, *leur* répond à « parlé à qui ? » (COI), jamais à « qui/quoi ? » → *parlé* reste invariable."
+        },
+        {
+          "type": "retenir",
+          "texte": "• **Formation :** 1er groupe → **-é** ; 2e groupe → **-i** ; 3e groupe → mettez au féminin pour trouver la consonne muette (*pris/prise, écrit/écrite*).\n• **Employé seul :** le participe passé s’accorde comme un adjectif avec le nom qu’il qualifie.\n• **Avec « être » :** il s’accorde toujours en genre et en nombre avec le **sujet**.\n• **Avec « avoir » :** il ne s’accorde jamais avec le sujet ; il s’accorde uniquement avec le **COD placé avant le verbe**.\n• **-é ou -er ?** Remplacez par **vendre** (-er) ou **vendu** (-é)."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "1ac-participe-passe-ex1",
+          "titre": "QCM : Formation et accords du participe passé",
+          "consigne": "Choisissez la forme correcte du participe passé pour compléter chaque phrase.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quelle est l’orthographe correcte du participe passé dans : « Les voyageuses sont ___ très tôt ce matin. » ?",
+              "options": [
+                "parti",
+                "partis",
+                "partie",
+                "parties"
+              ],
+              "reponse": 3,
+              "explication": "Avec l’auxiliaire « être », le participe passé s’accorde avec le sujet « Les voyageuses » (féminin pluriel) → « parties »."
+            },
+            {
+              "enonce": "Complétez correctement : « Mes sœurs ont ___ un gâteau au chocolat pour la fête. »",
+              "options": [
+                "préparé",
+                "préparée",
+                "préparés",
+                "préparées"
+              ],
+              "reponse": 0,
+              "explication": "Avec l’auxiliaire « avoir », le participe passé ne s’accorde pas avec le sujet, et le COD « un gâteau » est placé après le verbe → « préparé » reste invariable."
+            },
+            {
+              "enonce": "Quel est le participe passé correct du verbe « prendre » dans : « Amine a ___ son cartable. » ?",
+              "options": [
+                "pri",
+                "pris",
+                "prit",
+                "pries"
+              ],
+              "reponse": 1,
+              "explication": "Au féminin, on dit « une décision prise » : on entend le « s » final, donc au masculin singulier on écrit « pris »."
+            },
+            {
+              "enonce": "Complétez : « Les histoires que notre grand-mère a ___ nous ont passionnés. »",
+              "options": [
+                "raconté",
+                "racontée",
+                "racontés",
+                "racontées"
+              ],
+              "reponse": 3,
+              "explication": "Avec « avoir », le COD « les histoires » (féminin pluriel), repris par le pronom relatif « que », est placé avant le verbe → « racontées »."
+            },
+            {
+              "enonce": "Choisissez la bonne terminaison : « Avant de ___ ton devoir, relis bien les consignes. »",
+              "options": [
+                "terminé",
+                "terminée",
+                "terminer",
+                "terminés"
+              ],
+              "reponse": 2,
+              "explication": "Après la préposition « de », on utilise l’infinitif (on peut dire « avant de vendre ») → « terminer »."
+            }
+          ]
+        },
+        {
+          "id": "1ac-participe-passe-ex2",
+          "titre": "Texte à trous : Accorder le participe passé",
+          "consigne": "Complétez chaque phrase en écrivant le participe passé correctement accordé (ou l’infinitif si nécessaire).",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Les fenêtres de la classe sont restées ___ toute la matinée. (ouvrir)",
+              "reponse": "ouvertes",
+              "acceptees": [
+                "ouvertes"
+              ],
+              "explication": "Le participe passé « ouvert » (féminin « ouverte ») est employé comme attribut du sujet féminin pluriel « Les fenêtres » → « ouvertes »."
+            },
+            {
+              "enonce": "Nadia et sa mère sont ___ au marché dès huit heures. (aller)",
+              "reponse": "allées",
+              "acceptees": [
+                "allées"
+              ],
+              "explication": "Avec l’auxiliaire « être », le participe passé s’accorde avec le sujet « Nadia et sa mère » (féminin pluriel) → « allées »."
+            },
+            {
+              "enonce": "Les élèves ont ___ toutes les questions de l’exercice. (comprendre)",
+              "reponse": "compris",
+              "acceptees": [
+                "compris"
+              ],
+              "explication": "Avec « avoir », le COD « toutes les questions » est placé après le verbe : « compris » (féminin « comprise ») reste invariable."
+            },
+            {
+              "enonce": "Voici la poésie que j’ai ___ par cœur hier soir. (apprendre)",
+              "reponse": "apprise",
+              "acceptees": [
+                "apprise"
+              ],
+              "explication": "Avec « avoir », le COD « la poésie » (féminin singulier), repris par « que », est placé avant le verbe → « apprise »."
+            },
+            {
+              "enonce": "Nous devons ___ nos cahiers avant l’arrivée du professeur. (ranger)",
+              "reponse": "ranger",
+              "acceptees": [
+                "ranger"
+              ],
+              "explication": "Après le verbe conjugué « devons », on peut remplacer par « vendre » (« Nous devons vendre ») : il faut donc l’infinitif « ranger »."
+            }
+          ]
+        },
+        {
+          "id": "1ac-participe-passe-ex3",
+          "titre": "Vrai ou Faux : Les règles d’accord",
+          "consigne": "Indiquez si chaque affirmation sur le participe passé est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Employé seul sans auxiliaire, le participe passé s’accorde comme un adjectif qualificatif avec le nom qu’il qualifie.",
+              "reponse": true,
+              "explication": "Vrai. Exemple : « une lettre écrite », « des arbres fleuris »."
+            },
+            {
+              "enonce": "Avec l’auxiliaire « avoir », le participe passé s’accorde toujours avec le sujet de la phrase.",
+              "reponse": false,
+              "explication": "Faux. Avec « avoir », le participe passé ne s’accorde JAMAIS avec le sujet ; il s’accorde uniquement avec le COD si celui-ci est placé avant le verbe."
+            },
+            {
+              "enonce": "Dans la phrase « Les lettres que Karim a envoyées sont arrivées », le mot « envoyées » prend « -es » à cause du COD « les lettres » placé avant le verbe.",
+              "reponse": true,
+              "explication": "Vrai. Karim a envoyé quoi ? « les lettres » (féminin pluriel), repris par « que » avant « a envoyées »."
+            },
+            {
+              "enonce": "Pour connaître la consonne muette finale d’un participe passé du 3e groupe, on peut le mettre au féminin (ex. : écrite → écrit).",
+              "reponse": true,
+              "explication": "Vrai. Le féminin fait entendre la consonne finale muette : prise → pris, faite → fait, ouverte → ouvert."
+            },
+            {
+              "enonce": "Dans la phrase « Elle a oublié de fermé la porte », le verbe « fermé » est correctement orthographié.",
+              "reponse": false,
+              "explication": "Faux. Après la préposition « de », on peut remplacer par « vendre » (« oublié de vendre ») : il faut l’infinitif « fermer »."
             }
           ]
         }
