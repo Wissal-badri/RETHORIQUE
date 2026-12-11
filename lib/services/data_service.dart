@@ -7,7 +7,7 @@ import 'correction_engine.dart';
 class DataService {
   final Map<String, Niveau> _niveauxCache = {};
 
-  static const List<String> codesNiveaux = ['1ac', '2ac', '3ac', 'tc', '1bac'];
+  static const List<String> codesNiveaux = ['1ac', '2ac', '3ac', 'tc', '1bac', '2bac'];
 
   Future<Niveau> getNiveau(String code) async {
     if (_niveauxCache.containsKey(code)) {
@@ -30,6 +30,9 @@ class DataService {
         break;
       case '1bac':
         path = 'assets/data/1bac.json';
+        break;
+      case '2bac':
+        path = 'assets/data/2bac.json';
         break;
       default:
         path = 'assets/data/3ac.json';

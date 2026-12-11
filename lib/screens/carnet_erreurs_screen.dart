@@ -26,6 +26,7 @@ class _CarnetErreursScreenState extends State<CarnetErreursScreen> {
     ('3ac', '3ème AC'),
     ('tc', 'Tronc Commun'),
     ('1bac', '1ère Bac'),
+    ('2bac', '2ème Bac'),
   ];
 
   Future<void> _ouvrirLecon(BuildContext context, ErreurItem item) async {

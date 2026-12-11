@@ -128,6 +128,14 @@ class _ExamenConfigScreenState extends State<ExamenConfigScreen> {
                           ),
                         ],
                       ),
+                      const SizedBox(height: 10),
+                      _buildPresetCard(
+                        rc: rc,
+                        badge: '2ème Bac',
+                        titre: 'Examen national 2ème Bac',
+                        details: '20 questions • 2 h • Production écrite',
+                        onTap: () => _launchExam(ExamenConfig.national2Bac()),
+                      ),
 
                       const OrnamentDivider(symbol: '❦', width: 180),
 

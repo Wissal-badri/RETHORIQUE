@@ -46,6 +46,19 @@ class ExamenConfig {
         sujetProductionEcrite:
             '« Certains pensent que la lecture des œuvres littéraires classiques est dépassée à l’ère du numérique ; d’autres estiment au contraire qu’elle reste indispensable à la formation de l’esprit. »\nDéveloppez votre point de vue dans un texte argumentatif structuré (plan dialectique ou analytique) en vous appuyant sur des arguments précis et des exemples tirés des œuvres au programme.',
       );
+
+  /// Modèle prédéfini : Examen national 2ème Bac
+  factory ExamenConfig.national2Bac() => const ExamenConfig(
+        titre: 'Examen national blanc — 2ème Bac',
+        niveauCode: '2bac',
+        niveauLibelle: '2ème Année Baccalauréat',
+        competences: {},
+        nbQuestions: 20,
+        dureeMinutes: 120,
+        includeProductionEcrite: true,
+        sujetProductionEcrite:
+            '« Dans Le Père Goriot, Balzac montre une société où l’argent remplace les sentiments. » Pensez-vous que l’argent soit, aujourd’hui encore, un obstacle aux relations humaines sincères ?\nRédigez un texte argumentatif bien structuré (introduction, développement en deux parties, conclusion) en vous appuyant sur des arguments précis et des exemples tirés de vos lectures et de votre expérience.',
+      );
 }
 
 class ExamenQuestionItem {

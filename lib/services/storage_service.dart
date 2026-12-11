@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../theme/theme_palette.dart';
+import 'pdf_export_service.dart';
 
 class StorageService extends ChangeNotifier {
   late SharedPreferences _prefs;
@@ -16,6 +17,7 @@ class StorageService extends ChangeNotifier {
   String? _lastLeconId;
   String? _preferredLevelCode;
   bool _hasCompletedOnboarding = false;
+  String? _userName;
 
   bool get isInitialized => _isInitialized;
   double get fontScale => _fontScale;
@@ -25,6 +27,8 @@ class StorageService extends ChangeNotifier {
   String? get lastLeconId => _lastLeconId;
   String? get preferredLevelCode => _preferredLevelCode;
   bool get hasCompletedOnboarding => _hasCompletedOnboarding;
+  String? get userName => _userName;
+  bool get hasUserName => (_userName ?? '').trim().isNotEmpty;
 
   Future<void> init() async {
     _prefs = await SharedPreferences.getInstance();
@@ -33,6 +37,8 @@ class StorageService extends ChangeNotifier {
     _lastLeconId = _prefs.getString('v2_last_lecon_id');
     _preferredLevelCode = _prefs.getString('v2_preferred_level');
     _hasCompletedOnboarding = _prefs.getBool('v2_onboarding_done') ?? false;
+    _userName = _prefs.getString('v2_user_name');
+    PdfExportService.nomEleve = _userName;
 
     final favList = _prefs.getStringList('v2_favorites') ?? [];
     _favorites = favList.toSet();
@@ -67,6 +73,20 @@ class StorageService extends ChangeNotifier {
       _hasCompletedOnboarding = true;
       await _prefs.setBool('v2_onboarding_done', true);
     }
+    notifyListeners();
+  }
+
+  // --- Nom de l'élève (affiché dans les PDF) ---
+  Future<void> setUserName(String name) async {
+    if (!_isInitialized) await init();
+    final n = name.trim();
+    _userName = n.isEmpty ? null : n;
+    if (_userName == null) {
+      await _prefs.remove('v2_user_name');
+    } else {
+      await _prefs.setString('v2_user_name', _userName!);
+    }
+    PdfExportService.nomEleve = _userName;
     notifyListeners();
   }
 

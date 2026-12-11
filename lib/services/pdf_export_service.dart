@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/services.dart';
 import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
@@ -10,6 +12,19 @@ import '../models/niveau.dart';
 import 'stats_service.dart';
 
 class PdfExportService {
+  /// Nom de l'élève saisi au premier lancement (affiché dans tous les PDF).
+  static String? nomEleve;
+
+  static String? get _nom {
+    final n = nomEleve?.trim();
+    return (n == null || n.isEmpty) ? null : n;
+  }
+
+  static pw.Widget _ligneEleve({double fontSize = 11}) => pw.Text(
+        _sanitize('Élève : ${_nom ?? ''}'),
+        style: pw.TextStyle(font: _tinosBold, fontSize: fontSize, color: _navy),
+      );
+
   // Palette classique Rhétorique (identique à AppColors)
   static const PdfColor _bgParchment = PdfColor.fromInt(0xFFFAF7F0);
   static const PdfColor _cardCream = PdfColor.fromInt(0xFFF1E9DA);
@@ -252,6 +267,11 @@ class PdfExportService {
               color: _ink,
             ),
           ),
+          if (_nom != null)
+            pw.Text(
+              _sanitize('Élève : $_nom'),
+              style: pw.TextStyle(font: _tinosBold, fontSize: 8.5, color: _gold),
+            ),
           pw.Text(
             'Page ${context.pageNumber} / ${context.pagesCount}',
             style: pw.TextStyle(
@@ -664,7 +684,7 @@ class PdfExportService {
                 style: pw.TextStyle(font: _tinosBold, fontSize: 10, color: _gold),
               ),
               pw.Text(
-                result.config.niveauLibelle,
+                _nom != null ? _sanitize('${result.config.niveauLibelle}  •  $_nom') : result.config.niveauLibelle,
                 style: pw.TextStyle(font: _tinosItalic, fontSize: 9.5, color: _navy),
               ),
             ],
@@ -704,6 +724,7 @@ class PdfExportService {
                   _sanitize(result.config.titre),
                   style: pw.TextStyle(font: _tinosBold, fontSize: 16, color: _navy),
                 ),
+                if (_nom != null) ...[pw.SizedBox(height: 4), _ligneEleve()],
                 pw.SizedBox(height: 6),
                 pw.Text(
                   'Note obtenue : ${result.noteSur20.toStringAsFixed(1)} / 20  (${result.mention})  —  ${result.scoreBrut} / ${result.totalQuestions} bonnes réponses',
@@ -860,7 +881,7 @@ class PdfExportService {
                 pw.SizedBox(height: 4),
                 pw.Text(_sanitize(lecon.titre), style: pw.TextStyle(font: _tinosBold, fontSize: 16, color: _navy)),
                 pw.SizedBox(height: 8),
-                pw.Text('Nom & Prénom : _______________________________   Classe : __________   Date : ____________', style: pw.TextStyle(font: _tinosRegular, fontSize: 10, color: _ink)),
+                pw.Text(_nom != null ? _sanitize('Nom & Prénom : $_nom      Classe : __________   Date : ____________') : 'Nom & Prénom : _______________________________   Classe : __________   Date : ____________', style: pw.TextStyle(font: _tinosRegular, fontSize: 10, color: _ink)),
               ],
             ),
           ),
@@ -984,6 +1005,271 @@ class PdfExportService {
     await Printing.sharePdf(bytes: bytes, filename: 'rhetorique_cahier_${niveau.code}.pdf');
   }
 
+  /// Exporte des séries d'exercices générées (une série par page minimum),
+  /// avec en option le corrigé de toutes les séries à la fin du document.
+  static Future<void> exportSeriesExercicesToPdf({
+    required List<Lecon> series,
+    required String titre,
+    bool includeCorrige = true,
+    void Function(double progress, String message)? onProgress,
+  }) async {
+    final bytes = await buildSeriesExercicesPdf(
+      series: series,
+      titre: titre,
+      includeCorrige: includeCorrige,
+      onProgress: onProgress,
+    );
+    onProgress?.call(1.0, 'Prêt !');
+    await Printing.sharePdf(bytes: bytes, filename: '${_slugify(titre)}.pdf');
+  }
+
+  static Future<Uint8List> buildSeriesExercicesPdf({
+    required List<Lecon> series,
+    required String titre,
+    bool includeCorrige = true,
+    void Function(double progress, String message)? onProgress,
+  }) async {
+    await _ensureFontsLoaded();
+    final doc = pw.Document(
+      title: titre,
+      author: 'BADRI Chakib — Professeur de français',
+      creator: 'Rhétorique — L’art de Molière',
+    );
+
+    for (int i = 0; i < series.length; i++) {
+      final serie = series[i];
+      if (i % 5 == 0) {
+        onProgress?.call(0.05 + 0.6 * (i / series.length), 'Mise en page des séries (${i + 1}/${series.length})…');
+        await Future<void>.delayed(Duration.zero);
+      }
+      doc.addPage(
+        pw.MultiPage(
+          pageTheme: _parcheminPageTheme(),
+          header: (ctx) => _buildRunningHeader(serie, ctx),
+          footer: (ctx) => _buildRunningFooter(ctx),
+          build: (ctx) => [
+            pw.Container(
+              padding: const pw.EdgeInsets.all(10),
+              decoration: pw.BoxDecoration(
+                color: _cardCream,
+                borderRadius: pw.BorderRadius.circular(8),
+                border: pw.Border.all(color: _gold, width: 1.1),
+              ),
+              child: pw.Column(
+                crossAxisAlignment: pw.CrossAxisAlignment.start,
+                children: [
+                  pw.Text(_sanitize('SÉRIE D’EXERCICES — ${serie.niveau.toUpperCase()}'), style: pw.TextStyle(font: _tinosBold, fontSize: 9.5, color: _gold)),
+                  pw.SizedBox(height: 3),
+                  pw.Text(_sanitize(serie.titre), style: pw.TextStyle(font: _tinosBold, fontSize: 16, color: _navy)),
+                  pw.SizedBox(height: 6),
+                  pw.Text(
+                    _sanitize(_nom != null
+                        ? 'Nom & Prénom : $_nom      Classe : __________   Date : ____________   Note : ____ / 20'
+                        : 'Nom & Prénom : ________________________   Classe : ________   Date : __________   Note : ____ / 20'),
+                    style: pw.TextStyle(font: _tinosRegular, fontSize: 9.5, color: _ink),
+                  ),
+                ],
+              ),
+            ),
+            pw.SizedBox(height: 10),
+            ..._buildSerieExercicesWidgets(serie),
+          ],
+        ),
+      );
+    }
+
+    if (includeCorrige) {
+      onProgress?.call(0.68, 'Rédaction des corrigés…');
+      await Future<void>.delayed(Duration.zero);
+      doc.addPage(
+        pw.MultiPage(
+          pageTheme: _parcheminPageTheme(),
+          header: (ctx) => _buildRunningHeader(series.first, ctx),
+          footer: (ctx) => _buildRunningFooter(ctx),
+          build: (ctx) {
+            final widgets = <pw.Widget>[
+              pw.Text('CORRIGÉS', style: pw.TextStyle(font: _tinosBold, fontSize: 15, color: _navy)),
+              pw.SizedBox(height: 8),
+            ];
+            for (final serie in series) {
+              widgets.add(pw.Container(
+                margin: const pw.EdgeInsets.only(top: 6, bottom: 4),
+                padding: const pw.EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                color: _tintGold,
+                child: pw.Text(_sanitize(serie.titre), style: pw.TextStyle(font: _tinosBold, fontSize: 11, color: _navy)),
+              ));
+              widgets.addAll(_buildSerieCorrigeWidgets(serie));
+            }
+            return widgets;
+          },
+        ),
+      );
+    }
+
+    onProgress?.call(0.75, 'Création du fichier PDF (cela peut prendre un moment)…');
+    await Future<void>.delayed(Duration.zero);
+    return doc.save();
+  }
+
+  /// Ordre « mélangé » mais stable d'une liste (même série → même PDF).
+  static List<int> _ordreMelange(int n, String graine) {
+    final idx = List<int>.generate(n, (i) => i);
+    idx.shuffle(math.Random(graine.hashCode));
+    return idx;
+  }
+
+  static String _texteReponse(Question q) {
+    if (q.reponse is int && q.options != null) {
+      final i = q.reponse as int;
+      if (i >= 0 && i < q.options!.length) return q.options![i];
+    }
+    if (q.reponse is bool) return (q.reponse as bool) ? 'Vrai' : 'Faux';
+    if (q.reponse is List) return (q.reponse as List).join(' / ');
+    return q.reponse?.toString() ?? '';
+  }
+
+  static List<pw.Widget> _buildSerieExercicesWidgets(Lecon serie) {
+    final petit = pw.TextStyle(font: _tinosRegular, fontSize: 10, color: _ink);
+    final widgets = <pw.Widget>[];
+    for (int e = 0; e < serie.exercices.length; e++) {
+      final ex = serie.exercices[e];
+      widgets.add(pw.Padding(
+        padding: const pw.EdgeInsets.only(top: 4),
+        child: pw.Text(_sanitize(ex.titre), style: pw.TextStyle(font: _tinosBold, fontSize: 11, color: _gold)),
+      ));
+      widgets.add(pw.Text(_sanitize(ex.consigne), style: pw.TextStyle(font: _tinosItalic, fontSize: 9.5, color: _ink)));
+      widgets.add(pw.SizedBox(height: 3));
+      for (int qIdx = 0; qIdx < ex.questions.length; qIdx++) {
+        final q = ex.questions[qIdx];
+        final num = ex.questions.length > 1 ? '${qIdx + 1}. ' : '';
+        switch (ex.type) {
+          case 'association':
+            final paires = q.paires ?? const [];
+            final ordre = _ordreMelange(paires.length, '${ex.id}/$qIdx');
+            if (q.enonce.trim().isNotEmpty) widgets.add(pw.Text('$num${_sanitize(q.enonce)}', style: petit));
+            widgets.add(pw.Padding(
+              padding: const pw.EdgeInsets.only(left: 10, top: 2, bottom: 4),
+              child: pw.Row(
+                crossAxisAlignment: pw.CrossAxisAlignment.start,
+                children: [
+                  pw.Expanded(
+                    child: pw.Column(
+                      crossAxisAlignment: pw.CrossAxisAlignment.start,
+                      children: [
+                        for (int i = 0; i < paires.length; i++)
+                          pw.Padding(
+                            padding: const pw.EdgeInsets.only(bottom: 2),
+                            child: pw.Text('${i + 1}. ${_sanitize(paires[i].gauche)}', style: petit),
+                          ),
+                      ],
+                    ),
+                  ),
+                  pw.SizedBox(width: 12),
+                  pw.Expanded(
+                    child: pw.Column(
+                      crossAxisAlignment: pw.CrossAxisAlignment.start,
+                      children: [
+                        for (int i = 0; i < ordre.length; i++)
+                          pw.Padding(
+                            padding: const pw.EdgeInsets.only(bottom: 2),
+                            child: pw.Text('${String.fromCharCode(97 + i)}. ${_sanitize(paires[ordre[i]].droite)}', style: petit),
+                          ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ));
+            widgets.add(pw.Padding(
+              padding: const pw.EdgeInsets.only(left: 10, bottom: 4),
+              child: pw.Text(
+                List.generate(paires.length, (i) => '${i + 1} → ___').join('    '),
+                style: pw.TextStyle(font: _tinosRegular, fontSize: 9.5, color: _navy),
+              ),
+            ));
+            break;
+          case 'remise_en_ordre':
+            final elements = q.elements ?? const [];
+            widgets.add(pw.Text('$num${_sanitize(q.enonce)}', style: petit));
+            for (int i = 0; i < elements.length; i++) {
+              widgets.add(pw.Padding(
+                padding: const pw.EdgeInsets.only(left: 12, top: 1),
+                child: pw.Text('${String.fromCharCode(97 + i)}. ${_sanitize(elements[i])}', style: petit),
+              ));
+            }
+            widgets.add(pw.Padding(
+              padding: const pw.EdgeInsets.only(left: 12, top: 2, bottom: 4),
+              child: pw.Text('Ordre : ______________________', style: pw.TextStyle(font: _tinosRegular, fontSize: 9.5, color: _navy)),
+            ));
+            break;
+          case 'vrai_faux':
+            widgets.add(pw.Padding(
+              padding: const pw.EdgeInsets.only(bottom: 3),
+              child: pw.Text('$num${_sanitize(q.enonce)}   [ ] Vrai   [ ] Faux', style: petit),
+            ));
+            break;
+          case 'qcm':
+            widgets.add(pw.Text('$num${_sanitize(q.enonce)}', style: petit));
+            widgets.add(pw.Padding(
+              padding: const pw.EdgeInsets.only(left: 12, top: 1, bottom: 3),
+              child: pw.Text(
+                (q.options ?? const []).map((o) => '[ ] ${_sanitize(o)}').join('     '),
+                style: pw.TextStyle(font: _tinosRegular, fontSize: 9.5, color: _navy),
+              ),
+            ));
+            break;
+          default:
+            final enonce = _sanitize(q.enonce);
+            final aUnBlanc = enonce.contains('___') || enonce.contains('…');
+            widgets.add(pw.Padding(
+              padding: const pw.EdgeInsets.only(bottom: 3),
+              child: pw.Text(aUnBlanc ? '$num$enonce' : '$num$enonce\n    → ____________________________________________', style: petit),
+            ));
+        }
+      }
+      widgets.add(pw.SizedBox(height: 6));
+    }
+    return widgets;
+  }
+
+  static List<pw.Widget> _buildSerieCorrigeWidgets(Lecon serie) {
+    final style = pw.TextStyle(font: _tinosRegular, fontSize: 9, color: _ink);
+    final widgets = <pw.Widget>[];
+    for (final ex in serie.exercices) {
+      final lignes = <String>[];
+      for (int qIdx = 0; qIdx < ex.questions.length; qIdx++) {
+        final q = ex.questions[qIdx];
+        final num = ex.questions.length > 1 ? '${qIdx + 1}. ' : '';
+        if (ex.type == 'association') {
+          final paires = q.paires ?? const [];
+          final ordre = _ordreMelange(paires.length, '${ex.id}/$qIdx');
+          lignes.add(num +
+              List.generate(paires.length, (i) => '${i + 1} → ${String.fromCharCode(97 + ordre.indexOf(i))}').join(', '));
+        } else if (ex.type == 'remise_en_ordre') {
+          final elements = q.elements ?? const [];
+          final attendu = (q.reponse is List) ? (q.reponse as List).map((e) => e.toString()).toList() : <String>[];
+          lignes.add(num +
+              attendu.map((a) {
+                final i = elements.indexOf(a);
+                return i >= 0 ? String.fromCharCode(97 + i) : a;
+              }).join(' – '));
+        } else {
+          lignes.add('$num${_texteReponse(q)}');
+        }
+      }
+      widgets.add(pw.Padding(
+        padding: const pw.EdgeInsets.only(bottom: 3),
+        child: pw.RichText(
+          text: pw.TextSpan(children: [
+            pw.TextSpan(text: '${_sanitize(ex.titre)} : ', style: pw.TextStyle(font: _tinosBold, fontSize: 9, color: _gold)),
+            pw.TextSpan(text: _sanitize(lignes.join('   ')), style: style),
+          ]),
+        ),
+      ));
+    }
+    return widgets;
+  }
+
   /// Exporte le Bilan complet de l'élève (statistiques par compétence + carnet d'erreurs).
   static Future<void> exportBilanEleveToPdf({
     required StatsSnapshot stats,
@@ -1012,6 +1298,7 @@ class PdfExportService {
               crossAxisAlignment: pw.CrossAxisAlignment.start,
               children: [
                 pw.Text('BILAN DE PROGRESSION DE L’ÉLÈVE', style: pw.TextStyle(font: _tinosBold, fontSize: 15, color: _navy)),
+                if (_nom != null) ...[pw.SizedBox(height: 4), _ligneEleve()],
                 pw.SizedBox(height: 6),
                 pw.Text(
                   'Réussite globale : ${stats.moyenneGlobalePct.toInt()} %  •  Leçons validées : ${stats.totalLeconsValidees}/${stats.totalLecons}  •  Série : ${stats.streakActuel} jours',

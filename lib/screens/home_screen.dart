@@ -23,6 +23,7 @@ import 'flashcards_hub_screen.dart';
 import 'global_search_screen.dart';
 import 'guide_screen.dart';
 import 'lecon_screen.dart';
+import 'generation_exercices_screen.dart';
 import 'mes_revisions_screen.dart';
 import 'niveau_screen.dart';
 import 'schemas_gallery_screen.dart';
@@ -496,6 +497,24 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                         ),
                       ],
                     ),
+                    const SizedBox(height: 10),
+                    Row(
+                      children: [
+                        Expanded(
+                          child: _buildQuickToolCard(
+                            context,
+                            icon: Icons.auto_awesome_motion_outlined,
+                            title: 'Génération d’exercices',
+                            subtitle: 'Séries à faire ou à imprimer',
+                            rc: rc,
+                            onTap: () => Navigator.push(
+                              context,
+                              MaterialPageRoute(builder: (_) => const GenerationExercicesScreen()),
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
                     const SizedBox(height: 12),
 
                     // Carte d'accès au Guide du Lecteur (style livre)
@@ -679,7 +698,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                     // Section Lycée
                     _buildSectionHeader(rc, 'CYCLE SECONDAIRE QUALIFIANT (LYCÉE)'),
                     ..._niveaux
-                        .where((n) => ['tc', '1bac'].contains(n.code))
+                        .where((n) => ['tc', '1bac', '2bac'].contains(n.code))
                         .map((niveau) {
                       final allExIds = niveau.lecons
                           .expand((l) => l.exercices.map((e) => e.id))

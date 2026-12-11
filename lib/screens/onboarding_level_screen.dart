@@ -15,6 +15,23 @@ class OnboardingLevelScreen extends StatefulWidget {
 
 class _OnboardingLevelScreenState extends State<OnboardingLevelScreen> {
   String? _selected;
+  final TextEditingController _nomCtrl = TextEditingController();
+
+  @override
+  void initState() {
+    super.initState();
+    final storage = Provider.of<StorageService>(context, listen: false);
+    _nomCtrl.text = storage.userName ?? '';
+    _selected = storage.preferredLevelCode;
+  }
+
+  @override
+  void dispose() {
+    _nomCtrl.dispose();
+    super.dispose();
+  }
+
+  bool get _nomValide => _nomCtrl.text.trim().length >= 2;
 
   static const _niveaux = [
     ('1ac', '1ère Année Collège', 'Récit, conte, bases de grammaire et conjugaison'),
@@ -22,10 +39,12 @@ class _OnboardingLevelScreenState extends State<OnboardingLevelScreen> {
     ('3ac', '3ème Année Collège', 'Préparation complète à l’Examen Régional 3AC'),
     ('tc', 'Tronc Commun', 'Nouvelle réaliste & fantastique, Molière, poésie'),
     ('1bac', '1ère Année Baccalauréat', 'Les 3 œuvres intégrales & Examen Régional 1ère Bac'),
+    ('2bac', '2ème Année Baccalauréat', 'Candide, Le Père Goriot, Il était une fois un vieux couple heureux & Examen National'),
   ];
 
   Future<void> _valider(String? code) async {
     final storage = Provider.of<StorageService>(context, listen: false);
+    await storage.setUserName(_nomCtrl.text);
     await storage.setPreferredLevel(code, markOnboardingDone: true);
     widget.onFinished();
   }
@@ -67,7 +86,56 @@ class _OnboardingLevelScreenState extends State<OnboardingLevelScreen> {
                   ),
                   const OrnamentDivider(symbol: '❦', width: 180),
                   Text(
-                    'Bienvenue ! Quelle est votre classe ?',
+                    'Bienvenue ! Comment vous appelez-vous ?',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      fontFamily: AppTheme.fontTinos,
+                      fontSize: 21,
+                      fontWeight: FontWeight.bold,
+                      color: rc.primaryText,
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    'Votre nom apparaîtra sur vos exercices, examens blancs et bilans exportés en PDF.',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      fontFamily: AppTheme.fontTinos,
+                      fontSize: 14,
+                      color: rc.ink.withValues(alpha: 0.78),
+                    ),
+                  ),
+                  const SizedBox(height: 12),
+                  TextField(
+                    key: const Key('champ_nom_eleve'),
+                    controller: _nomCtrl,
+                    onChanged: (_) => setState(() {}),
+                    textCapitalization: TextCapitalization.words,
+                    textInputAction: TextInputAction.done,
+                    style: TextStyle(fontFamily: AppTheme.fontTinos, fontSize: 17, color: rc.ink),
+                    decoration: InputDecoration(
+                      hintText: 'Prénom et nom',
+                      hintStyle: TextStyle(fontFamily: AppTheme.fontTinos, color: rc.ink.withValues(alpha: 0.5)),
+                      prefixIcon: Icon(Icons.person_outline_rounded, color: rc.gold),
+                      filled: true,
+                      fillColor: rc.surfaceElevated,
+                      border: OutlineInputBorder(
+                        borderRadius: BorderRadius.circular(12),
+                        borderSide: BorderSide(color: rc.border),
+                      ),
+                      enabledBorder: OutlineInputBorder(
+                        borderRadius: BorderRadius.circular(12),
+                        borderSide: BorderSide(color: rc.border),
+                      ),
+                      focusedBorder: OutlineInputBorder(
+                        borderRadius: BorderRadius.circular(12),
+                        borderSide: BorderSide(color: rc.gold, width: 1.6),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 22),
+                  Text(
+                    'Quelle est votre classe ?',
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       fontFamily: AppTheme.fontTinos,
@@ -146,7 +214,7 @@ class _OnboardingLevelScreenState extends State<OnboardingLevelScreen> {
                   }),
                   const SizedBox(height: 14),
                   ElevatedButton(
-                    onPressed: _selected != null ? () => _valider(_selected) : null,
+                    onPressed: _selected != null && _nomValide ? () => _valider(_selected) : null,
                     style: ElevatedButton.styleFrom(
                       backgroundColor: rc.navy,
                       foregroundColor: Colors.white,
@@ -159,7 +227,7 @@ class _OnboardingLevelScreenState extends State<OnboardingLevelScreen> {
                   ),
                   const SizedBox(height: 8),
                   TextButton(
-                    onPressed: () => _valider(null),
+                    onPressed: _nomValide ? () => _valider(null) : null,
                     child: Text(
                       'Passer et voir tous les niveaux',
                       style: TextStyle(fontFamily: AppTheme.fontTinos, color: rc.gold, fontWeight: FontWeight.bold),

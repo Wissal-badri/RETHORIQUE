@@ -63,6 +63,7 @@ class _CorrectionScreenState extends State<CorrectionScreen> {
     if (l.contains('2') && l.contains('ac')) return '2ac';
     if (l.contains('3') && l.contains('ac')) return '3ac';
     if (l.contains('tronc')) return 'tc';
+    if (l.contains('2') && l.contains('bac')) return '2bac';
     if (l.contains('bac')) return '1bac';
     return '3ac';
   }

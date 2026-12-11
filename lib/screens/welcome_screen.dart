@@ -25,7 +25,7 @@ class WelcomeScreen extends StatelessWidget {
     final storage = Provider.of<StorageService>(context, listen: false);
     final navigator = Navigator.of(context);
 
-    if (storage.hasCompletedOnboarding) {
+    if (storage.hasCompletedOnboarding && storage.hasUserName) {
       navigator.pushReplacement(
         MaterialPageRoute(builder: (_) => const HomeScreen()),
       );

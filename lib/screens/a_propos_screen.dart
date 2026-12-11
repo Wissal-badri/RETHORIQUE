@@ -524,6 +524,50 @@ class AProposScreen extends StatelessWidget {
 
             const OrnamentDivider(symbol: '❦', width: 200),
 
+            // Nom de l'élève (affiché dans les PDF)
+            Container(
+              margin: const EdgeInsets.only(bottom: 14),
+              decoration: BoxDecoration(
+                color: rc.card,
+                borderRadius: BorderRadius.circular(10),
+                border: Border.all(color: rc.border),
+              ),
+              child: ListTile(
+                leading: Icon(Icons.person_outline_rounded, color: rc.gold),
+                title: Text(
+                  'Mon nom',
+                  style: TextStyle(fontFamily: AppTheme.fontTinos, fontSize: 15, fontWeight: FontWeight.bold, color: rc.primaryText),
+                ),
+                subtitle: Text(
+                  storage.userName ?? 'Non renseigné',
+                  style: TextStyle(fontFamily: AppTheme.fontTinos, fontSize: 12.5, color: rc.ink.withValues(alpha: 0.78)),
+                ),
+                trailing: Icon(Icons.edit_outlined, color: rc.gold, size: 20),
+                onTap: () async {
+                  final ctrl = TextEditingController(text: storage.userName ?? '');
+                  final nouveau = await showDialog<String>(
+                    context: context,
+                    builder: (ctx) => AlertDialog(
+                      title: const Text('Mon nom'),
+                      content: TextField(
+                        controller: ctrl,
+                        autofocus: true,
+                        textCapitalization: TextCapitalization.words,
+                        decoration: const InputDecoration(hintText: 'Prénom et nom'),
+                      ),
+                      actions: [
+                        TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Annuler')),
+                        TextButton(onPressed: () => Navigator.pop(ctx, ctrl.text), child: const Text('Enregistrer')),
+                      ],
+                    ),
+                  );
+                  if (nouveau != null && nouveau.trim().isNotEmpty) {
+                    await storage.setUserName(nouveau);
+                  }
+                },
+              ),
+            ),
+
             // Sélecteur de niveau principal (Phase 5)
             Container(
               margin: const EdgeInsets.only(bottom: 14),
@@ -574,6 +618,7 @@ class AProposScreen extends StatelessWidget {
                       DropdownMenuItem(value: '3ac', child: Text('3AC')),
                       DropdownMenuItem(value: 'tc', child: Text('Tronc Commun')),
                       DropdownMenuItem(value: '1bac', child: Text('1ère Bac')),
+                      DropdownMenuItem(value: '2bac', child: Text('2ème Bac')),
                     ],
                     onChanged: (val) => storage.setPreferredLevel(val),
                   ),
