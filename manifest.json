@@ -1,0 +1,36 @@
+{
+    "name": "Rhétorique — L’art de Molière",
+    "short_name": "Rhétorique",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FAF7F0",
+    "theme_color": "#14284B",
+    "description": "Leçons, exercices, examens blancs, conjugueur et dictionnaire de français.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "lang": "fr"
+}

@@ -1,0 +1,2620 @@
+{
+  "code": "2bac",
+  "nom": "2ème Année Baccalauréat",
+  "description": "Préparation à l'Examen National de 2ème Bac (Chakib Badri) : guides complets des œuvres au programme (Candide de Voltaire, Le Père Goriot de Balzac, Il était une fois un vieux couple heureux de Mohammed Khaïr-Eddine), conte philosophique et ironie, roman réaliste, littérature maghrébine, outils d'analyse du récit, méthodologie de l'étude de texte et de la production écrite, sujets types.",
+  "lecons": [
+    {
+      "id": "guide-candide",
+      "categorie": "lecture",
+      "titre": "Guide Littéraire I — Candide ou l'Optimisme (Voltaire)",
+      "niveau": "2ème Bac",
+      "aValider": false,
+      "competence": "litterature",
+      "tags": [
+        "candide",
+        "voltaire",
+        "conte_philosophique",
+        "oeuvre_integrale"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "*Candide ou l'Optimisme* (1759) est un **conte philosophique** de Voltaire. À travers le voyage initiatique d'un jeune homme naïf, chassé du château où il a grandi, Voltaire ridiculise la doctrine de l'**optimisme** (« tout est au mieux dans le meilleur des mondes possibles ») et dénonce les maux de son siècle : la guerre, le fanatisme religieux, l'esclavage, l'injustice et la vanité des nobles."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Fiche de lecture"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Rubrique",
+            "Contenu"
+          ],
+          "lignes": [
+            [
+              "Titre",
+              "Candide ou l'Optimisme"
+            ],
+            [
+              "Auteur",
+              "Voltaire, de son vrai nom François-Marie Arouet (1694 – 1778)"
+            ],
+            [
+              "Date de parution",
+              "1759 (publié anonymement à Genève)"
+            ],
+            [
+              "Genre",
+              "Conte philosophique (récit court, merveilleux, à visée argumentative)"
+            ],
+            [
+              "Mouvement",
+              "Les Lumières (XVIIIᵉ siècle)"
+            ],
+            [
+              "Composition",
+              "30 chapitres courts aux titres résumés (« Comment… », « Ce qui… »)"
+            ],
+            [
+              "Cadre spatial",
+              "Westphalie, Hollande, Lisbonne, Cadix, Buenos Aires, Paraguay, Eldorado, Surinam, Paris, Venise, Constantinople"
+            ],
+            [
+              "Cible",
+              "L'optimisme de Leibniz, vulgarisé par le philosophe Wolff, et son porte-parole Pangloss"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Biographie — Voltaire"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Né à Paris en 1694, Voltaire est l'une des grandes figures des **Lumières**. Embastillé deux fois, exilé en Angleterre (1726-1728), il découvre la tolérance et la liberté de pensée anglaises (*Lettres philosophiques*, 1734). Écrivain prolifique (théâtre, poésie, histoire, contes), il s'engage dans des combats contre l'intolérance : l'affaire Calas (1762), le *Traité sur la tolérance* (1763), le *Dictionnaire philosophique* (1764). Installé à **Ferney**, près de la frontière suisse, il y meurt en 1778, quelques semaines après un retour triomphal à Paris."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Contexte : pourquoi l'optimisme ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le philosophe allemand **Leibniz** affirme que Dieu a créé « le meilleur des mondes possibles » : le mal existe, mais il est nécessaire à l'harmonie de l'ensemble. En **1755**, le **tremblement de terre de Lisbonne** fait des dizaines de milliers de morts ; en 1756 commence la **guerre de Sept Ans**. Pour Voltaire, ces catastrophes rendent la doctrine optimiste absurde et même dangereuse, car elle pousse à accepter le mal sans agir."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Schéma narratif"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Étape",
+            "Contenu",
+            "Chapitres"
+          ],
+          "lignes": [
+            [
+              "Situation initiale",
+              "Candide vit heureux au château du baron de Thunder-ten-tronckh en Westphalie ; il écoute les leçons du précepteur Pangloss et aime en secret Cunégonde, la fille du baron.",
+              "1"
+            ],
+            [
+              "Élément perturbateur",
+              "Surpris en train d'embrasser Cunégonde derrière un paravent, Candide est chassé du château « à grands coups de pied dans le derrière ».",
+              "1"
+            ],
+            [
+              "Péripéties",
+              "Enrôlé de force chez les Bulgares, Candide découvre la guerre, puis le tremblement de terre et l'autodafé de Lisbonne, le Nouveau Monde, l'Eldorado, l'esclavage à Surinam, la société parisienne, Venise…",
+              "2 à 29"
+            ],
+            [
+              "Élément de résolution",
+              "Candide rachète et retrouve à Constantinople ses compagnons et Cunégonde, devenue laide ; il l'épouse par honneur.",
+              "29 – 30"
+            ],
+            [
+              "Situation finale",
+              "La petite société s'installe dans une métairie près de Constantinople. Après la rencontre d'un vieillard turc, Candide conclut : « il faut cultiver notre jardin ».",
+              "30"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Résumé par grandes étapes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**1. Le paradis perdu (ch. 1)** — Au château de Westphalie, Pangloss enseigne la « métaphysico-théologo-cosmolonigologie » et prouve que tout est au mieux. Candide est chassé pour un baiser."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**2. La guerre et la Hollande (ch. 2 à 4)** — Enrôlé chez les Bulgares, Candide assiste à une « boucherie héroïque » entre Bulgares et Abares. Réfugié en Hollande, il est secouru par l'anabaptiste Jacques et retrouve Pangloss, défiguré par la vérole, qui lui apprend le massacre de la famille du baron."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**3. Lisbonne (ch. 5 et 6)** — Jacques se noie dans une tempête ; à Lisbonne, Candide et Pangloss vivent le tremblement de terre. Pour éviter de nouvelles secousses, l'Inquisition organise un **autodafé** : Pangloss est pendu, Candide fessé."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**4. Les retrouvailles et la fuite (ch. 7 à 10)** — Une vieille femme soigne Candide et le conduit à Cunégonde, qui a survécu et que se disputent un juif, don Issacar, et le Grand Inquisiteur. Candide les tue tous deux et s'enfuit avec Cunégonde et la vieille vers Cadix."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**5. Le Nouveau Monde (ch. 11 à 16)** — La vieille raconte ses malheurs. À Buenos Aires, le gouverneur s'éprend de Cunégonde ; Candide fuit avec son valet **Cacambo** vers le Paraguay des jésuites, où il blesse le frère de Cunégonde, devenu commandant jésuite. Chez les Oreillons, il échappe de peu à la mort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**6. L'Eldorado (ch. 17 et 18)** — Candide et Cacambo découvrent l'**Eldorado**, pays utopique où l'or n'a pas de valeur, où règnent la paix, la tolérance, la science et une religion sans prêtres ni querelles. Candide le quitte pourtant pour retrouver Cunégonde, emportant des moutons chargés d'or."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**7. Surinam et le retour en Europe (ch. 19 à 24)** — À Surinam, Candide rencontre un **esclave noir mutilé** : « C'est à ce prix que vous mangez du sucre en Europe. » Il commence à renoncer à l'optimisme et voyage avec **Martin**, philosophe pessimiste. À Paris, il est dupé et volé ; à Portsmouth, il voit fusiller un amiral « pour encourager les autres »."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**8. Venise et Constantinople (ch. 25 à 30)** — À Venise, chez le sénateur **Pococurante**, Candide découvre l'ennui d'un homme blasé. Il retrouve Cacambo, rachète Pangloss et le frère de Cunégonde, galériens, puis Cunégonde elle-même. Établis dans une métairie, ils s'ennuient jusqu'à ce qu'un vieillard turc leur enseigne que « le travail éloigne de nous trois grands maux, l'ennui, le vice et le besoin »."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les personnages"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Personnage",
+            "Rôle et signification"
+          ],
+          "lignes": [
+            [
+              "Candide",
+              "Héros naïf et bon (son nom vient du latin *candidus*, « blanc, pur »). Il passe de l'optimisme aveugle à une sagesse pratique : c'est un roman d'apprentissage."
+            ],
+            [
+              "Pangloss",
+              "Précepteur et philosophe optimiste (*pan* = tout, *glossa* = langue : « celui qui parle de tout »). Caricature de Leibniz : malgré tous ses malheurs, il ne renonce jamais à sa doctrine."
+            ],
+            [
+              "Cunégonde",
+              "Fille du baron, objet de la quête amoureuse de Candide. Belle au début, elle devient laide et acariâtre : l'idéal s'effondre."
+            ],
+            [
+              "Martin",
+              "Savant pessimiste, contrepoint de Pangloss. Il pense que l'homme est né pour vivre « dans les convulsions de l'inquiétude ou dans la léthargie de l'ennui »."
+            ],
+            [
+              "Cacambo",
+              "Valet fidèle, débrouillard et pragmatique ; il sauve souvent Candide."
+            ],
+            [
+              "La vieille",
+              "Fille d'un pape et d'une princesse, elle a connu les pires malheurs ; son récit montre que la souffrance est universelle."
+            ],
+            [
+              "Le vieillard turc",
+              "Sage qui cultive son jardin avec ses enfants sans se soucier de la politique : il inspire la conclusion du conte."
+            ],
+            [
+              "Jacques l'anabaptiste",
+              "Homme bon et généreux, il se noie en voulant sauver un matelot ingrat : la bonté n'est pas récompensée."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les thèmes et les cibles de la satire"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Thème",
+            "Ce que Voltaire dénonce",
+            "Passage clé"
+          ],
+          "lignes": [
+            [
+              "La philosophie optimiste",
+              "Un système abstrait qui justifie le mal au lieu de le combattre",
+              "Ch. 1, 5, 30 (Pangloss)"
+            ],
+            [
+              "La guerre",
+              "Une « boucherie héroïque » glorifiée par les rois",
+              "Ch. 3"
+            ],
+            [
+              "Le fanatisme religieux",
+              "L'Inquisition, l'autodafé, l'hypocrisie des jésuites",
+              "Ch. 6, 14 – 15"
+            ],
+            [
+              "L'esclavage",
+              "L'exploitation des Noirs dans les colonies au profit du commerce européen",
+              "Ch. 19 (le nègre de Surinam)"
+            ],
+            [
+              "La noblesse",
+              "L'orgueil absurde des quartiers de noblesse (le baron refuse le mariage)",
+              "Ch. 1, 15, 30"
+            ],
+            [
+              "L'argent et la société",
+              "La cupidité, la corruption, les escroqueries parisiennes",
+              "Ch. 19, 22"
+            ],
+            [
+              "L'utopie",
+              "Un monde idéal (Eldorado) qui reste inaccessible et immobile",
+              "Ch. 17 – 18"
+            ],
+            [
+              "Le travail",
+              "La seule réponse raisonnable au mal : agir concrètement",
+              "Ch. 30"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les procédés de l'ironie voltairienne"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Procédé",
+            "Définition",
+            "Exemple dans Candide"
+          ],
+          "lignes": [
+            [
+              "Antiphrase",
+              "Dire le contraire de ce que l'on pense",
+              "« Rien n'était si beau, si leste, si brillant, si bien ordonné que les deux armées » (ch. 3)"
+            ],
+            [
+              "Oxymore",
+              "Associer deux termes contradictoires",
+              "« boucherie héroïque » (ch. 3)"
+            ],
+            [
+              "Euphémisme",
+              "Atténuer une réalité choquante",
+              "L'autodafé présenté comme « un beau » remède contre les tremblements de terre (ch. 6)"
+            ],
+            [
+              "Fausse logique",
+              "Un raisonnement absurde présenté comme rigoureux",
+              "« les nez ont été faits pour porter des lunettes » (Pangloss, ch. 1)"
+            ],
+            [
+              "Naïveté du héros",
+              "Le regard étonné de Candide révèle l'absurdité du monde",
+              "Candide « tremblait comme un philosophe » pendant la bataille (ch. 3)"
+            ],
+            [
+              "Accumulation et rythme rapide",
+              "Les catastrophes s'enchaînent en quelques lignes",
+              "Les malheurs de la vieille (ch. 11 – 12)"
+            ]
+          ]
+        },
+        {
+          "type": "retenir",
+          "texte": "**Le sens de la fin :** « Il faut cultiver notre jardin » signifie qu'il faut renoncer aux grands systèmes métaphysiques et agir concrètement, par le travail et en commun, pour rendre la vie supportable. Ce n'est ni de l'optimisme naïf (Pangloss) ni du pessimisme stérile (Martin), mais un **humanisme de l'action**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Citations essentielles"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Citation",
+            "Contexte et intérêt"
+          ],
+          "lignes": [
+            [
+              "« Tout est au mieux dans le meilleur des mondes possibles. »",
+              "Leitmotiv de Pangloss, répété ironiquement tout au long du conte"
+            ],
+            [
+              "« Rien n'était si beau, si leste, si brillant, si bien ordonné que les deux armées. »",
+              "Ch. 3 : ouverture ironique de la scène de bataille"
+            ],
+            [
+              "« C'est à ce prix que vous mangez du sucre en Europe. »",
+              "Ch. 19 : dénonciation directe de l'esclavage"
+            ],
+            [
+              "« Qu'est-ce qu'optimisme ? — C'est la rage de soutenir que tout est bien quand on est mal. »",
+              "Ch. 19 : Candide commence à rejeter la doctrine"
+            ],
+            [
+              "« Le travail éloigne de nous trois grands maux, l'ennui, le vice et le besoin. »",
+              "Ch. 30 : leçon du vieillard turc"
+            ],
+            [
+              "« Cela est bien dit, mais il faut cultiver notre jardin. »",
+              "Ch. 30 : dernière phrase, morale du conte"
+            ]
+          ]
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège fréquent :** ne confondez pas *Candide* avec un roman réaliste. Les voyages invraisemblables, les résurrections (Pangloss, le baron) et l'Eldorado montrent qu'il s'agit d'un **conte** : le merveilleux est au service de la démonstration philosophique."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "guide-candide-ex-1",
+          "titre": "Exercice 1 — Questions de compréhension",
+          "consigne": "Choisissez la bonne réponse.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "À quel genre appartient *Candide* ?",
+              "options": [
+                "Un roman réaliste",
+                "Un conte philosophique",
+                "Une tragédie classique",
+                "Une autobiographie"
+              ],
+              "reponse": 1,
+              "explication": "Candide est un conte philosophique : récit court, merveilleux et invraisemblable, mis au service d'une réflexion critique."
+            },
+            {
+              "enonce": "Quelle doctrine Voltaire critique-t-il à travers Pangloss ?",
+              "options": [
+                "Le stoïcisme",
+                "Le pessimisme",
+                "L'optimisme de Leibniz",
+                "Le matérialisme"
+              ],
+              "reponse": 2,
+              "explication": "Pangloss caricature l'optimisme de Leibniz : « tout est au mieux dans le meilleur des mondes possibles »."
+            },
+            {
+              "enonce": "Pourquoi Candide est-il chassé du château ?",
+              "options": [
+                "Il a volé de l'or au baron",
+                "Il a été surpris en train d'embrasser Cunégonde",
+                "Il a insulté Pangloss",
+                "Il a déserté l'armée bulgare"
+              ],
+              "reponse": 1,
+              "explication": "Au chapitre 1, le baron le chasse après l'avoir vu embrasser Cunégonde derrière un paravent."
+            },
+            {
+              "enonce": "Quelle catastrophe historique de 1755 est évoquée dans le conte ?",
+              "options": [
+                "La peste de Marseille",
+                "Le tremblement de terre de Lisbonne",
+                "L'incendie de Londres",
+                "L'éruption du Vésuve"
+              ],
+              "reponse": 1,
+              "explication": "Le tremblement de terre de Lisbonne (1755) a profondément ébranlé la confiance dans l'optimisme."
+            },
+            {
+              "enonce": "Quel personnage s'oppose à Pangloss par son pessimisme ?",
+              "options": [
+                "Cacambo",
+                "Martin",
+                "Le vieillard turc",
+                "Jacques"
+              ],
+              "reponse": 1,
+              "explication": "Martin, savant pessimiste rencontré à Surinam, pense que le mal domine le monde."
+            },
+            {
+              "enonce": "Que signifie la formule finale « il faut cultiver notre jardin » ?",
+              "options": [
+                "Il faut devenir agriculteur",
+                "Il faut agir concrètement et travailler au lieu de philosopher dans le vide",
+                "Il faut fuir la société",
+                "Il faut accepter le mal sans rien faire"
+              ],
+              "reponse": 1,
+              "explication": "C'est une morale de l'action : le travail en commun rend la vie supportable."
+            }
+          ]
+        },
+        {
+          "id": "guide-candide-ex-2",
+          "titre": "Exercice 2 — Les procédés de l'ironie",
+          "consigne": "Associez chaque exemple au procédé ironique utilisé.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Associez chaque citation à son procédé.",
+              "paires": [
+                {
+                  "gauche": "« boucherie héroïque »",
+                  "droite": "Oxymore"
+                },
+                {
+                  "gauche": "« Rien n'était si beau, si leste, si brillant… que les deux armées »",
+                  "droite": "Antiphrase"
+                },
+                {
+                  "gauche": "« les nez ont été faits pour porter des lunettes »",
+                  "droite": "Raisonnement faussement logique"
+                },
+                {
+                  "gauche": "Un autodafé « pour empêcher la terre de trembler »",
+                  "droite": "Satire du fanatisme par l'absurde"
+                }
+              ],
+              "explication": "L'ironie voltairienne repose sur le décalage entre ce qui est dit et ce qu'il faut comprendre."
+            }
+          ]
+        },
+        {
+          "id": "guide-candide-ex-3",
+          "titre": "Exercice 3 — Vrai ou faux sur l'œuvre",
+          "consigne": "Indiquez si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "L'Eldorado est un pays où l'or n'a aucune valeur.",
+              "reponse": true,
+              "explication": "Les enfants y jouent avec des pierres précieuses : l'Eldorado est une utopie où l'avidité n'existe pas."
+            },
+            {
+              "enonce": "Candide reste dans l'Eldorado jusqu'à la fin du conte.",
+              "reponse": false,
+              "explication": "Il quitte l'Eldorado pour retrouver Cunégonde et montrer sa richesse : l'utopie reste un modèle inaccessible."
+            },
+            {
+              "enonce": "À la fin, Cunégonde est devenue laide.",
+              "reponse": true,
+              "explication": "Candide l'épouse malgré tout, par honneur : l'idéal amoureux s'est effondré."
+            },
+            {
+              "enonce": "Pangloss finit par renoncer complètement à l'optimisme.",
+              "reponse": false,
+              "explication": "Il continue de soutenir sa doctrine « parce qu'il l'avait une fois soutenu », même s'il n'y croit plus."
+            }
+          ]
+        },
+        {
+          "id": "guide-candide-ex-4",
+          "titre": "Exercice 4 — Personnages",
+          "consigne": "Associez chaque personnage à sa fonction dans le conte.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Associez chaque personnage à son rôle.",
+              "paires": [
+                {
+                  "gauche": "Pangloss",
+                  "droite": "Philosophe optimiste, caricature de Leibniz"
+                },
+                {
+                  "gauche": "Martin",
+                  "droite": "Savant pessimiste, compagnon de voyage"
+                },
+                {
+                  "gauche": "Cacambo",
+                  "droite": "Valet fidèle et débrouillard"
+                },
+                {
+                  "gauche": "Le vieillard turc",
+                  "droite": "Sage qui inspire la morale du travail"
+                },
+                {
+                  "gauche": "La vieille",
+                  "droite": "Narratrice de malheurs extraordinaires"
+                }
+              ],
+              "explication": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guide-goriot",
+      "categorie": "lecture",
+      "titre": "Guide Littéraire II — Le Père Goriot (Honoré de Balzac)",
+      "niveau": "2ème Bac",
+      "aValider": false,
+      "competence": "litterature",
+      "tags": [
+        "pere_goriot",
+        "balzac",
+        "roman_realiste",
+        "oeuvre_integrale"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "*Le Père Goriot* (1835) est l'un des romans les plus célèbres de **La Comédie humaine**. Dans une pension misérable du Quartier latin, Balzac croise deux destins : celui d'un vieux père qui se ruine par amour pour ses filles ingrates, et celui d'un jeune provincial ambitieux, **Eugène de Rastignac**, qui découvre la loi impitoyable de la société parisienne : l'argent et la réussite à tout prix."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Fiche de lecture"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Rubrique",
+            "Contenu"
+          ],
+          "lignes": [
+            [
+              "Titre",
+              "Le Père Goriot"
+            ],
+            [
+              "Auteur",
+              "Honoré de Balzac (1799 – 1850)"
+            ],
+            [
+              "Date de parution",
+              "1834 – 1835 (en feuilleton dans la *Revue de Paris*, puis en volume)"
+            ],
+            [
+              "Genre",
+              "Roman réaliste"
+            ],
+            [
+              "Mouvement",
+              "Réalisme (XIXᵉ siècle)"
+            ],
+            [
+              "Ensemble",
+              "La Comédie humaine — « Scènes de la vie privée »"
+            ],
+            [
+              "Cadre",
+              "Paris, fin 1819 – début 1820 : la pension Vauquer (rue Neuve-Sainte-Geneviève) et le faubourg Saint-Germain"
+            ],
+            [
+              "Composition",
+              "Quatre parties : « Une pension bourgeoise », « L'entrée dans le monde », « Trompe-la-Mort », « La mort du père »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Biographie — Balzac"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Né à Tours en 1799, Honoré de Balzac fait des études de droit avant de se consacrer à l'écriture. Ruiné par des entreprises d'imprimerie, il écrit énormément, souvent la nuit, pour payer ses dettes. À partir de 1834, il imagine de relier ses romans par le **retour des personnages** : c'est la naissance de **La Comédie humaine**, vaste fresque de près de cent œuvres où il veut faire « concurrence à l'état civil ». Il épouse en 1850 Mme Hanska, avec qui il a longtemps correspondu, et meurt la même année à Paris."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Schéma narratif"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Étape",
+            "Contenu"
+          ],
+          "lignes": [
+            [
+              "Situation initiale",
+              "À la pension Vauquer vivent des pensionnaires modestes, dont Goriot, ancien vermicellier enrichi, objet des moqueries, et Rastignac, étudiant en droit venu d'Angoulême."
+            ],
+            [
+              "Élément perturbateur",
+              "Rastignac découvre que les deux belles dames qui rendent visite à Goriot sont ses filles, Anastasie de Restaud et Delphine de Nucingen, mariées dans la haute société."
+            ],
+            [
+              "Péripéties",
+              "Introduit dans le monde par sa cousine Mme de Beauséant, Rastignac devient l'amant de Delphine ; Vautrin lui propose un pacte criminel ; Vautrin est arrêté ; les filles de Goriot lui soutirent ses derniers sous."
+            ],
+            [
+              "Dénouement",
+              "Goriot meurt abandonné de ses filles, veillé par Rastignac et Bianchon, qui paient son enterrement."
+            ],
+            [
+              "Situation finale",
+              "Du haut du cimetière du Père-Lachaise, Rastignac défie Paris : « À nous deux maintenant ! »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Résumé des quatre parties"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**1. Une pension bourgeoise** — Longue description de la pension Vauquer et de ses habitants : la veuve Vauquer, Vautrin, Victorine Taillefer, Mlle Michonneau, Poiret, Bianchon, Rastignac et le « père Goriot », que tous méprisent car il s'appauvrit d'année en année. Rastignac, qui a été reçu chez la comtesse de Restaud, comprend qu'elle est la fille de Goriot."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**2. L'entrée dans le monde** — Rastignac sollicite sa cousine, la vicomtesse de **Beauséant**, qui lui enseigne le cynisme mondain : « Frappez sans pitié, vous serez craint. » Il demande de l'argent à sa famille pour paraître dans le monde et se fait présenter à **Delphine de Nucingen**."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**3. Trompe-la-Mort** — **Vautrin** propose à Rastignac un marché : il fera tuer en duel le frère de Victorine Taillefer pour que la jeune fille hérite, et Rastignac l'épousera. Rastignac hésite. Le duel a lieu, mais Vautrin, dénoncé par Mlle Michonneau, est arrêté : c'est **Jacques Collin**, dit « Trompe-la-Mort », forçat évadé."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**4. La mort du père** — Goriot s'épuise pour payer les dettes de ses filles, qui se disputent devant lui. Frappé d'apoplexie, il agonise en réclamant Anastasie et Delphine, qui ne viennent pas. Seuls Rastignac et Bianchon assistent à sa mort et à son enterrement. Rastignac, ayant « enterré sa dernière larme de jeune homme », lance son défi à la société."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les personnages"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Personnage",
+            "Portrait et rôle"
+          ],
+          "lignes": [
+            [
+              "Jean-Joachim Goriot",
+              "Ancien vermicellier enrichi pendant la Révolution. Il a tout donné à ses filles. Balzac le nomme le « Christ de la paternité » : son amour paternel est absolu et le conduit à la ruine."
+            ],
+            [
+              "Eugène de Rastignac",
+              "Jeune noble pauvre d'Angoulême, étudiant en droit. Partagé entre la morale et l'ambition, il fait son apprentissage de la société : c'est un roman d'initiation."
+            ],
+            [
+              "Vautrin (Jacques Collin)",
+              "Pensionnaire mystérieux et cynique, forçat évadé surnommé « Trompe-la-Mort ». Il incarne la révolte contre la société et tente Rastignac."
+            ],
+            [
+              "Anastasie de Restaud",
+              "Fille aînée de Goriot, mariée à un comte. Elle se ruine pour son amant, Maxime de Trailles."
+            ],
+            [
+              "Delphine de Nucingen",
+              "Fille cadette de Goriot, épouse d'un riche banquier. Elle devient la maîtresse de Rastignac."
+            ],
+            [
+              "Mme de Beauséant",
+              "Vicomtesse, cousine de Rastignac. Abandonnée par son amant, elle quitte Paris après lui avoir enseigné les règles du monde."
+            ],
+            [
+              "Mme Vauquer",
+              "Propriétaire de la pension, avare et intéressée ; son physique ressemble à sa maison."
+            ],
+            [
+              "Bianchon",
+              "Étudiant en médecine, ami fidèle de Rastignac ; il soigne Goriot jusqu'à la fin."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les thèmes majeurs"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Thème",
+            "Explication"
+          ],
+          "lignes": [
+            [
+              "La paternité",
+              "L'amour excessif de Goriot devient une passion destructrice ; ses filles le traitent comme une source d'argent."
+            ],
+            [
+              "L'argent",
+              "Il gouverne toutes les relations : mariages, amours, amitiés. « L'argent, c'est la vie », dit Goriot mourant."
+            ],
+            [
+              "L'ambition et l'initiation",
+              "Rastignac apprend trois leçons : celle de Mme de Beauséant (le cynisme mondain), celle de Vautrin (le crime) et celle de Goriot (le malheur de la bonté)."
+            ],
+            [
+              "La société parisienne",
+              "Opposition entre le monde misérable de la pension et le luxe du faubourg Saint-Germain ; Paris est un « océan de boue »."
+            ],
+            [
+              "Le déterminisme du milieu",
+              "Les lieux expliquent les personnages : la pension Vauquer reflète la misère morale de ses habitants."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "L'esthétique réaliste de Balzac"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Procédé",
+            "Exemple dans Le Père Goriot"
+          ],
+          "lignes": [
+            [
+              "Description minutieuse en ouverture",
+              "Le roman s'ouvre sur une description de plusieurs pages du quartier, de la pension et de la salle à manger"
+            ],
+            [
+              "Correspondance lieu / personnage",
+              "« Toute sa personne explique la pension, comme la pension implique sa personne » (Mme Vauquer)"
+            ],
+            [
+              "Ancrage historique précis",
+              "L'action commence en 1819, sous la Restauration"
+            ],
+            [
+              "Narrateur omniscient",
+              "Le narrateur connaît le passé et les pensées des personnages et intervient pour commenter"
+            ],
+            [
+              "Retour des personnages",
+              "Rastignac, Vautrin, Bianchon ou Nucingen réapparaissent dans d'autres romans de La Comédie humaine"
+            ]
+          ]
+        },
+        {
+          "type": "retenir",
+          "texte": "**À retenir :** Le roman est construit sur le **parallèle** entre la déchéance de Goriot et l'ascension de Rastignac. La mort du père marque la fin de l'innocence de Rastignac : il choisit de conquérir la société dont il a compris les règles."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Citations essentielles"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Citation",
+            "Contexte et intérêt"
+          ],
+          "lignes": [
+            [
+              "« All is true. »",
+              "Formule placée en tête du roman : Balzac revendique la vérité de son récit"
+            ],
+            [
+              "« Toute sa personne explique la pension, comme la pension implique sa personne. »",
+              "Portrait de Mme Vauquer : correspondance entre le personnage et le milieu"
+            ],
+            [
+              "« Frappez sans pitié, vous serez craint. »",
+              "Leçon de cynisme de Mme de Beauséant à Rastignac"
+            ],
+            [
+              "« Il n'y a pas de principes, il n'y a que des événements ; il n'y a pas de lois, il n'y a que des circonstances. »",
+              "Vautrin expose sa morale à Rastignac"
+            ],
+            [
+              "« À nous deux maintenant ! »",
+              "Dernière réplique de Rastignac, défi lancé à Paris depuis le Père-Lachaise"
+            ]
+          ]
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège fréquent :** le personnage principal n'est pas seulement Goriot. Rastignac est le **fil conducteur** du roman : c'est par ses yeux que le lecteur découvre la pension et le monde."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "guide-goriot-ex-1",
+          "titre": "Exercice 1 — Questions de compréhension",
+          "consigne": "Choisissez la bonne réponse.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "À quel mouvement littéraire appartient *Le Père Goriot* ?",
+              "options": [
+                "Le romantisme",
+                "Le réalisme",
+                "Le classicisme",
+                "Le surréalisme"
+              ],
+              "reponse": 1,
+              "explication": "Balzac est l'un des fondateurs du roman réaliste : il représente fidèlement la société de son temps."
+            },
+            {
+              "enonce": "Quelle était la profession de Goriot avant sa retraite ?",
+              "options": [
+                "Banquier",
+                "Vermicellier (fabricant de pâtes)",
+                "Notaire",
+                "Médecin"
+              ],
+              "reponse": 1,
+              "explication": "Goriot a fait fortune dans le commerce des pâtes et des grains."
+            },
+            {
+              "enonce": "Qui est Vautrin en réalité ?",
+              "options": [
+                "Un policier infiltré",
+                "Un forçat évadé surnommé Trompe-la-Mort",
+                "Le frère de Victorine",
+                "Un ancien amant de Mme Vauquer"
+              ],
+              "reponse": 1,
+              "explication": "Vautrin est Jacques Collin, forçat évadé, arrêté grâce à la dénonciation de Mlle Michonneau."
+            },
+            {
+              "enonce": "Qui assiste à la mort de Goriot ?",
+              "options": [
+                "Ses deux filles",
+                "Rastignac et Bianchon",
+                "Mme Vauquer et Poiret",
+                "Vautrin"
+              ],
+              "reponse": 1,
+              "explication": "Les filles de Goriot ne viennent pas : seuls Rastignac et Bianchon l'assistent et paient son enterrement."
+            },
+            {
+              "enonce": "Que signifie le « À nous deux maintenant ! » final ?",
+              "options": [
+                "Rastignac rentre chez ses parents",
+                "Rastignac lance un défi à la société parisienne qu'il veut conquérir",
+                "Rastignac déclare son amour à Delphine",
+                "Rastignac défie Vautrin en duel"
+              ],
+              "reponse": 1,
+              "explication": "Après l'enterrement, Rastignac décide de conquérir Paris selon ses propres règles."
+            }
+          ]
+        },
+        {
+          "id": "guide-goriot-ex-2",
+          "titre": "Exercice 2 — Personnages et rôles",
+          "consigne": "Associez chaque personnage à sa description.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Associez chaque personnage à son portrait.",
+              "paires": [
+                {
+                  "gauche": "Goriot",
+                  "droite": "Le « Christ de la paternité »"
+                },
+                {
+                  "gauche": "Rastignac",
+                  "droite": "Jeune ambitieux venu d'Angoulême"
+                },
+                {
+                  "gauche": "Vautrin",
+                  "droite": "Tentateur cynique et forçat évadé"
+                },
+                {
+                  "gauche": "Mme de Beauséant",
+                  "droite": "Cousine qui initie Rastignac au monde"
+                },
+                {
+                  "gauche": "Delphine de Nucingen",
+                  "droite": "Fille de Goriot et épouse d'un banquier"
+                }
+              ],
+              "explication": ""
+            }
+          ]
+        },
+        {
+          "id": "guide-goriot-ex-3",
+          "titre": "Exercice 3 — Vrai ou faux",
+          "consigne": "Indiquez si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Le roman s'ouvre sur une longue description de la pension Vauquer.",
+              "reponse": true,
+              "explication": "C'est une caractéristique du roman balzacien : le milieu est décrit avant l'action."
+            },
+            {
+              "enonce": "Rastignac accepte le pacte de Vautrin et épouse Victorine.",
+              "reponse": false,
+              "explication": "Rastignac hésite et refuse finalement de profiter du crime ; il n'épouse pas Victorine."
+            },
+            {
+              "enonce": "Les personnages de Balzac peuvent réapparaître dans d'autres romans.",
+              "reponse": true,
+              "explication": "C'est le principe du retour des personnages dans La Comédie humaine."
+            },
+            {
+              "enonce": "Le roman se déroule au Moyen Âge.",
+              "reponse": false,
+              "explication": "L'action se situe à Paris en 1819 – 1820, sous la Restauration."
+            }
+          ]
+        },
+        {
+          "id": "guide-goriot-ex-4",
+          "titre": "Exercice 4 — Compléter",
+          "consigne": "Complétez avec le mot qui convient.",
+          "type": "trous",
+          "questions": [
+            {
+              "enonce": "Balzac regroupe ses romans dans un vaste ensemble intitulé La ____ humaine.",
+              "reponse": "Comédie",
+              "acceptees": [
+                "comédie",
+                "Comedie",
+                "comedie"
+              ],
+              "explication": "La Comédie humaine regroupe près d'une centaine d'œuvres."
+            },
+            {
+              "enonce": "La pension de famille où vivent les personnages s'appelle la pension ____.",
+              "reponse": "Vauquer",
+              "acceptees": [
+                "vauquer"
+              ],
+              "explication": "La pension Vauquer est tenue par la veuve Vauquer."
+            },
+            {
+              "enonce": "Rastignac lance son défi depuis le cimetière du Père-____.",
+              "reponse": "Lachaise",
+              "acceptees": [
+                "lachaise",
+                "La Chaise",
+                "la chaise"
+              ],
+              "explication": "Goriot est enterré au cimetière du Père-Lachaise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guide-vieux-couple",
+      "categorie": "lecture",
+      "titre": "Guide Littéraire III — Il était une fois un vieux couple heureux (Mohammed Khaïr-Eddine)",
+      "niveau": "2ème Bac",
+      "aValider": true,
+      "competence": "litterature",
+      "tags": [
+        "vieux_couple",
+        "khair_eddine",
+        "roman_maghrebin",
+        "oeuvre_integrale"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "*Il était une fois un vieux couple heureux* est le dernier roman de **Mohammed Khaïr-Eddine**, publié en 2002, après la mort de l'auteur. Dans un village du **Sud marocain**, au cœur de l'Anti-Atlas, le récit suit la vie paisible d'un vieil homme et de sa femme. À travers leur quotidien, l'auteur rend hommage à la culture **amazighe**, à la sagesse des anciens et à un mode de vie menacé par la modernité et l'exode."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Fiche de lecture"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Rubrique",
+            "Contenu"
+          ],
+          "lignes": [
+            [
+              "Titre",
+              "Il était une fois un vieux couple heureux"
+            ],
+            [
+              "Auteur",
+              "Mohammed Khaïr-Eddine (1941 – 1995)"
+            ],
+            [
+              "Date de parution",
+              "2002 (Éditions du Seuil), publication posthume"
+            ],
+            [
+              "Genre",
+              "Roman (récit au ton de conte, d'où la formule « Il était une fois »)"
+            ],
+            [
+              "Courant",
+              "Littérature marocaine / maghrébine d'expression française"
+            ],
+            [
+              "Cadre spatial",
+              "Un village de montagne dans le Sous (Sud du Maroc)"
+            ],
+            [
+              "Personnages principaux",
+              "Le vieux Bouchaïb, ancien commerçant et lettré, et sa femme, appelée « la vieille »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Biographie — Mohammed Khaïr-Eddine"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Né en 1941 à **Tafraout**, dans le Sous, Mohammed Khaïr-Eddine est l'une des voix les plus fortes de la littérature marocaine d'expression française. Cofondateur du mouvement poétique **Poésie Toute** et proche de la revue *Souffles*, il pratique une écriture violente et novatrice qu'il appelle la « **guérilla linguistique** ». Il vit longtemps en France (1965 – 1979) et publie notamment *Agadir* (1967), *Le Déterreur* (1973) et *Légende et vie d'Agoun'chich* (1984). Il meurt à Rabat en 1995. Son dernier roman, plus apaisé, revient aux sources de son enfance berbère."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Un titre qui annonce un conte"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La formule « **Il était une fois** » est celle qui ouvre les contes. Elle place le récit dans un temps légendaire et donne au couple une dimension presque universelle. Le titre annonce aussi un paradoxe : un couple **vieux** mais **heureux**, dans une société qui change et oublie ses traditions."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Ce que raconte le roman"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le récit présente la vie quotidienne du vieux couple dans leur maison de montagne : les travaux, les repas, les visites, les conversations, les fêtes et les rites du village. Le vieux, qui a voyagé et fait du commerce dans sa jeunesse, est devenu un homme sage et lettré ; il consacre une partie de son temps à l'**écriture d'un long poème** sur l'histoire et les légendes de sa région. Sa femme, attentive et pleine de bon sens, partage sa vie avec tendresse et humour."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Autour d'eux, le village se transforme : beaucoup de jeunes partent vers les villes ou l'étranger, l'argent et les objets modernes arrivent, les anciennes solidarités s'affaiblissent. Le vieux observe ces changements avec lucidité. Le roman alterne descriptions de la nature, souvenirs, dialogues, réflexions sur le temps qui passe et sur la mort, sur un ton à la fois poétique, tendre et parfois ironique."
+        },
+        {
+          "type": "retenir",
+          "texte": "**Conseil :** ce guide présente l'œuvre dans ses grandes lignes. Pour l'examen, relisez le roman et notez vous-même, chapitre par chapitre, les événements, les lieux et les personnages secondaires : les questions portent toujours sur un extrait précis."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les personnages"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Personnage",
+            "Portrait et rôle"
+          ],
+          "lignes": [
+            [
+              "Le vieux (Bouchaïb)",
+              "Ancien commerçant revenu au village, sage, pieux, cultivé et attaché à sa terre. Il écrit un poème pour transmettre la mémoire de sa région. Il incarne la sagesse et la fidélité aux racines."
+            ],
+            [
+              "La vieille",
+              "Son épouse, présente à chaque page, travailleuse, généreuse et pleine de répartie. Leur entente est le cœur du « bonheur » annoncé par le titre."
+            ],
+            [
+              "Les villageois",
+              "Voisins, parents, visiteurs : ils représentent la communauté, ses solidarités, mais aussi ses jalousies et ses transformations."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les thèmes majeurs"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Thème",
+            "Explication"
+          ],
+          "lignes": [
+            [
+              "Le bonheur simple",
+              "Un bonheur fait de complicité, de travail et d'harmonie avec la nature, loin de l'agitation des villes."
+            ],
+            [
+              "La vieillesse et la mort",
+              "Le couple vit la vieillesse avec sérénité ; la mort est présente comme un aboutissement naturel."
+            ],
+            [
+              "Tradition et modernité",
+              "Le roman montre la disparition progressive d'un mode de vie ancestral face à l'exode, à l'argent et aux objets modernes."
+            ],
+            [
+              "L'identité amazighe",
+              "Langue, coutumes, fêtes, cuisine, architecture, paysages du Sous : l'œuvre est un hommage à la culture berbère."
+            ],
+            [
+              "La mémoire et l'écriture",
+              "Le poème du vieux symbolise le besoin de transmettre l'histoire et les valeurs aux générations futures."
+            ],
+            [
+              "La nature",
+              "La montagne, les saisons, les arbres (amandiers, arganiers) et les animaux occupent une grande place et rythment la vie."
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "L'écriture"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Caractéristique",
+            "Effet"
+          ],
+          "lignes": [
+            [
+              "Ton de conte et d'oralité",
+              "Le récit rappelle les histoires racontées par les anciens"
+            ],
+            [
+              "Descriptions poétiques de la nature",
+              "La montagne devient un personnage à part entière"
+            ],
+            [
+              "Dialogues vivants et humour",
+              "La complicité du couple apparaît dans leurs échanges"
+            ],
+            [
+              "Mots amazighs et arabes",
+              "Ils ancrent le récit dans la culture locale"
+            ],
+            [
+              "Écriture apaisée",
+              "Contraste avec la violence des premières œuvres de l'auteur"
+            ]
+          ]
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège fréquent :** ne confondez pas ce roman avec une simple nostalgie du passé. Le vieux n'est pas aveugle : il voit les défauts de la tradition et comprend les changements. Le roman pose surtout la question de **ce qu'il faut transmettre**."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "guide-vieux-couple-ex-1",
+          "titre": "Exercice 1 — Questions de compréhension",
+          "consigne": "Choisissez la bonne réponse.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Qui est l'auteur d'*Il était une fois un vieux couple heureux* ?",
+              "options": [
+                "Ahmed Sefrioui",
+                "Mohammed Khaïr-Eddine",
+                "Driss Chraïbi",
+                "Tahar Ben Jelloun"
+              ],
+              "reponse": 1,
+              "explication": "Mohammed Khaïr-Eddine (1941 – 1995), né à Tafraout dans le Sous."
+            },
+            {
+              "enonce": "Où se déroule le roman ?",
+              "options": [
+                "À Casablanca",
+                "Dans un village de montagne du Sud marocain",
+                "À Paris",
+                "À Fès"
+              ],
+              "reponse": 1,
+              "explication": "L'action se situe dans un village du Sous, dans l'Anti-Atlas."
+            },
+            {
+              "enonce": "Que rappelle la formule « Il était une fois » ?",
+              "options": [
+                "Le début d'un article de presse",
+                "Le début d'un conte",
+                "Le début d'une lettre",
+                "Le début d'une pièce de théâtre"
+              ],
+              "reponse": 1,
+              "explication": "Elle place le récit dans un temps légendaire, comme un conte."
+            },
+            {
+              "enonce": "Quelle activité occupe le vieux dans sa retraite ?",
+              "options": [
+                "Il écrit un long poème sur l'histoire de sa région",
+                "Il dirige une école en ville",
+                "Il voyage en Europe",
+                "Il tient un hôtel"
+              ],
+              "reponse": 0,
+              "explication": "Il écrit pour transmettre la mémoire et les légendes de sa région."
+            },
+            {
+              "enonce": "Quand le roman a-t-il été publié ?",
+              "options": [
+                "En 1954",
+                "En 1967",
+                "En 2002, après la mort de l'auteur",
+                "En 1835"
+              ],
+              "reponse": 2,
+              "explication": "Khaïr-Eddine est mort en 1995 ; le roman est paru en 2002."
+            }
+          ]
+        },
+        {
+          "id": "guide-vieux-couple-ex-2",
+          "titre": "Exercice 2 — Thèmes de l'œuvre",
+          "consigne": "Associez chaque thème à son illustration.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Associez chaque thème à sa signification dans le roman.",
+              "paires": [
+                {
+                  "gauche": "Tradition et modernité",
+                  "droite": "L'exode des jeunes et l'arrivée de l'argent transforment le village"
+                },
+                {
+                  "gauche": "L'identité amazighe",
+                  "droite": "Langue, fêtes et coutumes du Sous"
+                },
+                {
+                  "gauche": "La mémoire",
+                  "droite": "Le poème écrit par le vieux"
+                },
+                {
+                  "gauche": "Le bonheur simple",
+                  "droite": "La complicité du couple et l'harmonie avec la nature"
+                }
+              ],
+              "explication": ""
+            }
+          ]
+        },
+        {
+          "id": "guide-vieux-couple-ex-3",
+          "titre": "Exercice 3 — Vrai ou faux",
+          "consigne": "Indiquez si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Khaïr-Eddine a nommé son écriture violente et novatrice la « guérilla linguistique ».",
+              "reponse": true,
+              "explication": "C'est l'expression qu'il emploie pour définir son style dans ses premières œuvres."
+            },
+            {
+              "enonce": "Le dernier roman de Khaïr-Eddine est plus apaisé que ses premières œuvres.",
+              "reponse": true,
+              "explication": "Il revient avec sérénité aux sources de son enfance berbère."
+            },
+            {
+              "enonce": "Le roman fait l'éloge de la vie en grande ville.",
+              "reponse": false,
+              "explication": "Il valorise au contraire la vie simple du village et s'inquiète de l'exode."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2bac-l01",
+      "categorie": "style",
+      "titre": "Leçon 1 — Le conte philosophique et l'ironie",
+      "niveau": "2ème Bac",
+      "aValider": false,
+      "competence": "style",
+      "tags": [
+        "conte_philosophique",
+        "ironie",
+        "satire",
+        "lumieres"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le **conte philosophique** est un genre inventé au XVIIIᵉ siècle par les philosophes des **Lumières**. Sous l'apparence d'une histoire plaisante et invraisemblable, il transmet une réflexion critique sur la société, la religion, la politique ou la philosophie. Son arme principale est l'**ironie**."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les caractéristiques du conte philosophique"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Caractéristique",
+            "Explication",
+            "Dans Candide"
+          ],
+          "lignes": [
+            [
+              "Récit court et rapide",
+              "Les événements s'enchaînent sans longues descriptions",
+              "30 chapitres brefs, voyages en quelques lignes"
+            ],
+            [
+              "Merveilleux et invraisemblance",
+              "Résurrections, coïncidences, pays imaginaires",
+              "Pangloss pendu puis retrouvé vivant, l'Eldorado"
+            ],
+            [
+              "Personnages types",
+              "Peu de psychologie, ils représentent des idées",
+              "Pangloss = l'optimisme, Martin = le pessimisme"
+            ],
+            [
+              "Héros naïf",
+              "Son regard neuf révèle l'absurdité du monde",
+              "Candide, « l'esprit le plus simple »"
+            ],
+            [
+              "Visée argumentative",
+              "Le récit démontre une thèse",
+              "Critique de l'optimisme et des maux du siècle"
+            ],
+            [
+              "Morale finale",
+              "Une leçon à retenir",
+              "« Il faut cultiver notre jardin »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "L'ironie : définition"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'**ironie** consiste à dire le contraire de ce que l'on pense ou à feindre d'approuver ce que l'on condamne, en laissant au lecteur le soin de comprendre la vraie pensée de l'auteur. Elle crée une **complicité** avec le lecteur et rend la critique plus efficace, parce qu'elle fait sourire."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Procédé ironique",
+            "Définition",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "Antiphrase",
+              "Exprimer une idée par son contraire",
+              "« Rien n'était si beau… que les deux armées. »"
+            ],
+            [
+              "Oxymore",
+              "Unir deux mots contradictoires",
+              "« boucherie héroïque »"
+            ],
+            [
+              "Hyperbole",
+              "Exagérer pour ridiculiser",
+              "Les « soixante et douze quartiers » de noblesse du baron"
+            ],
+            [
+              "Euphémisme",
+              "Atténuer une horreur pour la rendre plus choquante",
+              "Les soldats qui « ôtèrent du meilleur des mondes » des milliers d'hommes"
+            ],
+            [
+              "Fausse naïveté",
+              "Feindre de ne pas comprendre",
+              "Le regard de Candide sur l'autodafé"
+            ],
+            [
+              "Logique absurde",
+              "Raisonnement faux présenté comme rigoureux",
+              "« les jambes sont visiblement instituées pour être chaussées »"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "La satire"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La **satire** est la critique moqueuse d'une institution, d'un groupe ou d'une idée. Dans *Candide*, la satire vise la guerre, l'Inquisition, les jésuites, la noblesse, les philosophes, les mœurs parisiennes et l'esclavage."
+        },
+        {
+          "type": "exemple",
+          "texte": "*« Tout cela était si beau qu'on prit la résolution de recommencer. »* (formule ironique typique)\n→ L'adjectif « beau » appliqué à une horreur est une **antiphrase** : le lecteur comprend que l'auteur condamne ce qu'il semble admirer."
+        },
+        {
+          "type": "retenir",
+          "texte": "**Méthode pour repérer l'ironie :** cherchez un **décalage** entre le ton (éloge, admiration) et la réalité décrite (horreur, injustice). L'ironie est toujours un jugement implicite de l'auteur."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2bac-l01-ex-1",
+          "titre": "Exercice 1 — Reconnaître les procédés",
+          "consigne": "Choisissez le procédé correspondant.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "« boucherie héroïque » est :",
+              "options": [
+                "Une comparaison",
+                "Un oxymore",
+                "Une métaphore filée",
+                "Une anaphore"
+              ],
+              "reponse": 1,
+              "explication": "Deux termes contradictoires sont associés : l'horreur (boucherie) et la gloire (héroïque)."
+            },
+            {
+              "enonce": "Dire « Quel beau travail ! » devant un désastre est :",
+              "options": [
+                "Une antiphrase",
+                "Une litote",
+                "Une gradation",
+                "Une personnification"
+              ],
+              "reponse": 0,
+              "explication": "On exprime le contraire de ce que l'on pense : c'est une antiphrase."
+            },
+            {
+              "enonce": "Le conte philosophique appartient surtout au :",
+              "options": [
+                "XVIᵉ siècle",
+                "XVIIᵉ siècle",
+                "XVIIIᵉ siècle",
+                "XXᵉ siècle"
+              ],
+              "reponse": 2,
+              "explication": "Il est inventé par les philosophes des Lumières au XVIIIᵉ siècle."
+            },
+            {
+              "enonce": "Quel est le rôle du héros naïf dans le conte philosophique ?",
+              "options": [
+                "Rendre le récit réaliste",
+                "Révéler l'absurdité du monde par son regard étonné",
+                "Défendre les puissants",
+                "Créer du suspense amoureux"
+              ],
+              "reponse": 1,
+              "explication": "Sa naïveté met en lumière, par contraste, les injustices et les absurdités."
+            }
+          ]
+        },
+        {
+          "id": "2bac-l01-ex-2",
+          "titre": "Exercice 2 — Vrai ou faux",
+          "consigne": "Indiquez si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Dans un conte philosophique, les personnages ont une psychologie très approfondie.",
+              "reponse": false,
+              "explication": "Ce sont des types qui incarnent des idées."
+            },
+            {
+              "enonce": "L'ironie crée une complicité entre l'auteur et le lecteur.",
+              "reponse": true,
+              "explication": "Le lecteur doit comprendre le vrai sens au-delà des mots."
+            },
+            {
+              "enonce": "La satire est une critique moqueuse.",
+              "reponse": true,
+              "explication": "Elle ridiculise pour dénoncer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2bac-l02",
+      "categorie": "lecture",
+      "titre": "Leçon 2 — Le roman réaliste : description, portrait et narrateur",
+      "niveau": "2ème Bac",
+      "aValider": false,
+      "competence": "lecture_comprehension",
+      "tags": [
+        "roman_realiste",
+        "description",
+        "portrait",
+        "balzac"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le **réalisme** est un mouvement littéraire du XIXᵉ siècle (Balzac, Stendhal, Flaubert, Maupassant) qui veut représenter **fidèlement la réalité** et la société de son temps, y compris dans ses aspects les plus banals ou les plus laids."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les caractéristiques du roman réaliste"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Caractéristique",
+            "Explication"
+          ],
+          "lignes": [
+            [
+              "Ancrage historique et géographique",
+              "Dates, lieux réels, événements politiques précis (Paris, 1819)"
+            ],
+            [
+              "Personnages ordinaires",
+              "Bourgeois, étudiants, commerçants, domestiques… issus de tous les milieux"
+            ],
+            [
+              "Descriptions détaillées",
+              "Lieux, objets, vêtements, physionomies décrits avec précision"
+            ],
+            [
+              "Rôle de l'argent et du milieu social",
+              "Le milieu explique le comportement des personnages"
+            ],
+            [
+              "Narrateur souvent omniscient",
+              "Il connaît tout des personnages et commente leurs actions"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les fonctions de la description"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Fonction",
+            "Rôle",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "Réaliste (référentielle)",
+              "Donner l'illusion du réel",
+              "La rue Neuve-Sainte-Geneviève, la salle à manger de la pension"
+            ],
+            [
+              "Explicative",
+              "Le lieu révèle le personnage",
+              "La pension misérable explique Mme Vauquer"
+            ],
+            [
+              "Symbolique",
+              "Le décor annonce un destin ou un thème",
+              "La pension, lieu de la déchéance de Goriot"
+            ],
+            [
+              "Narrative",
+              "Préparer l'action, créer une attente",
+              "Les pensionnaires présentés avant l'intrigue"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Le portrait"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le **portrait** décrit un personnage. Il peut être **physique** (apparence, visage, vêtements) et **moral** (caractère, qualités, défauts). Chez Balzac, le physique traduit souvent le moral : c'est la **physiognomonie**."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Élément",
+            "Questions à se poser"
+          ],
+          "lignes": [
+            [
+              "Ordre de la description",
+              "Du général au particulier ? De haut en bas ?"
+            ],
+            [
+              "Champs lexicaux",
+              "Quels mots dominent : la saleté, la vieillesse, la richesse ?"
+            ],
+            [
+              "Figures de style",
+              "Comparaisons, métaphores (Mme Vauquer comparée à un rat d'église)"
+            ],
+            [
+              "Point de vue",
+              "Qui regarde : le narrateur, un personnage ?"
+            ],
+            [
+              "Effet produit",
+              "Le portrait est-il valorisant, péjoratif, ironique ?"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Narrateur et focalisation"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Focalisation",
+            "Définition",
+            "Indice"
+          ],
+          "lignes": [
+            [
+              "Zéro (omnisciente)",
+              "Le narrateur sait tout : passé, pensées, avenir",
+              "Commentaires généraux, connaissance de plusieurs personnages"
+            ],
+            [
+              "Interne",
+              "On voit à travers les yeux d'un personnage",
+              "Verbes de perception, pensées d'un seul personnage"
+            ],
+            [
+              "Externe",
+              "On voit les faits de l'extérieur, sans accès aux pensées",
+              "Le narrateur se comporte comme une caméra"
+            ]
+          ]
+        },
+        {
+          "type": "retenir",
+          "texte": "Dans *Le Père Goriot*, la focalisation est surtout **zéro** (narrateur omniscient qui commente), mais certaines scènes sont vues **à travers le regard de Rastignac** (focalisation interne)."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2bac-l02-ex-1",
+          "titre": "Exercice 1 — Questions de cours",
+          "consigne": "Choisissez la bonne réponse.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quel auteur n'appartient PAS au réalisme ?",
+              "options": [
+                "Balzac",
+                "Flaubert",
+                "Voltaire",
+                "Maupassant"
+              ],
+              "reponse": 2,
+              "explication": "Voltaire est un philosophe des Lumières (XVIIIᵉ siècle)."
+            },
+            {
+              "enonce": "Quand le narrateur connaît les pensées de tous les personnages, la focalisation est :",
+              "options": [
+                "Interne",
+                "Externe",
+                "Zéro",
+                "Multiple"
+              ],
+              "reponse": 2,
+              "explication": "Le narrateur omniscient correspond à la focalisation zéro."
+            },
+            {
+              "enonce": "La description qui révèle le caractère d'un personnage à travers son lieu de vie a une fonction :",
+              "options": [
+                "Explicative",
+                "Comique",
+                "Lyrique",
+                "Épique"
+              ],
+              "reponse": 0,
+              "explication": "Le lieu explique le personnage : fonction explicative."
+            }
+          ]
+        },
+        {
+          "id": "2bac-l02-ex-2",
+          "titre": "Exercice 2 — Associer",
+          "consigne": "Associez chaque élément à sa définition.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Associez chaque notion à sa définition.",
+              "paires": [
+                {
+                  "gauche": "Portrait moral",
+                  "droite": "Description du caractère"
+                },
+                {
+                  "gauche": "Portrait physique",
+                  "droite": "Description de l'apparence"
+                },
+                {
+                  "gauche": "Focalisation interne",
+                  "droite": "Vision à travers les yeux d'un personnage"
+                },
+                {
+                  "gauche": "Focalisation externe",
+                  "droite": "Vision de l'extérieur, sans les pensées"
+                }
+              ],
+              "explication": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2bac-l03",
+      "categorie": "lecture",
+      "titre": "Leçon 3 — La littérature maghrébine d'expression française",
+      "niveau": "2ème Bac",
+      "aValider": false,
+      "competence": "litterature",
+      "tags": [
+        "litterature_maghrebine",
+        "khair_eddine",
+        "identite"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La **littérature maghrébine d'expression française** regroupe les œuvres écrites en français par des auteurs marocains, algériens et tunisiens. Née surtout dans les années 1950, elle exprime la recherche d'identité, la critique sociale et le rapport complexe entre cultures."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les grandes étapes"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Période",
+            "Caractéristiques",
+            "Auteurs et œuvres"
+          ],
+          "lignes": [
+            [
+              "Années 1950",
+              "Littérature ethnographique : décrire la société traditionnelle",
+              "Ahmed Sefrioui, *La Boîte à merveilles* (1954) ; Driss Chraïbi, *Le Passé simple* (1954)"
+            ],
+            [
+              "Années 1960 – 1970",
+              "Révolte, critique sociale et politique, recherche formelle",
+              "Mohammed Khaïr-Eddine, *Agadir* (1967) ; revue *Souffles* (1966)"
+            ],
+            [
+              "Années 1980 – 2000",
+              "Mémoire, identité plurielle, retour aux sources",
+              "Tahar Ben Jelloun, *La Nuit sacrée* (1987) ; Khaïr-Eddine, *Il était une fois un vieux couple heureux* (2002)"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les thèmes récurrents"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Thème",
+            "Explication"
+          ],
+          "lignes": [
+            [
+              "L'identité",
+              "Entre tradition et modernité, entre langue maternelle et langue française"
+            ],
+            [
+              "La famille et la société traditionnelle",
+              "Le père, la mère, la médina, le village"
+            ],
+            [
+              "L'exil et l'émigration",
+              "Le départ vers la ville ou l'Europe, le déracinement"
+            ],
+            [
+              "La mémoire",
+              "Transmettre la culture des ancêtres avant qu'elle ne disparaisse"
+            ],
+            [
+              "La langue",
+              "Le français transformé par l'arabe et l'amazigh"
+            ]
+          ]
+        },
+        {
+          "type": "retenir",
+          "texte": "*Il était une fois un vieux couple heureux* se rattache à la dernière période : un **retour apaisé aux sources** amazighes, après une œuvre marquée par la révolte."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2bac-l03-ex-1",
+          "titre": "Exercice 1 — Questions de cours",
+          "consigne": "Choisissez la bonne réponse.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "*La Boîte à merveilles* a été écrite par :",
+              "options": [
+                "Driss Chraïbi",
+                "Ahmed Sefrioui",
+                "Mohammed Khaïr-Eddine",
+                "Kateb Yacine"
+              ],
+              "reponse": 1,
+              "explication": "Ahmed Sefrioui, 1954."
+            },
+            {
+              "enonce": "La revue *Souffles* a été fondée en :",
+              "options": [
+                "1954",
+                "1966",
+                "1987",
+                "2002"
+              ],
+              "reponse": 1,
+              "explication": "La revue Souffles, fondée en 1966, a renouvelé la littérature marocaine."
+            },
+            {
+              "enonce": "Quel thème est central dans la littérature maghrébine francophone ?",
+              "options": [
+                "La chevalerie",
+                "La quête d'identité",
+                "La mythologie grecque",
+                "La science-fiction"
+              ],
+              "reponse": 1,
+              "explication": "La recherche d'identité entre cultures est un thème majeur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2bac-l04",
+      "categorie": "lecture",
+      "titre": "Leçon 4 — Les outils d'analyse du récit",
+      "niveau": "2ème Bac",
+      "aValider": false,
+      "competence": "lecture_comprehension",
+      "tags": [
+        "narrateur",
+        "focalisation",
+        "temps_du_recit",
+        "rythme"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Pour répondre aux questions de l'examen national, il faut maîtriser quelques **outils d'analyse du récit** : le statut du narrateur, la focalisation, les temps verbaux, le rythme et les types de discours."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Le statut du narrateur"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Narrateur",
+            "Définition",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "Interne (personnage)",
+              "Le narrateur est un personnage de l'histoire ; récit à la 1ʳᵉ personne",
+              "*La Boîte à merveilles*"
+            ],
+            [
+              "Externe (absent)",
+              "Le narrateur n'est pas un personnage ; récit à la 3ᵉ personne",
+              "*Candide*, *Le Père Goriot*"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les temps du récit"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Temps",
+            "Valeur dans le récit"
+          ],
+          "lignes": [
+            [
+              "Passé simple",
+              "Actions de premier plan, ponctuelles, qui font avancer l'histoire"
+            ],
+            [
+              "Imparfait",
+              "Arrière-plan : descriptions, habitudes, actions qui durent"
+            ],
+            [
+              "Présent de narration",
+              "Rendre une scène plus vivante"
+            ],
+            [
+              "Présent de vérité générale",
+              "Maximes, réflexions du narrateur (« L'argent, c'est la vie »)"
+            ],
+            [
+              "Plus-que-parfait",
+              "Antériorité : retour en arrière"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Le rythme du récit"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Procédé",
+            "Effet",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "Scène",
+              "Le temps du récit égale celui de l'histoire (dialogues)",
+              "La discussion entre Vautrin et Rastignac"
+            ],
+            [
+              "Sommaire",
+              "Résumer une longue période en peu de lignes",
+              "Les voyages de Candide"
+            ],
+            [
+              "Ellipse",
+              "Passer sous silence une période",
+              "« Quelques mois plus tard… »"
+            ],
+            [
+              "Pause",
+              "L'histoire s'arrête pour une description",
+              "La description de la pension Vauquer"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les types de discours rapporté"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Discours",
+            "Caractéristiques"
+          ],
+          "lignes": [
+            [
+              "Direct",
+              "Paroles exactes, guillemets ou tirets, verbe de parole"
+            ],
+            [
+              "Indirect",
+              "Paroles intégrées dans une subordonnée (« Il dit que… »), changement de pronoms et de temps"
+            ],
+            [
+              "Indirect libre",
+              "Paroles ou pensées rapportées sans verbe introducteur ni guillemets, mais avec les marques du discours indirect"
+            ]
+          ]
+        },
+        {
+          "type": "piege",
+          "texte": "**Piège :** l'auteur et le narrateur ne sont pas la même personne. Voltaire est l'auteur de *Candide*, mais c'est un narrateur anonyme qui raconte l'histoire."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2bac-l04-ex-1",
+          "titre": "Exercice 1 — Questions de cours",
+          "consigne": "Choisissez la bonne réponse.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Le passé simple exprime surtout :",
+              "options": [
+                "Les descriptions",
+                "Les actions de premier plan",
+                "Les vérités générales",
+                "Les habitudes"
+              ],
+              "reponse": 1,
+              "explication": "Il fait avancer l'histoire par des actions ponctuelles."
+            },
+            {
+              "enonce": "Une description longue qui arrête l'histoire est :",
+              "options": [
+                "Une ellipse",
+                "Une pause",
+                "Un sommaire",
+                "Une scène"
+              ],
+              "reponse": 1,
+              "explication": "La pause descriptive suspend l'action."
+            },
+            {
+              "enonce": "Dans *Le Père Goriot*, le narrateur est :",
+              "options": [
+                "Interne, à la 1ʳᵉ personne",
+                "Externe et omniscient",
+                "Rastignac lui-même",
+                "Goriot"
+              ],
+              "reponse": 1,
+              "explication": "Le récit est à la 3ᵉ personne, raconté par un narrateur omniscient."
+            }
+          ]
+        },
+        {
+          "id": "2bac-l04-ex-2",
+          "titre": "Exercice 2 — Associer",
+          "consigne": "Associez chaque temps à sa valeur.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Associez chaque temps à sa valeur dans le récit.",
+              "paires": [
+                {
+                  "gauche": "Passé simple",
+                  "droite": "Action de premier plan"
+                },
+                {
+                  "gauche": "Imparfait",
+                  "droite": "Arrière-plan, description"
+                },
+                {
+                  "gauche": "Plus-que-parfait",
+                  "droite": "Retour en arrière"
+                },
+                {
+                  "gauche": "Présent de vérité générale",
+                  "droite": "Maxime du narrateur"
+                }
+              ],
+              "explication": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2bac-l05",
+      "categorie": "methode",
+      "titre": "Leçon 5 — Méthodologie de l'examen national : l'étude de texte",
+      "niveau": "2ème Bac",
+      "aValider": false,
+      "competence": "lecture_comprehension",
+      "tags": [
+        "methode",
+        "examen_national",
+        "comprehension",
+        "regional_2bac"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "L'examen national de français de 2ème Bac dure en général **deux heures**. Il comporte une **étude de texte** à partir d'un extrait de l'une des œuvres au programme, puis une **production écrite**. Les questions de compréhension vérifient que vous connaissez l'œuvre et que vous savez analyser un passage."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les types de questions"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Type de question",
+            "Ce qu'on attend",
+            "Conseil"
+          ],
+          "lignes": [
+            [
+              "Situer l'extrait",
+              "Titre, auteur, genre, siècle, place du passage dans l'œuvre",
+              "Rappelez brièvement ce qui précède et ce qui suit"
+            ],
+            [
+              "Identifier",
+              "Narrateur, focalisation, type de texte, temps dominant, registre",
+              "Toujours justifier par un indice précis du texte"
+            ],
+            [
+              "Relever",
+              "Citer des mots ou expressions du texte",
+              "Recopier exactement, entre guillemets"
+            ],
+            [
+              "Expliquer / interpréter",
+              "Donner le sens d'une phrase, d'une figure de style",
+              "Nommer le procédé, puis expliquer son effet"
+            ],
+            [
+              "Vrai / faux, QCM, tableau",
+              "Vérifier la compréhension",
+              "Justifier quand c'est demandé"
+            ],
+            [
+              "Question de réflexion personnelle",
+              "Donner un avis argumenté",
+              "Annoncer sa position, 2 arguments, 1 exemple"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Méthode pour « situer le passage »"
+        },
+        {
+          "type": "exemple",
+          "texte": "*Ce passage est extrait du* **Père Goriot**, *roman réaliste d'Honoré de Balzac publié en 1835. Il se situe au début de l'œuvre, dans la première partie intitulée « Une pension bourgeoise », lorsque le narrateur décrit la pension Vauquer avant de présenter ses pensionnaires.*"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "La règle d'or : affirmer, justifier, expliquer"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Étape",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "1. J'affirme",
+              "Le narrateur est omniscient."
+            ],
+            [
+              "2. Je justifie (indice)",
+              "Il connaît les pensées de Rastignac et le passé de Goriot : « … »"
+            ],
+            [
+              "3. J'explique (effet)",
+              "Cela permet au lecteur de comprendre les motivations des personnages."
+            ]
+          ]
+        },
+        {
+          "type": "retenir",
+          "texte": "**Gérer son temps :** environ **50 minutes** pour l'étude de texte et **1 heure** pour la production écrite, en gardant 10 minutes pour la relecture (accords, conjugaison, ponctuation)."
+        },
+        {
+          "type": "piege",
+          "texte": "**Erreurs à éviter :** répondre sans citer le texte ; confondre auteur et narrateur ; résumer au lieu d'analyser ; nommer une figure de style sans expliquer son effet."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2bac-l05-ex-1",
+          "titre": "Exercice 1 — Méthode",
+          "consigne": "Choisissez la bonne réponse.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Pour « situer un passage », il faut indiquer :",
+              "options": [
+                "Seulement le nom de l'auteur",
+                "Le titre, l'auteur, le genre et la place du passage dans l'œuvre",
+                "Son avis personnel",
+                "Un résumé complet de l'œuvre"
+              ],
+              "reponse": 1,
+              "explication": "Situer, c'est identifier l'œuvre et replacer l'extrait dans l'histoire."
+            },
+            {
+              "enonce": "Quand on relève un mot du texte, on doit :",
+              "options": [
+                "Le reformuler",
+                "Le recopier exactement entre guillemets",
+                "Le traduire",
+                "L'expliquer seulement"
+              ],
+              "reponse": 1,
+              "explication": "Un relevé est une citation exacte."
+            },
+            {
+              "enonce": "Une bonne réponse d'analyse comporte :",
+              "options": [
+                "Une affirmation seule",
+                "Une affirmation, un indice du texte et une explication",
+                "Un résumé",
+                "Une citation sans commentaire"
+              ],
+              "reponse": 1,
+              "explication": "Affirmer, justifier, expliquer."
+            }
+          ]
+        },
+        {
+          "id": "2bac-l05-ex-2",
+          "titre": "Exercice 2 — Vrai ou faux",
+          "consigne": "Indiquez si chaque affirmation est vraie ou fausse.",
+          "type": "vrai_faux",
+          "questions": [
+            {
+              "enonce": "Il suffit de nommer une figure de style sans expliquer son effet.",
+              "reponse": false,
+              "explication": "Il faut toujours expliquer l'effet produit."
+            },
+            {
+              "enonce": "L'auteur et le narrateur peuvent être différents.",
+              "reponse": true,
+              "explication": "L'auteur écrit ; le narrateur raconte."
+            },
+            {
+              "enonce": "Il est conseillé de garder du temps pour relire sa copie.",
+              "reponse": true,
+              "explication": "La relecture permet de corriger les fautes de langue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2bac-l06",
+      "categorie": "methode",
+      "titre": "Leçon 6 — La production écrite à l'examen national",
+      "niveau": "2ème Bac",
+      "aValider": false,
+      "competence": "production_ecrite",
+      "tags": [
+        "production_ecrite",
+        "argumentation",
+        "examen_national",
+        "regional_2bac"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La production écrite de l'examen national est le plus souvent un **texte argumentatif** en lien avec un thème des œuvres : l'argent, la guerre, la tolérance, le travail, la famille, la vieillesse, la tradition et la modernité, l'ambition…"
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Analyser le sujet"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Étape",
+            "Question à se poser"
+          ],
+          "lignes": [
+            [
+              "Thème",
+              "De quoi parle le sujet ? (ex. : l'argent et les relations humaines)"
+            ],
+            [
+              "Problématique",
+              "Quelle question pose-t-il ? (ex. : l'argent détruit-il les sentiments ?)"
+            ],
+            [
+              "Consigne",
+              "Faut-il donner son avis, discuter deux thèses, réfuter une idée ?"
+            ],
+            [
+              "Type de plan",
+              "Analytique, dialectique (oui / mais / donc) ou thématique"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "La structure du texte"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Partie",
+            "Contenu"
+          ],
+          "lignes": [
+            [
+              "Introduction",
+              "Amorce (idée générale), présentation du sujet, problématique, annonce du plan"
+            ],
+            [
+              "Développement",
+              "2 ou 3 paragraphes : chacun = un argument + une explication + un exemple (tiré des œuvres si possible)"
+            ],
+            [
+              "Conclusion",
+              "Bilan de la réflexion, réponse claire à la problématique, ouverture"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Des exemples tirés des œuvres"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Thème",
+            "Exemple utilisable"
+          ],
+          "lignes": [
+            [
+              "L'argent",
+              "Les filles de Goriot ruinent leur père ; Rastignac veut réussir à tout prix"
+            ],
+            [
+              "La guerre et l'intolérance",
+              "La « boucherie héroïque » et l'autodafé dans *Candide*"
+            ],
+            [
+              "Le travail",
+              "« Le travail éloigne de nous trois grands maux » (Candide, ch. 30)"
+            ],
+            [
+              "L'esclavage et l'injustice",
+              "Le nègre de Surinam dans *Candide*"
+            ],
+            [
+              "La vieillesse et la tradition",
+              "Le vieux couple du Sous, attaché à sa terre et à ses valeurs"
+            ],
+            [
+              "L'amour paternel",
+              "Le sacrifice du père Goriot"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Les connecteurs logiques utiles"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Relation",
+            "Connecteurs"
+          ],
+          "lignes": [
+            [
+              "Addition",
+              "de plus, en outre, par ailleurs, également"
+            ],
+            [
+              "Opposition",
+              "cependant, pourtant, néanmoins, en revanche, au contraire"
+            ],
+            [
+              "Cause",
+              "car, en effet, puisque, étant donné que"
+            ],
+            [
+              "Conséquence",
+              "donc, ainsi, c'est pourquoi, par conséquent"
+            ],
+            [
+              "Illustration",
+              "par exemple, ainsi, comme le montre…"
+            ],
+            [
+              "Conclusion",
+              "en définitive, en somme, pour conclure"
+            ]
+          ]
+        },
+        {
+          "type": "retenir",
+          "texte": "**Barème indicatif :** respect de la consigne, cohérence du plan, qualité des arguments et des exemples, correction de la langue (orthographe, syntaxe, ponctuation) et présentation."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2bac-l06-ex-1",
+          "titre": "Exercice 1 — Questions de méthode",
+          "consigne": "Choisissez la bonne réponse.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Un plan « oui / mais / donc » est un plan :",
+              "options": [
+                "Analytique",
+                "Dialectique",
+                "Chronologique",
+                "Descriptif"
+              ],
+              "reponse": 1,
+              "explication": "Le plan dialectique confronte deux thèses avant une synthèse."
+            },
+            {
+              "enonce": "Chaque paragraphe du développement contient :",
+              "options": [
+                "Un argument, une explication et un exemple",
+                "Seulement une citation",
+                "Le résumé de l'œuvre",
+                "Une question rhétorique"
+              ],
+              "reponse": 0,
+              "explication": "C'est la structure d'un paragraphe argumentatif efficace."
+            },
+            {
+              "enonce": "Quel connecteur exprime l'opposition ?",
+              "options": [
+                "Donc",
+                "En effet",
+                "Cependant",
+                "De plus"
+              ],
+              "reponse": 2,
+              "explication": "« Cependant » introduit une idée opposée."
+            }
+          ]
+        },
+        {
+          "id": "2bac-l06-ex-2",
+          "titre": "Exercice 2 — Associer",
+          "consigne": "Associez chaque connecteur à la relation logique qu'il exprime.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Associez chaque connecteur à sa valeur.",
+              "paires": [
+                {
+                  "gauche": "Par conséquent",
+                  "droite": "Conséquence"
+                },
+                {
+                  "gauche": "En revanche",
+                  "droite": "Opposition"
+                },
+                {
+                  "gauche": "Puisque",
+                  "droite": "Cause"
+                },
+                {
+                  "gauche": "En outre",
+                  "droite": "Addition"
+                }
+              ],
+              "explication": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2bac-l07",
+      "categorie": "methode",
+      "titre": "Leçon 7 — Sujets types et fiche de révision des trois œuvres",
+      "niveau": "2ème Bac",
+      "aValider": false,
+      "competence": "production_ecrite",
+      "tags": [
+        "sujets",
+        "revision",
+        "examen_national",
+        "regional_2bac"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Cette fiche rassemble l'essentiel à connaître sur les trois œuvres et propose des sujets de production écrite proches de ceux de l'examen national."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Tableau comparatif des trois œuvres"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "",
+            "Candide",
+            "Le Père Goriot",
+            "Il était une fois un vieux couple heureux"
+          ],
+          "lignes": [
+            [
+              "Auteur",
+              "Voltaire",
+              "Balzac",
+              "Mohammed Khaïr-Eddine"
+            ],
+            [
+              "Date",
+              "1759",
+              "1835",
+              "2002"
+            ],
+            [
+              "Siècle / mouvement",
+              "XVIIIᵉ — Lumières",
+              "XIXᵉ — Réalisme",
+              "XXᵉ – XXIᵉ — Littérature maghrébine"
+            ],
+            [
+              "Genre",
+              "Conte philosophique",
+              "Roman réaliste",
+              "Roman au ton de conte"
+            ],
+            [
+              "Narrateur",
+              "Externe, omniscient, ironique",
+              "Externe, omniscient",
+              "Externe"
+            ],
+            [
+              "Thèmes",
+              "Optimisme, guerre, fanatisme, esclavage, travail",
+              "Paternité, argent, ambition, société parisienne",
+              "Vieillesse, bonheur simple, tradition et modernité, identité amazighe"
+            ],
+            [
+              "Phrase clé",
+              "« Il faut cultiver notre jardin. »",
+              "« À nous deux maintenant ! »",
+              "« Il était une fois… » (ton du conte)"
+            ]
+          ]
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Sujets de production écrite"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sujet 1** — Voltaire affirme que « le travail éloigne de nous trois grands maux, l'ennui, le vice et le besoin ». Partagez-vous cette opinion ? Justifiez votre réponse par des arguments et des exemples."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sujet 2** — Dans *Le Père Goriot*, l'argent semble plus fort que les liens familiaux. L'argent rend-il les relations humaines moins sincères ? Développez votre point de vue."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sujet 3** — Faut-il préserver les traditions de nos ancêtres ou s'ouvrir complètement à la modernité ? Discutez cette question en vous appuyant sur votre lecture d'*Il était une fois un vieux couple heureux*."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sujet 4** — L'ironie est-elle une arme efficace pour dénoncer les injustices ? Répondez en vous appuyant sur *Candide* et sur vos lectures."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sujet 5** — Les personnes âgées ont-elles encore un rôle à jouer dans la société d'aujourd'hui ? Donnez votre avis de manière argumentée."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sujet 6** — L'ambition est-elle une qualité ou un défaut ? Appuyez-vous sur l'exemple de Rastignac."
+        },
+        {
+          "type": "retenir",
+          "texte": "Apprenez **trois citations par œuvre** et **un exemple précis par thème** : vous pourrez les réutiliser dans la plupart des sujets."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "2bac-l07-ex-1",
+          "titre": "Exercice 1 — Révision générale",
+          "consigne": "Choisissez la bonne réponse.",
+          "type": "qcm",
+          "questions": [
+            {
+              "enonce": "Quelle œuvre appartient au siècle des Lumières ?",
+              "options": [
+                "Le Père Goriot",
+                "Candide",
+                "Il était une fois un vieux couple heureux",
+                "La Boîte à merveilles"
+              ],
+              "reponse": 1,
+              "explication": "Candide (1759) est une œuvre des Lumières."
+            },
+            {
+              "enonce": "« À nous deux maintenant ! » est prononcé par :",
+              "options": [
+                "Candide",
+                "Pangloss",
+                "Rastignac",
+                "Goriot"
+              ],
+              "reponse": 2,
+              "explication": "C'est la dernière réplique de Rastignac."
+            },
+            {
+              "enonce": "Quelle œuvre se déroule dans le Sud marocain ?",
+              "options": [
+                "Candide",
+                "Le Père Goriot",
+                "Il était une fois un vieux couple heureux",
+                "Aucune"
+              ],
+              "reponse": 2,
+              "explication": "Le roman de Khaïr-Eddine se déroule dans un village du Sous."
+            }
+          ]
+        },
+        {
+          "id": "2bac-l07-ex-2",
+          "titre": "Exercice 2 — Associer œuvres et auteurs",
+          "consigne": "Associez chaque œuvre à son auteur et à son genre.",
+          "type": "association",
+          "questions": [
+            {
+              "enonce": "Associez chaque œuvre à son genre.",
+              "paires": [
+                {
+                  "gauche": "Candide",
+                  "droite": "Conte philosophique"
+                },
+                {
+                  "gauche": "Le Père Goriot",
+                  "droite": "Roman réaliste"
+                },
+                {
+                  "gauche": "Il était une fois un vieux couple heureux",
+                  "droite": "Roman maghrébin au ton de conte"
+                }
+              ],
+              "explication": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

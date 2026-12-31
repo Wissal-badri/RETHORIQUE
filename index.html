@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Remplacé par la valeur de --base-href au moment du build. -->
+  <base href="/RETHORIQUE/">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Rhétorique, l’art de Molière : leçons, exercices, examens blancs, conjugueur et dictionnaire de français.">
+  <meta name="theme-color" content="#14284B">
+
+  <!-- iPhone : ouverture en plein écran depuis l’écran d’accueil -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Rhétorique">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+
+  <link rel="icon" type="image/png" href="favicon.png">
+  <title>Rhétorique</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body { margin: 0; height: 100%; background: #FAF7F0; }
+    #chargement {
+      position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 20px;
+      color: #14284B; font: italic 20px Georgia, "Times New Roman", serif;
+    }
+    #chargement img { width: 112px; height: 112px; border-radius: 24px; }
+  </style>
+</head>
+<body>
+  <div id="chargement" role="status">
+    <img src="icons/apple-touch-icon.png" alt="">
+    <span id="chargement-texte">Ouverture de Rhétorique…</span>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var c = document.getElementById('chargement');
+      if (c) c.remove();
+    });
+    window.addEventListener('load', function () {
+      // Demande au navigateur de ne pas effacer la progression enregistrée.
+      if (navigator.storage && navigator.storage.persist) {
+        navigator.storage.persist().catch(function () {});
+      }
+      if (!('serviceWorker' in navigator)) return;
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+      // Garde aussi les fichiers chargés avant l'activation du service worker.
+      window.addEventListener('flutter-first-frame', function () {
+        navigator.serviceWorker.ready.then(function (reg) {
+          var urls = performance.getEntriesByType('resource').map(function (e) { return e.name; });
+          if (reg.active) reg.active.postMessage({ type: 'garder', urls: urls });
+        });
+      });
+    });
+  </script>
+  <script src="partage.js"></script>
+  <script src="voix.js"></script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
