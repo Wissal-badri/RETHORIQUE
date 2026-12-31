@@ -164,14 +164,18 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                                   widthFactor: _revealAnim.value,
                                   child: FittedBox(
                                     fit: BoxFit.scaleDown,
-                                    child: Text(
-                                      'Rhétorique',
-                                      style: TextStyle(
-                                        fontFamily: AppTheme.fontPinyon,
-                                        fontSize: 64,
-                                        fontWeight: FontWeight.bold,
-                                        color: rc.primaryText,
-                                        height: 1.1,
+                                    // Marge pour les boucles de la police, sinon rognées par ClipRect.
+                                    child: Padding(
+                                      padding: const EdgeInsets.fromLTRB(20, 0, 20, 14),
+                                      child: Text(
+                                        'Rhétorique',
+                                        style: TextStyle(
+                                          fontFamily: AppTheme.fontPinyon,
+                                          fontSize: 64,
+                                          fontWeight: FontWeight.bold,
+                                          color: rc.primaryText,
+                                          height: 1.1,
+                                        ),
                                       ),
                                     ),
                                   ),

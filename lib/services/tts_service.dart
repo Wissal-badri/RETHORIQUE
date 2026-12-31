@@ -1,19 +1,24 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 
+import 'voix_navigateur_stub.dart' if (dart.library.js_interop) 'voix_navigateur_web.dart';
+
 enum TtsSpeed {
-  lente(0.40, 'Lente'),
-  normale(0.52, 'Normale');
+  lente(0.40, 0.75, 'Lente'),
+  normale(0.52, 1.0, 'Normale');
 
   final double rate;
+
+  /// Dans un navigateur, la vitesse normale vaut 1 (et non 0,5).
+  final double rateNavigateur;
   final String label;
-  const TtsSpeed(this.rate, this.label);
+  const TtsSpeed(this.rate, this.rateNavigateur, this.label);
 }
 
 /// Service de synthèse vocale hors-ligne (wrapper sécurisé autour de flutter_tts).
 /// Ne plante jamais même si le moteur TTS ou la voix fr-FR est indisponible.
 class TtsService extends ChangeNotifier {
-  final FlutterTts _tts = FlutterTts();
+  late final FlutterTts _tts = FlutterTts();
   bool _initialized = false;
   bool _available = false;
   bool _isSpeaking = false;
@@ -29,6 +34,14 @@ class TtsService extends ChangeNotifier {
   Future<void> init() async {
     if (_initialized) return;
     _initialized = true;
+    if (kIsWeb) {
+      _available = VoixNavigateur.disponible;
+      if (!_available) {
+        _statusMessage = 'Ce navigateur ne propose pas la lecture à voix haute.';
+      }
+      notifyListeners();
+      return;
+    }
     try {
       final langResult = await _tts.setLanguage('fr-FR');
       await _tts.setSpeechRate(_speed.rate);
@@ -74,6 +87,10 @@ class TtsService extends ChangeNotifier {
 
   Future<void> setSpeed(TtsSpeed newSpeed) async {
     _speed = newSpeed;
+    if (kIsWeb) {
+      notifyListeners();
+      return;
+    }
     try {
       await _tts.setSpeechRate(newSpeed.rate);
     } catch (_) {}
@@ -115,6 +132,21 @@ class TtsService extends ChangeNotifier {
     final cleaned = text.replaceAll('**', '').replaceAll('*', '').trim();
     if (cleaned.isEmpty) return false;
 
+    if (kIsWeb) {
+      _isSpeaking = true;
+      VoixNavigateur.parler(cleaned, _speed.rateNavigateur, () {
+        _isSpeaking = false;
+        notifyListeners();
+        onComplete?.call();
+      }, (erreur) {
+        _isSpeaking = false;
+        _statusMessage = 'Synthèse vocale indisponible : $erreur';
+        notifyListeners();
+      });
+      notifyListeners();
+      return true;
+    }
+
     try {
       await _tts.stop();
       _onCompleteCallback = onComplete;
@@ -135,6 +167,11 @@ class TtsService extends ChangeNotifier {
   Future<void> stop() async {
     _onCompleteCallback = null;
     _isSpeaking = false;
+    if (kIsWeb) {
+      VoixNavigateur.arreter();
+      notifyListeners();
+      return;
+    }
     try {
       await _tts.stop();
     } catch (_) {}

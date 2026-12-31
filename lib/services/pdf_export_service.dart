@@ -3,12 +3,12 @@ import 'dart:math' as math;
 import 'package:flutter/services.dart';
 import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
-import 'package:printing/printing.dart';
 import '../models/erreur_item.dart';
 import '../models/examen_blanc.dart';
 import '../models/exercice.dart';
 import '../models/lecon.dart';
 import '../models/niveau.dart';
+import 'partage_pdf_service.dart';
 import 'stats_service.dart';
 
 class PdfExportService {
@@ -76,7 +76,7 @@ class PdfExportService {
     );
     final filename = '${_slugify(lecon.titre)}.pdf';
 
-    await Printing.sharePdf(
+    await PartagePdfService.partager(
       bytes: bytes,
       filename: filename,
     );
@@ -803,7 +803,7 @@ class PdfExportService {
     );
 
     final bytes = await doc.save();
-    await Printing.sharePdf(
+    await PartagePdfService.partager(
       bytes: bytes,
       filename: '${_slugify(result.config.titre)}.pdf',
     );
@@ -849,7 +849,7 @@ class PdfExportService {
     );
 
     final bytes = await doc.save();
-    await Printing.sharePdf(bytes: bytes, filename: '${_slugify(lecon.titre)}_complet.pdf');
+    await PartagePdfService.partager(bytes: bytes, filename: '${_slugify(lecon.titre)}_complet.pdf');
   }
 
   /// Exporte une fiche d'exercices vierge (sans corrigé) prête à imprimer pour la classe.
@@ -892,7 +892,7 @@ class PdfExportService {
     );
 
     final bytes = await doc.save();
-    await Printing.sharePdf(bytes: bytes, filename: '${_slugify(lecon.titre)}_fiche_vierge.pdf');
+    await PartagePdfService.partager(bytes: bytes, filename: '${_slugify(lecon.titre)}_fiche_vierge.pdf');
   }
 
   /// Exporte le Cahier complet d'un niveau (page de garde, sommaire, leçons choisies, exercices, corrigés)
@@ -1002,7 +1002,7 @@ class PdfExportService {
     await Future<void>.delayed(Duration.zero);
     final bytes = await doc.save();
     onProgress?.call(1.0, 'Prêt !');
-    await Printing.sharePdf(bytes: bytes, filename: 'rhetorique_cahier_${niveau.code}.pdf');
+    await PartagePdfService.partager(bytes: bytes, filename: 'rhetorique_cahier_${niveau.code}.pdf');
   }
 
   /// Exporte des séries d'exercices générées (une série par page minimum),
@@ -1020,7 +1020,7 @@ class PdfExportService {
       onProgress: onProgress,
     );
     onProgress?.call(1.0, 'Prêt !');
-    await Printing.sharePdf(bytes: bytes, filename: '${_slugify(titre)}.pdf');
+    await PartagePdfService.partager(bytes: bytes, filename: '${_slugify(titre)}.pdf');
   }
 
   static Future<Uint8List> buildSeriesExercicesPdf({
@@ -1346,7 +1346,7 @@ class PdfExportService {
     );
 
     final bytes = await doc.save();
-    await Printing.sharePdf(bytes: bytes, filename: 'rhetorique_bilan_eleve.pdf');
+    await PartagePdfService.partager(bytes: bytes, filename: 'rhetorique_bilan_eleve.pdf');
   }
 
   static pw.PageTheme _parcheminPageTheme() {
